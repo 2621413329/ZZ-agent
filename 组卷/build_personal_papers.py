@@ -28,7 +28,8 @@ STORE = os.path.join(BASE, "数据", "学生画像")
 BANK = os.path.join(BASE, "知识库", "question_bank.json")
 BANK_ANSWERS = os.path.join(BASE, "知识库", "答案原文", "answers.json")
 KT = os.path.join(BASE, "知识库", "knowledge_tree.json")
-OUT_DIR = os.path.join(BASE, "组卷", "试卷")
+OUT_DIR = os.path.join(BASE, "组卷", "试卷")        # 详解版（教师用）
+STU_DIR = os.path.join(BASE, "组卷", "学生卷")       # 学生版（纯试题，打印下发）
 BXS = ("B1", "B2", "B3", "B4")  # 只出必修
 
 # 诊断考试 id -> 可读名称（本校历次阶段考）
@@ -294,6 +295,7 @@ from docx import Document
 from docx.shared import Pt, RGBColor, Cm
 from docx.enum.text import WD_ALIGN_PARAGRAPH
 from docx.oxml.ns import qn
+from docx.oxml import OxmlElement
 
 
 def set_font(run, name="宋体", size=10.5, bold=False, color=None):
@@ -323,25 +325,28 @@ def pt_names(pids):
     return [PID2NAME.get(p, p) for p in pids]
 
 
-def render_paper_docx(paper, path):
+def _new_doc():
     doc = Document()
-    # 页边距
     for sec in doc.sections:
         sec.top_margin = Cm(1.8)
         sec.bottom_margin = Cm(1.8)
         sec.left_margin = Cm(2.0)
         sec.right_margin = Cm(2.0)
+    return doc
 
+
+def _render_header(doc, paper):
     s = paper["student"]
-    # 标题
     add_para(doc, "高三政治个性化补弱练习卷", size=15, bold=True,
              align=WD_ALIGN_PARAGRAPH.CENTER, space_after=2, name="黑体")
     add_para(doc, f"姓名：{s['name']}　　班级：{s['class_name']}", size=10.5,
              align=WD_ALIGN_PARAGRAPH.CENTER, space_after=2)
-    add_para(doc, f"（本卷针对你反复失分的薄弱考点组题，共 10 道选择 + 1 道主观题）",
+    add_para(doc, "（本卷针对你反复失分的薄弱考点组题，共 10 道选择 + 1 道主观题）",
              size=9, align=WD_ALIGN_PARAGRAPH.CENTER, space_after=8, color=RGBColor(0x88, 0x88, 0x88))
 
-    # 一、选择题
+
+def _render_questions(doc, paper, with_source=True, answer_space=0):
+    """题目部分。with_source 控制是否印【来源】；answer_space>0 时主观题后留空行供书写。"""
     add_para(doc, "一、选择题（下列各题只有一个选项最符合题意）", size=12, bold=True, space_after=6, name="黑体")
     for i, q in enumerate(paper["objective"], 1):
         src = source_label(q)
@@ -349,27 +354,47 @@ def render_paper_docx(paper, path):
         opts = q.get("options", {})
         opt_line = "　".join(f"{k}. {v}" for k, v in opts.items() if k in ("A", "B", "C", "D"))
         add_para(doc, f"　　{opt_line}", size=10.5, space_after=1)
-        if src:
+        if with_source and src:
             add_para(doc, f"　【来源】{src}", size=8.5, space_after=6,
                      color=RGBColor(0x88, 0x88, 0x88))
 
-    # 二、主观题
     add_para(doc, "二、非选择题", size=12, bold=True, space_after=6, name="黑体")
     if paper["subjective"]:
         sub = paper["subjective"]
         add_para(doc, f"11. {sub['stem']}", size=10.5, space_after=6)
         ssrc = source_label(sub)
-        if ssrc:
+        if with_source and ssrc:
             add_para(doc, f"　【来源】{ssrc}", size=8.5, space_after=6,
                      color=RGBColor(0x88, 0x88, 0x88))
+        # 学生版：留书写空间（带横线的答题区）
+        for _ in range(answer_space):
+            p = doc.add_paragraph()
+            p.paragraph_format.space_after = Pt(10)
+            pPr = p._p.get_or_add_pPr()
+            pBdr = OxmlElement("w:pBdr")
+            bottom = OxmlElement("w:bottom")
+            bottom.set(qn("w:val"), "single")
+            bottom.set(qn("w:sz"), "4")
+            bottom.set(qn("w:space"), "1")
+            bottom.set(qn("w:color"), "BFBFBF")
+            pBdr.append(bottom)
+            pPr.append(pBdr)
     else:
         add_para(doc, "（暂无适配主观题）", size=10.5, space_after=6)
+
+
+def render_paper_docx(paper, path):
+    """详解版：题 + 原卷答案原文（另起一页）。"""
+    doc = _new_doc()
+    _render_header(doc, paper)
+    _render_questions(doc, paper)
 
     # ===== 参考答案（另起一页） =====
     doc.add_page_break()
     add_para(doc, "参考答案与解析", size=14, bold=True,
              align=WD_ALIGN_PARAGRAPH.CENTER, space_after=8, name="黑体")
-    add_para(doc, f"姓名：{s['name']}", size=10.5, align=WD_ALIGN_PARAGRAPH.CENTER, space_after=10)
+    add_para(doc, f"姓名：{paper['student']['name']}", size=10.5,
+             align=WD_ALIGN_PARAGRAPH.CENTER, space_after=10)
 
     add_para(doc, "一、选择题", size=12, bold=True, space_after=4, name="黑体")
     for i, q in enumerate(paper["objective"], 1):
@@ -408,6 +433,14 @@ def render_paper_docx(paper, path):
     doc.save(path)
 
 
+def render_student_docx(paper, path, answer_lines=12):
+    """学生版：纯试题、无答案，主观题后留横线答题区，直接打印给学做。"""
+    doc = _new_doc()
+    _render_header(doc, paper)
+    _render_questions(doc, paper, with_source=True, answer_space=answer_lines)
+    doc.save(path)
+
+
 def main():
     bank = load_bank()
     answers = load_bank_answers()
@@ -415,6 +448,7 @@ def main():
     students = load_students()
 
     os.makedirs(OUT_DIR, exist_ok=True)
+    os.makedirs(STU_DIR, exist_ok=True)
 
     # 班级共性薄弱（兜底）
     class_fallback = {}
@@ -428,8 +462,8 @@ def main():
         paper = build_paper(stu, weak, obj_by_point, sub_by_point, fb, answers)
         # 文件名
         fname = f"{stu['class_tag']}_{stu['name']}_补弱练习.docx"
-        fpath = os.path.join(OUT_DIR, fname)
-        render_paper_docx(paper, fpath)
+        render_paper_docx(paper, os.path.join(OUT_DIR, fname))
+        render_student_docx(paper, os.path.join(STU_DIR, fname))
         summary.append({
             "class": stu["class_tag"],
             "name": stu["name"],
