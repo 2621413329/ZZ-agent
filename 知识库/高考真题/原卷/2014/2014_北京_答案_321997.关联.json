@@ -1,0 +1,182 @@
+{
+  "paper_id": "SJ321997",
+  "title": "2014年北京高考文综政治试题及答案",
+  "source": "原卷/2014/2014_北京_答案_321997.rar",
+  "year": 2014,
+  "region": "北京",
+  "curriculum": "旧课标",
+  "status": "reviewed",
+  "questions": [
+    {
+      "no": "24",
+      "locator": "传统美德",
+      "confidence": "low",
+      "gap": "题干开头残缺，漫画或广告图未完整抽出。",
+      "links": [
+        {"point_id": "B4U7S2P4", "weight": 1, "role": "主考"}
+      ]
+    },
+    {
+      "no": "25",
+      "locator": "时令点心",
+      "confidence": "high",
+      "links": [
+        {"point_id": "B4U7S1P1", "weight": 0.5, "role": "主考"},
+        {"point_id": "B4U7S1P3", "weight": 0.5, "role": "主考"}
+      ]
+    },
+    {
+      "no": "26",
+      "locator": "时空观念",
+      "confidence": "high",
+      "links": [
+        {"point_id": "B4U2S1P4", "weight": 1, "role": "主考"}
+      ]
+    },
+    {
+      "no": "27",
+      "locator": "两座山",
+      "confidence": "low",
+      "gap": "认识三阶段的中间一段未抽出。",
+      "links": [
+        {"point_id": "B4U4S2P3", "weight": 1, "role": "主考"}
+      ]
+    },
+    {
+      "no": "28",
+      "locator": "垃圾分类新招",
+      "confidence": "high",
+      "links": [
+        {"point_id": "B3U6S3P2", "weight": 0.7, "role": "主考"},
+        {"point_id": "B2U2S2P1", "weight": 0.3, "role": "兼考"}
+      ]
+    },
+    {
+      "no": "29",
+      "locator": "假如我是人大代表",
+      "confidence": "high",
+      "links": [
+        {"point_id": "B3U5S1P4", "weight": 1, "role": "主考"}
+      ]
+    },
+    {
+      "no": "30",
+      "locator": "推荐书目",
+      "confidence": "low",
+      "gap": "书目选项未抽出，只能据制约监督政府权力关联。",
+      "links": [
+        {"point_id": "B3U8S1P2", "weight": 1, "role": "主考"}
+      ]
+    },
+    {
+      "no": "31",
+      "locator": "环境规划署",
+      "confidence": "low",
+      "gap": "题干前半残缺，统编仍有中国与联合国相关点。",
+      "links": [
+        {"point_id": "X1U9S1P2", "weight": 0.7, "role": "主考"},
+        {"point_id": "X1U4S1P3", "weight": 0.3, "role": "兼考"}
+      ]
+    },
+    {
+      "no": "32",
+      "locator": "平均工资",
+      "confidence": "low",
+      "gap": "工资变化图未抽出。",
+      "links": [
+        {"point_id": "B2U4S1P9", "weight": 1, "role": "主考"}
+      ]
+    },
+    {
+      "no": "33",
+      "locator": "债券利率",
+      "confidence": "low",
+      "gap": "利率图和部分选项未抽出，统编没有债券利率的独立考点。",
+      "links": [
+        {"point_id": "B2U2S1P4", "weight": 1, "role": "主考"}
+      ]
+    },
+    {
+      "no": "34",
+      "locator": "自动稳定器",
+      "confidence": "low",
+      "gap": "统编教材没有自动稳定器机制的独立考点。",
+      "links": [
+        {"point_id": "B2U2S2P4", "weight": 1, "role": "主考"}
+      ]
+    },
+    {
+      "no": "35",
+      "locator": "经济思想脉络",
+      "confidence": "low",
+      "gap": "思想脉络图未抽出，统编没有经济学说史对照的独立考点。",
+      "links": [
+        {"point_id": "B1U1S2P5", "weight": 1, "role": "主考"}
+      ]
+    },
+    {
+      "no": "38(1)",
+      "locator": "地铁文化创新",
+      "confidence": "high",
+      "links": [
+        {"point_id": "B4U8S2P1", "weight": 0.5, "role": "主考"},
+        {"point_id": "B4U7S3P1", "weight": 0.5, "role": "主考"}
+      ]
+    },
+    {
+      "no": "38(2)",
+      "locator": "地铁票价",
+      "confidence": "low",
+      "gap": "统编教材没有票价调节与价格听证会细则的独立考点。",
+      "links": [
+        {"point_id": "B2U2S1P4", "weight": 0.7, "role": "主考"},
+        {"point_id": "B3U8S2P2", "weight": 0.3, "role": "兼考"}
+      ]
+    },
+    {
+      "no": "38(3)",
+      "locator": "听证会",
+      "confidence": "high",
+      "links": [
+        {"point_id": "B3U6S3P3", "weight": 0.7, "role": "主考"},
+        {"point_id": "B3U8S1P2", "weight": 0.3, "role": "兼考"}
+      ]
+    },
+    {
+      "no": "38(4)",
+      "locator": "民间资本",
+      "confidence": "high",
+      "links": [
+        {"point_id": "B2U2S2P5", "weight": 0.7, "role": "主考"},
+        {"point_id": "B2U1S1P3", "weight": 0.3, "role": "兼考"}
+      ]
+    },
+    {
+      "no": "39(1)",
+      "locator": "面馆老板",
+      "confidence": "low",
+      "gap": "故事正文残缺，只能据社会主义核心价值观设问关联。",
+      "links": [
+        {"point_id": "B4U6S1P3", "weight": 1, "role": "主考"}
+      ]
+    },
+    {
+      "no": "39(2)",
+      "locator": "践行社会主义核心",
+      "confidence": "high",
+      "links": [
+        {"point_id": "B4U6S1P3", "weight": 0.7, "role": "主考"},
+        {"point_id": "B4U4S1P3", "weight": 0.3, "role": "兼考"}
+      ]
+    },
+    {
+      "no": "40",
+      "locator": "川渝地区",
+      "confidence": "low",
+      "gap": "工业布局材料未完整抽出。",
+      "links": [
+        {"point_id": "B4U3S3P7", "weight": 1, "role": "主考"}
+      ]
+    }
+  ]
+}

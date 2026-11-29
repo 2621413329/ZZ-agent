@@ -1,0 +1,782 @@
+{
+  "book_id": "X2",
+  "page_offset": 5,
+  "note": "目按本册原图蓝字小标题写入。带破折号的目保持原图写法，如定分止争——所有权、物尽其用——他物权。综合探究不单建考点。",
+  "front_matter": [
+    {
+      "file": "001.jpg",
+      "role": "封面"
+    },
+    {
+      "file": "002.jpg",
+      "role": "扉页"
+    },
+    {
+      "file": "003.jpg",
+      "role": "版权页"
+    },
+    {
+      "file": "004.jpg",
+      "role": "目录上"
+    },
+    {
+      "file": "005.jpg",
+      "role": "目录下"
+    }
+  ],
+  "parts": [
+    {
+      "name": "第一单元 民事权利与义务",
+      "printed": 1,
+      "file": "006.jpg"
+    },
+    {
+      "name": "第二单元 家庭与婚姻",
+      "printed": 41,
+      "file": "046.jpg"
+    },
+    {
+      "name": "第三单元 就业与创业",
+      "printed": 59,
+      "file": "064.jpg"
+    },
+    {
+      "name": "第四单元 社会争议解决",
+      "printed": 81,
+      "file": "086.jpg"
+    }
+  ],
+  "units": [
+    {
+      "id": "X2U1",
+      "name": "第一课 在生活中学民法用民法",
+      "printed": [
+        2,
+        11
+      ],
+      "files": [
+        "007.jpg",
+        "016.jpg"
+      ],
+      "sections": [
+        {
+          "id": "X2U1S1",
+          "name": "认真对待民事权利与义务",
+          "printed": [
+            2,
+            6
+          ],
+          "files": [
+            "007.jpg",
+            "011.jpg"
+          ],
+          "topics": [
+            {
+              "name": "透视民法与民事法律关系",
+              "printed": 2,
+              "file": "007.jpg"
+            },
+            {
+              "name": "解析民法基本原则",
+              "printed": 6,
+              "file": "011.jpg"
+            }
+          ]
+        },
+        {
+          "id": "X2U1S2",
+          "name": "积极维护人身权利",
+          "printed": [
+            7,
+            11
+          ],
+          "files": [
+            "012.jpg",
+            "016.jpg"
+          ],
+          "topics": [
+            {
+              "name": "生命健康俱可贵",
+              "printed": 7,
+              "file": "012.jpg"
+            },
+            {
+              "name": "姓名肖像受保护",
+              "printed": 8,
+              "file": "013.jpg"
+            },
+            {
+              "name": "名誉隐私不可侵",
+              "printed": 9,
+              "file": "014.jpg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "X2U2",
+      "name": "第二课 依法有效保护财产权",
+      "printed": [
+        12,
+        21
+      ],
+      "files": [
+        "017.jpg",
+        "026.jpg"
+      ],
+      "sections": [
+        {
+          "id": "X2U2S1",
+          "name": "保障各类物权",
+          "printed": [
+            12,
+            16
+          ],
+          "files": [
+            "017.jpg",
+            "021.jpg"
+          ],
+          "topics": [
+            {
+              "name": "定分止争——所有权",
+              "printed": 12,
+              "file": "017.jpg"
+            },
+            {
+              "name": "物尽其用——他物权",
+              "printed": 15,
+              "file": "020.jpg"
+            }
+          ]
+        },
+        {
+          "id": "X2U2S2",
+          "name": "尊重知识产权",
+          "printed": [
+            17,
+            21
+          ],
+          "files": [
+            "022.jpg",
+            "026.jpg"
+          ],
+          "topics": [
+            {
+              "name": "保护创作——著作权",
+              "printed": 17,
+              "file": "022.jpg"
+            },
+            {
+              "name": "激励创新——专利权",
+              "printed": 19,
+              "file": "024.jpg"
+            },
+            {
+              "name": "点石成金——商标权",
+              "printed": 20,
+              "file": "025.jpg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "X2U3",
+      "name": "第三课 订约履约 诚信为本",
+      "printed": [
+        22,
+        31
+      ],
+      "files": [
+        "027.jpg",
+        "036.jpg"
+      ],
+      "sections": [
+        {
+          "id": "X2U3S1",
+          "name": "订立合同学问大",
+          "printed": [
+            22,
+            27
+          ],
+          "files": [
+            "027.jpg",
+            "032.jpg"
+          ],
+          "topics": [
+            {
+              "name": "生活离不开合同",
+              "printed": 22,
+              "file": "027.jpg"
+            },
+            {
+              "name": "要约承诺订合同",
+              "printed": 24,
+              "file": "029.jpg"
+            },
+            {
+              "name": "立字有据更可靠",
+              "printed": 26,
+              "file": "031.jpg"
+            }
+          ]
+        },
+        {
+          "id": "X2U3S2",
+          "name": "有约必守 违约有责",
+          "printed": [
+            28,
+            31
+          ],
+          "files": [
+            "033.jpg",
+            "036.jpg"
+          ],
+          "topics": [
+            {
+              "name": "一诺千金重在履行",
+              "printed": 28,
+              "file": "033.jpg"
+            },
+            {
+              "name": "言而有信违约有责",
+              "printed": 30,
+              "file": "035.jpg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "X2U4",
+      "name": "第四课 侵权责任与权利界限",
+      "printed": [
+        32,
+        38
+      ],
+      "files": [
+        "037.jpg",
+        "043.jpg"
+      ],
+      "sections": [
+        {
+          "id": "X2U4S1",
+          "name": "权利保障 于法有据",
+          "printed": [
+            32,
+            34
+          ],
+          "files": [
+            "037.jpg",
+            "039.jpg"
+          ],
+          "topics": [
+            {
+              "name": "侵权行为的法律责任",
+              "printed": 32,
+              "file": "037.jpg"
+            },
+            {
+              "name": "侵权责任中的情理法",
+              "printed": 33,
+              "file": "038.jpg"
+            }
+          ]
+        },
+        {
+          "id": "X2U4S2",
+          "name": "权利行使 注意界限",
+          "printed": [
+            35,
+            38
+          ],
+          "files": [
+            "040.jpg",
+            "043.jpg"
+          ],
+          "topics": [
+            {
+              "name": "民事权利有限制",
+              "printed": 35,
+              "file": "040.jpg"
+            },
+            {
+              "name": "妥善处理相邻关系",
+              "printed": 37,
+              "file": "042.jpg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "X2U5",
+      "name": "第五课 在和睦家庭中成长",
+      "printed": [
+        42,
+        49
+      ],
+      "files": [
+        "047.jpg",
+        "054.jpg"
+      ],
+      "sections": [
+        {
+          "id": "X2U5S1",
+          "name": "家和万事兴",
+          "printed": [
+            42,
+            44
+          ],
+          "files": [
+            "047.jpg",
+            "049.jpg"
+          ],
+          "topics": [
+            {
+              "name": "育小职责大",
+              "printed": 42,
+              "file": "047.jpg"
+            },
+            {
+              "name": "敬老是义务",
+              "printed": 44,
+              "file": "049.jpg"
+            }
+          ]
+        },
+        {
+          "id": "X2U5S2",
+          "name": "薪火相传有继承",
+          "printed": [
+            45,
+            49
+          ],
+          "files": [
+            "050.jpg",
+            "054.jpg"
+          ],
+          "topics": [
+            {
+              "name": "法定继承有顺序",
+              "printed": 45,
+              "file": "050.jpg"
+            },
+            {
+              "name": "遗嘱继承重意愿",
+              "printed": 48,
+              "file": "053.jpg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "X2U6",
+      "name": "第六课 珍惜婚姻关系",
+      "printed": [
+        50,
+        56
+      ],
+      "files": [
+        "055.jpg",
+        "061.jpg"
+      ],
+      "sections": [
+        {
+          "id": "X2U6S1",
+          "name": "法律保护下的婚姻",
+          "printed": [
+            50,
+            53
+          ],
+          "files": [
+            "055.jpg",
+            "058.jpg"
+          ],
+          "topics": [
+            {
+              "name": "珍惜婚姻",
+              "printed": 50,
+              "file": "055.jpg"
+            },
+            {
+              "name": "离婚要慎重",
+              "printed": 52,
+              "file": "057.jpg"
+            }
+          ]
+        },
+        {
+          "id": "X2U6S2",
+          "name": "夫妻地位平等",
+          "printed": [
+            54,
+            56
+          ],
+          "files": [
+            "059.jpg",
+            "061.jpg"
+          ],
+          "topics": [
+            {
+              "name": "平等的人身关系",
+              "printed": 54,
+              "file": "059.jpg"
+            },
+            {
+              "name": "平等的财产关系",
+              "printed": 55,
+              "file": "060.jpg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "X2U7",
+      "name": "第七课 做个明白的劳动者",
+      "printed": [
+        60,
+        69
+      ],
+      "files": [
+        "065.jpg",
+        "074.jpg"
+      ],
+      "sections": [
+        {
+          "id": "X2U7S1",
+          "name": "立足职场有法宝",
+          "printed": [
+            60,
+            63
+          ],
+          "files": [
+            "065.jpg",
+            "068.jpg"
+          ],
+          "topics": [
+            {
+              "name": "法律守护劳动者",
+              "printed": 60,
+              "file": "065.jpg"
+            },
+            {
+              "name": "劳动也要签合同",
+              "printed": 62,
+              "file": "067.jpg"
+            }
+          ]
+        },
+        {
+          "id": "X2U7S2",
+          "name": "心中有数上职场",
+          "printed": [
+            64,
+            69
+          ],
+          "files": [
+            "069.jpg",
+            "074.jpg"
+          ],
+          "topics": [
+            {
+              "name": "明明白白工作",
+              "printed": 64,
+              "file": "069.jpg"
+            },
+            {
+              "name": "清清楚楚维权",
+              "printed": 67,
+              "file": "072.jpg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "X2U8",
+      "name": "第八课 自主创业与诚信经营",
+      "printed": [
+        70,
+        78
+      ],
+      "files": [
+        "075.jpg",
+        "083.jpg"
+      ],
+      "sections": [
+        {
+          "id": "X2U8S1",
+          "name": "自主创业 公平竞争",
+          "printed": [
+            70,
+            73
+          ],
+          "files": [
+            "075.jpg",
+            "078.jpg"
+          ],
+          "topics": [
+            {
+              "name": "迈出创业第一步",
+              "printed": 70,
+              "file": "075.jpg"
+            },
+            {
+              "name": "市场竞争讲公平",
+              "printed": 72,
+              "file": "077.jpg"
+            }
+          ]
+        },
+        {
+          "id": "X2U8S2",
+          "name": "诚信经营 依法纳税",
+          "printed": [
+            74,
+            78
+          ],
+          "files": [
+            "079.jpg",
+            "083.jpg"
+          ],
+          "topics": [
+            {
+              "name": "诚信经营 保护消费者",
+              "printed": 74,
+              "file": "079.jpg"
+            },
+            {
+              "name": "依法纳税是义务",
+              "printed": 76,
+              "file": "081.jpg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "X2U9",
+      "name": "第九课 纠纷的多元解决方式",
+      "printed": [
+        82,
+        87
+      ],
+      "files": [
+        "087.jpg",
+        "092.jpg"
+      ],
+      "sections": [
+        {
+          "id": "X2U9S1",
+          "name": "认识调解与仲裁",
+          "printed": [
+            82,
+            84
+          ],
+          "files": [
+            "087.jpg",
+            "089.jpg"
+          ],
+          "topics": [
+            {
+              "name": "以和为贵选调解",
+              "printed": 82,
+              "file": "087.jpg"
+            },
+            {
+              "name": "便捷经济选仲裁",
+              "printed": 84,
+              "file": "089.jpg"
+            }
+          ]
+        },
+        {
+          "id": "X2U9S2",
+          "name": "解析三大诉讼",
+          "printed": [
+            85,
+            87
+          ],
+          "files": [
+            "090.jpg",
+            "092.jpg"
+          ],
+          "topics": [
+            {
+              "name": "诉讼及其特点",
+              "printed": 85,
+              "file": "090.jpg"
+            },
+            {
+              "name": "诉讼的主要类型",
+              "printed": 86,
+              "file": "091.jpg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "X2U10",
+      "name": "第十课 诉讼实现公平正义",
+      "printed": [
+        88,
+        97
+      ],
+      "files": [
+        "093.jpg",
+        "102.jpg"
+      ],
+      "sections": [
+        {
+          "id": "X2U10S1",
+          "name": "正确行使诉讼权利",
+          "printed": [
+            88,
+            90
+          ],
+          "files": [
+            "093.jpg",
+            "095.jpg"
+          ],
+          "topics": [
+            {
+              "name": "诉讼权利面面观",
+              "printed": 88,
+              "file": "093.jpg"
+            },
+            {
+              "name": "寻求法律援助",
+              "printed": 90,
+              "file": "095.jpg"
+            }
+          ]
+        },
+        {
+          "id": "X2U10S2",
+          "name": "严格遵守诉讼程序",
+          "printed": [
+            91,
+            93
+          ],
+          "files": [
+            "096.jpg",
+            "098.jpg"
+          ],
+          "topics": [
+            {
+              "name": "起诉与应诉",
+              "printed": 91,
+              "file": "096.jpg"
+            },
+            {
+              "name": "审理与判决",
+              "printed": 93,
+              "file": "098.jpg"
+            }
+          ]
+        },
+        {
+          "id": "X2U10S3",
+          "name": "依法收集运用证据",
+          "printed": [
+            94,
+            97
+          ],
+          "files": [
+            "099.jpg",
+            "102.jpg"
+          ],
+          "topics": [
+            {
+              "name": "处处留心皆证据",
+              "printed": 94,
+              "file": "099.jpg"
+            },
+            {
+              "name": "主张权利靠举证",
+              "printed": 96,
+              "file": "101.jpg"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "inquiries": [
+    {
+      "id": "X2I1",
+      "name": "综合探究 财产制度助力经济社会发展",
+      "printed": [
+        39,
+        40
+      ],
+      "files": [
+        "044.jpg",
+        "045.jpg"
+      ]
+    },
+    {
+      "id": "X2I2",
+      "name": "综合探究 家庭生活 法律守护",
+      "printed": [
+        57,
+        58
+      ],
+      "files": [
+        "062.jpg",
+        "063.jpg"
+      ]
+    },
+    {
+      "id": "X2I3",
+      "name": "综合探究 企业创办之旅",
+      "printed": [
+        79,
+        80
+      ],
+      "files": [
+        "084.jpg",
+        "085.jpg"
+      ]
+    },
+    {
+      "id": "X2I4",
+      "name": "综合探究 感受司法公正",
+      "printed": [
+        98,
+        100
+      ],
+      "files": [
+        "103.jpg",
+        "105.jpg"
+      ]
+    }
+  ],
+  "back_matter": [
+    {
+      "file": "106.jpg",
+      "role": "后记"
+    },
+    {
+      "file": "107.jpg",
+      "role": "空白"
+    },
+    {
+      "file": "108.jpg",
+      "role": "图片致谢"
+    },
+    {
+      "file": "109.jpg",
+      "role": "空白"
+    },
+    {
+      "file": "110.jpg",
+      "role": "封底"
+    }
+  ]
+}

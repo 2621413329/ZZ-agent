@@ -1,0 +1,526 @@
+{
+  "paper_id": "SJ322046",
+  "source_file": "原卷/2018/2018_新课标Ⅰ_含解析版_322046.rar",
+  "title": "2018年全国统一高考政治试卷（新课标ⅰ）（含解析版）",
+  "year": "2018",
+  "region": "新课标Ⅰ",
+  "curriculum": "旧课标",
+  "status": "reviewed",
+  "questions": [
+    {
+      "no": "1",
+      "locator": "劳动价值理论",
+      "confidence": "low",
+      "gap": "社会劳动生产率与价值量对照表未抽出，统编教材没有商品价值量的独立考点。",
+      "links": [
+        {
+          "point_id": "B2U4S1P9",
+          "weight": 1,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "2",
+      "locator": "环节外包",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B2U1S2P7",
+          "weight": 1,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "3",
+      "locator": "快递供给曲线",
+      "confidence": "low",
+      "gap": "快递市场供给曲线图未抽出。",
+      "links": [
+        {
+          "point_id": "B2U2S1P4",
+          "weight": 1,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "4",
+      "locator": "贡献率",
+      "confidence": "low",
+      "gap": "消费和投资对经济增长贡献率图未抽出。",
+      "links": [
+        {
+          "point_id": "B2U3S2P1",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B2U3S2P4",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "5",
+      "locator": "公共法律服务",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B3U8S3P1",
+          "weight": 1,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "6",
+      "locator": "乡镇政府",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B2U2S2P1",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B3U8S2P3",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "7",
+      "locator": "世界政党",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "X1U5S1P3",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "X1U5S2P2",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "8",
+      "locator": "中国话语",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B4U9S3P3",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B4U7S1P1",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "9",
+      "locator": "中医药产业",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B4U7S3P1",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B4U7S1P1",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "10",
+      "locator": "时代课题",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B1U4S3P3",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B4U5S1P3",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "11",
+      "locator": "长江经济带",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B4U3S3P6",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B4U3S3P5",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "12",
+      "locator": "慢火车",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B4U6S2P3",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B4U6S1P2",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "13",
+      "locator": "马拉松热",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B2U2S1P4",
+          "weight": 0.4,
+          "role": "主考"
+        },
+        {
+          "point_id": "B2U4S1P1",
+          "weight": 0.3,
+          "role": "兼考"
+        },
+        {
+          "point_id": "B2U2S2P4",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "14",
+      "locator": "宪法修改",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B3U7S2P3",
+          "weight": 0.4,
+          "role": "主考"
+        },
+        {
+          "point_id": "B3U5S2P3",
+          "weight": 0.3,
+          "role": "兼考"
+        },
+        {
+          "point_id": "B3U6S1P1",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "15(1)",
+      "locator": "小岗村",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B4U5S2P2",
+          "weight": 1,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "15(2)",
+      "locator": "先进文化",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B4U9S1P2",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B4U5S1P4",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "15(3)",
+      "locator": "敢为天下先",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B4U3S2P3",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B4U6S3P3",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    }
+  ],
+  "points_fingerprint": "537551d1d9b7eeb09f297508b1508a34575ad41bcc241de1e7abcad837dd7f26",
+  "points": [
+    {
+      "point_id": "B2U2S1P4",
+      "name": "价格、供求、竞争机制",
+      "weight": 1.4,
+      "questions": [
+        "3",
+        "13"
+      ]
+    },
+    {
+      "point_id": "B2U1S2P7",
+      "name": "企业经营成功的自身因素",
+      "weight": 1.0,
+      "questions": [
+        "2"
+      ]
+    },
+    {
+      "point_id": "B2U4S1P9",
+      "name": "居民收入增长与经济增长同步",
+      "weight": 1.0,
+      "questions": [
+        "1"
+      ]
+    },
+    {
+      "point_id": "B3U8S3P1",
+      "name": "法治社会建设（法治宣传教育、公共法律服务体系）",
+      "weight": 1.0,
+      "questions": [
+        "5"
+      ]
+    },
+    {
+      "point_id": "B4U5S2P2",
+      "name": "生产关系一定要适应生产力状况",
+      "weight": 1.0,
+      "questions": [
+        "15(1)"
+      ]
+    },
+    {
+      "point_id": "B1U4S3P3",
+      "name": "思想创立的时代条件与实践基础",
+      "weight": 0.7,
+      "questions": [
+        "10"
+      ]
+    },
+    {
+      "point_id": "B2U2S2P1",
+      "name": "政府经济职能与宏观调控（市场监管、公共服务、财政政策）",
+      "weight": 0.7,
+      "questions": [
+        "6"
+      ]
+    },
+    {
+      "point_id": "B2U3S2P1",
+      "name": "高质量发展是首要任务",
+      "weight": 0.7,
+      "questions": [
+        "4"
+      ]
+    },
+    {
+      "point_id": "B4U3S3P6",
+      "name": "两点论与重点论相统一",
+      "weight": 0.7,
+      "questions": [
+        "11"
+      ]
+    },
+    {
+      "point_id": "B4U6S2P3",
+      "name": "站在最广大人民的立场上",
+      "weight": 0.7,
+      "questions": [
+        "12"
+      ]
+    },
+    {
+      "point_id": "B4U7S3P1",
+      "name": "创造性转化与创新性发展",
+      "weight": 0.7,
+      "questions": [
+        "9"
+      ]
+    },
+    {
+      "point_id": "B4U9S1P2",
+      "name": "革命文化与社会主义先进文化",
+      "weight": 0.7,
+      "questions": [
+        "15(2)"
+      ]
+    },
+    {
+      "point_id": "B4U9S3P3",
+      "name": "推动文化事业文化产业，增强中华文明传播力影响力",
+      "weight": 0.7,
+      "questions": [
+        "8"
+      ]
+    },
+    {
+      "point_id": "X1U5S1P3",
+      "name": "中国特色大国外交与习近平外交思想",
+      "weight": 0.7,
+      "questions": [
+        "7"
+      ]
+    },
+    {
+      "point_id": "B4U7S1P1",
+      "name": "文化的内涵及其与经济、政治的关系",
+      "weight": 0.6,
+      "questions": [
+        "8",
+        "9"
+      ]
+    },
+    {
+      "point_id": "B4U3S2P3",
+      "name": "辩证否定",
+      "weight": 0.5,
+      "questions": [
+        "15(3)"
+      ]
+    },
+    {
+      "point_id": "B4U6S3P3",
+      "name": "在砥砺自我中创造和实现价值",
+      "weight": 0.5,
+      "questions": [
+        "15(3)"
+      ]
+    },
+    {
+      "point_id": "B3U7S2P3",
+      "name": "党的领导、人民主体地位、法律面前人人平等",
+      "weight": 0.4,
+      "questions": [
+        "14"
+      ]
+    },
+    {
+      "point_id": "B2U2S2P4",
+      "name": "宏观调控的目标、任务与手段",
+      "weight": 0.3,
+      "questions": [
+        "13"
+      ]
+    },
+    {
+      "point_id": "B2U3S2P4",
+      "name": "构建新发展格局",
+      "weight": 0.3,
+      "questions": [
+        "4"
+      ]
+    },
+    {
+      "point_id": "B2U4S1P1",
+      "name": "居民收入来源（劳动性、财产性、经营性、转移性）",
+      "weight": 0.3,
+      "questions": [
+        "13"
+      ]
+    },
+    {
+      "point_id": "B3U5S2P3",
+      "name": "人民代表大会制度是根本政治制度",
+      "weight": 0.3,
+      "questions": [
+        "14"
+      ]
+    },
+    {
+      "point_id": "B3U6S1P1",
+      "name": "中国共产党领导的多党合作和政治协商制度",
+      "weight": 0.3,
+      "questions": [
+        "14"
+      ]
+    },
+    {
+      "point_id": "B3U8S2P3",
+      "name": "建设法治政府",
+      "weight": 0.3,
+      "questions": [
+        "6"
+      ]
+    },
+    {
+      "point_id": "B4U3S3P5",
+      "name": "主要矛盾与矛盾的主要方面",
+      "weight": 0.3,
+      "questions": [
+        "11"
+      ]
+    },
+    {
+      "point_id": "B4U5S1P3",
+      "name": "社会存在决定社会意识",
+      "weight": 0.3,
+      "questions": [
+        "10"
+      ]
+    },
+    {
+      "point_id": "B4U5S1P4",
+      "name": "社会意识的相对独立性",
+      "weight": 0.3,
+      "questions": [
+        "15(2)"
+      ]
+    },
+    {
+      "point_id": "B4U6S1P2",
+      "name": "价值观的导向作用",
+      "weight": 0.3,
+      "questions": [
+        "12"
+      ]
+    },
+    {
+      "point_id": "X1U5S2P2",
+      "name": "政治、安全、经济、文化、生态五条路径",
+      "weight": 0.3,
+      "questions": [
+        "7"
+      ]
+    }
+  ],
+  "updated": "2026-11-19"
+}

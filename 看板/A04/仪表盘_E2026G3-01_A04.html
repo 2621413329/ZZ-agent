@@ -1,0 +1,536 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>诊断仪表盘 · 高2024级思想政治A04班</title>
+<style>
+:root{
+  --ink:#1b1b1f; --ink2:#454550; --muted:#7a7a86; --line:#e4e3de;
+  --bg:#f6f5f1; --card:#fff; --accent:#2b5c8a; --accent-l:#eaf1f8;
+  --bad:#bf3b2b; --mid:#cf8a12; --good:#1f7a56;
+  --bad-bg:#fdecea; --mid-bg:#fdf3e0; --good-bg:#e9f5ef;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font:14px/1.65 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;
+  -webkit-font-smoothing:antialiased}
+h1,h2,h3{margin:0;font-weight:600;letter-spacing:-.01em}
+button{font:inherit;cursor:pointer}
+.wrap{max-width:1240px;margin:0 auto;padding:0 24px 72px}
+
+/* header */
+header{background:var(--card);border-bottom:1px solid var(--line);padding:26px 0 0}
+.hd{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap}
+.hd h1{font-size:19px;line-height:1.45;max-width:820px}
+.hd .sub{color:var(--muted);font-size:13px;margin-top:6px}
+.hd .badges{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.badge{background:var(--accent-l);color:var(--accent);border-radius:4px;padding:2px 9px;font-size:12px}
+.kpis{display:grid;grid-template-columns:repeat(6,1fr);gap:1px;background:var(--line);
+  margin-top:24px;border-top:1px solid var(--line)}
+.kpi{background:var(--card);padding:16px 4px 18px;text-align:center}
+.kpi .v{font-size:24px;font-weight:600;font-variant-numeric:tabular-nums;letter-spacing:-.02em}
+.kpi .k{color:var(--muted);font-size:12px;margin-top:2px}
+.kpi .u{font-size:11px;color:var(--muted);font-weight:400;margin-left:1px;position:relative;top:-3px}
+
+/* tabs */
+nav{display:flex;gap:2px;margin-top:0;padding-top:14px}
+nav button{background:none;border:0;padding:10px 18px;color:var(--muted);font-size:14px;
+  border-bottom:2px solid transparent;margin-bottom:-1px}
+nav button.on{color:var(--accent);border-bottom-color:var(--accent);font-weight:600}
+
+/* layout */
+main{padding-top:26px}
+.grid2{display:grid;grid-template-columns:1.45fr 1fr;gap:20px;align-items:start}
+.card{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:20px 22px}
+.card h2{font-size:15px;margin-bottom:4px}
+.card .hint{color:var(--muted);font-size:12px;margin-bottom:16px}
+.sec{margin-bottom:20px}
+
+/* point bars */
+.prow{display:grid;grid-template-columns:1fr 168px 62px;gap:14px;align-items:center;
+  padding:7px 0;border-bottom:1px dotted var(--line)}
+.prow:last-child{border-bottom:0}
+.pname{font-size:13px;display:flex;align-items:baseline;gap:7px;min-width:0}
+.pname .pn{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0}
+.pname .qs{flex:0 0 auto}
+.pname small{color:var(--muted);font-size:11px;margin-left:6px}
+.bar{height:7px;background:#eeede8;border-radius:4px;overflow:hidden}
+.bar i{display:block;height:100%;border-radius:4px}
+.pnum{font-variant-numeric:tabular-nums;font-size:13px;text-align:right;font-weight:600}
+.pcnt{font-size:10.5px;color:var(--muted);text-align:right;white-space:nowrap}
+
+/* bands */
+.band{display:flex;align-items:center;gap:12px;padding:6px 0}
+.band .lb{width:62px;font-size:12px;color:var(--ink2);font-variant-numeric:tabular-nums}
+.band .bw{flex:1;height:20px;background:#f2f1ec;border-radius:3px;position:relative}
+.band .bw i{position:absolute;left:0;top:0;bottom:0;background:var(--accent);opacity:.75;border-radius:3px}
+.band .nn{width:38px;text-align:right;font-size:12px;font-variant-numeric:tabular-nums;color:var(--ink2)}
+
+/* table */
+table{width:100%;border-collapse:collapse;font-size:13px}
+#qtable th{white-space:nowrap}
+#qtable td.w{white-space:nowrap}
+#qtable td.pcols{white-space:normal;min-width:290px;line-height:1.6}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line)}
+th{color:var(--muted);font-weight:500;font-size:12px;background:#fbfaf7;position:sticky;top:0}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+tr.clk{cursor:pointer}
+tr.clk:hover{background:#fbfaf7}
+.dist{color:var(--muted);font-size:12px}
+.dot{display:inline-block;width:7px;height:7px;border-radius:50%;margin-right:5px;vertical-align:1px}
+
+/* toolbar */
+.tools{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:16px}
+.tools input,.tools select{font:inherit;padding:7px 10px;border:1px solid var(--line);
+  border-radius:6px;background:var(--card);color:var(--ink);min-width:0}
+.tools input{width:180px}
+.tools select{max-width:260px}
+.seg{display:flex;border:1px solid var(--line);border-radius:6px;overflow:hidden}
+.seg button{background:var(--card);border:0;padding:7px 13px;font-size:13px;color:var(--ink2);
+  border-right:1px solid var(--line)}
+.seg button:last-child{border-right:0}
+.seg button.on{background:var(--accent);color:#fff}
+.count{color:var(--muted);font-size:12px;margin-left:auto}
+
+/* student cards */
+.scards{display:grid;grid-template-columns:repeat(auto-fill,minmax(232px,1fr));gap:12px}
+.sc{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:14px 16px;
+  cursor:pointer;transition:.12s;text-align:left;width:100%;display:block}
+.sc:hover{border-color:var(--accent);box-shadow:0 2px 10px rgba(43,92,138,.09);transform:translateY(-1px)}
+.sc .top{display:flex;justify-content:space-between;align-items:baseline}
+.sc .nm{font-weight:600;font-size:15px}
+.sc .tt{font-size:19px;font-weight:600;font-variant-numeric:tabular-nums}
+.sc .tt small{font-size:11px;color:var(--muted);font-weight:400}
+.sc .line{display:flex;gap:10px;color:var(--muted);font-size:12px;margin-top:4px}
+.sc .wk{margin-top:9px;font-size:12px;color:var(--ink2);line-height:1.5}
+.tag{display:inline-block;font-size:11px;padding:1px 7px;border-radius:3px;margin-top:8px}
+.t-good{background:var(--good-bg);color:var(--good)}
+.t-mid{background:var(--mid-bg);color:var(--mid)}
+.t-bad{background:var(--bad-bg);color:var(--bad)}
+
+/* drawer */
+.mask{position:fixed;inset:0;background:rgba(20,20,25,.34);opacity:0;pointer-events:none;
+  transition:.18s;z-index:40}
+.mask.on{opacity:1;pointer-events:auto}
+.drawer{position:fixed;top:0;right:0;bottom:0;width:min(620px,94vw);background:var(--bg);
+  box-shadow:-8px 0 30px rgba(0,0,0,.12);transform:translateX(101%);transition:.22s;z-index:50;
+  display:flex;flex-direction:column}
+.drawer.on{transform:none}
+.dh{background:var(--card);border-bottom:1px solid var(--line);padding:20px 24px;position:relative}
+.dh .x{position:absolute;right:16px;top:14px;background:none;border:0;font-size:22px;
+  color:var(--muted);line-height:1}
+.dbody{overflow:auto;padding:18px 24px 40px}
+.dsec{margin-bottom:22px}
+.dsec h3{font-size:13px;color:var(--muted);font-weight:600;letter-spacing:.04em;margin-bottom:10px}
+.dstat{display:flex;gap:22px;margin-top:10px}
+.dstat div{font-size:12px;color:var(--muted)}
+.dstat b{display:block;font-size:19px;color:var(--ink);font-variant-numeric:tabular-nums}
+.wlist{border:1px solid var(--line);border-radius:7px;overflow:hidden;background:var(--card)}
+.witem{padding:11px 14px;border-bottom:1px solid var(--line);font-size:13px}
+.witem:last-child{border-bottom:0}
+.witem .h{display:flex;gap:8px;align-items:center;font-weight:500}
+.witem .h .no{background:#f1f0eb;border-radius:3px;padding:0 6px;font-size:12px;color:var(--ink2)}
+.witem .tr{color:var(--muted);font-size:12px;margin-top:4px;line-height:1.55}
+.pt{display:grid;grid-template-columns:1fr 120px 46px;gap:10px;align-items:center;padding:6px 0;
+  border-bottom:1px dotted var(--line);font-size:12.5px}
+.pt:last-child{border:0}
+
+/* heat */
+.heatwrap{overflow:auto;max-height:76vh;border:1px solid var(--line);border-radius:8px;background:var(--card)}
+.heat{border-collapse:separate;border-spacing:0;font-size:11.5px}
+.heat th{position:sticky;top:0;z-index:3;background:#fbfaf7;white-space:nowrap;font-size:11px;color:var(--ink2);
+  padding:7px 6px;border-bottom:1px solid var(--line)}
+.heat th.v{writing-mode:vertical-rl;text-orientation:mixed;height:132px;text-align:left;
+  vertical-align:bottom;padding:8px 3px;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.heat td,.heat th.s{position:sticky;left:0;background:var(--card);z-index:2;white-space:nowrap}
+.heat th.s{z-index:4;background:#fbfaf7}
+.heat td{padding:4px 6px;text-align:center;border-bottom:1px solid #f3f2ee;font-variant-numeric:tabular-nums}
+.heat td.c{cursor:default}
+.heat .nmc{padding:4px 10px;font-size:12px}
+.lg{display:flex;gap:16px;align-items:center;color:var(--muted);font-size:12px;margin-bottom:14px;flex-wrap:wrap}
+.lg i{display:inline-block;width:11px;height:11px;border-radius:2px;margin-right:5px;vertical-align:-1px}
+
+.note{background:var(--card);border:1px solid var(--line);border-left:3px solid var(--mid);
+  border-radius:6px;padding:14px 18px;font-size:12.5px;color:var(--ink2);line-height:1.75}
+.note b{color:var(--ink)}
+.note ul{margin:6px 0 0;padding-left:18px}
+footer{color:var(--muted);font-size:12px;margin-top:36px;text-align:center}
+.hide{display:none!important}
+@media(max-width:900px){
+  .grid2{grid-template-columns:1fr}
+  .kpis{grid-template-columns:repeat(3,1fr)}
+  nav{overflow:auto}
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="hd">
+      <div>
+        <h1 id="exam-name"></h1>
+        <div class="sub" id="exam-sub"></div>
+        <div class="badges" id="badges"></div>
+      </div>
+    </div>
+    <div class="kpis" id="kpis"></div>
+    <nav id="tabs">
+      <button data-v="class" class="on">班级诊断</button>
+      <button data-v="student">学生筛选</button>
+      <button data-v="heat">知识点热力</button>
+      <button data-v="q">逐题分析</button>
+    </nav>
+  </div>
+</header>
+
+<div class="wrap">
+<main>
+  <section id="v-class">
+    <div class="grid2">
+      <div class="card">
+        <h2>考点掌握度 · 从低到高</h2>
+        <div class="hint">条形长度＝班级平均掌握度；右侧两个数字是「未掌握 / 薄弱」人数。排在前面的就是最该讲的。</div>
+        <div id="points"></div>
+      </div>
+      <div>
+        <div class="card sec">
+          <h2>分数段分布</h2>
+          <div class="hint" id="band-hint"></div>
+          <div id="bands"></div>
+        </div>
+        <div class="card">
+          <h2>主客观得分对比</h2>
+          <div class="hint">选择题拿得住，主观题是失分主战场——这一栏差距越大，越要从答题规范下手。</div>
+          <div id="objsubj"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="v-student" class="hide">
+    <div class="tools">
+      <input id="q-name" placeholder="搜姓名…">
+      <select id="f-tier">
+        <option value="">全部层级</option>
+        <option value="稳固型">稳固型（≥75）</option>
+        <option value="波动型">波动型（60–74）</option>
+        <option value="困难型">困难型（&lt;60）</option>
+      </select>
+      <select id="f-point"><option value="">按考点筛：全部</option></select>
+      <select id="f-sort">
+        <option value="total">按总分排序</option>
+        <option value="weak">按薄弱点数量</option>
+        <option value="name">按姓名</option>
+      </select>
+      <span class="count" id="count"></span>
+    </div>
+    <div class="scards" id="scards"></div>
+  </section>
+
+  <section id="v-heat" class="hide">
+    <div class="lg">
+      <span><i style="background:#1f7a56"></i>掌握 ≥80%</span>
+      <span><i style="background:#cf8a12"></i>薄弱 50–80%</span>
+      <span><i style="background:#bf3b2b"></i>未掌握 &lt;50%</span>
+      <span style="margin-left:auto">行＝学生（按总分降序），列＝考点（按班级掌握度升序）</span>
+    </div>
+    <div class="heatwrap"><table class="heat" id="heat"></table></div>
+  </section>
+
+  <section id="v-q" class="hide">
+    <div class="card">
+      <h2>逐题得分与错选分布</h2>
+      <div class="hint">主观题给的是平均得分率。点任意一行展开该题的陷阱与采分点。</div>
+      <table id="qtable"></table>
+    </div>
+  </section>
+
+  <div class="note" id="notes" style="margin-top:24px"></div>
+  <footer id="foot"></footer>
+</main>
+</div>
+
+<div class="mask" id="mask"></div>
+<aside class="drawer" id="drawer">
+  <div class="dh">
+    <button class="x" id="dx">×</button>
+    <h2 id="dname" style="font-size:19px"></h2>
+    <div class="dstat" id="dstat"></div>
+  </div>
+  <div class="dbody">
+    <div class="dsec">
+      <h3>掌握度（按薄弱程度排序）</h3>
+      <div id="dpoints"></div>
+    </div>
+    <div class="dsec">
+      <h3>错题清单</h3>
+      <div class="wlist" id="dwrong"></div>
+    </div>
+    <div class="dsec">
+      <h3>补练方向</h3>
+      <div id="dbank" style="font-size:13px;line-height:1.8;color:var(--ink2)"></div>
+    </div>
+  </div>
+</aside>
+
+<script id="app-data" type="application/json">{"exam":{"id":"E2026G3-01","name":"华阳中学&香山中学 2026-2027 学年度上期第一次阶段性考试·高三政治","date":"2026-10-09","class_name":"高2024级思想政治A04班","tag":"A04","total":100,"obj_full":48,"subj_full":52},"kpi":{"n":39,"avg":66.67,"median":68,"max":86,"min":45,"obj_avg":38.54,"subj_avg":28.13,"weak_total":355},"bands":[{"label":"80+","n":1,"names":["涂芳旎"]},{"label":"70–79","n":17,"names":["许文娅","官亦涵","邓婉怡","郭若冰","严萌","邓嘉雯","吴紫萱","冯彦斌","徐鑫玥","杨雅琳","黄诗杰","田雨鑫","周嘉雨","周辛玥","王蔚莼","游馥瑞","王茜"]},{"label":"60–69","n":12,"names":["陈忆萌","韩嘉豪","王秋榆","曾凯旗","文芷熙","周榆滨","江志远","苏绍琨","余孟茜","陈康萍","陈菁雯","张来新"]},{"label":"50–59","n":7,"names":["余程熠","李邦婧宜","张雨佳","彭幸","赖俊鹏","苏梓睿","陈飞宇"]},{"label":"50 以下","n":2,"names":["罗昊瑞","张康杰"]}],"points":[{"id":"B2U2S1P1","name":"市场调节的局限性（自发性、盲目性、滞后性）","book":"必修2 经济与社会","unit":"第二课 我国的社会主义市场经济体制","section":"第一框 使市场在资源配置中起决定性作用","avg":0.535,"un":16,"wk":23,"evidence":"客观+主观","qs":[7,17,18]},{"id":"B2U2S2P1","name":"政府经济职能与宏观调控（市场监管、公共服务、财政政策）","book":"必修2 经济与社会","unit":"第二课 我国的社会主义市场经济体制","section":"第二框 更好发挥政府作用","avg":0.535,"un":16,"wk":23,"evidence":"客观+主观","qs":[7,17,18]},{"id":"B3U3S1P1","name":"党的领导地位与领导方式（科学执政、民主执政、依法执政）","book":"必修3 政治与法治","unit":"第三课 坚持和加强党的全面领导","section":"第一框 坚持党的领导","avg":0.536,"un":7,"wk":32,"evidence":"主观题","qs":[20,21]},{"id":"B3U6S3P2","name":"基层治理现代化（自治、法治、德治相结合）","book":"必修3 政治与法治","unit":"第六课 我国的基本政治制度","section":"第三框 基层群众自治制度","avg":0.605,"un":4,"wk":30,"evidence":"主观题","qs":[19]},{"id":"B1U4S3P1","name":"\"十四个坚持\"基本方略（与名篇经典的对应）","book":"必修1 中国特色社会主义","unit":"第四课 只有坚持和发展中国特色社会主义才能实现中华民族伟大复兴","section":"第三框 习近平新时代中国特色社会主义思想","avg":0.615,"un":15,"wk":0,"evidence":"客观题","qs":[4]},{"id":"B3U4S1P1","name":"全过程人民民主","book":"必修3 政治与法治","unit":"第四课 人民民主专政的社会主义国家","section":"第一框 人民民主专政的本质：人民当家作主","avg":0.623,"un":4,"wk":29,"evidence":"主观题","qs":[20]},{"id":"B3U6S3P1","name":"村委会/居委会的性质（基层群众性自治组织，非基层政权）","book":"必修3 政治与法治","unit":"第六课 我国的基本政治制度","section":"第三框 基层群众自治制度","avg":0.648,"un":12,"wk":17,"evidence":"客观+主观","qs":[14,19]},{"id":"B2U1S1P1","name":"集体经济（性质、作用、发展集体经济）","book":"必修2 经济与社会","unit":"第一课 我国的生产资料所有制","section":"第一框 公有制为主体 多种所有制经济共同发展","avg":0.667,"un":8,"wk":10,"evidence":"客观题","qs":[6,10]},{"id":"B2U4S1P1","name":"居民收入来源（劳动性、财产性、经营性、转移性）","book":"必修2 经济与社会","unit":"第四课 我国的个人收入分配与社会保障","section":"第一框 我国的个人收入分配","avg":0.718,"un":11,"wk":10,"evidence":"客观题","qs":[6,10,11]},{"id":"B3U5S1P1","name":"全国人大的职权（立法权、决定权、任免权、监督权）与人大代表的权利（表决权等）","book":"必修3 政治与法治","unit":"第五课 我国的根本政治制度","section":"第一框 人民代表大会：我国的国家权力机关","avg":0.735,"un":6,"wk":6,"evidence":"客观+主观","qs":[13,20]},{"id":"B1U3S1P2","name":"党在社会主义初级阶段的基本路线","book":"必修1 中国特色社会主义","unit":"第三课 只有中国特色社会主义才能发展中国","section":"第一框 伟大的改革开放","avg":0.744,"un":10,"wk":0,"evidence":"客观题","qs":[3]},{"id":"B3U9S1P1","name":"科学立法（立法权限、立法质量、地方立法）","book":"必修3 政治与法治","unit":"第九课 全面依法治国的基本要求","section":"第一框 科学立法","avg":0.773,"un":3,"wk":8,"evidence":"客观+主观","qs":[15,20]},{"id":"B2U4S1P2","name":"初次分配与再分配（手段与环节的对应）","book":"必修2 经济与社会","unit":"第四课 我国的个人收入分配与社会保障","section":"第一框 我国的个人收入分配","avg":0.821,"un":7,"wk":0,"evidence":"客观题","qs":[11]},{"id":"B2U1S1P2","name":"公有制主体地位与国有经济主导作用","book":"必修2 经济与社会","unit":"第一课 我国的生产资料所有制","section":"第一框 公有制为主体 多种所有制经济共同发展","avg":0.821,"un":7,"wk":0,"evidence":"客观题","qs":[5]},{"id":"B3U5S2P1","name":"民主集中制原则（人大与其他国家机关的关系）","book":"必修3 政治与法治","unit":"第五课 我国的根本政治制度","section":"第二框 人民代表大会制度：我国的根本政治制度","avg":0.846,"un":6,"wk":0,"evidence":"客观题","qs":[13]},{"id":"B2U1S2P1","name":"国有企业改革与国有经济布局优化（重组、混合所有制辨析）","book":"必修2 经济与社会","unit":"第一课 我国的生产资料所有制","section":"第二框 坚持\"两个毫不动摇\"","avg":0.859,"un":1,"wk":9,"evidence":"客观题","qs":[5,9]},{"id":"B1U1S1P1","name":"资本主义生产关系的建立（资本原始积累的两个基本条件）","book":"必修1 中国特色社会主义","unit":"第一课 社会主义从空想到科学、从理论到实践的发展","section":"第一框 原始社会的解体和阶级社会的演进","avg":0.872,"un":5,"wk":0,"evidence":"客观题","qs":[1]},{"id":"B1U3S1P1","name":"改革开放的性质与实践（系统性、整体性、制度创新）","book":"必修1 中国特色社会主义","unit":"第三课 只有中国特色社会主义才能发展中国","section":"第一框 伟大的改革开放","avg":0.897,"un":4,"wk":0,"evidence":"客观题","qs":[2]},{"id":"B2U1S1P3","name":"非公有制经济的地位与政策","book":"必修2 经济与社会","unit":"第一课 我国的生产资料所有制","section":"第一框 公有制为主体 多种所有制经济共同发展","avg":0.897,"un":4,"wk":0,"evidence":"客观题","qs":[9]},{"id":"B3U8S3P1","name":"法治社会建设（法治宣传教育、公共法律服务体系）","book":"必修3 政治与法治","unit":"第八课 法治中国建设","section":"第三框 法治社会","avg":0.897,"un":4,"wk":0,"evidence":"客观题","qs":[16]},{"id":"B3U9S4P1","name":"全民守法（增强法治意识、营造法治环境）","book":"必修3 政治与法治","unit":"第九课 全面依法治国的基本要求","section":"第四框 全民守法","avg":0.897,"un":4,"wk":0,"evidence":"客观题","qs":[16]},{"id":"B2U4S2P1","name":"社会保障体系（社会保险的主体地位、多层次多支柱）","book":"必修2 经济与社会","unit":"第四课 我国的个人收入分配与社会保障","section":"第二框 我国的社会保障","avg":0.949,"un":2,"wk":0,"evidence":"客观题","qs":[8]},{"id":"B3U3S2P1","name":"全面从严治党（作风建设、小事小节、抓早抓小）","book":"必修3 政治与法治","unit":"第三课 坚持和加强党的全面领导","section":"第二框 巩固党的执政地位","avg":0.949,"un":2,"wk":0,"evidence":"客观题","qs":[12]}],"questions":[{"no":1,"type":"单选","score":3,"rate":0.128,"dist":{"C":2,"B":3},"answer":"A","stem":"资本原始积累：暴力分离劳动者与生产资料，形成自由劳动者与货币资本集中","trap":"③否认历史必然性；④美化原始积累","scoring":[],"points":["B1U1S1P1"]},{"no":2,"type":"单选","score":3,"rate":0.103,"dist":{"D":4},"answer":"B","stem":"成渝双城经济圈改革时间轴，考查改革开放的系统性整体性与制度创新","trap":"②把国家顶层设计说成基层自发实践；④夸大已实现程度","scoring":[],"points":["B1U3S1P1"]},{"no":3,"type":"单选","score":3,"rate":0.256,"dist":{"D":8,"A":2},"answer":"B","stem":"党在社会主义初级阶段基本路线的丰富完善及其原因","trap":"②因果倒置（把握国情是制定路线的前提）；④时间范围错（基本路线不涵盖革命时期）","scoring":[],"points":["B1U3S1P2"]},{"no":4,"type":"单选","score":3,"rate":0.385,"dist":{"B":8,"C":7},"answer":"A","stem":"名篇经典与\"十四个坚持\"基本方略的对应","trap":"②王阳明立志说对应\"全面从严治党\"（实为理想信念）；④《周易》观乎人文对应\"全面深化改革\"（实为文化建设）","scoring":[],"points":["B1U4S3P1"]},{"no":5,"type":"单选","score":3,"rate":0.179,"dist":{"D":4,"A":3},"answer":"C","stem":"地方国企之间重组，形成全产业链格局的意义","trap":"①国企间合并≠混合所有制改革；③单个重组事件≠完善生产资料所有制","scoring":[],"points":["B2U1S1P2","B2U1S2P1"]},{"no":6,"type":"单选","score":3,"rate":0.41,"dist":{"A":3,"D":12,"B":1},"answer":"C","stem":"农村产权流转交易盘活集体资产、增加农民财产性收入","trap":"①\"鼓励支持引导\"是针对于非公有制经济；③流转的是使用权非所有权，宅基地归集体","scoring":[],"points":["B2U1S1P1","B2U4S1P1"]},{"no":7,"type":"单选","score":3,"rate":0.41,"dist":{"C":8,"A":5,"B":3},"answer":"D","stem":"支持AI产业发展的政策传导路径辨析","trap":"①\"减少自发性\"不等于\"减少盲目性\"；③生产效率提高不必然增加利润","scoring":[],"points":["B2U2S1P1","B2U2S2P1"]},{"no":8,"type":"单选","score":3,"rate":0.051,"dist":{"B":1,"C":1},"answer":"D","stem":"个人养老金制度的性质与作用（补充养老保险、第三支柱）","trap":"①制度宗旨是保障养老非保值增值；③个人养老金不是社会保障最主要形式（社会保险才是）","scoring":[],"points":["B2U4S2P1"]},{"no":9,"type":"单选","score":3,"rate":0.103,"dist":{"A":4},"answer":"C","stem":"国企技术转让与民企融入国企供应链的传导","trap":"①突破核心技术→优化布局（无直接因果）；④民企参与建设→完善基本经济制度（夸大）","scoring":[],"points":["B2U1S1P3","B2U1S2P1"]},{"no":10,"type":"单选","score":3,"rate":0.256,"dist":{"C":2,"D":2,"A":6},"answer":"B","stem":"村两委引导成立合作社、与龙头企业合作的分配机制","trap":"②分红属按要素分配，不是转移性收入；③\"城乡同步发展\"表述错误（应为协调融合）","scoring":[],"points":["B2U1S1P1","B2U4S1P1"]},{"no":11,"type":"单选","score":3,"rate":0.179,"dist":{"C":4,"A":2,"D":1},"answer":"B","stem":"居民收入来源结构与增收方向","trap":"①用再分配手段（税收）解决初次分配问题（涨工资），环节错配；④虽对但与材料重点不符","scoring":[],"points":["B2U4S1P1","B2U4S1P2"]},{"no":12,"type":"单选","score":3,"rate":0.051,"dist":{"A":2},"answer":"B","stem":"\"小事小节\"与\"堤溃蚁孔\"警示，对应党的作风建设","trap":"②\"关键少数\"是抓主要矛盾，不指向小事小节；④指向监督体系，不指向小节","scoring":[],"points":["B3U3S2P1"]},{"no":13,"type":"单选","score":3,"rate":0.154,"dist":{"A":6},"answer":"C","stem":"全国人大审查规划纲要、审议法律草案、听取工作报告","trap":"①审查批准规划是最高决定权，非表决权（表决权属人大代表）；④人大不是领导力量（党才是）","scoring":[],"points":["B3U5S1P1","B3U5S2P1"]},{"no":14,"type":"单选","score":3,"rate":0.308,"dist":{"D":9,"C":1,"A":2},"answer":"B","stem":"新修订村委会组织法强化村民权益保障与审计监督","trap":"②村委会是基层群众性自治组织，非基层政权；③是对自治制度的完善，非\"创新\"","scoring":[],"points":["B3U6S3P1"]},{"no":15,"type":"单选","score":3,"rate":0.077,"dist":{"D":2,"A":1},"answer":"C","stem":"\"小快灵\"立法：周期短、内容精、可操作性强","trap":"①\"下移立法权\"是伪命题（地方人大本有立法权）；④材料未体现立法协商","scoring":[],"points":["B3U9S1P1"]},{"no":16,"type":"单选","score":3,"rate":0.103,"dist":{"C":4},"answer":"D","stem":"市委网信办线上线下开展精准普法，服务新就业形态劳动者","trap":"①是普法形式创新，不是普法内容创新；②普法对象未转变为普法主体","scoring":[],"points":["B3U8S3P1","B3U9S4P1"]},{"no":17,"type":"主观","score":10,"rate":0.377,"dist":{},"answer":null,"stem":"以\"沙盒监管\"为例，分析其优化创新生态的内在逻辑","trap":"","scoring":[{"point":"强化市场基础制度规则统一，实行统一的市场准入制度","score":4},{"point":"有效的政府治理，降低制度性交易成本","score":3},{"point":"激发市场主体活力，营造容错纠错的监管环境","score":3}],"points":["B2U2S2P1","B2U2S1P1"]},{"no":18,"type":"主观","score":10,"rate":0.608,"dist":{},"answer":null,"stem":"如何治理AI数据投毒黑色产业链、规范数字经济发展","trap":"","scoring":[{"point":"政府履行经济职能，科学宏观调控，严格市场监管，维护市场秩序","score":4},{"point":"健全现代市场体系，强化市场基础制度规则统一，健全社会信用制度","score":3},{"point":"企业守法诚信经营，承担社会责任，规范数据采集全流程","score":3}],"points":["B2U2S2P1","B2U2S1P1"]},{"no":19,"type":"主观","score":12,"rate":0.395,"dist":{},"answer":null,"stem":"村委会组织法修订对推动基层治理现代化的意义","trap":"","scoring":[{"point":"坚持和加强党的全面领导，提供根本政治保证","score":3},{"point":"完善基层群众自治制度，推进基层治理法治化规范化","score":3},{"point":"推动自治、法治、德治相结合，提升治理效能","score":3},{"point":"优化基层治理结构，构建共建共治共享格局","score":3}],"points":["B3U6S3P1","B3U6S3P2"]},{"no":20,"type":"主观","score":10,"rate":0.377,"dist":{},"answer":null,"stem":"我国推进人工智能立法过程中如何发挥政治制度优势","trap":"","scoring":[{"point":"坚持党的领导，党中央提出立法战略，提供根本政治保证","score":3},{"point":"坚持人民代表大会制度，全国人大常委会纳入立法规划","score":3},{"point":"坚持全过程人民民主，汇聚民智，增强立法科学性和民主性","score":4}],"points":["B3U3S1P1","B3U5S1P1","B3U9S1P1","B3U4S1P1"]},{"no":21,"type":"主观","score":10,"rate":0.551,"dist":{},"answer":null,"stem":"以\"党中央领航定向，航天路破浪前行\"为主题撰写短评（250字）","trap":"","scoring":[{"point":"党高瞻远瞩做出战略决策，奠定航天发展基础","score":3},{"point":"党坚持科学执政，精准规划、遵循规律","score":3},{"point":"党凝聚各方力量，汇聚磅礴伟力","score":2},{"point":"短评格式与语言（围绕主题、逻辑清晰、术语规范）","score":2}],"points":["B3U3S1P1"]}],"students":[{"name":"涂芳旎","total":86,"obj":48,"subj":38,"tier":"稳固型","pts":[{"id":"B3U3S1P1","rate":0.6,"lv":1},{"id":"B3U4S1P1","rate":0.7,"lv":1},{"id":"B2U2S1P1","rate":0.8,"lv":1},{"id":"B2U2S2P1","rate":0.8,"lv":1},{"id":"B3U5S1P1","rate":0.85,"lv":2},{"id":"B3U9S1P1","rate":0.85,"lv":2},{"id":"B1U1S1P1","rate":1.0,"lv":2},{"id":"B1U3S1P1","rate":1.0,"lv":2},{"id":"B1U3S1P2","rate":1.0,"lv":2},{"id":"B1U4S3P1","rate":1.0,"lv":2},{"id":"B2U1S1P2","rate":1.0,"lv":2},{"id":"B2U1S2P1","rate":1.0,"lv":2},{"id":"B2U1S1P1","rate":1.0,"lv":2},{"id":"B2U4S1P1","rate":1.0,"lv":2},{"id":"B2U4S2P1","rate":1.0,"lv":2},{"id":"B2U1S1P3","rate":1.0,"lv":2},{"id":"B2U4S1P2","rate":1.0,"lv":2},{"id":"B3U3S2P1","rate":1.0,"lv":2},{"id":"B3U5S2P1","rate":1.0,"lv":2},{"id":"B3U6S3P1","rate":1.0,"lv":2},{"id":"B3U8S3P1","rate":1.0,"lv":2},{"id":"B3U9S4P1","rate":1.0,"lv":2},{"id":"B3U6S3P2","rate":1.0,"lv":2}],"weakN":4,"weakNames":["党的领导地位与领导方式（科学执政、民主执政、依法执政）","全过程人民民主"],"weakMore":2,"wrong":[{"no":17,"type":"主观","score":10,"answer":null,"mine":null,"rate":0.8,"trap":""},{"no":18,"type":"主观","score":10,"answer":null,"mine":null,"rate":0.6,"trap":""},{"no":20,"type":"主观","score":10,"answer":null,"mine":null,"rate":0.7,"trap":""},{"no":21,"type":"主观","score":10,"answer":null,"mine":null,"rate":0.5,"trap":""}]},{"name":"许文娅","total":78,"obj":48,"subj":30,"tier":"稳固型","pts":[{"id":"B3U6S3P2","rate":0.5,"lv":1},{"id":"B3U3S1P1","rate":0.65,"lv":1},{"id":"B2U2S1P1","rate":0.7,"lv":1},{"id":"B2U2S2P1","rate":0.7,"lv":1},{"id":"B3U6S3P1","rate":0.75,"lv":1},{"id":"B3U4S1P1","rate":0.8,"lv":2},{"id":"B3U5S1P1","rate":0.9,"lv":2},{"id":"B3U9S1P1","rate":0.9,"lv":2},{"id":"B1U1S1P1","rate":1.0,"lv":2},{"id":"B1U3S1P1","rate":1.0,"lv":2},{"id":"B1U3S1P2","rate":1.0,"lv":2},{"id":"B1U4S3P1","rate":1.0,"lv":2},{"id":"B2U1S1P2","rate":1.0,"lv":2},{"id":"B2U1S2P1","rate":1.0,"lv":2},{"id":"B2U1S1P1","rate":1.0,"lv":2},{"id":"B2U4S1P1","rate":1.0,"lv":2},{"id":"B2U4S2P1","rate":1.0,"lv":2},{"id":"B2U1S1P3","rate":1.0,"lv":2},{"id":"B2U4S1P2","rate":1.0,"lv":2},{"id":"B3U3S2P1","rate":1.0,"lv":2},{"id":"B3U5S2P1","rate":1.0,"lv":2},{"id":"B3U8S3P1","rate":1.0,"lv":2},{"id":"B3U9S4P1","rate":1.0,"lv":2}],"weakN":5,"weakNames":["基层治理现代化（自治、法治、德治相结合）","党的领导地位与领导方式（科学执政、民主执政、依法执政）"],"weakMore":3,"wrong":[{"no":17,"type":"主观","score":10,"answer":null,"mine":null,"rate":0.8,"trap":""},{"no":18,"type":"主观","score":10,"answer":null,"mine":null,"rate":0.3,"trap":""},{"no":19,"type":"主观","score":12,"answer":null,"mine":null,"rate":0.5,"trap":""},{"no":20,"type":"主观","score":10,"answer":null,"mine":null,"rate":0.8,"trap":""},{"no":21,"type":"主观","score":10,"answer":null,"mine":null,"rate":0.5,"trap":""}]},{"name":"官亦涵","total":78,"obj":45,"subj":33,"tier":"稳固型","pts":[{"id":"B2U1S1P1","rate":0.5,"lv":1},{"id":"B3U3S1P1","rate":0.6,"lv":1},{"id":"B2U4S1P1","rate":0.667,"lv":1},{"id":"B2U2S1P1","rate":0.7,"lv":1},{"id":"B2U2S2P1","rate":0.7,"lv":1},{"id":"B3U4S1P1","rate":0.7,"lv":1},{"id":"B3U6S3P2","rate":0.833,"lv":2},{"id":"B3U5S1P1","rate":0.85,"lv":2},{"id":"B3U9S1P1","rate":0.85,"lv":2},{"id":"B3U6S3P1","rate":0.917,"lv":2},{"id":"B1U1S1P1","rate":1.0,"lv":2},{"id":"B1U3S1P1","rate":1.0,"lv":2},{"id":"B1U3S1P2","rate":1.0,"lv":2},{"id":"B1U4S3P1","rate":1.0,"lv":2},{"id":"B2U1S1P2","rate":1.0,"lv":2},{"id":"B2U1S2P1","rate":1.0,"lv":2},{"id":"B2U4S2P1","rate":1.0,"lv":2},{"id":"B2U1S1P3","rate":1.0,"lv":2},{"id":"B2U4S1P2","rate":1.0,"lv":2},{"id":"B3U3S2P1","rate":1.0,"lv":2},{"id":"B3U5S2P1","rate":1.0,"lv":2},{"id":"B3U8S3P1","rate":1.0,"lv":2},{"id":"B3U9S4P1","rate":1.0,"lv":2}],"weakN":6,"weakNames":["集体经济（性质、作用、发展集体经济）","党的领导地位与领导方式（科学执政、民主执政、依法执政）"],"weakMore":4,"wrong":[{"no":6,"type":"单选","score":3,"answer":"C","mine":"A","rate":0.0,"trap":"①\"鼓励支持引导\"是针对于非公有制经济；③流转的是使用权非所有权，宅基地归集体"},{"no":17,"type":"主观","score":10,"answer":null,"mine":null,"rate":0.8,"trap":""},{"no":18,"type":"主观","score":10,"answer":null,"mine":null,"rate":0.3,"trap":""},{"no":19,"type":"主观","score":12,"answer":null,"mine":null,"rate":0.833,"trap":""},{"no":20,"type":"主观","score":10,"answer":null,"mine":null,"rate":0.7,"trap":""},{"no":21,"type":"主观","score":10,"answer":null,"mine":null,"rate":0.5,"trap":""}]},{"name":"邓婉怡","total":78,"obj":48,"subj":30,"tier":"稳固型","pts":[{"id":"B3U3S1P1","rate":0.55,"lv":1},{"id":"B3U4S1P1","rate":0.6,"lv":1},{"id":"B3U6S3P2","rate":0.667,"lv":1},{"id":"B2U2S1P1","rate":0.7,"lv":1},{"id":"B2U2S2P1","rate":0.7,"lv":1},{"id":"B3U5S1P1","rate":0.8,"lv":2},{"id":"B3U9S1P1","rate":0.8,"lv":2},{"id":"B3U6S3P1","rate":0.833,"lv":2},{"id":"B1U1S1P1","rate":1.0,"lv":2},{"id":"B1U3S1P1","rate":1.0,"lv":2},{"id":"B1U3S1P2","rate":1.0,"lv":2},{"id":"B1U4S3P1","rate":1.0,"lv":2},{"id":"B2U1S1P2","rate":1.0,"lv":2},{"id":"B2U1S2P1","rate":1.0,"lv":2},{"id":"B2U1S1P1","rate":1.0,"lv":2},{"id":"B2U4S1P1","rate":1.0,"lv":2},{"id":"B2U4S2P1","rate":1.0,"lv":2},{"id":"B2U1S1P3","rate":1.0,"lv":2},{"id":"B2U4S1P2","rate":1.0,"lv":2},{"id":"B3U3S2P1","rate":1.0,"lv":2},{"id":"B3U5S2P1","rate":1.0,"lv":2},{"id":"B3U8S3P1","rate":1.0,"lv":2},{"id":"B3U9S4P1","rate":1.0,"lv":2}],"weakN":5,"weakNames":["党的领导地位与领导方式（科学执政、民主执政、依法执政）","全过程人民民主"],"weakMore":3,"wrong":[{"no":17,"type":"主观","score":10,"answer":null,"mine":null,"rate":0.8,"trap":""},{"no":18,"type":"主观","score":10,"answer":null,"mine":null,"rate":0.3,"trap":""},{"no":19,"type":"主观","score":12,"answer":null,"mine":null,"rate":0.667,"trap":""},{"no":20,"type":"主观","score":10,"answer":null,"mine":null,"rate":0.6,"trap":""},{"no":21,"type":"主观","score":10,"answer":null,"mine":null,"rate":0.5,"trap":""}]},{"name":"郭若冰","total":77,"obj":45,"subj":32,"tier":"稳固型","pts":[{"id":"B3U3S2P1","rate":0.0,"lv":0},{"id":"B3U3S1P1","rate":0.65,"lv":1},{"id":"B3U6S3P2","rate":0.667,"lv":1},{"id":"B2U2S1P1","rate":0.7,"lv":1},{"id":"B2U2S2P1","rate":0.7,"lv":1},{"id":"B3U4S1P1","rate":0.8,"lv":2},{"id":"B3U6S3P1","rate":0.833,"lv":2},{"id":"B3U5S1P1","rate":0.9,"lv":2},{"id":"B3U9S1P1","rate":0.9,"lv":2},{"id":"B1U1S1P1","rate":1.0,"lv":2},{"id":"B1U3S1P1","rate":1.0,"lv":2},{"id":"B1U3S1P2","rate":1.0,"lv":2},{"id":"B1U4S3P1","rate":1.0,"lv":2},{"id":"B2U1S1P2","rate":1.0,"lv":2},{"id":"B2U1S2P1","rate":1.0,"lv":2},{"id":"B2U1S1P1","rate":1.0,"lv":2},{"id":"B2U4S1P1","rate":1.0,"lv":2},{"id":"B2U4S2P1","rate":1.0,"lv":2},{"id":"B2U1S1P3","rate":1.0,"lv":2},{"id":"B2U4S1P2","rate":1.0,"lv":2},{"id":"B3U5S2P1","rate":1.0,"lv":2},{"id":"B3U8S3P1","rate":1.0,"lv":2},{"id":"B3U9S4P1","rate":1.0,"lv":2}],"weakN":5,"weakNames":["全面从严治党（作风建设、小事小节、抓早抓小）","党的领导地位与领导方式（科学执政、民主执政、依法执政）"],"weakMore":3,"wrong":[{"no":12,"type":"单选","score":3,"answer":"B","mine":"A","rate":0.0,"trap":"②\"关键少数\"是抓主要矛盾，不指向小事小节；④指向监督体系，不指向小节"},{"no":17,"type":"主观","score":10,"answer":null,"mine":null,"rate":0.6,"trap":""},{"no":18,"type":"主观","score":10,"answer":null,"mine":null,"rate":0.5,"trap":""},{"no":19,"type":"主观","score":12,"answer":null,"mine":null,"rate":0.667,"trap":""},{"no":20,"type":"主观","score":10,"answer":null,"mine":null,"rate":0.8,"trap":""},{"no":21,"type":"主观","score":10,"answer":null,"mine":null,"rate":0.5,"trap":""}]},{"name":"严萌","total":77,"obj":42,"subj":35,"tier":"稳固型","pts":[{"id":"B2U2S1P1","rate":0.4,"lv":0},{"id":"B2U2S2P1","rate":0.4,"lv":0},{"id":"B2U1S1P1","rate":0.5,"lv":1},{"id":"B3U3S1P1","rate":0.6,"lv":1},{"id":"B2U4S1P1","rate":0.667,"lv":1},{"id":"B3U4S1P1","rate":0.7,"lv":1},{"id":"B3U5S1P1","rate":0.85,"lv":2},{"id":"B3U9S1P1","rate":0.85,"lv":2},{"id":"B3U6S3P2","rate":0.917,"lv":2},{"id":"B3U6S3P1","rate":0.958,"lv":2},{"id":"B1U1S1P1","rate":1.0,"lv":2},{"id":"B1U3S1P1","rate":1.0,"lv":2},{"id":"B1U3S1P2","rate":1.0,"lv":2},{"id":"B1U4S3P1","rate":1.0,"lv":2},{"id":"B2U1S1P2","rate":1.0,"lv":2},{"id":"B2U1S2P1","rate":1.0,"lv":2},{"id":"B2U4S2P1","rate":1.0,"lv":2},{"id":"B2U1S1P3","rate":1.0,"lv":2},{"id":"B2U4S1P2","rate":1.0,"lv":2},{"id":"B3U3S2P1","rate":1.0,"lv":2},{"id":"B3U5S2P1","rate":1.0,"lv":2},{"id":"B3U8S3P1","rate":1.0,"lv":2},{"id":"B3U9S4P1","rate":1.0,"lv":2}],"weakN":6,"weakNames":["市场调节的局限性（自发性、盲目性、滞后性）","政府经济职能与宏观调控（市场监管、公共服务、财政政策）"],"weakMore":4,"wrong":[{"no":6,"type":"单选","score":3,"answer":"C","mine":"D","rate":0.0,"trap":"①\"鼓励支持引导\"是针对于非公有制经济；③流转的是使用权非所有权，宅基地归集体"},{"no":7,"type":"单选","score":3,"answer":"D","mine":"C","rate":0.0,"trap":"①\"减少自发性\"不等于\"减少盲目性\"；③生产效率提高不必然增加利润"},{"no":17,"type":"主观","score":10,"answer":null,"mine":null,"rate":0.6,"trap":""},{"no":18,"type":"主观","score":10,"answer":null,"mine":null,"rate":0.6,"trap":""},{"no":19,"type":"主观","score":12,"answer":null,"mine":null,"rate":0.917,"trap":""},{"no":20,"type":"主观","score":10,"answer":null,"mine":null,"rate":0.7,"trap":""},{"no":21,"type":"主观","score":10,"answer":null,"mine":null,"rate":0.5,"trap":""}]},{"name":"邓嘉雯","total":76,"obj":42,"subj":34,"tier":"稳固型","pts":[{"id":"B3U9S1P1","rate":0.35,"lv":0},{"id":"B2U1S1P1","rate":0.5,"lv":1},{"id":"B3U3S1P1","rate":0.6,"lv":1},{"id":"B2U4S1P1","rate":0.667,"lv":1},{"id":"B2U2S1P1","rate":0.667,"lv":1},{"id":"B2U2S2P1","rate":0.667,"lv":1},{"id":"B3U4S1P1","rate":0.7,"lv":1},{"id":"B3U5S1P1","rate":0.85,"lv":2},{"id":"B1U1S1P1","rate":1.0,"lv":2},{"id":"B1U3S1P1","rate":1.0,"lv":2},{"id":"B1U3S1P2","rate":1.0,"lv":2},{"id":"B1U4S3P1","rate":1.0,"lv":2},{"id":"B2U1S1P2","rate":1.0,"lv":2},{"id":"B2U1S2P1","rate":1.0,"lv":2},{"id":"B2U4S2P1","rate":1.0,"lv":2},{"id":"B2U1S1P3","rate":1.0,"lv":2},{"id":"B2U4S1P2","rate":1.0,"lv":2},{"id":"B3U3S2P1","rate":1.0,"lv":2},{"id":"B3U5S2P1","rate":1.0,"lv":2},{"id":"B3U6S3P1","rate":1.0,"lv":2},{"id":"B3U8S3P1","rate":1.0,"lv":2},{"id":"B3U9S4P1","rate":1.0,"lv":2},{"id":"B3U6S3P2","rate":1.0,"lv":2}],"weakN":7,"weakNames":["科学立法（立法权限、立法质量、地方立法）","集体经济（性质、作用、发展集体经济）"],"weakMore":5,"wrong":[{"no":6,"type":"单选","score":3,"answer":"C","mine":"D","rate":0.0,"trap":"①\"鼓励支持引导\"是针对于非公有制经济；③流转的是使用权非所有权，宅基地归集体"},{"no":15,"type":"单选","score":3,"answer":"C","mine":"D","rate":0.0,"trap":"①\"下移立法权\"是伪命题（地方人大本有立法权）；④材料未体现立法协商"},{"no":17,"type":"主观","score":10,"answer":null,"mine":null,"rate":0.6,"trap":""},{"no":18,"type":"主观","score":10,"answer":null,"mine":null,"rate":0.4,"trap":""},{"no":20,"type":"主观","score":10,"answer":null,"mine":null,"rate":0.7,"trap":""},{"no":21,"type":"主观","score":10,"answer":null,"mine":null,"rate":0.5,"trap":""}]},{"name":"吴紫萱","total":74,"obj":45,"subj":29,"tier":"波动型","pts":[{"id":"B2U2S1P1","rate":0.367,"lv":0},{"id":"B2U2S2P1","rate":0.367,"lv":0},{"id":"B3U3S1P1","rate":0.55,"lv":1},{"id":"B3U6S3P2","rate":0.583,"lv":1},{"id":"B3U4S1P1","rate":0.6,"lv":1},{"id":"B3U6S3P1","rate":0.792,"lv":1},{"id":"B3U5S1P1","rate":0.8,"lv":2},{"id":"B3U9S1P1","rate":0.8,"lv":2},{"id":"B1U1S1P1","rate":1.0,"lv":2},{"id":"B1U3S1P1","rate":1.0,"lv":2},{"id":"B1U3S1P2","rate":1.0,"lv":2},{"id":"B1U4S3P1","rate":1.0,"lv":2},{"id":"B2U1S1P2","rate":1.0,"lv":2},{"id":"B2U1S2P1","rate":1.0,"lv":2},{"id":"B2U1S1P1","rate":1.0,"lv":2},{"id":"B2U4S1P1","rate":1.0,"lv":2},{"id":"B2U4S2P1","rate":1.0,"lv":2},{"id":"B2U1S1P3","rate":1.0,"lv":2},{"id":"B2U4S1P2","rate":1.0,"lv":2},{"id":"B3U3S2P1","rate":1.0,"lv":2},{"id":"B3U5S2P1","rate":1.0,"lv":2},{"id":"B3U8S3P1","rate":1.0,"lv":2},{"id":"B3U9S4P1","rate":1.0,"lv":2}],"weakN":6,"weakNames":["市场调节的局限性（自发性、盲目性、滞后性）","政府经济职能与宏观调控（市场监管、公共服务、财政政策）"],"weakMore":4,"wrong":[{"no":7,"type":"单选","score":3,"answer":"D","mine":"C","rate":0.0,"trap":"①\"减少自发性\"不等于\"减少盲目性\"；③生产效率提高不必然增加利润"},{"no":17,"type":"主观","score":10,"answer":null,"mine":null,"rate":0.5,"trap":""},{"no":18,"type":"主观","score":10,"answer":null,"mine":null,"rate":0.6,"trap":""},{"no":19,"type":"主观","score":12,"answer":null,"mine":null,"rate":0.583,"trap":""},{"no":20,"type":"主观","score":10,"answer":null,"mine":null,"rate":0.6,"trap":""},{"no":21,"type":"主观","score":10,"answer":null,"mine":null,"rate":0.5,"trap":""}]},{"name":"冯彦斌","total":74,"obj":42,"subj":32,"tier":"波动型","pts":[{"id":"B1U4S3P1","rate":0.0,"lv":0},{"id":"B2U1S1P2","rate":0.0,"lv":0},{"id":"B2U1S2P1","rate":0.5,"lv":1},{"id":"B3U3S1P1","rate":0.55,"lv":1},{"id":"B3U4S1P1","rate":0.6,"lv":1},{"id":"B2U2S1P1","rate":0.667,"lv":1},{"id":"B2U2S2P1","rate":0.667,"lv":1},{"id":"B3U5S1P1","rate":0.8,"lv":2},{"id":"B3U9S1P1","rate":0.8,"lv":2},{"id":"B3U6S3P2","rate":0.917,"lv":2},{"id":"B3U6S3P1","rate":0.958,"lv":2},{"id":"B1U1S1P1","rate":1.0,"lv":2},{"id":"B1U3S1P1","rate":1.0,"lv":2},{"id":"B1U3S1P2","rate":1.0,"lv":2},{"id":"B2U1S1P1","rate":1.0,"lv":2},{"id":"B2U4S1P1","rate":1.0,"lv":2},{"id":"B2U4S2P1","rate":1.0,"lv":2},{"id":"B2U1S1P3","rate":1.0,"lv":2},{"id":"B2U4S1P2","rate":1.0,"lv":2},{"id":"B3U3S2P1","rate":1.0,"lv":2},{"id":"B3U5S2P1","rate":1.0,"lv":2},{"id":"B3U8S3P1","rate":1.0,"lv":2},{"id":"B3U9S4P1","rate":1.0,"lv":2}],"weakN":7,"weakNames":["\"十四个坚持\"基本方略（与名篇经典的对应）","公有制主体地位与国有经济主导作用"],"weakMore":5,"wrong":[{"no":4,"type":"单选","score":3,"answer":"A","mine":"B","rate":0.0,"trap":"②王阳明立志说对应\"全面从严治党\"（实为理想信念）；④《周易》观乎人文对应\"全面深化改革\"（实为文化建设）"},{"no":5,"type":"单选","score":3,"answer":"C","mine":"D","rate":0.0,"trap":"①国企间合并≠混合所有制改革；③单个重组事件≠完善生产资料所有制"},{"no":17,"type":"主观","score":10,"answer":null,"mine":null,"rate":0.6,"trap":""},{"no":18,"type":"主观","score":10,"answer":null,"mine":null,"rate":0.4,"trap":""},{"no":19,"type":"主观","score":12,"answer":null,"mine":null,"rate":0.917,"trap":""},{"no":20,"type":"主观","score":10,"answer":null,"mine":null,"rate":0.6,"trap":""},{"no":21,"type":"主观","score":10,"answer":null,"mine":null,"rate":0.5,"trap":""}]},{"name":"徐鑫玥","total":74,"obj":45,"subj":29,"tier":"波动型","pts":[{"id":"B3U6S3P1","rate":0.292,"lv":0},{"id":"B3U3S1P1","rate":0.55,"lv":1},{"id":"B3U6S3P2","rate":0.583,"lv":1},{"id":"B3U4S1P1","rate":0.6,"lv":1},{"id":"B2U2S1P1","rate":0.7,"lv":1},{"id":"B2U2S2P1","rate":0.7,"lv":1},{"id":"B3U5S1P1","rate":0.8,"lv":2},{"id":"B3U9S1P1","rate":0.8,"lv":2},{"id":"B1U1S1P1","rate":1.0,"lv":2},{"id":"B1U3S1P1","rate":1.0,"lv":2},{"id":"B1U3S1P2","rate":1.0,"lv":2},{"id":"B1U4S3P1","rate":1.0,"lv":2},{"id":"B2U1S1P2","rate":1.0,"lv":2},{"id":"B2U1S2P1","rate":1.0,"lv":2},{"id":"B2U1S1P1","rate":1.0,"lv":2},{"id":"B2U4S1P1","rate":1.0,"lv":2},{"id":"B2U4S2P1","rate":1.0,"lv":2},{"id":"B2U1S1P3","rate":1.0,"lv":2},{"id":"B2U4S1P2","rate":1.0,"lv":2},{"id":"B3U3S2P1","rate":1.0,"lv":2},{"id":"B3U5S2P1","rate":1.0,"lv":2},{"id":"B3U8S3P1","rate":1.0,"lv":2},{"id":"B3U9S4P1","rate":1.0,"lv":2}],"weakN":6,"weakNames":["村委会/居委会的性质（基层群众性自治组织，非基层政权）","党的领导地位与领导方式（科学执政、民主执政、依法执政）"],"weakMore":4,"wrong":[{"no":14,"type":"单选","score":3,"answer":"B","mine":"D","rate":0.0,"trap":"②村委会是基层群众性自治组织，非基层政权；③是对自治制度的完善，非\"创新\""},{"no":17,"type":"主观","score":10,"answer":null,"mine":null,"rate":0.6,"trap":""},{"no":18,"type":"主观","score":10,"answer":null,"mine":null,"rate":0.5,"trap":""},{"no":19,"type":"主观","score":12,"answer":null,"mine":null,"rate":0.583,"trap":""},{"no":20,"type":"主观","score":10,"answer":null,"mine":null,"rate":0.6,"trap":""},{"no":21,"type":"主观","score":10,"answer":null,"mine":null,"rate":0.5,"trap":""}]},{"name":"杨雅琳","total":74,"obj":42,"subj":32,"tier":"波动型","pts":[{"id":"B1U1S1P1","rate":0.0,"lv":0},{"id":"B3U6S3P1","rate":0.333,"lv":0},{"id":"B3U3S1P1","rate":0.6,"lv":1},{"id":"B3U6S3P2","rate":0.667,"lv":1},{"id":"B3U4S1P1","rate":0.7,"lv":1},{"id":"B2U2S1P1","rate":0.733,"lv":1},{"id":"B2U2S2P1","rate":0.733,"lv":1},{"id":"B3U5S1P1","rate":0.85,"lv":2},{"id":"B3U9S1P1","rate":0.85,"lv":2},{"id":"B1U3S1P1","rate":1.0,"lv":2},{"id":"B1U3S1P2","rate":1.0,"lv":2},{"id":"B1U4S3P1","rate":1.0,"lv":2},{"id":"B2U1S1P2","rate":1.0,"lv":2},{"id":"B2U1S2P1","rate":1.0,"lv":2},{"id":"B2U1S1P1","rate":1.0,"lv":2},{"id":"B2U4S1P1","rate":1.0,"lv":2},{"id":"B2U4S2P1","rate":1.0,"lv":2},{"id":"B2U1S1P3","rate":1.0,"lv":2},{"id":"B2U4S1P2","rate":1.0,"lv":2},{"id":"B3U3S2P1","rate":1.0,"lv":2},{"id":"B3U5S2P1","rate":1.0,"lv":2},{"id":"B3U8S3P1","rate":1.0,"lv":2},{"id":"B3U9S4P1","rate":1.0,"lv":2}],"weakN":7,"weakNames":["资本主义生产关系的建立（资本原始积累的两个基本条件）","村委会/居委会的性质（基层群众性自治组织，非基层政权）"],"weakMore":5,"wrong":[{"no":1,"type":"单选","score":3,"answer":"A","mine":"C","rate":0.0,"trap":"③否认历史必然性；④美化原始积累"},{"no":14,"type":"单选","score":3,"answer":"B","mine":"D","rate":0.0,"trap":"②村委会是基层群众性自治组织，非基层政权；③是对自治制度的完善，非\"创新\""},{"no":17,"type":"主观","score":10,"answer":null,"mine":null,"rate":0.7,"trap":""},{"no":18,"type":"主观","score":10,"answer":null,"mine":null,"rate":0.5,"trap":""},{"no":19,"type":"主观","score":12,"answer":null,"mine":null,"rate":0.667,"trap":""},{"no":20,"type":"主观","score":10,"answer":null,"mine":null,"rate":0.7,"trap":""},{"no":21,"type":"主观","score":10,"answer":null,"mine":null,"rate":0.5,"trap":""}]},{"name":"黄诗杰","total":74,"obj":42,"subj":32,"tier":"波动型","pts":[{"id":"B1U4S3P1","rate":0.0,"lv":0},{"id":"B2U4S1P2","rate":0.0,"lv":0},{"id":"B3U3S1P1","rate":0.65,"lv":1},{"id":"B2U4S1P1","rate":0.667,"lv":1},{"id":"B3U6S3P2","rate":0.667,"lv":1},{"id":"B2U2S1P1","rate":0.7,"lv":1},{"id":"B2U2S2P1","rate":0.7,"lv":1},{"id":"B3U4S1P1","rate":0.8,"lv":2},{"id":"B3U6S3P1","rate":0.833,"lv":2},{"id":"B3U5S1P1","rate":0.9,"lv":2},{"id":"B3U9S1P1","rate":0.9,"lv":2},{"id":"B1U1S1P1","rate":1.0,"lv":2},{"id":"B1U3S1P1","rate":1.0,"lv":2},{"id":"B1U3S1P2","rate":1.0,"lv":2},{"id":"B2U1S1P2","rate":1.0,"lv":2},{"id":"B2U1S2P1","rate":1.0,"lv":2},{"id":"B2U1S1P1","rate":1.0,"lv":2},{"id":"B2U4S2P1","rate":1.0,"lv":2},{"id":"B2U1S1P3","rate":1.0,"lv":2},{"id":"B3U3S2P1","rate":1.0,"lv":2},{"id":"B3U5S2P1","rate":1.0,"lv":2},{"id":"B3U8S3P1","rate":1.0,"lv":2},{"id":"B3U9S4P1","rate":1.0,"lv":2}],"weakN":7,"weakNames":["\"十四个坚持\"基本方略（与名篇经典的对应）","初次分配与再分配（手段与环节的对应）"],"weakMore":5,"wrong":[{"no":4,"type":"单选","score":3,"answer":"A","mine":"C","rate":0.0,"trap":"②王阳明立志说对应\"全面从严治党\"（实为理想信念）；④《周易》观乎人文对应\"全面深化改革\"（实为文化建设）"},{"no":11,"type":"单选","score":3,"answer":"B","mine":"C","rate":0.0,"trap":"①用再分配手段（税收）解决初次分配问题（涨工资），环节错配；④虽对但与材料重点不符"},{"no":17,"type":"主观","score":10,"answer":null,"mine":null,"rate":0.5,"trap":""},{"no":18,"type":"主观","score":10,"answer":null,"mine":null,"rate":0.6,"trap":""},{"no":19,"type":"主观","score":12,"answer":null,"mine":null,"rate":0.667,"trap":""},{"no":20,"type":"主观","score":10,"answer":null,"mine":null,"rate":0.8,"trap":""},{"no":21,"type":"主观","score":10,"answer":null,"mine":null,"rate":0.5,"trap":""}]},{"name":"田雨鑫","total":73,"obj":42,"subj":31,"tier":"波动型","pts":[{"id":"B1U4S3P1","rate":0.0,"lv":0},{"id":"B2U2S1P1","rate":0.367,"lv":0},{"id":"B2U2S2P1","rate":0.367,"lv":0},{"id":"B3U3S1P1","rate":0.6,"lv":1},{"id":"B3U6S3P2","rate":0.667,"lv":1},{"id":"B3U4S1P1","rate":0.7,"lv":1},{"id":"B3U6S3P1","rate":0.833,"lv":2},{"id":"B3U5S1P1","rate":0.85,"lv":2},{"id":"B3U9S1P1","rate":0.85,"lv":2},{"id":"B1U1S1P1","rate":1.0,"lv":2},{"id":"B1U3S1P1","rate":1.0,"lv":2},{"id":"B1U3S1P2","rate":1.0,"lv":2},{"id":"B2U1S1P2","rate":1.0,"lv":2},{"id":"B2U1S2P1","rate":1.0,"lv":2},{"id":"B2U1S1P1","rate":1.0,"lv":2},{"id":"B2U4S1P1","rate":1.0,"lv":2},{"id":"B2U4S2P1","rate":1.0,"lv":2},{"id":"B2U1S1P3","rate":1.0,"lv":2},{"id":"B2U4S1P2","rate":1.0,"lv":2},{"id":"B3U3S2P1","rate":1.0,"lv":2},{"id":"B3U5S2P1","rate":1.0,"lv":2},{"id":"B3U8S3P1","rate":1.0,"lv":2},{"id":"B3U9S4P1","rate":1.0,"lv":2}],"weakN":6,"weakNames":["\"十四个坚持\"基本方略（与名篇经典的对应）","市场调节的局限性（自发性、盲目性、滞后性）"],"weakMore":4,"wrong":[{"no":4,"type":"单选","score":3,"answer":"A","mine":"B","rate":0.0,"trap":"②王阳明立志说对应\"全面从严治党\"（实为理想信念）；④《周易》观乎人文对应\"全面深化改革\"（实为文化建设）"},{"no":7,"type":"单选","score":3,"answer":"D","mine":"C","rate":0.0,"trap":"①\"减少自发性\"不等于\"减少盲目性\"；③生产效率提高不必然增加利润"},{"no":17,"type":"主观","score":10,"answer":null,"mine":null,"rate":0.8,"trap":""},{"no":18,"type":"主观","score":10,"answer":null,"mine":null,"rate":0.3,"trap":""},{"no":19,"type":"主观","score":12,"answer":null,"mine":null,"rate":0.667,"trap":""},{"no":20,"type":"主观","score":10,"answer":null,"mine":null,"rate":0.7,"trap":""},{"no":21,"type":"主观","score":10,"answer":null,"mine":null,"rate":0.5,"trap":""}]},{"name":"周嘉雨","total":71,"obj":39,"subj":32,"tier":"波动型","pts":[{"id":"B1U3S1P2","rate":0.0,"lv":0},{"id":"B2U1S1P3","rate":0.0,"lv":0},{"id":"B2U2S1P1","rate":0.4,"lv":0},{"id":"B2U2S2P1","rate":0.4,"lv":0},{"id":"B2U1S2P1","rate":0.5,"lv":1},{"id":"B3U3S1P1","rate":0.6,"lv":1},{"id":"B3U6S3P2","rate":0.667,"lv":1},{"id":"B3U4S1P1","rate":0.7,"lv":1},{"id":"B3U6S3P1","rate":0.833,"lv":2},{"id":"B3U5S1P1","rate":0.85,"lv":2},{"id":"B3U9S1P1","rate":0.85,"lv":2},{"id":"B1U1S1P1","rate":1.0,"lv":2},{"id":"B1U3S1P1","rate":1.0,"lv":2},{"id":"B1U4S3P1","rate":1.0,"lv":2},{"id":"B2U1S1P2","rate":1.0,"lv":2},{"id":"B2U1S1P1","rate":1.0,"lv":2},{"id":"B2U4S1P1","rate":1.0,"lv":2},{"id":"B2U4S2P1","rate":1.0,"lv":2},{"id":"B2U4S1P2","rate":1.0,"lv":2},{"id":"B3U3S2P1","rate":1.0,"lv":2},{"id":"B3U5S2P1","rate":1.0,"lv":2},{"id":"B3U8S3P1","rate":1.0,"lv":2},{"id":"B3U9S4P1","rate":1.0,"lv":2}],"weakN":8,"weakNames":["党在社会主义初级阶段的基本路线","非公有制经济的地位与政策"],"weakMore":6,"wrong":[{"no":3,"type":"单选","score":3,"answer":"B","mine":"D","rate":0.0,"trap":"②因果倒置（把握国情是制定路线的前提）；④时间范围错（基本路线不涵盖革命时期）"},{"no":7,"type":"单选","score":3,"answer":"D","mine":"A","rate":0.0,"trap":"①\"减少自发性\"不等于\"减少盲目性\"；③生产效率提高不必然增加利润"},{"no":9,"type":"单选","score":3,"answer":"C","mine":"A","rate":0.0,"trap":"①突破核心技术→优化布局（无直接因果）；④民企参与建设→完善基本经济制度（夸大）"},{"no":17,"type":"主观","score":10,"answer":null,"mine":null,"rate":0.6,"trap":""},{"no":18,"type":"主观","score":10,"answer":null,"mine":null,"rate":0.6,"trap":""},{"no":19,"type":"主观","score":12,"answer":null,"mine":null,"rate":0.667,"trap":""},{"no":20,"type":"主观","score":10,"answer":null,"mine":null,"rate":0.7,"trap":""},{"no":21,"type":"主观","score":10,"answer":null,"mine":null,"rate":0.5,"trap":""}]},{"name":"周辛玥","total":70,"obj":42,"subj":28,"tier":"波动型","pts":[{"id":"B2U1S1P1","rate":0.0,"lv":0},{"id":"B2U4S1P1","rate":0.333,"lv":0},{"id":"B3U6S3P2","rate":0.5,"lv":1},{"id":"B2U2S1P1","rate":0.6,"lv":1},{"id":"B2U2S2P1","rate":0.6,"lv":1},{"id":"B3U3S1P1","rate":0.7,"lv":1},{"id":"B3U6S3P1","rate":0.75,"lv":1},{"id":"B3U4S1P1","rate":0.8,"lv":2},{"id":"B3U5S1P1","rate":0.9,"lv":2},{"id":"B3U9S1P1","rate":0.9,"lv":2},{"id":"B1U1S1P1","rate":1.0,"lv":2},{"id":"B1U3S1P1","rate":1.0,"lv":2},{"id":"B1U3S1P2","rate":1.0,"lv":2},{"id":"B1U4S3P1","rate":1.0,"lv":2},{"id":"B2U1S1P2","rate":1.0,"lv":2},{"id":"B2U1S2P1","rate":1.0,"lv":2},{"id":"B2U4S2P1","rate":1.0,"lv":2},{"id":"B2U1S1P3","rate":1.0,"lv":2},{"id":"B2U4S1P2","rate":1.0,"lv":2},{"id":"B3U3S2P1","rate":1.0,"lv":2},{"id":"B3U5S2P1","rate":1.0,"lv":2},{"id":"B3U8S3P1","rate":1.0,"lv":2},{"id":"B3U9S4P1","rate":1.0,"lv":2}],"weakN":7,"weakNames":["集体经济（性质、作用、发展集体经济）","居民收入来源（劳动性、财产性、经营性、转移性）"],"weakMore":5,"wrong":[{"no":6,"type":"单选","score":3,"answer":"C","mine":"B","rate":0.0,"trap":"①\"鼓励支持引导\"是针对于非公有制经济；③流转的是使用权非所有权，宅基地归集体"},{"no":10,"type":"单选","score":3,"answer":"B","mine":"C","rate":0.0,"trap":"②分红属按要素分配，不是转移性收入；③\"城乡同步发展\"表述错误（应为协调融合）"},{"no":17,"type":"主观","score":10,"answer":null,"mine":null,"rate":0.6,"trap":""},{"no":18,"type":"主观","score":10,"answer":null,"mine":null,"rate":0.2,"trap":""},{"no":19,"type":"主观","score":12,"answer":null,"mine":null,"rate":0.5,"trap":""},{"no":20,"type":"主观","score":10,"answer":null,"mine":null,"rate":0.8,"trap":""},{"no":21,"type":"主观","score":10,"answer":null,"mine":null,"rate":0.6,"trap":""}]},{"name":"王蔚莼","total":70,"obj":42,"subj":28,"tier":"波动型","pts":[{"id":"B1U3S1P2","rate":0.0,"lv":0},{"id":"B3U8S3P1","rate":0.0,"lv":0},{"id":"B3U9S4P1","rate":0.0,"lv":0},{"id":"B3U6S3P2","rate":0.583,"lv":1},{"id":"B3U3S1P1","rate":0.6,"lv":1},{"id":"B2U2S1P1","rate":0.633,"lv":1},{"id":"B2U2S2P1","rate":0.633,"lv":1},{"id":"B3U4S1P1","rate":0.7,"lv":1},{"id":"B3U6S3P1","rate":0.792,"lv":1},{"id":"B3U5S1P1","rate":0.85,"lv":2},{"id":"B3U9S1P1","rate":0.85,"lv":2},{"id":"B1U1S1P1","rate":1.0,"lv":2},{"id":"B1U3S1P1","rate":1.0,"lv":2},{"id":"B1U4S3P1","rate":1.0,"lv":2},{"id":"B2U1S1P2","rate":1.0,"lv":2},{"id":"B2U1S2P1","rate":1.0,"lv":2},{"id":"B2U1S1P1","rate":1.0,"lv":2},{"id":"B2U4S1P1","rate":1.0,"lv":2},{"id":"B2U4S2P1","rate":1.0,"lv":2},{"id":"B2U1S1P3","rate":1.0,"lv":2},{"id":"B2U4S1P2","rate":1.0,"lv":2},{"id":"B3U3S2P1","rate":1.0,"lv":2},{"id":"B3U5S2P1","rate":1.0,"lv":2}],"weakN":9,"weakNames":["党在社会主义初级阶段的基本路线","法治社会建设（法治宣传教育、公共法律服务体系）"],"weakMore":7,"wrong":[{"no":3,"type":"单选","score":3,"answer":"B","mine":"D","rate":0.0,"trap":"②因果倒置（把握国情是制定路线的前提）；④时间范围错（基本路线不涵盖革命时期）"},{"no":16,"type":"单选","score":3,"answer":"D","mine":"C","rate":0.0,"trap":"①是普法形式创新，不是普法内容创新；②普法对象未转变为普法主体"},{"no":17,"type":"主观","score":10,"answer":null,"mine":null,"rate":0.5,"trap":""},{"no":18,"type":"主观","score":10,"answer":null,"mine":null,"rate":0.4,"trap":""},{"no":19,"type":"主观","score":12,"answer":null,"mine":null,"rate":0.583,"trap":""},{"no":20,"type":"主观","score":10,"answer":null,"mine":null,"rate":0.7,"trap":""},{"no":21,"type":"主观","score":10,"answer":null,"mine":null,"rate":0.5,"trap":""}]},{"name":"游馥瑞","total":70,"obj":39,"subj":31,"tier":"波动型","pts":[{"id":"B3U8S3P1","rate":0.0,"lv":0},{"id":"B3U9S4P1","rate":0.0,"lv":0},{"id":"B3U6S3P1","rate":0.292,"lv":0},{"id":"B2U1S1P1","rate":0.5,"lv":1},{"id":"B3U6S3P2","rate":0.583,"lv":1},{"id":"B2U4S1P1","rate":0.667,"lv":1},{"id":"B2U2S1P1","rate":0.667,"lv":1},{"id":"B2U2S2P1","rate":0.667,"lv":1},{"id":"B3U3S1P1","rate":0.7,"lv":1},{"id":"B3U4S1P1","rate":0.8,"lv":2},{"id":"B3U5S1P1","rate":0.9,"lv":2},{"id":"B3U9S1P1","rate":0.9,"lv":2},{"id":"B1U1S1P1","rate":1.0,"lv":2},{"id":"B1U3S1P1","rate":1.0,"lv":2},{"id":"B1U3S1P2","rate":1.0,"lv":2},{"id":"B1U4S3P1","rate":1.0,"lv":2},{"id":"B2U1S1P2","rate":1.0,"lv":2},{"id":"B2U1S2P1","rate":1.0,"lv":2},{"id":"B2U4S2P1","rate":1.0,"lv":2},{"id":"B2U1S1P3","rate":1.0,"lv":2},{"id":"B2U4S1P2","rate":1.0,"lv":2},{"id":"B3U3S2P1","rate":1.0,"lv":2},{"id":"B3U5S2P1","rate":1.0,"lv":2}],"weakN":9,"weakNames":["法治社会建设（法治宣传教育、公共法律服务体系）","全民守法（增强法治意识、营造法治环境）"],"weakMore":7,"wrong":[{"no":10,"type":"单选","score":3,"answer":"B","mine":"D","rate":0.0,"trap":"②分红属按要素分配，不是转移性收入；③\"城乡同步发展\"表述错误（应为协调融合）"},{"no":14,"type":"单选","score":3,"answer":"B","mine":"D","rate":0.0,"trap":"②村委会是基层群众性自治组织，非基层政权；③是对自治制度的完善，非\"创新\""},{"no":16,"type":"单选","score":3,"answer":"D","mine":"C","rate":0.0,"trap":"①是普法形式创新，不是普法内容创新；②普法对象未转变为普法主体"},{"no":17,"type":"主观","score":10,"answer":null,"mine":null,"rate":0.6,"trap":""},{"no":18,"type":"主观","score":10,"answer":null,"mine":null,"rate":0.4,"trap":""},{"no":19,"type":"主观","score":12,"answer":null,"mine":null,"rate":0.583,"trap":""},{"no":20,"type":"主观","score":10,"answer":null,"mine":null,"rate":0.8,"trap":""},{"no":21,"type":"主观","score":10,"answer":null,"mine":null,"rate":0.6,"trap":""}]},{"name":"王茜","total":70,"obj":42,"subj":28,"tier":"波动型","pts":[{"id":"B1U3S1P2","rate":0.0,"lv":0},{"id":"B3U3S2P1","rate":0.0,"lv":0},{"id":"B3U3S1P1","rate":0.55,"lv":1},{"id":"B3U6S3P2","rate":0.583,"lv":1},{"id":"B3U4S1P1","rate":0.6,"lv":1},{"id":"B2U2S1P1","rate":0.667,"lv":1},{"id":"B2U2S2P1","rate":0.667,"lv":1},{"id":"B3U6S3P1","rate":0.792,"lv":1},{"id":"B3U5S1P1","rate":0.8,"lv":2},{"id":"B3U9S1P1","rate":0.8,"lv":2},{"id":"B1U1S1P1","rate":1.0,"lv":2},{"id":"B1U3S1P1","rate":1.0,"lv":2},{"id":"B1U4S3P1","rate":1.0,"lv":2},{"id":"B2U1S1P2","rate":1.0,"lv":2},{"id":"B2U1S2P1","rate":1.0,"lv":2},{"id":"B2U1S1P1","rate":1.0,"lv":2},{"id":"B2U4S1P1","rate":1.0,"lv":2},{"id":"B2U4S2P1","rate":1.0,"lv":2},{"id":"B2U1S1P3","rate":1.0,"lv":2},{"id":"B2U4S1P2","rate":1.0,"lv":2},{"id":"B3U5S2P1","rate":1.0,"lv":2},{"id":"B3U8S3P1","rate":1.0,"lv":2},{"id":"B3U9S4P1","rate":1.0,"lv":2}],"weakN":8,"weakNames":["党在社会主义初级阶段的基本路线","全面从严治党（作风建设、小事小节、抓早抓小）"],"weakMore":6,"wrong":[{"no":3,"type":"单选","score":3,"answer":"B","mine":"D","rate":0.0,"trap":"②因果倒置（把握国情是制定路线的前提）；④时间范围错（基本路线不涵盖革命时期）"},{"no":12,"type":"单选","score":3,"answer":"B","mine":"A","rate":0.0,"trap":"②\"关键少数\"是抓主要矛盾，不指向小事小节；④指向监督体系，不指向小节"},{"no":17,"type":"主观","score":10,"answer":null,"mine":null,"rate":0.7,"trap":""},{"no":18,"type":"主观","score":10,"answer":null,"mine":null,"rate":0.3,"trap":""},{"no":19,"type":"主观","score":12,"answer":null,"mine":null,"rate":0.583,"trap":""},{"no":20,"type":"主观","score":10,"answer":null,"mine":null,"rate":0.6,"trap":""},{"no":21,"type":"主观","score":10,"answer":null,"mine":null,"rate":0.5,"trap":""}]},{"name":"陈忆萌","total":68,"obj":36,"subj":32,"tier":"波动型","pts":[{"id":"B1U3S1P2","rate":0.0,"lv":0},{"id":"B1U4S3P1","rate":0.0,"lv":0},{"id":"B3U6S3P1","rate":0.333,"lv":0},{"id":"B2U2S1P1","rate":0.433,"lv":0},{"id":"B2U2S2P1","rate":0.433,"lv":0},{"id":"B3U3S1P1","rate":0.55,"lv":1},{"id":"B3U4S1P1","rate":0.6,"lv":1},{"id":"B3U6S3P2","rate":0.667,"lv":1},{"id":"B3U5S1P1","rate":0.8,"lv":2},{"id":"B3U9S1P1","rate":0.8,"lv":2},{"id":"B1U1S1P1","rate":1.0,"lv":2},{"id":"B1U3S1P1","rate":1.0,"lv":2},{"id":"B2U1S1P2","rate":1.0,"lv":2},{"id":"B2U1S2P1","rate":1.0,"lv":2},{"id":"B2U1S1P1","rate":1.0,"lv":2},{"id":"B2U4S1P1","rate":1.0,"lv":2},{"id":"B2U4S2P1","rate":1.0,"lv":2},{"id":"B2U1S1P3","rate":1.0,"lv":2},{"id":"B2U4S1P2","rate":1.0,"lv":2},{"id":"B3U3S2P1","rate":1.0,"lv":2},{"id":"B3U5S2P1","rate":1.0,"lv":2},{"id":"B3U8S3P1","rate":1.0,"lv":2},{"id":"B3U9S4P1","rate":1.0,"lv":2}],"weakN":8,"weakNames":["党在社会主义初级阶段的基本路线","\"十四个坚持\"基本方略（与名篇经典的对应）"],"weakMore":6,"wrong":[{"no":3,"type":"单选","score":3,"answer":"B","mine":"D","rate":0.0,"trap":"②因果倒置（把握国情是制定路线的前提）；④时间范围错（基本路线不涵盖革命时期）"},{"no":4,"type":"单选","score":3,"answer":"A","mine":"C","rate":0.0,"trap":"②王阳明立志说对应\"全面从严治党\"（实为理想信念）；④《周易》观乎人文对应\"全面深化改革\"（实为文化建设）"},{"no":7,"type":"单选","score":3,"answer":"D","mine":"A","rate":0.0,"trap":"①\"减少自发性\"不等于\"减少盲目性\"；③生产效率提高不必然增加利润"},{"no":14,"type":"单选","score":3,"answer":"B","mine":"C","rate":0.0,"trap":"②村委会是基层群众性自治组织，非基层政权；③是对自治制度的完善，非\"创新\""},{"no":17,"type":"主观","score":10,"answer":null,"mine":null,"rate":0.7,"trap":""},{"no":18,"type":"主观","score":10,"answer":null,"mine":null,"rate":0.6,"trap":""},{"no":19,"type":"主观","score":12,"answer":null,"mine":null,"rate":0.667,"trap":""},{"no":20,"type":"主观","score":10,"answer":null,"mine":null,"rate":0.6,"trap":""},{"no":21,"type":"主观","score":10,"answer":null,"mine":null,"rate":0.5,"trap":""}]},{"name":"韩嘉豪","total":68,"obj":42,"subj":26,"tier":"波动型","pts":[{"id":"B2U2S1P1","rate":0.3,"lv":0},{"id":"B2U2S2P1","rate":0.3,"lv":0},{"id":"B2U1S1P1","rate":0.5,"lv":1},{"id":"B3U3S1P1","rate":0.5,"lv":1},{"id":"B3U6S3P2","rate":0.583,"lv":1},{"id":"B2U4S1P1","rate":0.667,"lv":1},{"id":"B3U4S1P1","rate":0.7,"lv":1},{"id":"B3U6S3P1","rate":0.792,"lv":1},{"id":"B3U5S1P1","rate":0.85,"lv":2},{"id":"B3U9S1P1","rate":0.85,"lv":2},{"id":"B1U1S1P1","rate":1.0,"lv":2},{"id":"B1U3S1P1","rate":1.0,"lv":2},{"id":"B1U3S1P2","rate":1.0,"lv":2},{"id":"B1U4S3P1","rate":1.0,"lv":2},{"id":"B2U1S1P2","rate":1.0,"lv":2},{"id":"B2U1S2P1","rate":1.0,"lv":2},{"id":"B2U4S2P1","rate":1.0,"lv":2},{"id":"B2U1S1P3","rate":1.0,"lv":2},{"id":"B2U4S1P2","rate":1.0,"lv":2},{"id":"B3U3S2P1","rate":1.0,"lv":2},{"id":"B3U5S2P1","rate":1.0,"lv":2},{"id":"B3U8S3P1","rate":1.0,"lv":2},{"id":"B3U9S4P1","rate":1.0,"lv":2}],"weakN":8,"weakNames":["市场调节的局限性（自发性、盲目性、滞后性）","政府经济职能与宏观调控（市场监管、公共服务、财政政策）"],"weakMore":6,"wrong":[{"no":6,"type":"单选","score":3,"answer":"C","mine":"A","rate":0.0,"trap":"①\"鼓励支持引导\"是针对于非公有制经济；③流转的是使用权非所有权，宅基地归集体"},{"no":7,"type":"单选","score":3,"answer":"D","mine":"B","rate":0.0,"trap":"①\"减少自发性\"不等于\"减少盲目性\"；③生产效率提高不必然增加利润"},{"no":17,"type":"主观","score":10,"answer":null,"mine":null,"rate":0.5,"trap":""},{"no":18,"type":"主观","score":10,"answer":null,"mine":null,"rate":0.4,"trap":""},{"no":19,"type":"主观","score":12,"answer":null,"mine":null,"rate":0.583,"trap":""},{"no":20,"type":"主观","score":10,"answer":null,"mine":null,"rate":0.7,"trap":""},{"no":21,"type":"主观","score":10,"answer":null,"mine":null,"rate":0.3,"trap":""}]},{"name":"王秋榆","total":66,"obj":36,"subj":30,"tier":"波动型","pts":[{"id":"B2U1S1P1","rate":0.0,"lv":0},{"id":"B3U6S3P1","rate":0.25,"lv":0},{"id":"B2U4S1P1","rate":0.333,"lv":0},{"id":"B3U9S1P1","rate":0.35,"lv":0},{"id":"B3U6S3P2","rate":0.5,"lv":1},{"id":"B3U3S1P1","rate":0.6,"lv":1},{"id":"B3U4S1P1","rate":0.7,"lv":1},{"id":"B2U2S1P1","rate":0.733,"lv":1},{"id":"B2U2S2P1","rate":0.733,"lv":1},{"id":"B3U5S1P1","rate":0.85,"lv":2},{"id":"B1U1S1P1","rate":1.0,"lv":2},{"id":"B1U3S1P1","rate":1.0,"lv":2},{"id":"B1U3S1P2","rate":1.0,"lv":2},{"id":"B1U4S3P1","rate":1.0,"lv":2},{"id":"B2U1S1P2","rate":1.0,"lv":2},{"id":"B2U1S2P1","rate":1.0,"lv":2},{"id":"B2U4S2P1","rate":1.0,"lv":2},{"id":"B2U1S1P3","rate":1.0,"lv":2},{"id":"B2U4S1P2","rate":1.0,"lv":2},{"id":"B3U3S2P1","rate":1.0,"lv":2},{"id":"B3U5S2P1","rate":1.0,"lv":2},{"id":"B3U8S3P1","rate":1.0,"lv":2},{"id":"B3U9S4P1","rate":1.0,"lv":2}],"weakN":9,"weakNames":["集体经济（性质、作用、发展集体经济）","村委会/居委会的性质（基层群众性自治组织，非基层政权）"],"weakMore":7,"wrong":[{"no":6,"type":"单选","score":3,"answer":"C","mine":"D","rate":0.0,"trap":"①\"鼓励支持引导\"是针对于非公有制经济；③流转的是使用权非所有权，宅基地归集体"},{"no":10,"type":"单选","score":3,"answer":"B","mine":"C","rate":0.0,"trap":"②分红属按要素分配，不是转移性收入；③\"城乡同步发展\"表述错误（应为协调融合）"},{"no":14,"type":"单选","score":3,"answer":"B","mine":"D","rate":0.0,"trap":"②村委会是基层群众性自治组织，非基层政权；③是对自治制度的完善，非\"创新\""},{"no":15,"type":"单选","score":3,"answer":"C","mine":"D","rate":0.0,"trap":"①\"下移立法权\"是伪命题（地方人大本有立法权）；④材料未体现立法协商"},{"no":17,"type":"主观","score":10,"answer":null,"mine":null,"rate":0.7,"trap":""},{"no":18,"type":"主观","score":10,"answer":null,"mine":null,"rate":0.5,"trap":""},{"no":19,"type":"主观","score":12,"answer":null,"mine":null,"rate":0.5,"trap":""},{"no":20,"type":"主观","score":10,"answer":null,"mine":null,"rate":0.7,"trap":""},{"no":21,"type":"主观","score":10,"answer":null,"mine":null,"rate":0.5,"trap":""}]},{"name":"曾凯旗","total":65,"obj":42,"subj":23,"tier":"波动型","pts":[{"id":"B2U1S1P2","rate":0.0,"lv":0},{"id":"B2U2S1P1","rate":0.233,"lv":0},{"id":"B2U2S2P1","rate":0.233,"lv":0},{"id":"B2U1S2P1","rate":0.5,"lv":1},{"id":"B3U6S3P2","rate":0.5,"lv":1},{"id":"B3U3S1P1","rate":0.5,"lv":1},{"id":"B3U4S1P1","rate":0.6,"lv":1},{"id":"B3U6S3P1","rate":0.75,"lv":1},{"id":"B3U5S1P1","rate":0.8,"lv":2},{"id":"B3U9S1P1","rate":0.8,"lv":2},{"id":"B1U1S1P1","rate":1.0,"lv":2},{"id":"B1U3S1P1","rate":1.0,"lv":2},{"id":"B1U3S1P2","rate":1.0,"lv":2},{"id":"B1U4S3P1","rate":1.0,"lv":2},{"id":"B2U1S1P1","rate":1.0,"lv":2},{"id":"B2U4S1P1","rate":1.0,"lv":2},{"id":"B2U4S2P1","rate":1.0,"lv":2},{"id":"B2U1S1P3","rate":1.0,"lv":2},{"id":"B2U4S1P2","rate":1.0,"lv":2},{"id":"B3U3S2P1","rate":1.0,"lv":2},{"id":"B3U5S2P1","rate":1.0,"lv":2},{"id":"B3U8S3P1","rate":1.0,"lv":2},{"id":"B3U9S4P1","rate":1.0,"lv":2}],"weakN":8,"weakNames":["公有制主体地位与国有经济主导作用","市场调节的局限性（自发性、盲目性、滞后性）"],"weakMore":6,"wrong":[{"no":5,"type":"单选","score":3,"answer":"C","mine":"D","rate":0.0,"trap":"①国企间合并≠混合所有制改革；③单个重组事件≠完善生产资料所有制"},{"no":7,"type":"单选","score":3,"answer":"D","mine":"A","rate":0.0,"trap":"①\"减少自发性\"不等于\"减少盲目性\"；③生产效率提高不必然增加利润"},{"no":17,"type":"主观","score":10,"answer":null,"mine":null,"rate":0.5,"trap":""},{"no":18,"type":"主观","score":10,"answer":null,"mine":null,"rate":0.2,"trap":""},{"no":19,"type":"主观","score":12,"answer":null,"mine":null,"rate":0.5,"trap":""},{"no":20,"type":"主观","score":10,"answer":null,"mine":null,"rate":0.6,"trap":""},{"no":21,"type":"主观","score":10,"answer":null,"mine":null,"rate":0.4,"trap":""}]},{"name":"文芷熙","total":64,"obj":36,"subj":28,"tier":"波动型","pts":[{"id":"B1U3S1P1","rate":0.0,"lv":0},{"id":"B1U3S1P2","rate":0.0,"lv":0},{"id":"B1U4S3P1","rate":0.0,"lv":0},{"id":"B3U5S2P1","rate":0.0,"lv":0},{"id":"B3U5S1P1","rate":0.25,"lv":0},{"id":"B3U6S3P2","rate":0.5,"lv":1},{"id":"B3U3S1P1","rate":0.5,"lv":1},{"id":"B3U4S1P1","rate":0.5,"lv":1},{"id":"B2U2S1P1","rate":0.733,"lv":1},{"id":"B2U2S2P1","rate":0.733,"lv":1},{"id":"B3U6S3P1","rate":0.75,"lv":1},{"id":"B3U9S1P1","rate":0.75,"lv":1},{"id":"B1U1S1P1","rate":1.0,"lv":2},{"id":"B2U1S1P2","rate":1.0,"lv":2},{"id":"B2U1S2P1","rate":1.0,"lv":2},{"id":"B2U1S1P1","rate":1.0,"lv":2},{"id":"B2U4S1P1","rate":1.0,"lv":2},{"id":"B2U4S2P1","rate":1.0,"lv":2},{"id":"B2U1S1P3","rate":1.0,"lv":2},{"id":"B2U4S1P2","rate":1.0,"lv":2},{"id":"B3U3S2P1","rate":1.0,"lv":2},{"id":"B3U8S3P1","rate":1.0,"lv":2},{"id":"B3U9S4P1","rate":1.0,"lv":2}],"weakN":12,"weakNames":["改革开放的性质与实践（系统性、整体性、制度创新）","党在社会主义初级阶段的基本路线"],"weakMore":10,"wrong":[{"no":2,"type":"单选","score":3,"answer":"B","mine":"D","rate":0.0,"trap":"②把国家顶层设计说成基层自发实践；④夸大已实现程度"},{"no":3,"type":"单选","score":3,"answer":"B","mine":"A","rate":0.0,"trap":"②因果倒置（把握国情是制定路线的前提）；④时间范围错（基本路线不涵盖革命时期）"},{"no":4,"type":"单选","score":3,"answer":"A","mine":"C","rate":0.0,"trap":"②王阳明立志说对应\"全面从严治党\"（实为理想信念）；④《周易》观乎人文对应\"全面深化改革\"（实为文化建设）"},{"no":13,"type":"单选","score":3,"answer":"C","mine":"A","rate":0.0,"trap":"①审查批准规划是最高决定权，非表决权（表决权属人大代表）；④人大不是领导力量（党才是）"},{"no":17,"type":"主观","score":10,"answer":null,"mine":null,"rate":0.8,"trap":""},{"no":18,"type":"主观","score":10,"answer":null,"mine":null,"rate":0.4,"trap":""},{"no":19,"type":"主观","score":12,"answer":null,"mine":null,"rate":0.5,"trap":""},{"no":20,"type":"主观","score":10,"answer":null,"mine":null,"rate":0.5,"trap":""},{"no":21,"type":"主观","score":10,"answer":null,"mine":null,"rate":0.5,"trap":""}]},{"name":"周榆滨","total":64,"obj":42,"subj":22,"tier":"波动型","pts":[{"id":"B1U3S1P1","rate":0.0,"lv":0},{"id":"B1U4S3P1","rate":0.0,"lv":0},{"id":"B3U3S1P1","rate":0.4,"lv":0},{"id":"B3U6S3P2","rate":0.5,"lv":1},{"id":"B2U2S1P1","rate":0.6,"lv":1},{"id":"B2U2S2P1","rate":0.6,"lv":1},{"id":"B3U4S1P1","rate":0.6,"lv":1},{"id":"B3U6S3P1","rate":0.75,"lv":1},{"id":"B3U5S1P1","rate":0.8,"lv":2},{"id":"B3U9S1P1","rate":0.8,"lv":2},{"id":"B1U1S1P1","rate":1.0,"lv":2},{"id":"B1U3S1P2","rate":1.0,"lv":2},{"id":"B2U1S1P2","rate":1.0,"lv":2},{"id":"B2U1S2P1","rate":1.0,"lv":2},{"id":"B2U1S1P1","rate":1.0,"lv":2},{"id":"B2U4S1P1","rate":1.0,"lv":2},{"id":"B2U4S2P1","rate":1.0,"lv":2},{"id":"B2U1S1P3","rate":1.0,"lv":2},{"id":"B2U4S1P2","rate":1.0,"lv":2},{"id":"B3U3S2P1","rate":1.0,"lv":2},{"id":"B3U5S2P1","rate":1.0,"lv":2},{"id":"B3U8S3P1","rate":1.0,"lv":2},{"id":"B3U9S4P1","rate":1.0,"lv":2}],"weakN":8,"weakNames":["改革开放的性质与实践（系统性、整体性、制度创新）","\"十四个坚持\"基本方略（与名篇经典的对应）"],"weakMore":6,"wrong":[{"no":2,"type":"单选","score":3,"answer":"B","mine":"D","rate":0.0,"trap":"②把国家顶层设计说成基层自发实践；④夸大已实现程度"},{"no":4,"type":"单选","score":3,"answer":"A","mine":"C","rate":0.0,"trap":"②王阳明立志说对应\"全面从严治党\"（实为理想信念）；④《周易》观乎人文对应\"全面深化改革\"（实为文化建设）"},{"no":17,"type":"主观","score":10,"answer":null,"mine":null,"rate":0.6,"trap":""},{"no":18,"type":"主观","score":10,"answer":null,"mine":null,"rate":0.2,"trap":""},{"no":19,"type":"主观","score":12,"answer":null,"mine":null,"rate":0.5,"trap":""},{"no":20,"type":"主观","score":10,"answer":null,"mine":null,"rate":0.6,"trap":""},{"no":21,"type":"主观","score":10,"answer":null,"mine":null,"rate":0.2,"trap":""}]},{"name":"江志远","total":64,"obj":39,"subj":25,"tier":"波动型","pts":[{"id":"B2U4S1P2","rate":0.0,"lv":0},{"id":"B2U2S1P1","rate":0.233,"lv":0},{"id":"B2U2S2P1","rate":0.233,"lv":0},{"id":"B2U4S1P1","rate":0.333,"lv":0},{"id":"B2U1S1P1","rate":0.5,"lv":1},{"id":"B3U3S1P1","rate":0.55,"lv":1},{"id":"B3U6S3P2","rate":0.583,"lv":1},{"id":"B3U4S1P1","rate":0.6,"lv":1},{"id":"B3U6S3P1","rate":0.792,"lv":1},{"id":"B3U5S1P1","rate":0.8,"lv":2},{"id":"B3U9S1P1","rate":0.8,"lv":2},{"id":"B1U1S1P1","rate":1.0,"lv":2},{"id":"B1U3S1P1","rate":1.0,"lv":2},{"id":"B1U3S1P2","rate":1.0,"lv":2},{"id":"B1U4S3P1","rate":1.0,"lv":2},{"id":"B2U1S1P2","rate":1.0,"lv":2},{"id":"B2U1S2P1","rate":1.0,"lv":2},{"id":"B2U4S2P1","rate":1.0,"lv":2},{"id":"B2U1S1P3","rate":1.0,"lv":2},{"id":"B3U3S2P1","rate":1.0,"lv":2},{"id":"B3U5S2P1","rate":1.0,"lv":2},{"id":"B3U8S3P1","rate":1.0,"lv":2},{"id":"B3U9S4P1","rate":1.0,"lv":2}],"weakN":9,"weakNames":["初次分配与再分配（手段与环节的对应）","市场调节的局限性（自发性、盲目性、滞后性）"],"weakMore":7,"wrong":[{"no":6,"type":"单选","score":3,"answer":"C","mine":"D","rate":0.0,"trap":"①\"鼓励支持引导\"是针对于非公有制经济；③流转的是使用权非所有权，宅基地归集体"},{"no":7,"type":"单选","score":3,"answer":"D","mine":"C","rate":0.0,"trap":"①\"减少自发性\"不等于\"减少盲目性\"；③生产效率提高不必然增加利润"},{"no":11,"type":"单选","score":3,"answer":"B","mine":"A","rate":0.0,"trap":"①用再分配手段（税收）解决初次分配问题（涨工资），环节错配；④虽对但与材料重点不符"},{"no":17,"type":"主观","score":10,"answer":null,"mine":null,"rate":0.4,"trap":""},{"no":18,"type":"主观","score":10,"answer":null,"mine":null,"rate":0.3,"trap":""},{"no":19,"type":"主观","score":12,"answer":null,"mine":null,"rate":0.583,"trap":""},{"no":20,"type":"主观","score":10,"answer":null,"mine":null,"rate":0.6,"trap":""},{"no":21,"type":"主观","score":10,"answer":null,"mine":null,"rate":0.5,"trap":""}]},{"name":"苏绍琨","total":64,"obj":36,"subj":28,"tier":"波动型","pts":[{"id":"B1U3S1P1","rate":0.0,"lv":0},{"id":"B2U4S1P2","rate":0.0,"lv":0},{"id":"B3U5S2P1","rate":0.0,"lv":0},{"id":"B3U6S3P1","rate":0.25,"lv":0},{"id":"B3U5S1P1","rate":0.35,"lv":0},{"id":"B3U6S3P2","rate":0.5,"lv":1},{"id":"B3U3S1P1","rate":0.6,"lv":1},{"id":"B2U4S1P1","rate":0.667,"lv":1},{"id":"B2U2S1P1","rate":0.667,"lv":1},{"id":"B2U2S2P1","rate":0.667,"lv":1},{"id":"B3U4S1P1","rate":0.7,"lv":1},{"id":"B3U9S1P1","rate":0.85,"lv":2},{"id":"B1U1S1P1","rate":1.0,"lv":2},{"id":"B1U3S1P2","rate":1.0,"lv":2},{"id":"B1U4S3P1","rate":1.0,"lv":2},{"id":"B2U1S1P2","rate":1.0,"lv":2},{"id":"B2U1S2P1","rate":1.0,"lv":2},{"id":"B2U1S1P1","rate":1.0,"lv":2},{"id":"B2U4S2P1","rate":1.0,"lv":2},{"id":"B2U1S1P3","rate":1.0,"lv":2},{"id":"B3U3S2P1","rate":1.0,"lv":2},{"id":"B3U8S3P1","rate":1.0,"lv":2},{"id":"B3U9S4P1","rate":1.0,"lv":2}],"weakN":11,"weakNames":["改革开放的性质与实践（系统性、整体性、制度创新）","初次分配与再分配（手段与环节的对应）"],"weakMore":9,"wrong":[{"no":2,"type":"单选","score":3,"answer":"B","mine":"D","rate":0.0,"trap":"②把国家顶层设计说成基层自发实践；④夸大已实现程度"},{"no":11,"type":"单选","score":3,"answer":"B","mine":"D","rate":0.0,"trap":"①用再分配手段（税收）解决初次分配问题（涨工资），环节错配；④虽对但与材料重点不符"},{"no":13,"type":"单选","score":3,"answer":"C","mine":"A","rate":0.0,"trap":"①审查批准规划是最高决定权，非表决权（表决权属人大代表）；④人大不是领导力量（党才是）"},{"no":14,"type":"单选","score":3,"answer":"B","mine":"D","rate":0.0,"trap":"②村委会是基层群众性自治组织，非基层政权；③是对自治制度的完善，非\"创新\""},{"no":17,"type":"主观","score":10,"answer":null,"mine":null,"rate":0.5,"trap":""},{"no":18,"type":"主观","score":10,"answer":null,"mine":null,"rate":0.5,"trap":""},{"no":19,"type":"主观","score":12,"answer":null,"mine":null,"rate":0.5,"trap":""},{"no":20,"type":"主观","score":10,"answer":null,"mine":null,"rate":0.7,"trap":""},{"no":21,"type":"主观","score":10,"answer":null,"mine":null,"rate":0.5,"trap":""}]},{"name":"余孟茜","total":63,"obj":36,"subj":27,"tier":"波动型","pts":[{"id":"B1U1S1P1","rate":0.0,"lv":0},{"id":"B2U1S1P1","rate":0.0,"lv":0},{"id":"B2U2S1P1","rate":0.267,"lv":0},{"id":"B2U2S2P1","rate":0.267,"lv":0},{"id":"B2U4S1P1","rate":0.333,"lv":0},{"id":"B3U6S3P2","rate":0.583,"lv":1},{"id":"B3U3S1P1","rate":0.6,"lv":1},{"id":"B3U6S3P1","rate":0.792,"lv":1},{"id":"B3U4S1P1","rate":0.8,"lv":2},{"id":"B3U5S1P1","rate":0.9,"lv":2},{"id":"B3U9S1P1","rate":0.9,"lv":2},{"id":"B1U3S1P1","rate":1.0,"lv":2},{"id":"B1U3S1P2","rate":1.0,"lv":2},{"id":"B1U4S3P1","rate":1.0,"lv":2},{"id":"B2U1S1P2","rate":1.0,"lv":2},{"id":"B2U1S2P1","rate":1.0,"lv":2},{"id":"B2U4S2P1","rate":1.0,"lv":2},{"id":"B2U1S1P3","rate":1.0,"lv":2},{"id":"B2U4S1P2","rate":1.0,"lv":2},{"id":"B3U3S2P1","rate":1.0,"lv":2},{"id":"B3U5S2P1","rate":1.0,"lv":2},{"id":"B3U8S3P1","rate":1.0,"lv":2},{"id":"B3U9S4P1","rate":1.0,"lv":2}],"weakN":8,"weakNames":["资本主义生产关系的建立（资本原始积累的两个基本条件）","集体经济（性质、作用、发展集体经济）"],"weakMore":6,"wrong":[{"no":1,"type":"单选","score":3,"answer":"A","mine":"B","rate":0.0,"trap":"③否认历史必然性；④美化原始积累"},{"no":6,"type":"单选","score":3,"answer":"C","mine":"D","rate":0.0,"trap":"①\"鼓励支持引导\"是针对于非公有制经济；③流转的是使用权非所有权，宅基地归集体"},{"no":7,"type":"单选","score":3,"answer":"D","mine":"C","rate":0.0,"trap":"①\"减少自发性\"不等于\"减少盲目性\"；③生产效率提高不必然增加利润"},{"no":10,"type":"单选","score":3,"answer":"B","mine":"A","rate":0.0,"trap":"②分红属按要素分配，不是转移性收入；③\"城乡同步发展\"表述错误（应为协调融合）"},{"no":17,"type":"主观","score":10,"answer":null,"mine":null,"rate":0.5,"trap":""},{"no":18,"type":"主观","score":10,"answer":null,"mine":null,"rate":0.3,"trap":""},{"no":19,"type":"主观","score":12,"answer":null,"mine":null,"rate":0.583,"trap":""},{"no":20,"type":"主观","score":10,"answer":null,"mine":null,"rate":0.8,"trap":""},{"no":21,"type":"主观","score":10,"answer":null,"mine":null,"rate":0.4,"trap":""}]},{"name":"陈康萍","total":62,"obj":39,"subj":23,"tier":"波动型","pts":[{"id":"B1U3S1P2","rate":0.0,"lv":0},{"id":"B1U4S3P1","rate":0.0,"lv":0},{"id":"B2U1S1P2","rate":0.0,"lv":0},{"id":"B3U3S1P1","rate":0.4,"lv":0},{"id":"B3U6S3P2","rate":0.417,"lv":0},{"id":"B2U1S2P1","rate":0.5,"lv":1},{"id":"B3U4S1P1","rate":0.6,"lv":1},{"id":"B2U2S1P1","rate":0.667,"lv":1},{"id":"B2U2S2P1","rate":0.667,"lv":1},{"id":"B3U6S3P1","rate":0.708,"lv":1},{"id":"B3U5S1P1","rate":0.8,"lv":2},{"id":"B3U9S1P1","rate":0.8,"lv":2},{"id":"B1U1S1P1","rate":1.0,"lv":2},{"id":"B1U3S1P1","rate":1.0,"lv":2},{"id":"B2U1S1P1","rate":1.0,"lv":2},{"id":"B2U4S1P1","rate":1.0,"lv":2},{"id":"B2U4S2P1","rate":1.0,"lv":2},{"id":"B2U1S1P3","rate":1.0,"lv":2},{"id":"B2U4S1P2","rate":1.0,"lv":2},{"id":"B3U3S2P1","rate":1.0,"lv":2},{"id":"B3U5S2P1","rate":1.0,"lv":2},{"id":"B3U8S3P1","rate":1.0,"lv":2},{"id":"B3U9S4P1","rate":1.0,"lv":2}],"weakN":10,"weakNames":["党在社会主义初级阶段的基本路线","\"十四个坚持\"基本方略（与名篇经典的对应）"],"weakMore":8,"wrong":[{"no":3,"type":"单选","score":3,"answer":"B","mine":"A","rate":0.0,"trap":"②因果倒置（把握国情是制定路线的前提）；④时间范围错（基本路线不涵盖革命时期）"},{"no":4,"type":"单选","score":3,"answer":"A","mine":"C","rate":0.0,"trap":"②王阳明立志说对应\"全面从严治党\"（实为理想信念）；④《周易》观乎人文对应\"全面深化改革\"（实为文化建设）"},{"no":5,"type":"单选","score":3,"answer":"C","mine":"A","rate":0.0,"trap":"①国企间合并≠混合所有制改革；③单个重组事件≠完善生产资料所有制"},{"no":17,"type":"主观","score":10,"answer":null,"mine":null,"rate":0.7,"trap":""},{"no":18,"type":"主观","score":10,"answer":null,"mine":null,"rate":0.3,"trap":""},{"no":19,"type":"主观","score":12,"answer":null,"mine":null,"rate":0.417,"trap":""},{"no":20,"type":"主观","score":10,"answer":null,"mine":null,"rate":0.6,"trap":""},{"no":21,"type":"主观","score":10,"answer":null,"mine":null,"rate":0.2,"trap":""}]},{"name":"陈菁雯","total":60,"obj":36,"subj":24,"tier":"波动型","pts":[{"id":"B1U1S1P1","rate":0.0,"lv":0},{"id":"B1U4S3P1","rate":0.0,"lv":0},{"id":"B2U4S1P2","rate":0.0,"lv":0},{"id":"B3U5S2P1","rate":0.0,"lv":0},{"id":"B3U5S1P1","rate":0.3,"lv":0},{"id":"B3U6S3P2","rate":0.5,"lv":1},{"id":"B3U3S1P1","rate":0.5,"lv":1},{"id":"B2U2S1P1","rate":0.6,"lv":1},{"id":"B2U2S2P1","rate":0.6,"lv":1},{"id":"B3U4S1P1","rate":0.6,"lv":1},{"id":"B2U4S1P1","rate":0.667,"lv":1},{"id":"B3U6S3P1","rate":0.75,"lv":1},{"id":"B3U9S1P1","rate":0.8,"lv":2},{"id":"B1U3S1P1","rate":1.0,"lv":2},{"id":"B1U3S1P2","rate":1.0,"lv":2},{"id":"B2U1S1P2","rate":1.0,"lv":2},{"id":"B2U1S2P1","rate":1.0,"lv":2},{"id":"B2U1S1P1","rate":1.0,"lv":2},{"id":"B2U4S2P1","rate":1.0,"lv":2},{"id":"B2U1S1P3","rate":1.0,"lv":2},{"id":"B3U3S2P1","rate":1.0,"lv":2},{"id":"B3U8S3P1","rate":1.0,"lv":2},{"id":"B3U9S4P1","rate":1.0,"lv":2}],"weakN":12,"weakNames":["资本主义生产关系的建立（资本原始积累的两个基本条件）","\"十四个坚持\"基本方略（与名篇经典的对应）"],"weakMore":10,"wrong":[{"no":1,"type":"单选","score":3,"answer":"A","mine":"B","rate":0.0,"trap":"③否认历史必然性；④美化原始积累"},{"no":4,"type":"单选","score":3,"answer":"A","mine":"C","rate":0.0,"trap":"②王阳明立志说对应\"全面从严治党\"（实为理想信念）；④《周易》观乎人文对应\"全面深化改革\"（实为文化建设）"},{"no":11,"type":"单选","score":3,"answer":"B","mine":"C","rate":0.0,"trap":"①用再分配手段（税收）解决初次分配问题（涨工资），环节错配；④虽对但与材料重点不符"},{"no":13,"type":"单选","score":3,"answer":"C","mine":"A","rate":0.0,"trap":"①审查批准规划是最高决定权，非表决权（表决权属人大代表）；④人大不是领导力量（党才是）"},{"no":17,"type":"主观","score":10,"answer":null,"mine":null,"rate":0.5,"trap":""},{"no":18,"type":"主观","score":10,"answer":null,"mine":null,"rate":0.3,"trap":""},{"no":19,"type":"主观","score":12,"answer":null,"mine":null,"rate":0.5,"trap":""},{"no":20,"type":"主观","score":10,"answer":null,"mine":null,"rate":0.6,"trap":""},{"no":21,"type":"主观","score":10,"answer":null,"mine":null,"rate":0.4,"trap":""}]},{"name":"张来新","total":60,"obj":33,"subj":27,"tier":"波动型","pts":[{"id":"B1U4S3P1","rate":0.0,"lv":0},{"id":"B2U1S1P1","rate":0.0,"lv":0},{"id":"B3U8S3P1","rate":0.0,"lv":0},{"id":"B3U9S4P1","rate":0.0,"lv":0},{"id":"B2U4S1P1","rate":0.333,"lv":0},{"id":"B2U2S1P1","rate":0.333,"lv":0},{"id":"B2U2S2P1","rate":0.333,"lv":0},{"id":"B3U3S1P1","rate":0.5,"lv":1},{"id":"B3U4S1P1","rate":0.5,"lv":1},{"id":"B3U6S3P2","rate":0.583,"lv":1},{"id":"B3U5S1P1","rate":0.75,"lv":1},{"id":"B3U9S1P1","rate":0.75,"lv":1},{"id":"B3U6S3P1","rate":0.792,"lv":1},{"id":"B1U1S1P1","rate":1.0,"lv":2},{"id":"B1U3S1P1","rate":1.0,"lv":2},{"id":"B1U3S1P2","rate":1.0,"lv":2},{"id":"B2U1S1P2","rate":1.0,"lv":2},{"id":"B2U1S2P1","rate":1.0,"lv":2},{"id":"B2U4S2P1","rate":1.0,"lv":2},{"id":"B2U1S1P3","rate":1.0,"lv":2},{"id":"B2U4S1P2","rate":1.0,"lv":2},{"id":"B3U3S2P1","rate":1.0,"lv":2},{"id":"B3U5S2P1","rate":1.0,"lv":2}],"weakN":13,"weakNames":["\"十四个坚持\"基本方略（与名篇经典的对应）","集体经济（性质、作用、发展集体经济）"],"weakMore":11,"wrong":[{"no":4,"type":"单选","score":3,"answer":"A","mine":"C","rate":0.0,"trap":"②王阳明立志说对应\"全面从严治党\"（实为理想信念）；④《周易》观乎人文对应\"全面深化改革\"（实为文化建设）"},{"no":6,"type":"单选","score":3,"answer":"C","mine":"D","rate":0.0,"trap":"①\"鼓励支持引导\"是针对于非公有制经济；③流转的是使用权非所有权，宅基地归集体"},{"no":7,"type":"单选","score":3,"answer":"D","mine":"C","rate":0.0,"trap":"①\"减少自发性\"不等于\"减少盲目性\"；③生产效率提高不必然增加利润"},{"no":10,"type":"单选","score":3,"answer":"B","mine":"A","rate":0.0,"trap":"②分红属按要素分配，不是转移性收入；③\"城乡同步发展\"表述错误（应为协调融合）"},{"no":16,"type":"单选","score":3,"answer":"D","mine":"C","rate":0.0,"trap":"①是普法形式创新，不是普法内容创新；②普法对象未转变为普法主体"},{"no":17,"type":"主观","score":10,"answer":null,"mine":null,"rate":0.6,"trap":""},{"no":18,"type":"主观","score":10,"answer":null,"mine":null,"rate":0.4,"trap":""},{"no":19,"type":"主观","score":12,"answer":null,"mine":null,"rate":0.583,"trap":""},{"no":20,"type":"主观","score":10,"answer":null,"mine":null,"rate":0.5,"trap":""},{"no":21,"type":"主观","score":10,"answer":null,"mine":null,"rate":0.5,"trap":""}]},{"name":"余程熠","total":59,"obj":36,"subj":23,"tier":"困难型","pts":[{"id":"B1U4S3P1","rate":0.0,"lv":0},{"id":"B3U5S2P1","rate":0.0,"lv":0},{"id":"B3U8S3P1","rate":0.0,"lv":0},{"id":"B3U9S4P1","rate":0.0,"lv":0},{"id":"B2U2S1P1","rate":0.233,"lv":0},{"id":"B2U2S2P1","rate":0.233,"lv":0},{"id":"B3U5S1P1","rate":0.3,"lv":0},{"id":"B3U6S3P2","rate":0.5,"lv":1},{"id":"B3U3S1P1","rate":0.5,"lv":1},{"id":"B3U4S1P1","rate":0.6,"lv":1},{"id":"B3U6S3P1","rate":0.75,"lv":1},{"id":"B3U9S1P1","rate":0.8,"lv":2},{"id":"B1U1S1P1","rate":1.0,"lv":2},{"id":"B1U3S1P1","rate":1.0,"lv":2},{"id":"B1U3S1P2","rate":1.0,"lv":2},{"id":"B2U1S1P2","rate":1.0,"lv":2},{"id":"B2U1S2P1","rate":1.0,"lv":2},{"id":"B2U1S1P1","rate":1.0,"lv":2},{"id":"B2U4S1P1","rate":1.0,"lv":2},{"id":"B2U4S2P1","rate":1.0,"lv":2},{"id":"B2U1S1P3","rate":1.0,"lv":2},{"id":"B2U4S1P2","rate":1.0,"lv":2},{"id":"B3U3S2P1","rate":1.0,"lv":2}],"weakN":11,"weakNames":["\"十四个坚持\"基本方略（与名篇经典的对应）","民主集中制原则（人大与其他国家机关的关系）"],"weakMore":9,"wrong":[{"no":4,"type":"单选","score":3,"answer":"A","mine":"B","rate":0.0,"trap":"②王阳明立志说对应\"全面从严治党\"（实为理想信念）；④《周易》观乎人文对应\"全面深化改革\"（实为文化建设）"},{"no":7,"type":"单选","score":3,"answer":"D","mine":"B","rate":0.0,"trap":"①\"减少自发性\"不等于\"减少盲目性\"；③生产效率提高不必然增加利润"},{"no":13,"type":"单选","score":3,"answer":"C","mine":"A","rate":0.0,"trap":"①审查批准规划是最高决定权，非表决权（表决权属人大代表）；④人大不是领导力量（党才是）"},{"no":16,"type":"单选","score":3,"answer":"D","mine":"C","rate":0.0,"trap":"①是普法形式创新，不是普法内容创新；②普法对象未转变为普法主体"},{"no":17,"type":"主观","score":10,"answer":null,"mine":null,"rate":0.6,"trap":""},{"no":18,"type":"主观","score":10,"answer":null,"mine":null,"rate":0.1,"trap":""},{"no":19,"type":"主观","score":12,"answer":null,"mine":null,"rate":0.5,"trap":""},{"no":20,"type":"主观","score":10,"answer":null,"mine":null,"rate":0.6,"trap":""},{"no":21,"type":"主观","score":10,"answer":null,"mine":null,"rate":0.4,"trap":""}]},{"name":"李邦婧宜","total":59,"obj":36,"subj":23,"tier":"困难型","pts":[{"id":"B1U3S1P2","rate":0.0,"lv":0},{"id":"B1U4S3P1","rate":0.0,"lv":0},{"id":"B2U1S1P3","rate":0.0,"lv":0},{"id":"B3U4S1P1","rate":0.4,"lv":0},{"id":"B3U6S3P2","rate":0.417,"lv":0},{"id":"B3U3S1P1","rate":0.45,"lv":0},{"id":"B2U1S2P1","rate":0.5,"lv":1},{"id":"B2U1S1P1","rate":0.5,"lv":1},{"id":"B2U2S1P1","rate":0.633,"lv":1},{"id":"B2U2S2P1","rate":0.633,"lv":1},{"id":"B2U4S1P1","rate":0.667,"lv":1},{"id":"B3U5S1P1","rate":0.7,"lv":1},{"id":"B3U9S1P1","rate":0.7,"lv":1},{"id":"B3U6S3P1","rate":0.708,"lv":1},{"id":"B1U1S1P1","rate":1.0,"lv":2},{"id":"B1U3S1P1","rate":1.0,"lv":2},{"id":"B2U1S1P2","rate":1.0,"lv":2},{"id":"B2U4S2P1","rate":1.0,"lv":2},{"id":"B2U4S1P2","rate":1.0,"lv":2},{"id":"B3U3S2P1","rate":1.0,"lv":2},{"id":"B3U5S2P1","rate":1.0,"lv":2},{"id":"B3U8S3P1","rate":1.0,"lv":2},{"id":"B3U9S4P1","rate":1.0,"lv":2}],"weakN":14,"weakNames":["党在社会主义初级阶段的基本路线","\"十四个坚持\"基本方略（与名篇经典的对应）"],"weakMore":12,"wrong":[{"no":3,"type":"单选","score":3,"answer":"B","mine":"D","rate":0.0,"trap":"②因果倒置（把握国情是制定路线的前提）；④时间范围错（基本路线不涵盖革命时期）"},{"no":4,"type":"单选","score":3,"answer":"A","mine":"B","rate":0.0,"trap":"②王阳明立志说对应\"全面从严治党\"（实为理想信念）；④《周易》观乎人文对应\"全面深化改革\"（实为文化建设）"},{"no":6,"type":"单选","score":3,"answer":"C","mine":"D","rate":0.0,"trap":"①\"鼓励支持引导\"是针对于非公有制经济；③流转的是使用权非所有权，宅基地归集体"},{"no":9,"type":"单选","score":3,"answer":"C","mine":"A","rate":0.0,"trap":"①突破核心技术→优化布局（无直接因果）；④民企参与建设→完善基本经济制度（夸大）"},{"no":17,"type":"主观","score":10,"answer":null,"mine":null,"rate":0.5,"trap":""},{"no":18,"type":"主观","score":10,"answer":null,"mine":null,"rate":0.4,"trap":""},{"no":19,"type":"主观","score":12,"answer":null,"mine":null,"rate":0.417,"trap":""},{"no":20,"type":"主观","score":10,"answer":null,"mine":null,"rate":0.4,"trap":""},{"no":21,"type":"主观","score":10,"answer":null,"mine":null,"rate":0.5,"trap":""}]},{"name":"张雨佳","total":58,"obj":33,"subj":25,"tier":"困难型","pts":[{"id":"B1U3S1P1","rate":0.0,"lv":0},{"id":"B2U1S1P2","rate":0.0,"lv":0},{"id":"B2U4S1P2","rate":0.0,"lv":0},{"id":"B3U6S3P1","rate":0.25,"lv":0},{"id":"B2U4S1P1","rate":0.333,"lv":0},{"id":"B3U3S1P1","rate":0.4,"lv":0},{"id":"B2U1S2P1","rate":0.5,"lv":1},{"id":"B2U1S1P1","rate":0.5,"lv":1},{"id":"B3U6S3P2","rate":0.5,"lv":1},{"id":"B3U4S1P1","rate":0.5,"lv":1},{"id":"B2U2S1P1","rate":0.7,"lv":1},{"id":"B2U2S2P1","rate":0.7,"lv":1},{"id":"B3U5S1P1","rate":0.75,"lv":1},{"id":"B3U9S1P1","rate":0.75,"lv":1},{"id":"B1U1S1P1","rate":1.0,"lv":2},{"id":"B1U3S1P2","rate":1.0,"lv":2},{"id":"B1U4S3P1","rate":1.0,"lv":2},{"id":"B2U4S2P1","rate":1.0,"lv":2},{"id":"B2U1S1P3","rate":1.0,"lv":2},{"id":"B3U3S2P1","rate":1.0,"lv":2},{"id":"B3U5S2P1","rate":1.0,"lv":2},{"id":"B3U8S3P1","rate":1.0,"lv":2},{"id":"B3U9S4P1","rate":1.0,"lv":2}],"weakN":14,"weakNames":["改革开放的性质与实践（系统性、整体性、制度创新）","公有制主体地位与国有经济主导作用"],"weakMore":12,"wrong":[{"no":2,"type":"单选","score":3,"answer":"B","mine":"D","rate":0.0,"trap":"②把国家顶层设计说成基层自发实践；④夸大已实现程度"},{"no":5,"type":"单选","score":3,"answer":"C","mine":"A","rate":0.0,"trap":"①国企间合并≠混合所有制改革；③单个重组事件≠完善生产资料所有制"},{"no":10,"type":"单选","score":3,"answer":"B","mine":"A","rate":0.0,"trap":"②分红属按要素分配，不是转移性收入；③\"城乡同步发展\"表述错误（应为协调融合）"},{"no":11,"type":"单选","score":3,"answer":"B","mine":"A","rate":0.0,"trap":"①用再分配手段（税收）解决初次分配问题（涨工资），环节错配；④虽对但与材料重点不符"},{"no":14,"type":"单选","score":3,"answer":"B","mine":"D","rate":0.0,"trap":"②村委会是基层群众性自治组织，非基层政权；③是对自治制度的完善，非\"创新\""},{"no":17,"type":"主观","score":10,"answer":null,"mine":null,"rate":0.7,"trap":""},{"no":18,"type":"主观","score":10,"answer":null,"mine":null,"rate":0.4,"trap":""},{"no":19,"type":"主观","score":12,"answer":null,"mine":null,"rate":0.5,"trap":""},{"no":20,"type":"主观","score":10,"answer":null,"mine":null,"rate":0.5,"trap":""},{"no":21,"type":"主观","score":10,"answer":null,"mine":null,"rate":0.3,"trap":""}]},{"name":"彭幸","total":56,"obj":30,"subj":26,"tier":"困难型","pts":[{"id":"B1U4S3P1","rate":0.0,"lv":0},{"id":"B2U4S2P1","rate":0.0,"lv":0},{"id":"B2U1S1P3","rate":0.0,"lv":0},{"id":"B3U6S3P1","rate":0.292,"lv":0},{"id":"B2U2S1P1","rate":0.3,"lv":0},{"id":"B2U2S2P1","rate":0.3,"lv":0},{"id":"B2U1S2P1","rate":0.5,"lv":1},{"id":"B2U1S1P1","rate":0.5,"lv":1},{"id":"B3U3S1P1","rate":0.5,"lv":1},{"id":"B3U6S3P2","rate":0.583,"lv":1},{"id":"B2U4S1P1","rate":0.667,"lv":1},{"id":"B3U4S1P1","rate":0.7,"lv":1},{"id":"B3U5S1P1","rate":0.85,"lv":2},{"id":"B3U9S1P1","rate":0.85,"lv":2},{"id":"B1U1S1P1","rate":1.0,"lv":2},{"id":"B1U3S1P1","rate":1.0,"lv":2},{"id":"B1U3S1P2","rate":1.0,"lv":2},{"id":"B2U1S1P2","rate":1.0,"lv":2},{"id":"B2U4S1P2","rate":1.0,"lv":2},{"id":"B3U3S2P1","rate":1.0,"lv":2},{"id":"B3U5S2P1","rate":1.0,"lv":2},{"id":"B3U8S3P1","rate":1.0,"lv":2},{"id":"B3U9S4P1","rate":1.0,"lv":2}],"weakN":12,"weakNames":["\"十四个坚持\"基本方略（与名篇经典的对应）","社会保障体系（社会保险的主体地位、多层次多支柱）"],"weakMore":10,"wrong":[{"no":4,"type":"单选","score":3,"answer":"A","mine":"B","rate":0.0,"trap":"②王阳明立志说对应\"全面从严治党\"（实为理想信念）；④《周易》观乎人文对应\"全面深化改革\"（实为文化建设）"},{"no":6,"type":"单选","score":3,"answer":"C","mine":"D","rate":0.0,"trap":"①\"鼓励支持引导\"是针对于非公有制经济；③流转的是使用权非所有权，宅基地归集体"},{"no":7,"type":"单选","score":3,"answer":"D","mine":"A","rate":0.0,"trap":"①\"减少自发性\"不等于\"减少盲目性\"；③生产效率提高不必然增加利润"},{"no":8,"type":"单选","score":3,"answer":"D","mine":"B","rate":0.0,"trap":"①制度宗旨是保障养老非保值增值；③个人养老金不是社会保障最主要形式（社会保险才是）"},{"no":9,"type":"单选","score":3,"answer":"C","mine":"A","rate":0.0,"trap":"①突破核心技术→优化布局（无直接因果）；④民企参与建设→完善基本经济制度（夸大）"},{"no":14,"type":"单选","score":3,"answer":"B","mine":"D","rate":0.0,"trap":"②村委会是基层群众性自治组织，非基层政权；③是对自治制度的完善，非\"创新\""},{"no":17,"type":"主观","score":10,"answer":null,"mine":null,"rate":0.6,"trap":""},{"no":18,"type":"主观","score":10,"answer":null,"mine":null,"rate":0.3,"trap":""},{"no":19,"type":"主观","score":12,"answer":null,"mine":null,"rate":0.583,"trap":""},{"no":20,"type":"主观","score":10,"answer":null,"mine":null,"rate":0.7,"trap":""},{"no":21,"type":"主观","score":10,"answer":null,"mine":null,"rate":0.3,"trap":""}]},{"name":"赖俊鹏","total":56,"obj":30,"subj":26,"tier":"困难型","pts":[{"id":"B2U1S1P2","rate":0.0,"lv":0},{"id":"B2U1S1P1","rate":0.0,"lv":0},{"id":"B3U5S2P1","rate":0.0,"lv":0},{"id":"B3U5S1P1","rate":0.25,"lv":0},{"id":"B3U6S3P1","rate":0.25,"lv":0},{"id":"B2U4S1P1","rate":0.333,"lv":0},{"id":"B2U2S1P1","rate":0.333,"lv":0},{"id":"B2U2S2P1","rate":0.333,"lv":0},{"id":"B2U1S2P1","rate":0.5,"lv":1},{"id":"B3U6S3P2","rate":0.5,"lv":1},{"id":"B3U3S1P1","rate":0.5,"lv":1},{"id":"B3U4S1P1","rate":0.5,"lv":1},{"id":"B3U9S1P1","rate":0.75,"lv":1},{"id":"B1U1S1P1","rate":1.0,"lv":2},{"id":"B1U3S1P1","rate":1.0,"lv":2},{"id":"B1U3S1P2","rate":1.0,"lv":2},{"id":"B1U4S3P1","rate":1.0,"lv":2},{"id":"B2U4S2P1","rate":1.0,"lv":2},{"id":"B2U1S1P3","rate":1.0,"lv":2},{"id":"B2U4S1P2","rate":1.0,"lv":2},{"id":"B3U3S2P1","rate":1.0,"lv":2},{"id":"B3U8S3P1","rate":1.0,"lv":2},{"id":"B3U9S4P1","rate":1.0,"lv":2}],"weakN":13,"weakNames":["公有制主体地位与国有经济主导作用","集体经济（性质、作用、发展集体经济）"],"weakMore":11,"wrong":[{"no":5,"type":"单选","score":3,"answer":"C","mine":"D","rate":0.0,"trap":"①国企间合并≠混合所有制改革；③单个重组事件≠完善生产资料所有制"},{"no":6,"type":"单选","score":3,"answer":"C","mine":"D","rate":0.0,"trap":"①\"鼓励支持引导\"是针对于非公有制经济；③流转的是使用权非所有权，宅基地归集体"},{"no":7,"type":"单选","score":3,"answer":"D","mine":"C","rate":0.0,"trap":"①\"减少自发性\"不等于\"减少盲目性\"；③生产效率提高不必然增加利润"},{"no":10,"type":"单选","score":3,"answer":"B","mine":"A","rate":0.0,"trap":"②分红属按要素分配，不是转移性收入；③\"城乡同步发展\"表述错误（应为协调融合）"},{"no":13,"type":"单选","score":3,"answer":"C","mine":"A","rate":0.0,"trap":"①审查批准规划是最高决定权，非表决权（表决权属人大代表）；④人大不是领导力量（党才是）"},{"no":14,"type":"单选","score":3,"answer":"B","mine":"A","rate":0.0,"trap":"②村委会是基层群众性自治组织，非基层政权；③是对自治制度的完善，非\"创新\""},{"no":17,"type":"主观","score":10,"answer":null,"mine":null,"rate":0.7,"trap":""},{"no":18,"type":"主观","score":10,"answer":null,"mine":null,"rate":0.3,"trap":""},{"no":19,"type":"主观","score":12,"answer":null,"mine":null,"rate":0.5,"trap":""},{"no":20,"type":"主观","score":10,"answer":null,"mine":null,"rate":0.5,"trap":""},{"no":21,"type":"主观","score":10,"answer":null,"mine":null,"rate":0.5,"trap":""}]},{"name":"苏梓睿","total":56,"obj":24,"subj":32,"tier":"困难型","pts":[{"id":"B1U3S1P2","rate":0.0,"lv":0},{"id":"B1U4S3P1","rate":0.0,"lv":0},{"id":"B2U1S1P2","rate":0.0,"lv":0},{"id":"B2U1S2P1","rate":0.0,"lv":0},{"id":"B2U1S1P1","rate":0.0,"lv":0},{"id":"B2U1S1P3","rate":0.0,"lv":0},{"id":"B2U4S1P1","rate":0.333,"lv":0},{"id":"B3U6S3P1","rate":0.333,"lv":0},{"id":"B2U2S1P1","rate":0.433,"lv":0},{"id":"B2U2S2P1","rate":0.433,"lv":0},{"id":"B3U4S1P1","rate":0.5,"lv":1},{"id":"B3U3S1P1","rate":0.55,"lv":1},{"id":"B3U6S3P2","rate":0.667,"lv":1},{"id":"B3U5S1P1","rate":0.75,"lv":1},{"id":"B3U9S1P1","rate":0.75,"lv":1},{"id":"B1U1S1P1","rate":1.0,"lv":2},{"id":"B1U3S1P1","rate":1.0,"lv":2},{"id":"B2U4S2P1","rate":1.0,"lv":2},{"id":"B2U4S1P2","rate":1.0,"lv":2},{"id":"B3U3S2P1","rate":1.0,"lv":2},{"id":"B3U5S2P1","rate":1.0,"lv":2},{"id":"B3U8S3P1","rate":1.0,"lv":2},{"id":"B3U9S4P1","rate":1.0,"lv":2}],"weakN":15,"weakNames":["党在社会主义初级阶段的基本路线","\"十四个坚持\"基本方略（与名篇经典的对应）"],"weakMore":13,"wrong":[{"no":3,"type":"单选","score":3,"answer":"B","mine":"D","rate":0.0,"trap":"②因果倒置（把握国情是制定路线的前提）；④时间范围错（基本路线不涵盖革命时期）"},{"no":4,"type":"单选","score":3,"answer":"A","mine":"B","rate":0.0,"trap":"②王阳明立志说对应\"全面从严治党\"（实为理想信念）；④《周易》观乎人文对应\"全面深化改革\"（实为文化建设）"},{"no":5,"type":"单选","score":3,"answer":"C","mine":"D","rate":0.0,"trap":"①国企间合并≠混合所有制改革；③单个重组事件≠完善生产资料所有制"},{"no":6,"type":"单选","score":3,"answer":"C","mine":"D","rate":0.0,"trap":"①\"鼓励支持引导\"是针对于非公有制经济；③流转的是使用权非所有权，宅基地归集体"},{"no":7,"type":"单选","score":3,"answer":"D","mine":"B","rate":0.0,"trap":"①\"减少自发性\"不等于\"减少盲目性\"；③生产效率提高不必然增加利润"},{"no":9,"type":"单选","score":3,"answer":"C","mine":"A","rate":0.0,"trap":"①突破核心技术→优化布局（无直接因果）；④民企参与建设→完善基本经济制度（夸大）"},{"no":10,"type":"单选","score":3,"answer":"B","mine":"A","rate":0.0,"trap":"②分红属按要素分配，不是转移性收入；③\"城乡同步发展\"表述错误（应为协调融合）"},{"no":14,"type":"单选","score":3,"answer":"B","mine":"D","rate":0.0,"trap":"②村委会是基层群众性自治组织，非基层政权；③是对自治制度的完善，非\"创新\""},{"no":17,"type":"主观","score":10,"answer":null,"mine":null,"rate":0.7,"trap":""},{"no":18,"type":"主观","score":10,"answer":null,"mine":null,"rate":0.6,"trap":""},{"no":19,"type":"主观","score":12,"answer":null,"mine":null,"rate":0.667,"trap":""},{"no":20,"type":"主观","score":10,"answer":null,"mine":null,"rate":0.5,"trap":""},{"no":21,"type":"主观","score":10,"answer":null,"mine":null,"rate":0.6,"trap":""}]},{"name":"陈飞宇","total":53,"obj":27,"subj":26,"tier":"困难型","pts":[{"id":"B1U1S1P1","rate":0.0,"lv":0},{"id":"B1U4S3P1","rate":0.0,"lv":0},{"id":"B2U1S1P2","rate":0.0,"lv":0},{"id":"B2U1S1P1","rate":0.0,"lv":0},{"id":"B3U6S3P1","rate":0.292,"lv":0},{"id":"B2U4S1P1","rate":0.333,"lv":0},{"id":"B2U2S1P1","rate":0.367,"lv":0},{"id":"B2U2S2P1","rate":0.367,"lv":0},{"id":"B3U3S1P1","rate":0.4,"lv":0},{"id":"B3U4S1P1","rate":0.4,"lv":0},{"id":"B2U1S2P1","rate":0.5,"lv":1},{"id":"B3U6S3P2","rate":0.583,"lv":1},{"id":"B3U5S1P1","rate":0.7,"lv":1},{"id":"B3U9S1P1","rate":0.7,"lv":1},{"id":"B1U3S1P1","rate":1.0,"lv":2},{"id":"B1U3S1P2","rate":1.0,"lv":2},{"id":"B2U4S2P1","rate":1.0,"lv":2},{"id":"B2U1S1P3","rate":1.0,"lv":2},{"id":"B2U4S1P2","rate":1.0,"lv":2},{"id":"B3U3S2P1","rate":1.0,"lv":2},{"id":"B3U5S2P1","rate":1.0,"lv":2},{"id":"B3U8S3P1","rate":1.0,"lv":2},{"id":"B3U9S4P1","rate":1.0,"lv":2}],"weakN":14,"weakNames":["资本主义生产关系的建立（资本原始积累的两个基本条件）","\"十四个坚持\"基本方略（与名篇经典的对应）"],"weakMore":12,"wrong":[{"no":1,"type":"单选","score":3,"answer":"A","mine":"B","rate":0.0,"trap":"③否认历史必然性；④美化原始积累"},{"no":4,"type":"单选","score":3,"answer":"A","mine":"B","rate":0.0,"trap":"②王阳明立志说对应\"全面从严治党\"（实为理想信念）；④《周易》观乎人文对应\"全面深化改革\"（实为文化建设）"},{"no":5,"type":"单选","score":3,"answer":"C","mine":"A","rate":0.0,"trap":"①国企间合并≠混合所有制改革；③单个重组事件≠完善生产资料所有制"},{"no":6,"type":"单选","score":3,"answer":"C","mine":"D","rate":0.0,"trap":"①\"鼓励支持引导\"是针对于非公有制经济；③流转的是使用权非所有权，宅基地归集体"},{"no":7,"type":"单选","score":3,"answer":"D","mine":"C","rate":0.0,"trap":"①\"减少自发性\"不等于\"减少盲目性\"；③生产效率提高不必然增加利润"},{"no":10,"type":"单选","score":3,"answer":"B","mine":"A","rate":0.0,"trap":"②分红属按要素分配，不是转移性收入；③\"城乡同步发展\"表述错误（应为协调融合）"},{"no":14,"type":"单选","score":3,"answer":"B","mine":"D","rate":0.0,"trap":"②村委会是基层群众性自治组织，非基层政权；③是对自治制度的完善，非\"创新\""},{"no":17,"type":"主观","score":10,"answer":null,"mine":null,"rate":0.6,"trap":""},{"no":18,"type":"主观","score":10,"answer":null,"mine":null,"rate":0.5,"trap":""},{"no":19,"type":"主观","score":12,"answer":null,"mine":null,"rate":0.583,"trap":""},{"no":20,"type":"主观","score":10,"answer":null,"mine":null,"rate":0.4,"trap":""},{"no":21,"type":"主观","score":10,"answer":null,"mine":null,"rate":0.4,"trap":""}]},{"name":"罗昊瑞","total":46,"obj":30,"subj":16,"tier":"困难型","pts":[{"id":"B1U3S1P2","rate":0.0,"lv":0},{"id":"B1U4S3P1","rate":0.0,"lv":0},{"id":"B2U1S1P1","rate":0.0,"lv":0},{"id":"B2U4S1P1","rate":0.0,"lv":0},{"id":"B2U4S1P2","rate":0.0,"lv":0},{"id":"B3U3S1P1","rate":0.15,"lv":0},{"id":"B2U2S1P1","rate":0.267,"lv":0},{"id":"B2U2S2P1","rate":0.267,"lv":0},{"id":"B3U4S1P1","rate":0.3,"lv":0},{"id":"B3U6S3P2","rate":0.417,"lv":0},{"id":"B3U5S1P1","rate":0.65,"lv":1},{"id":"B3U9S1P1","rate":0.65,"lv":1},{"id":"B3U6S3P1","rate":0.708,"lv":1},{"id":"B1U1S1P1","rate":1.0,"lv":2},{"id":"B1U3S1P1","rate":1.0,"lv":2},{"id":"B2U1S1P2","rate":1.0,"lv":2},{"id":"B2U1S2P1","rate":1.0,"lv":2},{"id":"B2U4S2P1","rate":1.0,"lv":2},{"id":"B2U1S1P3","rate":1.0,"lv":2},{"id":"B3U3S2P1","rate":1.0,"lv":2},{"id":"B3U5S2P1","rate":1.0,"lv":2},{"id":"B3U8S3P1","rate":1.0,"lv":2},{"id":"B3U9S4P1","rate":1.0,"lv":2}],"weakN":13,"weakNames":["党在社会主义初级阶段的基本路线","\"十四个坚持\"基本方略（与名篇经典的对应）"],"weakMore":11,"wrong":[{"no":3,"type":"单选","score":3,"answer":"B","mine":"D","rate":0.0,"trap":"②因果倒置（把握国情是制定路线的前提）；④时间范围错（基本路线不涵盖革命时期）"},{"no":4,"type":"单选","score":3,"answer":"A","mine":"B","rate":0.0,"trap":"②王阳明立志说对应\"全面从严治党\"（实为理想信念）；④《周易》观乎人文对应\"全面深化改革\"（实为文化建设）"},{"no":6,"type":"单选","score":3,"answer":"C","mine":"D","rate":0.0,"trap":"①\"鼓励支持引导\"是针对于非公有制经济；③流转的是使用权非所有权，宅基地归集体"},{"no":7,"type":"单选","score":3,"answer":"D","mine":"A","rate":0.0,"trap":"①\"减少自发性\"不等于\"减少盲目性\"；③生产效率提高不必然增加利润"},{"no":10,"type":"单选","score":3,"answer":"B","mine":"D","rate":0.0,"trap":"②分红属按要素分配，不是转移性收入；③\"城乡同步发展\"表述错误（应为协调融合）"},{"no":11,"type":"单选","score":3,"answer":"B","mine":"C","rate":0.0,"trap":"①用再分配手段（税收）解决初次分配问题（涨工资），环节错配；④虽对但与材料重点不符"},{"no":17,"type":"主观","score":10,"answer":null,"mine":null,"rate":0.6,"trap":""},{"no":18,"type":"主观","score":10,"answer":null,"mine":null,"rate":0.2,"trap":""},{"no":19,"type":"主观","score":12,"answer":null,"mine":null,"rate":0.417,"trap":""},{"no":20,"type":"主观","score":10,"answer":null,"mine":null,"rate":0.3,"trap":""},{"no":21,"type":"主观","score":10,"answer":null,"mine":null,"rate":0.0,"trap":""}]},{"name":"张康杰","total":45,"obj":24,"subj":21,"tier":"困难型","pts":[{"id":"B1U1S1P1","rate":0.0,"lv":0},{"id":"B1U3S1P2","rate":0.0,"lv":0},{"id":"B2U4S2P1","rate":0.0,"lv":0},{"id":"B2U4S1P2","rate":0.0,"lv":0},{"id":"B3U5S2P1","rate":0.0,"lv":0},{"id":"B3U5S1P1","rate":0.15,"lv":0},{"id":"B3U9S1P1","rate":0.15,"lv":0},{"id":"B3U6S3P1","rate":0.208,"lv":0},{"id":"B3U4S1P1","rate":0.3,"lv":0},{"id":"B2U4S1P1","rate":0.333,"lv":0},{"id":"B3U3S1P1","rate":0.35,"lv":0},{"id":"B3U6S3P2","rate":0.417,"lv":0},{"id":"B2U1S1P1","rate":0.5,"lv":1},{"id":"B2U2S1P1","rate":0.633,"lv":1},{"id":"B2U2S2P1","rate":0.633,"lv":1},{"id":"B1U3S1P1","rate":1.0,"lv":2},{"id":"B1U4S3P1","rate":1.0,"lv":2},{"id":"B2U1S1P2","rate":1.0,"lv":2},{"id":"B2U1S2P1","rate":1.0,"lv":2},{"id":"B2U1S1P3","rate":1.0,"lv":2},{"id":"B3U3S2P1","rate":1.0,"lv":2},{"id":"B3U8S3P1","rate":1.0,"lv":2},{"id":"B3U9S4P1","rate":1.0,"lv":2}],"weakN":15,"weakNames":["资本主义生产关系的建立（资本原始积累的两个基本条件）","党在社会主义初级阶段的基本路线"],"weakMore":13,"wrong":[{"no":1,"type":"单选","score":3,"answer":"A","mine":"C","rate":0.0,"trap":"③否认历史必然性；④美化原始积累"},{"no":3,"type":"单选","score":3,"answer":"B","mine":"D","rate":0.0,"trap":"②因果倒置（把握国情是制定路线的前提）；④时间范围错（基本路线不涵盖革命时期）"},{"no":6,"type":"单选","score":3,"answer":"C","mine":"A","rate":0.0,"trap":"①\"鼓励支持引导\"是针对于非公有制经济；③流转的是使用权非所有权，宅基地归集体"},{"no":8,"type":"单选","score":3,"answer":"D","mine":"C","rate":0.0,"trap":"①制度宗旨是保障养老非保值增值；③个人养老金不是社会保障最主要形式（社会保险才是）"},{"no":11,"type":"单选","score":3,"answer":"B","mine":"C","rate":0.0,"trap":"①用再分配手段（税收）解决初次分配问题（涨工资），环节错配；④虽对但与材料重点不符"},{"no":13,"type":"单选","score":3,"answer":"C","mine":"A","rate":0.0,"trap":"①审查批准规划是最高决定权，非表决权（表决权属人大代表）；④人大不是领导力量（党才是）"},{"no":14,"type":"单选","score":3,"answer":"B","mine":"A","rate":0.0,"trap":"②村委会是基层群众性自治组织，非基层政权；③是对自治制度的完善，非\"创新\""},{"no":15,"type":"单选","score":3,"answer":"C","mine":"A","rate":0.0,"trap":"①\"下移立法权\"是伪命题（地方人大本有立法权）；④材料未体现立法协商"},{"no":17,"type":"主观","score":10,"answer":null,"mine":null,"rate":0.6,"trap":""},{"no":18,"type":"主观","score":10,"answer":null,"mine":null,"rate":0.3,"trap":""},{"no":19,"type":"主观","score":12,"answer":null,"mine":null,"rate":0.417,"trap":""},{"no":20,"type":"主观","score":10,"answer":null,"mine":null,"rate":0.3,"trap":""},{"no":21,"type":"主观","score":10,"answer":null,"mine":null,"rate":0.4,"trap":""}]}],"bank":{"B1U1S1P1":["E2026G3-01-Q01"],"B1U3S1P1":["E2026G3-01-Q02"],"B1U3S1P2":["E2026G3-01-Q03"],"B1U4S3P1":["E2026G3-01-Q04"],"B2U1S1P2":["E2026G3-01-Q05"],"B2U1S2P1":["E2026G3-01-Q05","E2026G3-01-Q09"],"B2U1S1P1":["E2026G3-01-Q06","E2026G3-01-Q10"],"B2U4S1P1":["E2026G3-01-Q06","E2026G3-01-Q10","E2026G3-01-Q11"],"B2U2S1P1":["E2026G3-01-Q07","E2026G3-01-Q17","E2026G3-01-Q18"],"B2U2S2P1":["E2026G3-01-Q07","E2026G3-01-Q17","E2026G3-01-Q18"],"B2U4S2P1":["E2026G3-01-Q08"],"B2U1S1P3":["E2026G3-01-Q09"],"B2U4S1P2":["E2026G3-01-Q11"],"B3U3S2P1":["E2026G3-01-Q12"],"B3U5S1P1":["E2026G3-01-Q13","E2026G3-01-Q20"],"B3U5S2P1":["E2026G3-01-Q13"],"B3U6S3P1":["E2026G3-01-Q14","E2026G3-01-Q19"],"B3U9S1P1":["E2026G3-01-Q15","E2026G3-01-Q20"],"B3U8S3P1":["E2026G3-01-Q16"],"B3U9S4P1":["E2026G3-01-Q16"],"B3U6S3P2":["E2026G3-01-Q19"],"B3U3S1P1":["E2026G3-01-Q20","E2026G3-01-Q21"],"B3U4S1P1":["E2026G3-01-Q20"]},"notes":["表内得分率按40人折算，明细实为39人，推测1人缺考或导出遗漏，需教师确认","第19题涂芳旎、邓嘉雯两人分数未在名单中出现，依据分数段人数与班级得分率反算，判定为满分12分","文件无总分列，total 由客观分+主观五项之和计算","17/18/20/21题各分数段人数合计均为39，五题合计1097分与班级得分率反算一致，数据校验通过"],"built":"2026-11-16"}</script>
+<script>
+const D = JSON.parse(document.getElementById('app-data').textContent);
+const P = {}; D.points.forEach(p => P[p.id] = p);
+const $ = s => document.querySelector(s);
+const esc = s => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const pct = x => (x * 100).toFixed(0) + '%';
+function tone(r){ return r >= .8 ? 'good' : (r >= .5 ? 'mid' : 'bad'); }
+function toneVar(r){ return r >= .8 ? 'var(--good)' : (r >= .5 ? 'var(--mid)' : 'var(--bad)'); }
+function toneBg(r){
+  const c = r >= .8 ? '31,122,86' : (r >= .5 ? '207,138,18' : '191,59,43');
+  const a = r >= .8 ? .12 + (r - .8) * .55 : (r >= .5 ? .10 + (r - .5) * .35 : .10 + r * .45);
+  return 'rgba(' + c + ',' + Math.min(.85, a).toFixed(2) + ')';
+}
+
+/* ---------- header ---------- */
+(function(){
+  const e = D.exam, k = D.kpi;
+  $('#exam-name').textContent = e.name || (e.class_name + ' 诊断报告');
+  $('#exam-sub').textContent = [e.class_name, e.date, e.id].filter(Boolean).join(' · ');
+  $('#badges').innerHTML = [
+    '实考 ' + k.n + ' 人', '满分 ' + e.total,
+    '客观 ' + e.obj_full + ' + 主观 ' + e.subj_full,
+    '生成于 ' + D.built
+  ].map(t => '<span class="badge">' + esc(t) + '</span>').join('');
+  const items = [
+    ['平均分', k.avg, ''], ['中位数', k.median, ''], ['最高', k.max, ''],
+    ['最低', k.min, ''],
+    ['客观均分', k.obj_avg, '<span class="u">/' + e.obj_full + '</span>'],
+    ['主观均分', k.subj_avg, '<span class="u">/' + e.subj_full + '</span>'],
+  ];
+  $('#kpis').innerHTML = items.map(([k2, v, u]) =>
+    '<div class="kpi"><div class="v">' + v + u + '</div><div class="k">' + k2 + '</div></div>').join('');
+  $('#foot').textContent = '考试诊断 · ' + e.class_name + ' · 数据来自本次考试，仅供教学参考';
+})();
+
+/* ---------- tabs ---------- */
+$('#tabs').addEventListener('click', ev => {
+  const b = ev.target.closest('button'); if (!b) return;
+  document.querySelectorAll('#tabs button').forEach(x => x.classList.toggle('on', x === b));
+  ['class','student','heat','q'].forEach(v => $('#v-' + v).classList.toggle('hide', v !== b.dataset.v));
+});
+
+/* ---------- class view ---------- */
+(function(){
+  $('#points').innerHTML = D.points.map(p => {
+    const c = toneVar(p.avg);
+    return '<div class="prow" title="' + esc(p.book + ' ' + p.unit + ' ' + p.section) + '">' +
+      '<div class="pname"><span class="pn">' + esc(p.name) + '</span>' +
+      '<small class="qs">Q' + p.qs.join('/') + '</small></div>' +
+      '<div class="bar"><i style="width:' + Math.max(2, p.avg * 100) + '%;background:' + c + '"></i></div>' +
+      '<div><div class="pnum" style="color:' + c + '">' + pct(p.avg) + '</div>' +
+      '<div class="pcnt">' + p.un + ' 未 / ' + p.wk + ' 弱</div></div></div>';
+  }).join('');
+
+  const maxN = Math.max.apply(null, D.bands.map(b => b.n).concat([1]));
+  $('#bands').innerHTML = D.bands.map(b =>
+    '<div class="band" title="' + esc(b.names.join('、')) + '"><div class="lb">' + b.label + '</div>' +
+    '<div class="bw"><i style="width:' + (b.n / maxN * 100) + '%"></i></div>' +
+    '<div class="nn">' + b.n + '人</div></div>').join('');
+  const stable = D.students.filter(s => s.tier === '稳固型').length;
+  const mid = D.students.filter(s => s.tier === '波动型').length;
+  const hard = D.students.filter(s => s.tier === '困难型').length;
+  $('#band-hint').textContent = '稳固型 ' + stable + ' 人 / 波动型 ' + mid + ' 人 / 困难型 ' + hard + ' 人';
+
+  const e = D.exam, k = D.kpi;
+  const rows = [
+    ['客观题', k.obj_avg, e.obj_full], ['主观题', k.subj_avg, e.subj_full]
+  ];
+  $('#objsubj').innerHTML = rows.map(([nm, v, full]) => {
+    const r = v / full;
+    return '<div class="prow" style="grid-template-columns:54px 1fr 84px">' +
+      '<div class="pname">' + nm + '</div>' +
+      '<div class="bar" style="height:12px"><i style="width:' + (r * 100) + '%;background:' + toneVar(r) + '"></i></div>' +
+      '<div class="pnum">' + v + '<span class="u" style="font-weight:400;color:var(--muted)">/' + full + '</span></div></div>';
+  }).join('') +
+  '<div style="margin-top:12px;font-size:12.5px;color:var(--ink2);line-height:1.7">' +
+  '得分率差 <b>' + ((k.obj_avg / e.obj_full - k.subj_avg / e.subj_full) * 100).toFixed(1) +
+  ' 个百分点</b>。<br>客观题错的多在概念边界，主观题丢的多在采分层不全。</div>';
+})();
+
+/* ---------- question table ---------- */
+(function(){
+  const list = D.questions.slice().sort((a, b) => b.rate - a.rate);
+  $('#qtable').innerHTML = '<thead><tr><th class="n">题号</th><th>题型</th><th class="n">分值</th>' +
+    '<th class="n">得分率</th><th>答案</th><th>错选分布</th><th>考点</th></tr></thead><tbody>' +
+    list.map(q => {
+      const dist = Object.entries(q.dist).sort((a, b) => b[1] - a[1])
+        .map(([o, n]) => o + '×' + n).join('、') || '—';
+      const names = q.points.map(id => P[id] ? P[id].name : id).join('；');
+      return '<tr class="clk" data-no="' + q.no + '">' +
+        '<td class="n">' + q.no + '</td><td class="w">' + q.type + '</td>' +
+        '<td class="n">' + q.score + '</td>' +
+        '<td class="n" style="color:' + toneVar(q.rate) + ';font-weight:600">' + pct(q.rate) + '</td>' +
+        '<td class="w">' + (q.answer || '—') + '</td>' +
+        '<td class="dist w">' + esc(dist) + '</td>' +
+        '<td class="dist pcols">' + esc(names) + '</td></tr>' +
+        '<tr class="hide" id="qt-' + q.no + '"><td colspan="7" style="background:#fbfaf7">' +
+        '<div style="font-size:12.5px;line-height:1.75">' +
+        (q.stem ? '<div><b>题干要点：</b>' + esc(q.stem) + '</div>' : '') +
+        (q.trap ? '<div><b>陷阱：</b>' + esc(q.trap) + '</div>' : '') +
+        (q.scoring && q.scoring.length ? '<div><b>采分点：</b>' +
+          q.scoring.map(s => esc(s.point) + '（' + s.score + '分）').join('；') + '</div>' : '') +
+        '</div></td></tr>';
+    }).join('') + '</tbody>';
+  $('#qtable').addEventListener('click', ev => {
+    const tr = ev.target.closest('tr.clk'); if (!tr) return;
+    const d = document.getElementById('qt-' + tr.dataset.no);
+    if (d) d.classList.toggle('hide');
+  });
+})();
+
+/* ---------- heat ---------- */
+(function(){
+  const pts = D.points.slice(); // already ascending by avg
+  const sts = D.students.slice();
+  let h = '<thead><tr><th class="s">学生</th><th class="s" style="z-index:5">总分</th>';
+  h += pts.map(p => {
+    const sn = (p.name.split('（')[0].split('(')[0] || p.name).trim();
+    return '<th class="v" title="' + esc(p.name) + '">' + esc(sn) + '</th>';
+  }).join('');
+  h += '</tr></thead><tbody>';
+  sts.forEach(s => {
+    const m = {}; s.pts.forEach(x => m[x.id] = x.rate);
+    h += '<tr><td class="nmc s">' + esc(s.name) + '</td><td class="n s">' + s.total + '</td>';
+    h += pts.map(p => {
+      const r = m[p.id] == null ? 0 : m[p.id];
+      return '<td class="c" style="background:' + toneBg(r) + '" title="' +
+        esc(s.name + ' · ' + p.name + '：' + pct(r)) + '">' + (r * 100).toFixed(0) + '</td>';
+    }).join('');
+    h += '</tr>';
+  });
+  $('#heat').innerHTML = h + '</tbody>';
+})();
+
+/* ---------- student cards + filters ---------- */
+const state = { name: '', tier: '', point: '', sort: 'total' };
+
+(function(){
+  $('#f-point').innerHTML = '<option value="">按考点筛：全部</option>' +
+    D.points.map(p => '<option value="' + p.id + '">' + esc(p.name) + '</option>').join('');
+
+  $('#q-name').addEventListener('input', e => { state.name = e.target.value.trim(); draw(); });
+  $('#f-tier').addEventListener('change', e => { state.tier = e.target.value; draw(); });
+  $('#f-point').addEventListener('change', e => { state.point = e.target.value; draw(); });
+  $('#f-sort').addEventListener('change', e => { state.sort = e.target.value; draw(); });
+})();
+
+function draw(){
+  let list = D.students.filter(s => {
+    if (state.name && s.name.indexOf(state.name) < 0) return false;
+    if (state.tier && s.tier !== state.tier) return false;
+    if (state.point) {
+      const x = s.pts.find(p => p.id === state.point);
+      if (!x || x.rate >= .8) return false;
+    }
+    return true;
+  });
+  if (state.sort === 'total') list.sort((a, b) => b.total - a.total);
+  else if (state.sort === 'weak') list.sort((a, b) => b.weakN - a.weakN || a.total - b.total);
+  else list.sort((a, b) => a.name.localeCompare(b.name, 'zh'));
+
+  const pn = state.point && P[state.point] ? P[state.point].name : '';
+  $('#count').textContent = '共 ' + list.length + ' 人' + (pn ? '（' + pn + ' 未达标）' : '');
+
+  $('#scards').innerHTML = list.length ? list.map(s => {
+    const tc = s.tier === '稳固型' ? 't-good' : (s.tier === '波动型' ? 't-mid' : 't-bad');
+    let extra = '';
+    if (state.point) {
+      const x = s.pts.find(p => p.id === state.point);
+      extra = '<div class="line" style="margin-top:8px;color:' + toneVar(x.rate) +
+        '">该考点 ' + pct(x.rate) + '</div>';
+    }
+    return '<button class="sc" data-nm="' + esc(s.name) + '">' +
+      '<div class="top"><span class="nm">' + esc(s.name) + '</span>' +
+      '<span class="tt">' + s.total + '<small>分</small></span></div>' +
+      '<div class="line"><span>客观 ' + s.obj + '</span><span>主观 ' + s.subj + '</span>' +
+      '<span>薄弱 ' + s.weakN + ' 点</span></div>' +
+      '<span class="tag ' + tc + '">' + s.tier + '</span>' + extra +
+      '<div class="wk">' + (s.weakNames.length ? '最弱：' + esc(s.weakNames.join('、')) +
+        (s.weakMore ? '（共 ' + (s.weakMore + 2) + ' 项）' : '') : '无明显薄弱点') + '</div>' +
+      '</button>';
+  }).join('') : '<div style="color:var(--muted);padding:20px">没有符合条件的学生</div>';
+}
+
+$('#scards').addEventListener('click', ev => {
+  const b = ev.target.closest('.sc'); if (b) openStudent(b.dataset.nm);
+});
+
+/* ---------- drawer ---------- */
+function openStudent(name){
+  const s = D.students.find(x => x.name === name); if (!s) return;
+  $('#dname').textContent = s.name;
+  $('#dstat').innerHTML =
+    '<div><b>' + s.total + '</b>总分</div>' +
+    '<div><b>' + s.obj + '</b>客观</div>' +
+    '<div><b>' + s.subj + '</b>主观</div>' +
+    '<div><b>' + s.weakN + '</b>薄弱点</div>' +
+    '<div><b>' + s.tier.replace('型', '') + '</b>层级</div>';
+
+  const ps = s.pts.slice().sort((a, b) => a.rate - b.rate || a.id.localeCompare(b.id));
+  $('#dpoints').innerHTML = ps.map(x => {
+    const p = P[x.id] || { name: x.id, qs: [] };
+    return '<div class="pt"><div>' + esc(p.name) +
+      '<small style="color:var(--muted);margin-left:6px">Q' + (p.qs || []).join('/') + '</small></div>' +
+      '<div class="bar"><i style="width:' + Math.max(2, x.rate * 100) + '%;background:' + toneVar(x.rate) + '"></i></div>' +
+      '<div class="pnum" style="color:' + toneVar(x.rate) + ';font-size:12px">' + pct(x.rate) + '</div></div>';
+  }).join('');
+
+  $('#dwrong').innerHTML = s.wrong.length ? s.wrong.map(w =>
+    '<div class="witem"><div class="h"><span class="no">第' + w.no + '题</span>' +
+    '<span>' + w.type + ' · ' + w.score + '分 · 得分率 ' + pct(w.rate) + '</span>' +
+    (w.type === '单选' ? '<span style="margin-left:auto;color:var(--bad);font-size:12px">选 ' +
+      esc(w.mine || '—') + '，正确 ' + esc(w.answer || '—') + '</span>' : '') +
+    '</div>' + (w.trap ? '<div class="tr">陷阱：' + esc(w.trap) + '</div>' : '') + '</div>'
+  ).join('') : '<div class="witem" style="color:var(--muted)">全对，无错题</div>';
+
+  const banks = [];
+  s.pts.filter(x => x.rate < .8).slice(0, 4).forEach(x => {
+    const ids = D.bank[x.id] || [];
+    const p = P[x.id] || { name: x.id };
+    if (ids.length) {
+      const mine = ids.every(id => id.indexOf(D.exam.id + '-') === 0);
+      banks.push('<div>· <b>' + esc(p.name) + '</b>：' + ids.length + ' 道同类题（' +
+        (mine ? '本次卷·复习用' : '历史卷') + '）</div>');
+    } else {
+      banks.push('<div>· <b>' + esc(p.name) + '</b>：回扣教材，暂无可推题</div>');
+    }
+  });
+  $('#dbank').innerHTML = banks.join('') || '无';
+
+  $('#mask').classList.add('on');
+  $('#drawer').classList.add('on');
+  $('#drawer').scrollTop = 0;
+  document.querySelector('.dbody').scrollTop = 0;
+}
+function closeDrawer(){
+  $('#mask').classList.remove('on');
+  $('#drawer').classList.remove('on');
+}
+$('#mask').addEventListener('click', closeDrawer);
+$('#dx').addEventListener('click', closeDrawer);
+document.addEventListener('keydown', e => { if (e.key === 'Escape') closeDrawer(); });
+
+/* ---------- notes ---------- */
+(function(){
+  const n = D.notes || [];
+  let h = '<b>数据说明（看数字前先看这里）</b><ul>';
+  h += '<li>所有得分率按<b>实考 ' + D.kpi.n + ' 人</b>计算。若明细表里写的班级得分率与此略有出入，通常是表内按整班人数折算（含缺考）。</li>';
+  h += '<li>主观题默认按「平均得分率」呈现，不按「是否满分」计——后者会让每题都显示 100% 未满分，容易误读。</li>';
+  h += '<li>掌握度＝该考点关联题得分率的平均；分档 ≥80% 掌握 / 50–80% 薄弱 / &lt;50% 未掌握。由主观题单独支撑的考点天然偏低，不等于学生不会。</li>';
+  n.forEach(t => { h += '<li>' + esc(t) + '</li>'; });
+  h += '</ul>';
+  $('#notes').innerHTML = h;
+})();
+
+draw();
+</script>
+</body>
+</html>

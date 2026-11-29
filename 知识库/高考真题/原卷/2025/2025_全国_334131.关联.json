@@ -1,0 +1,675 @@
+{
+  "paper_id": "SJ334131",
+  "source_file": "原卷/2025/2025_全国_334131.rar",
+  "title": "2025年高考政治试卷（全国卷）",
+  "year": "2025",
+  "region": "全国",
+  "curriculum": "新教材",
+  "status": "reviewed",
+  "questions": [
+    {
+      "no": "1",
+      "locator": "第二次结合",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B1U2S2P5",
+          "weight": 1.0,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "2",
+      "locator": "制度自我完善",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B1U3S1P4",
+          "weight": 0.4,
+          "role": "主考"
+        },
+        {
+          "point_id": "B4U5S2P4",
+          "weight": 0.3,
+          "role": "兼考"
+        },
+        {
+          "point_id": "B1U3S2P9",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "3",
+      "locator": "枣梨电商",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B2U3S2P8",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B2U1S2P4",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "4",
+      "locator": "提振消费",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B2U3S2P4",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B2U3S2P5",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "5",
+      "locator": "议政代表会",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B3U4S1P1",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B3U5S1P4",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "6",
+      "locator": "检察建议",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B3U9S3P2",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B3U8S2P3",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "7",
+      "locator": "合拍纪录片",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B4U9S3P3",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B4U8S2P1",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "8",
+      "locator": "非遗交响",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B4U7S2P4",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B4U7S2P2",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "9",
+      "locator": "全球南方",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "X1U4S1P4",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "X1U7S2P1",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "10",
+      "locator": "多边贸易",
+      "confidence": "mid",
+      "gap": "统编教材没有单列世界贸易组织职能的课内考点，只挂多边贸易体制和发展中国家参与全球化。",
+      "links": [
+        {
+          "point_id": "X1U7S2P2",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "X1U6S2P1",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "11",
+      "locator": "烟花赔偿",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "X2U4S1P3",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "X2U4S1P1",
+          "weight": 0.3,
+          "role": "兼考"
+        },
+        {
+          "point_id": "X2U9S1P1",
+          "weight": 0.2,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "12",
+      "locator": "健康海洋",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "X3U5S3P4",
+          "weight": 1.0,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "13",
+      "locator": "快递办法",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B3U9S1P3",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B3U9S1P2",
+          "weight": 0.3,
+          "role": "兼考"
+        },
+        {
+          "point_id": "B3U9S1P1",
+          "weight": 0.2,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "14(1)",
+      "locator": "历史主体",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B4U5S3P1",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B4U5S3P2",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "14(2)",
+      "locator": "质量互变",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "X3U9S1P1",
+          "weight": 0.4,
+          "role": "主考"
+        },
+        {
+          "point_id": "X3U9S1P2",
+          "weight": 0.3,
+          "role": "兼考"
+        },
+        {
+          "point_id": "X3U9S2P2",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "15",
+      "locator": "产能合作",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "X1U6S2P1",
+          "weight": 0.4,
+          "role": "主考"
+        },
+        {
+          "point_id": "X1U6S1P4",
+          "weight": 0.3,
+          "role": "兼考"
+        },
+        {
+          "point_id": "X1U6S1P1",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "16(1)",
+      "locator": "返还定金",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "X2U3S2P3",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "X2U3S2P1",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "16(2)",
+      "locator": "诉讼权利",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "X2U10S1P1",
+          "weight": 0.4,
+          "role": "主考"
+        },
+        {
+          "point_id": "X2U10S1P2",
+          "weight": 0.3,
+          "role": "兼考"
+        },
+        {
+          "point_id": "X2U10S2P1",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "16(3)",
+      "locator": "商事仲裁",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "X2U9S1P3",
+          "weight": 1.0,
+          "role": "主考"
+        }
+      ]
+    }
+  ],
+  "points_fingerprint": "537551d1d9b7eeb09f297508b1508a34575ad41bcc241de1e7abcad837dd7f26",
+  "points": [
+    {
+      "point_id": "B1U2S2P5",
+      "name": "第二次结合与适合国情的建设道路",
+      "weight": 1.0,
+      "questions": [
+        "1"
+      ]
+    },
+    {
+      "point_id": "X2U9S1P3",
+      "name": "商事仲裁或裁或审",
+      "weight": 1.0,
+      "questions": [
+        "16(3)"
+      ]
+    },
+    {
+      "point_id": "X3U5S3P4",
+      "name": "充分、必要和充要条件",
+      "weight": 1.0,
+      "questions": [
+        "12"
+      ]
+    },
+    {
+      "point_id": "B2U3S2P4",
+      "name": "构建新发展格局",
+      "weight": 0.7,
+      "questions": [
+        "4"
+      ]
+    },
+    {
+      "point_id": "B2U3S2P8",
+      "name": "乡村全面振兴与区域协调发展",
+      "weight": 0.7,
+      "questions": [
+        "3"
+      ]
+    },
+    {
+      "point_id": "B3U4S1P1",
+      "name": "全过程人民民主",
+      "weight": 0.7,
+      "questions": [
+        "5"
+      ]
+    },
+    {
+      "point_id": "B4U5S3P1",
+      "name": "人民群众是历史的创造者",
+      "weight": 0.7,
+      "questions": [
+        "14(1)"
+      ]
+    },
+    {
+      "point_id": "B4U7S2P4",
+      "name": "中华优秀传统文化的当代价值",
+      "weight": 0.7,
+      "questions": [
+        "8"
+      ]
+    },
+    {
+      "point_id": "X1U4S1P4",
+      "name": "全球发展倡议",
+      "weight": 0.7,
+      "questions": [
+        "9"
+      ]
+    },
+    {
+      "point_id": "X1U6S2P1",
+      "name": "两个市场、两种资源",
+      "weight": 0.7,
+      "questions": [
+        "10",
+        "15"
+      ]
+    },
+    {
+      "point_id": "X1U7S2P2",
+      "name": "真正的多边主义",
+      "weight": 0.7,
+      "questions": [
+        "10"
+      ]
+    },
+    {
+      "point_id": "X2U3S2P3",
+      "name": "违约责任、违约金与定金",
+      "weight": 0.7,
+      "questions": [
+        "16(1)"
+      ]
+    },
+    {
+      "point_id": "B3U8S2P3",
+      "name": "建设法治政府",
+      "weight": 0.5,
+      "questions": [
+        "6"
+      ]
+    },
+    {
+      "point_id": "B3U9S1P3",
+      "name": "推进科学立法",
+      "weight": 0.5,
+      "questions": [
+        "13"
+      ]
+    },
+    {
+      "point_id": "B3U9S3P2",
+      "name": "推进公正司法",
+      "weight": 0.5,
+      "questions": [
+        "6"
+      ]
+    },
+    {
+      "point_id": "B4U8S2P1",
+      "name": "文化交流推动文化发展",
+      "weight": 0.5,
+      "questions": [
+        "7"
+      ]
+    },
+    {
+      "point_id": "B4U9S3P3",
+      "name": "推动文化事业文化产业，增强中华文明传播力影响力",
+      "weight": 0.5,
+      "questions": [
+        "7"
+      ]
+    },
+    {
+      "point_id": "X2U4S1P3",
+      "name": "过错推定、无过错责任与劝阻吸烟",
+      "weight": 0.5,
+      "questions": [
+        "11"
+      ]
+    },
+    {
+      "point_id": "B1U3S1P4",
+      "name": "改革是第二次革命和社会主义制度的自我完善",
+      "weight": 0.4,
+      "questions": [
+        "2"
+      ]
+    },
+    {
+      "point_id": "X2U10S1P1",
+      "name": "委托代理人、辩护人与回避",
+      "weight": 0.4,
+      "questions": [
+        "16(2)"
+      ]
+    },
+    {
+      "point_id": "X3U9S1P1",
+      "name": "质、量与量变、质变",
+      "weight": 0.4,
+      "questions": [
+        "14(2)"
+      ]
+    },
+    {
+      "point_id": "B1U3S2P9",
+      "name": "中国特色社会主义制度与治理体系的最大优势",
+      "weight": 0.3,
+      "questions": [
+        "2"
+      ]
+    },
+    {
+      "point_id": "B2U1S2P4",
+      "name": "发展壮大农村集体经济",
+      "weight": 0.3,
+      "questions": [
+        "3"
+      ]
+    },
+    {
+      "point_id": "B2U3S2P5",
+      "name": "供给侧结构性改革",
+      "weight": 0.3,
+      "questions": [
+        "4"
+      ]
+    },
+    {
+      "point_id": "B3U5S1P4",
+      "name": "人大代表的产生与职责",
+      "weight": 0.3,
+      "questions": [
+        "5"
+      ]
+    },
+    {
+      "point_id": "B3U9S1P2",
+      "name": "科学立法的内涵",
+      "weight": 0.3,
+      "questions": [
+        "13"
+      ]
+    },
+    {
+      "point_id": "B4U5S2P4",
+      "name": "社会发展的总趋势",
+      "weight": 0.3,
+      "questions": [
+        "2"
+      ]
+    },
+    {
+      "point_id": "B4U5S3P2",
+      "name": "人民群众是社会财富和社会变革的决定力量",
+      "weight": 0.3,
+      "questions": [
+        "14(1)"
+      ]
+    },
+    {
+      "point_id": "B4U7S2P2",
+      "name": "源远流长、博大精深与五个突出特性",
+      "weight": 0.3,
+      "questions": [
+        "8"
+      ]
+    },
+    {
+      "point_id": "X1U6S1P1",
+      "name": "生产、贸易和金融全球化",
+      "weight": 0.3,
+      "questions": [
+        "15"
+      ]
+    },
+    {
+      "point_id": "X1U6S1P4",
+      "name": "跨国公司是重要载体",
+      "weight": 0.3,
+      "questions": [
+        "15"
+      ]
+    },
+    {
+      "point_id": "X1U7S2P1",
+      "name": "受益者与贡献者",
+      "weight": 0.3,
+      "questions": [
+        "9"
+      ]
+    },
+    {
+      "point_id": "X2U10S1P2",
+      "name": "两审终审与上诉期限",
+      "weight": 0.3,
+      "questions": [
+        "16(2)"
+      ]
+    },
+    {
+      "point_id": "X2U10S2P1",
+      "name": "不告不理、管辖与答辩",
+      "weight": 0.3,
+      "questions": [
+        "16(2)"
+      ]
+    },
+    {
+      "point_id": "X2U3S2P1",
+      "name": "全面履行与诚信履行",
+      "weight": 0.3,
+      "questions": [
+        "16(1)"
+      ]
+    },
+    {
+      "point_id": "X2U4S1P1",
+      "name": "侵权责任的方式与诉讼时效",
+      "weight": 0.3,
+      "questions": [
+        "11"
+      ]
+    },
+    {
+      "point_id": "X3U9S1P2",
+      "name": "连续性与间断性",
+      "weight": 0.3,
+      "questions": [
+        "14(2)"
+      ]
+    },
+    {
+      "point_id": "X3U9S2P2",
+      "name": "过犹不及与促成质变",
+      "weight": 0.3,
+      "questions": [
+        "14(2)"
+      ]
+    },
+    {
+      "point_id": "B3U9S1P1",
+      "name": "科学立法（立法权限、立法质量、地方立法）",
+      "weight": 0.2,
+      "questions": [
+        "13"
+      ]
+    },
+    {
+      "point_id": "X2U9S1P1",
+      "name": "调解的种类",
+      "weight": 0.2,
+      "questions": [
+        "11"
+      ]
+    }
+  ],
+  "updated": "2026-11-19"
+}

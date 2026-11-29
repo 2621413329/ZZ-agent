@@ -1,0 +1,584 @@
+{
+  "paper_id": "SJ321996",
+  "title": "2013浙江高考文综政治试题及答案",
+  "source": "原卷/2013/2013_浙江_答案_321996.rar",
+  "year": "2013",
+  "region": "浙江",
+  "curriculum": "旧课标",
+  "status": "reviewed",
+  "questions": [
+    {
+      "no": "24",
+      "locator": "美元兑人民币汇率",
+      "confidence": "low",
+      "gap": "统编教材没有汇率变动影响进出口和投资的独立考点。",
+      "links": [
+        {
+          "point_id": "B2U3S2P9",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "X1U6S1P1",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "25",
+      "locator": "民间资本",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B2U1S2P5",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B2U2S1P6",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "26",
+      "locator": "问候的变化",
+      "confidence": "low",
+      "gap": "漫画未抽出，统编教材没有消费结构的独立考点。",
+      "links": [
+        {
+          "point_id": "B2U4S1P1",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B2U4S1P9",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "27",
+      "locator": "漫画所蕴含的哲理",
+      "confidence": "low",
+      "gap": "漫画《问候的变化》未抽出。",
+      "links": [
+        {
+          "point_id": "B4U5S1P3",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B4U3S3P3",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "28",
+      "locator": "微贡献",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B4U6S3P2",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B4U5S3P2",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "29",
+      "locator": "基因突变",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B4U4S2P3",
+          "weight": 1,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "30",
+      "locator": "智能手机",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B4U3S3P6",
+          "weight": 1,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "31",
+      "locator": "媳妇的美好时代",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B4U8S1P3",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B4U8S2P1",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "32",
+      "locator": "网上投票",
+      "confidence": "mid",
+      "gap": "统编教材没有网络政治参与渠道的独立表述。",
+      "links": [
+        {
+          "point_id": "B3U4S1P1",
+          "weight": 1,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "33",
+      "locator": "利益集团",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "X1U1S3P4",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "X1U1S3P2",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "34",
+      "locator": "法国大选",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "X1U1S2P6",
+          "weight": 1,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "35",
+      "locator": "国际组织",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "X1U8S1P3",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "X1U6S2P4",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "40(1)",
+      "locator": "材料一反映的经济信息",
+      "confidence": "low",
+      "gap": "环境治理和能耗图表未完整抽出。",
+      "links": [
+        {
+          "point_id": "B2U3S1P6",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B2U3S2P3",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "40(2)",
+      "locator": "生态文明建设融入",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B2U3S1P6",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B2U3S2P1",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "40(3)",
+      "locator": "对立统一",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B4U3S3P1",
+          "weight": 1,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "41(1)",
+      "locator": "文化与综合国力",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B4U7S1P1",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B4U9S3P3",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "41(2)",
+      "locator": "和平发展道路",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "X1U5S1P3",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "X1U4S1P1",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "42",
+      "locator": "撒切尔夫人",
+      "confidence": "low",
+      "gap": "统编教材没有新自由主义经济思想的独立考点。",
+      "links": [
+        {
+          "point_id": "B2U2S2P5",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B2U2S1P8",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "43(1)",
+      "locator": "商品房的所有权",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "X2U2S1P3",
+          "weight": 1,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "43(2)",
+      "locator": "有权获得赔偿",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "X2U3S2P3",
+          "weight": 1,
+          "role": "主考"
+        }
+      ]
+    }
+  ],
+  "source_file": "原卷/2013/2013_浙江_答案_321996.rar",
+  "points_fingerprint": "537551d1d9b7eeb09f297508b1508a34575ad41bcc241de1e7abcad837dd7f26",
+  "points": [
+    {
+      "point_id": "B2U3S1P6",
+      "name": "绿色发展",
+      "weight": 1.2,
+      "questions": [
+        "40(1)",
+        "40(2)"
+      ]
+    },
+    {
+      "point_id": "B3U4S1P1",
+      "name": "全过程人民民主",
+      "weight": 1.0,
+      "questions": [
+        "32"
+      ]
+    },
+    {
+      "point_id": "B4U3S3P1",
+      "name": "矛盾的同一性和斗争性",
+      "weight": 1.0,
+      "questions": [
+        "40(3)"
+      ]
+    },
+    {
+      "point_id": "B4U3S3P6",
+      "name": "两点论与重点论相统一",
+      "weight": 1.0,
+      "questions": [
+        "30"
+      ]
+    },
+    {
+      "point_id": "B4U4S2P3",
+      "name": "追求真理是一个过程",
+      "weight": 1.0,
+      "questions": [
+        "29"
+      ]
+    },
+    {
+      "point_id": "X1U1S2P6",
+      "name": "总统制与半总统制",
+      "weight": 1.0,
+      "questions": [
+        "34"
+      ]
+    },
+    {
+      "point_id": "X2U2S1P3",
+      "name": "物权变动与网络虚拟财产",
+      "weight": 1.0,
+      "questions": [
+        "43(1)"
+      ]
+    },
+    {
+      "point_id": "X2U3S2P3",
+      "name": "违约责任、违约金与定金",
+      "weight": 1.0,
+      "questions": [
+        "43(2)"
+      ]
+    },
+    {
+      "point_id": "B2U1S2P5",
+      "name": "鼓励、支持、引导非公有制经济",
+      "weight": 0.7,
+      "questions": [
+        "25"
+      ]
+    },
+    {
+      "point_id": "B2U2S2P5",
+      "name": "有效市场和有为政府",
+      "weight": 0.7,
+      "questions": [
+        "42"
+      ]
+    },
+    {
+      "point_id": "B2U3S2P9",
+      "name": "扩大高水平对外开放",
+      "weight": 0.7,
+      "questions": [
+        "24"
+      ]
+    },
+    {
+      "point_id": "B2U4S1P1",
+      "name": "居民收入来源（劳动性、财产性、经营性、转移性）",
+      "weight": 0.7,
+      "questions": [
+        "26"
+      ]
+    },
+    {
+      "point_id": "B4U6S3P2",
+      "name": "在个人与社会的统一中实现价值",
+      "weight": 0.7,
+      "questions": [
+        "28"
+      ]
+    },
+    {
+      "point_id": "B4U8S1P3",
+      "name": "文化多样性及其态度",
+      "weight": 0.7,
+      "questions": [
+        "31"
+      ]
+    },
+    {
+      "point_id": "X1U1S3P4",
+      "name": "利益集团影响公共政策",
+      "weight": 0.7,
+      "questions": [
+        "33"
+      ]
+    },
+    {
+      "point_id": "X1U8S1P3",
+      "name": "作用与被大国控制的局限",
+      "weight": 0.7,
+      "questions": [
+        "35"
+      ]
+    },
+    {
+      "point_id": "B2U3S2P1",
+      "name": "高质量发展是首要任务",
+      "weight": 0.5,
+      "questions": [
+        "40(2)"
+      ]
+    },
+    {
+      "point_id": "B4U3S3P3",
+      "name": "矛盾的特殊性",
+      "weight": 0.5,
+      "questions": [
+        "27"
+      ]
+    },
+    {
+      "point_id": "B4U5S1P3",
+      "name": "社会存在决定社会意识",
+      "weight": 0.5,
+      "questions": [
+        "27"
+      ]
+    },
+    {
+      "point_id": "B4U7S1P1",
+      "name": "文化的内涵及其与经济、政治的关系",
+      "weight": 0.5,
+      "questions": [
+        "41(1)"
+      ]
+    },
+    {
+      "point_id": "B4U9S3P3",
+      "name": "推动文化事业文化产业，增强中华文明传播力影响力",
+      "weight": 0.5,
+      "questions": [
+        "41(1)"
+      ]
+    },
+    {
+      "point_id": "X1U4S1P1",
+      "name": "和平与发展是时代主题",
+      "weight": 0.5,
+      "questions": [
+        "41(2)"
+      ]
+    },
+    {
+      "point_id": "X1U5S1P3",
+      "name": "中国特色大国外交与习近平外交思想",
+      "weight": 0.5,
+      "questions": [
+        "41(2)"
+      ]
+    },
+    {
+      "point_id": "B2U2S1P6",
+      "name": "统一开放、竞争有序的市场体系",
+      "weight": 0.3,
+      "questions": [
+        "25"
+      ]
+    },
+    {
+      "point_id": "B2U2S1P8",
+      "name": "市场调节不是万能的",
+      "weight": 0.3,
+      "questions": [
+        "42"
+      ]
+    },
+    {
+      "point_id": "B2U3S2P3",
+      "name": "经济增长不等于经济发展",
+      "weight": 0.3,
+      "questions": [
+        "40(1)"
+      ]
+    },
+    {
+      "point_id": "B2U4S1P9",
+      "name": "居民收入增长与经济增长同步",
+      "weight": 0.3,
+      "questions": [
+        "26"
+      ]
+    },
+    {
+      "point_id": "B4U5S3P2",
+      "name": "人民群众是社会财富和社会变革的决定力量",
+      "weight": 0.3,
+      "questions": [
+        "28"
+      ]
+    },
+    {
+      "point_id": "B4U8S2P1",
+      "name": "文化交流推动文化发展",
+      "weight": 0.3,
+      "questions": [
+        "31"
+      ]
+    },
+    {
+      "point_id": "X1U1S3P2",
+      "name": "资本主义政党制度的性质",
+      "weight": 0.3,
+      "questions": [
+        "33"
+      ]
+    },
+    {
+      "point_id": "X1U6S1P1",
+      "name": "生产、贸易和金融全球化",
+      "weight": 0.3,
+      "questions": [
+        "24"
+      ]
+    },
+    {
+      "point_id": "X1U6S2P4",
+      "name": "完善全球治理",
+      "weight": 0.3,
+      "questions": [
+        "35"
+      ]
+    }
+  ],
+  "updated": "2026-11-19"
+}

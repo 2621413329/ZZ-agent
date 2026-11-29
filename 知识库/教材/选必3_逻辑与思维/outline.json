@@ -1,0 +1,989 @@
+{
+  "book_id": "X3",
+  "page_offset": 5,
+  "note": "目按本册原图蓝字小标题写入。同一律、矛盾律、排中律三个目保留原图冒号。第八课课名是把握辩证分合。综合探究不单建考点。",
+  "front_matter": [
+    {
+      "file": "001.jpg",
+      "role": "封面"
+    },
+    {
+      "file": "002.jpg",
+      "role": "扉页"
+    },
+    {
+      "file": "003.jpg",
+      "role": "版权页"
+    },
+    {
+      "file": "004.jpg",
+      "role": "目录上"
+    },
+    {
+      "file": "005.jpg",
+      "role": "目录下"
+    }
+  ],
+  "parts": [
+    {
+      "name": "第一单元 树立科学思维观念",
+      "printed": 1,
+      "file": "006.jpg"
+    },
+    {
+      "name": "第二单元 遵循逻辑思维规则",
+      "printed": 21,
+      "file": "026.jpg"
+    },
+    {
+      "name": "第三单元 运用辩证思维方法",
+      "printed": 71,
+      "file": "076.jpg"
+    },
+    {
+      "name": "第四单元 提高创新思维能力",
+      "printed": 95,
+      "file": "100.jpg"
+    }
+  ],
+  "units": [
+    {
+      "id": "X3U1",
+      "name": "第一课 走进思维世界",
+      "printed": [
+        2,
+        6
+      ],
+      "files": [
+        "007.jpg",
+        "011.jpg"
+      ],
+      "sections": [
+        {
+          "id": "X3U1S1",
+          "name": "思维的含义与特征",
+          "printed": [
+            2,
+            4
+          ],
+          "files": [
+            "007.jpg",
+            "009.jpg"
+          ],
+          "topics": [
+            {
+              "name": "思维的含义",
+              "printed": 2,
+              "file": "007.jpg"
+            },
+            {
+              "name": "思维的特征",
+              "printed": 3,
+              "file": "008.jpg"
+            }
+          ]
+        },
+        {
+          "id": "X3U1S2",
+          "name": "思维形态及其特征",
+          "printed": [
+            5,
+            6
+          ],
+          "files": [
+            "010.jpg",
+            "011.jpg"
+          ],
+          "topics": [
+            {
+              "name": "思维的基本形态",
+              "printed": 5,
+              "file": "010.jpg"
+            },
+            {
+              "name": "思维基本形态的特征",
+              "printed": 6,
+              "file": "011.jpg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "X3U2",
+      "name": "第二课 把握逻辑要义",
+      "printed": [
+        7,
+        13
+      ],
+      "files": [
+        "012.jpg",
+        "018.jpg"
+      ],
+      "sections": [
+        {
+          "id": "X3U2S1",
+          "name": "“逻辑”的多种含义",
+          "printed": [
+            7,
+            9
+          ],
+          "files": [
+            "012.jpg",
+            "014.jpg"
+          ],
+          "topics": [
+            {
+              "name": "“逻辑”的不同用法",
+              "printed": 7,
+              "file": "012.jpg"
+            },
+            {
+              "name": "狭义逻辑学与广义逻辑学",
+              "printed": 8,
+              "file": "013.jpg"
+            }
+          ]
+        },
+        {
+          "id": "X3U2S2",
+          "name": "逻辑思维的基本要求",
+          "printed": [
+            10,
+            13
+          ],
+          "files": [
+            "015.jpg",
+            "018.jpg"
+          ],
+          "topics": [
+            {
+              "name": "同一律：思维的确定性要求",
+              "printed": 10,
+              "file": "015.jpg"
+            },
+            {
+              "name": "矛盾律：思维的一致性要求",
+              "printed": 11,
+              "file": "016.jpg"
+            },
+            {
+              "name": "排中律：思维的明确性要求",
+              "printed": 12,
+              "file": "017.jpg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "X3U3",
+      "name": "第三课 领会科学思维",
+      "printed": [
+        14,
+        17
+      ],
+      "files": [
+        "019.jpg",
+        "022.jpg"
+      ],
+      "sections": [
+        {
+          "id": "X3U3S1",
+          "name": "科学思维的含义与特征",
+          "printed": [
+            14,
+            15
+          ],
+          "files": [
+            "019.jpg",
+            "020.jpg"
+          ],
+          "topics": [
+            {
+              "name": "科学思维的含义",
+              "printed": 14,
+              "file": "019.jpg"
+            },
+            {
+              "name": "科学思维的特征",
+              "printed": 15,
+              "file": "020.jpg"
+            }
+          ]
+        },
+        {
+          "id": "X3U3S2",
+          "name": "学习科学思维的意义",
+          "printed": [
+            16,
+            17
+          ],
+          "files": [
+            "021.jpg",
+            "022.jpg"
+          ],
+          "topics": [
+            {
+              "name": "学习科学思维的思维素养意义",
+              "printed": 16,
+              "file": "021.jpg"
+            },
+            {
+              "name": "学习科学思维的思想政治意义",
+              "printed": 16,
+              "file": "021.jpg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "X3U4",
+      "name": "第四课 准确把握概念",
+      "printed": [
+        22,
+        29
+      ],
+      "files": [
+        "027.jpg",
+        "034.jpg"
+      ],
+      "sections": [
+        {
+          "id": "X3U4S1",
+          "name": "概念的概述",
+          "printed": [
+            22,
+            25
+          ],
+          "files": [
+            "027.jpg",
+            "030.jpg"
+          ],
+          "topics": [
+            {
+              "name": "概念的含义",
+              "printed": 22,
+              "file": "027.jpg"
+            },
+            {
+              "name": "概念的基本特征",
+              "printed": 23,
+              "file": "028.jpg"
+            }
+          ]
+        },
+        {
+          "id": "X3U4S2",
+          "name": "明确概念的方法",
+          "printed": [
+            26,
+            29
+          ],
+          "files": [
+            "031.jpg",
+            "034.jpg"
+          ],
+          "topics": [
+            {
+              "name": "明确内涵的方法",
+              "printed": 26,
+              "file": "031.jpg"
+            },
+            {
+              "name": "明确外延的方法",
+              "printed": 28,
+              "file": "033.jpg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "X3U5",
+      "name": "第五课 正确运用判断",
+      "printed": [
+        30,
+        42
+      ],
+      "files": [
+        "035.jpg",
+        "047.jpg"
+      ],
+      "sections": [
+        {
+          "id": "X3U5S1",
+          "name": "判断的概述",
+          "printed": [
+            30,
+            31
+          ],
+          "files": [
+            "035.jpg",
+            "036.jpg"
+          ],
+          "topics": [
+            {
+              "name": "判断及其基本特征",
+              "printed": 30,
+              "file": "035.jpg"
+            },
+            {
+              "name": "判断的表达与类型",
+              "printed": 31,
+              "file": "036.jpg"
+            }
+          ]
+        },
+        {
+          "id": "X3U5S2",
+          "name": "正确运用简单判断",
+          "printed": [
+            32,
+            35
+          ],
+          "files": [
+            "037.jpg",
+            "040.jpg"
+          ],
+          "topics": [
+            {
+              "name": "正确运用性质判断",
+              "printed": 32,
+              "file": "037.jpg"
+            },
+            {
+              "name": "正确运用关系判断",
+              "printed": 34,
+              "file": "039.jpg"
+            }
+          ]
+        },
+        {
+          "id": "X3U5S3",
+          "name": "正确运用复合判断",
+          "printed": [
+            36,
+            42
+          ],
+          "files": [
+            "041.jpg",
+            "047.jpg"
+          ],
+          "topics": [
+            {
+              "name": "复合判断及其种类",
+              "printed": 36,
+              "file": "041.jpg"
+            },
+            {
+              "name": "正确运用联言判断",
+              "printed": 37,
+              "file": "042.jpg"
+            },
+            {
+              "name": "正确运用选言判断",
+              "printed": 38,
+              "file": "043.jpg"
+            },
+            {
+              "name": "正确运用假言判断",
+              "printed": 40,
+              "file": "045.jpg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "X3U6",
+      "name": "第六课 掌握演绎推理方法",
+      "printed": [
+        43,
+        58
+      ],
+      "files": [
+        "048.jpg",
+        "063.jpg"
+      ],
+      "sections": [
+        {
+          "id": "X3U6S1",
+          "name": "推理与演绎推理概述",
+          "printed": [
+            43,
+            45
+          ],
+          "files": [
+            "048.jpg",
+            "050.jpg"
+          ],
+          "topics": [
+            {
+              "name": "推理的含义与种类",
+              "printed": 43,
+              "file": "048.jpg"
+            },
+            {
+              "name": "演绎推理的逻辑要义",
+              "printed": 45,
+              "file": "050.jpg"
+            }
+          ]
+        },
+        {
+          "id": "X3U6S2",
+          "name": "简单判断的演绎推理方法",
+          "printed": [
+            46,
+            50
+          ],
+          "files": [
+            "051.jpg",
+            "055.jpg"
+          ],
+          "topics": [
+            {
+              "name": "性质判断换质位推理",
+              "printed": 46,
+              "file": "051.jpg"
+            },
+            {
+              "name": "三段论推理",
+              "printed": 48,
+              "file": "053.jpg"
+            }
+          ]
+        },
+        {
+          "id": "X3U6S3",
+          "name": "复合判断的演绎推理方法",
+          "printed": [
+            51,
+            58
+          ],
+          "files": [
+            "056.jpg",
+            "063.jpg"
+          ],
+          "topics": [
+            {
+              "name": "联言推理及其方法",
+              "printed": 51,
+              "file": "056.jpg"
+            },
+            {
+              "name": "选言推理及其方法",
+              "printed": 52,
+              "file": "057.jpg"
+            },
+            {
+              "name": "假言推理及其方法",
+              "printed": 54,
+              "file": "059.jpg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "X3U7",
+      "name": "第七课 学会归纳与类比推理",
+      "printed": [
+        59,
+        67
+      ],
+      "files": [
+        "064.jpg",
+        "072.jpg"
+      ],
+      "sections": [
+        {
+          "id": "X3U7S1",
+          "name": "归纳推理及其方法",
+          "printed": [
+            59,
+            63
+          ],
+          "files": [
+            "064.jpg",
+            "068.jpg"
+          ],
+          "topics": [
+            {
+              "name": "归纳推理的含义",
+              "printed": 59,
+              "file": "064.jpg"
+            },
+            {
+              "name": "归纳推理的方法",
+              "printed": 62,
+              "file": "067.jpg"
+            }
+          ]
+        },
+        {
+          "id": "X3U7S2",
+          "name": "类比推理及其方法",
+          "printed": [
+            64,
+            67
+          ],
+          "files": [
+            "069.jpg",
+            "072.jpg"
+          ],
+          "topics": [
+            {
+              "name": "类比推理的含义",
+              "printed": 64,
+              "file": "069.jpg"
+            },
+            {
+              "name": "类比推理的方法",
+              "printed": 65,
+              "file": "070.jpg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "X3U8",
+      "name": "第八课 把握辩证分合",
+      "printed": [
+        72,
+        79
+      ],
+      "files": [
+        "077.jpg",
+        "084.jpg"
+      ],
+      "sections": [
+        {
+          "id": "X3U8S1",
+          "name": "辩证思维的含义与特征",
+          "printed": [
+            72,
+            75
+          ],
+          "files": [
+            "077.jpg",
+            "080.jpg"
+          ],
+          "topics": [
+            {
+              "name": "辩证思维的含义",
+              "printed": 72,
+              "file": "077.jpg"
+            },
+            {
+              "name": "辩证思维的特征",
+              "printed": 74,
+              "file": "079.jpg"
+            }
+          ]
+        },
+        {
+          "id": "X3U8S2",
+          "name": "分析与综合及其辩证关系",
+          "printed": [
+            76,
+            79
+          ],
+          "files": [
+            "081.jpg",
+            "084.jpg"
+          ],
+          "topics": [
+            {
+              "name": "分析与综合的含义",
+              "printed": 76,
+              "file": "081.jpg"
+            },
+            {
+              "name": "分析与综合的辩证关系",
+              "printed": 78,
+              "file": "083.jpg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "X3U9",
+      "name": "第九课 理解质量互变",
+      "printed": [
+        80,
+        84
+      ],
+      "files": [
+        "085.jpg",
+        "089.jpg"
+      ],
+      "sections": [
+        {
+          "id": "X3U9S1",
+          "name": "认识质量互变规律",
+          "printed": [
+            80,
+            81
+          ],
+          "files": [
+            "085.jpg",
+            "086.jpg"
+          ],
+          "topics": [
+            {
+              "name": "质量互变规律的含义",
+              "printed": 80,
+              "file": "085.jpg"
+            },
+            {
+              "name": "遵循质量互变规律",
+              "printed": 81,
+              "file": "086.jpg"
+            }
+          ]
+        },
+        {
+          "id": "X3U9S2",
+          "name": "把握适度原则",
+          "printed": [
+            82,
+            84
+          ],
+          "files": [
+            "087.jpg",
+            "089.jpg"
+          ],
+          "topics": [
+            {
+              "name": "适度的含义",
+              "printed": 82,
+              "file": "087.jpg"
+            },
+            {
+              "name": "掌握适度原则",
+              "printed": 83,
+              "file": "088.jpg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "X3U10",
+      "name": "第十课 推动认识发展",
+      "printed": [
+        85,
+        91
+      ],
+      "files": [
+        "090.jpg",
+        "096.jpg"
+      ],
+      "sections": [
+        {
+          "id": "X3U10S1",
+          "name": "不作简单肯定或否定",
+          "printed": [
+            85,
+            86
+          ],
+          "files": [
+            "090.jpg",
+            "091.jpg"
+          ],
+          "topics": [
+            {
+              "name": "简单肯定或否定的危害",
+              "printed": 85,
+              "file": "090.jpg"
+            },
+            {
+              "name": "坚持辩证的否定观",
+              "printed": 86,
+              "file": "091.jpg"
+            }
+          ]
+        },
+        {
+          "id": "X3U10S2",
+          "name": "体会认识发展的历程",
+          "printed": [
+            87,
+            91
+          ],
+          "files": [
+            "092.jpg",
+            "096.jpg"
+          ],
+          "topics": [
+            {
+              "name": "从感性具体到思维抽象",
+              "printed": 87,
+              "file": "092.jpg"
+            },
+            {
+              "name": "从思维抽象到思维具体",
+              "printed": 89,
+              "file": "094.jpg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "X3U11",
+      "name": "第十一课 创新思维要善于联想",
+      "printed": [
+        96,
+        103
+      ],
+      "files": [
+        "101.jpg",
+        "108.jpg"
+      ],
+      "sections": [
+        {
+          "id": "X3U11S1",
+          "name": "创新思维的含义与特征",
+          "printed": [
+            96,
+            98
+          ],
+          "files": [
+            "101.jpg",
+            "103.jpg"
+          ],
+          "topics": [
+            {
+              "name": "创新思维的含义",
+              "printed": 96,
+              "file": "101.jpg"
+            },
+            {
+              "name": "创新思维的特征",
+              "printed": 97,
+              "file": "102.jpg"
+            }
+          ]
+        },
+        {
+          "id": "X3U11S2",
+          "name": "联想思维的含义与方法",
+          "printed": [
+            99,
+            103
+          ],
+          "files": [
+            "104.jpg",
+            "108.jpg"
+          ],
+          "topics": [
+            {
+              "name": "联想思维的含义",
+              "printed": 99,
+              "file": "104.jpg"
+            },
+            {
+              "name": "联想思维的方法",
+              "printed": 100,
+              "file": "105.jpg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "X3U12",
+      "name": "第十二课 创新思维要多路探索",
+      "printed": [
+        104,
+        112
+      ],
+      "files": [
+        "109.jpg",
+        "117.jpg"
+      ],
+      "sections": [
+        {
+          "id": "X3U12S1",
+          "name": "发散思维与聚合思维的方法",
+          "printed": [
+            104,
+            108
+          ],
+          "files": [
+            "109.jpg",
+            "113.jpg"
+          ],
+          "topics": [
+            {
+              "name": "发散思维的方法",
+              "printed": 104,
+              "file": "109.jpg"
+            },
+            {
+              "name": "聚合思维的方法与功能",
+              "printed": 107,
+              "file": "112.jpg"
+            }
+          ]
+        },
+        {
+          "id": "X3U12S2",
+          "name": "逆向思维的含义与作用",
+          "printed": [
+            109,
+            112
+          ],
+          "files": [
+            "114.jpg",
+            "117.jpg"
+          ],
+          "topics": [
+            {
+              "name": "逆向思维的含义",
+              "printed": 109,
+              "file": "114.jpg"
+            },
+            {
+              "name": "发挥思维正逆互补的作用",
+              "printed": 111,
+              "file": "116.jpg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "X3U13",
+      "name": "第十三课 创新思维要力求超前",
+      "printed": [
+        113,
+        118
+      ],
+      "files": [
+        "118.jpg",
+        "123.jpg"
+      ],
+      "sections": [
+        {
+          "id": "X3U13S1",
+          "name": "超前思维的含义与特征",
+          "printed": [
+            113,
+            115
+          ],
+          "files": [
+            "118.jpg",
+            "120.jpg"
+          ],
+          "topics": [
+            {
+              "name": "超前思维的含义",
+              "printed": 113,
+              "file": "118.jpg"
+            },
+            {
+              "name": "超前思维的特征",
+              "printed": 115,
+              "file": "120.jpg"
+            }
+          ]
+        },
+        {
+          "id": "X3U13S2",
+          "name": "超前思维的方法与意义",
+          "printed": [
+            116,
+            118
+          ],
+          "files": [
+            "121.jpg",
+            "123.jpg"
+          ],
+          "topics": [
+            {
+              "name": "超前思维的方法",
+              "printed": 116,
+              "file": "121.jpg"
+            },
+            {
+              "name": "超前思维的意义",
+              "printed": 117,
+              "file": "122.jpg"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "inquiries": [
+    {
+      "id": "X3I1",
+      "name": "综合探究 学会科学思维 提升思维品质",
+      "printed": [
+        18,
+        20
+      ],
+      "files": [
+        "023.jpg",
+        "025.jpg"
+      ]
+    },
+    {
+      "id": "X3I2",
+      "name": "综合探究 把握逻辑规则 纠正逻辑错误",
+      "printed": [
+        68,
+        70
+      ],
+      "files": [
+        "073.jpg",
+        "075.jpg"
+      ]
+    },
+    {
+      "id": "X3I3",
+      "name": "综合探究 领悟辩证精髓 处理复杂问题",
+      "printed": [
+        92,
+        94
+      ],
+      "files": [
+        "097.jpg",
+        "099.jpg"
+      ]
+    },
+    {
+      "id": "X3I4",
+      "name": "综合探究 结合社会实践 勇于开拓创新",
+      "printed": [
+        119,
+        122
+      ],
+      "files": [
+        "124.jpg",
+        "127.jpg"
+      ]
+    }
+  ],
+  "back_matter": [
+    {
+      "file": "128.jpg",
+      "role": "后记"
+    },
+    {
+      "file": "129.jpg",
+      "role": "图片致谢"
+    },
+    {
+      "file": "130.jpg",
+      "role": "封底"
+    }
+  ]
+}

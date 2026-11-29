@@ -1,0 +1,185 @@
+{
+  "paper_id": "SJ321954",
+  "title": "2009年全国统一高考政治试卷（全国卷ⅰ）（含解析版）",
+  "source": "原卷/2009/2009_全国_含解析版_321954.rar",
+  "year": "2009",
+  "region": "全国",
+  "curriculum": "旧课标",
+  "status": "reviewed",
+  "questions": [
+    {
+      "no": "1",
+      "locator": "销售收入",
+      "confidence": "low",
+      "gap": "统编教材没有个别劳动生产率与价值量的独立考点。",
+      "links": [
+        {"point_id": "B2U2S1P4", "weight": 1, "role": "主考"}
+      ]
+    },
+    {
+      "no": "2",
+      "locator": "营业税税率",
+      "confidence": "low",
+      "gap": "统编教材没有营业税计税与偷税的独立考点。",
+      "links": [
+        {"point_id": "X2U8S2P2", "weight": 0.5, "role": "主考"},
+        {"point_id": "X2U8S2P1", "weight": 0.5, "role": "主考"}
+      ]
+    },
+    {
+      "no": "3",
+      "locator": "摊贩经营",
+      "confidence": "high",
+      "links": [
+        {"point_id": "B2U1S1P10", "weight": 0.7, "role": "主考"},
+        {"point_id": "B2U1S1P3", "weight": 0.3, "role": "兼考"}
+      ]
+    },
+    {
+      "no": "4",
+      "locator": "储存鸭梨",
+      "confidence": "high",
+      "links": [
+        {"point_id": "B2U2S1P4", "weight": 1, "role": "主考"}
+      ]
+    },
+    {
+      "no": "5",
+      "locator": "坚定信心",
+      "confidence": "high",
+      "links": [
+        {"point_id": "B4U2S2P3", "weight": 0.7, "role": "主考"},
+        {"point_id": "B4U2S2P2", "weight": 0.3, "role": "兼考"}
+      ]
+    },
+    {
+      "no": "6",
+      "locator": "灾难进步",
+      "confidence": "high",
+      "links": [
+        {"point_id": "B4U3S3P1", "weight": 1, "role": "主考"}
+      ]
+    },
+    {
+      "no": "7",
+      "locator": "小岗村",
+      "confidence": "high",
+      "links": [
+        {"point_id": "B4U4S1P3", "weight": 0.7, "role": "主考"},
+        {"point_id": "B4U2S2P2", "weight": 0.3, "role": "兼考"}
+      ]
+    },
+    {
+      "no": "8",
+      "locator": "两次决策",
+      "confidence": "high",
+      "links": [
+        {"point_id": "B4U2S2P5", "weight": 0.7, "role": "主考"},
+        {"point_id": "B4U2S2P4", "weight": 0.3, "role": "兼考"}
+      ]
+    },
+    {
+      "no": "9",
+      "locator": "人大代表",
+      "confidence": "high",
+      "links": [
+        {"point_id": "B3U5S1P4", "weight": 0.7, "role": "主考"},
+        {"point_id": "B3U5S1P1", "weight": 0.3, "role": "兼考"}
+      ]
+    },
+    {
+      "no": "10",
+      "locator": "主席令",
+      "confidence": "low",
+      "gap": "统编教材没有国家主席公布法律职权的独立考点。",
+      "links": [
+        {"point_id": "B3U5S1P3", "weight": 0.7, "role": "主考"},
+        {"point_id": "B3U9S1P1", "weight": 0.3, "role": "兼考"}
+      ]
+    },
+    {
+      "no": "11",
+      "locator": "担任领导",
+      "confidence": "high",
+      "links": [
+        {"point_id": "B3U6S1P2", "weight": 0.7, "role": "主考"},
+        {"point_id": "B3U6S1P1", "weight": 0.3, "role": "兼考"}
+      ]
+    },
+    {
+      "no": "12",
+      "locator": "东盟贸易",
+      "confidence": "high",
+      "links": [
+        {"point_id": "X1U5S1P4", "weight": 0.5, "role": "主考"},
+        {"point_id": "X1U3S2P3", "weight": 0.5, "role": "主考"}
+      ]
+    },
+    {
+      "no": "13(1)",
+      "locator": "经济手段",
+      "confidence": "high",
+      "links": [
+        {"point_id": "B2U2S2P4", "weight": 0.7, "role": "主考"},
+        {"point_id": "B2U2S1P7", "weight": 0.3, "role": "兼考"}
+      ]
+    },
+    {
+      "no": "13(2)",
+      "locator": "水资源利用",
+      "confidence": "high",
+      "links": [
+        {"point_id": "B2U3S1P6", "weight": 0.5, "role": "主考"},
+        {"point_id": "B2U3S1P5", "weight": 0.5, "role": "主考"}
+      ]
+    },
+    {
+      "no": "13(3)",
+      "locator": "抗旱救灾",
+      "confidence": "high",
+      "links": [
+        {"point_id": "B2U2S2P1", "weight": 0.5, "role": "主考"},
+        {"point_id": "B3U8S2P2", "weight": 0.5, "role": "主考"}
+      ]
+    },
+    {
+      "no": "13(4)",
+      "locator": "辩证唯物主义",
+      "confidence": "high",
+      "links": [
+        {"point_id": "B4U2S2P2", "weight": 0.4, "role": "主考"},
+        {"point_id": "B4U2S2P5", "weight": 0.3, "role": "主考"},
+        {"point_id": "B4U3S1P1", "weight": 0.3, "role": "兼考"}
+      ]
+    },
+    {
+      "no": "14(1)",
+      "locator": "三角贸易",
+      "confidence": "low",
+      "gap": "示意图未抽出，统编教材没有三角贸易与现代贸易比较的独立考点。",
+      "links": [
+        {"point_id": "X1U6S1P1", "weight": 0.5, "role": "主考"},
+        {"point_id": "B1U1S1P1", "weight": 0.5, "role": "主考"}
+      ]
+    },
+    {
+      "no": "14(2)",
+      "locator": "扩张二重性",
+      "confidence": "low",
+      "gap": "统编教材没有早期资本主义扩张二重性的独立考点。",
+      "links": [
+        {"point_id": "B1U1S1P1", "weight": 0.7, "role": "主考"},
+        {"point_id": "B1U1S1P12", "weight": 0.3, "role": "兼考"}
+      ]
+    },
+    {
+      "no": "14(3)",
+      "locator": "根本目的",
+      "confidence": "high",
+      "links": [
+        {"point_id": "B2U3S1P1", "weight": 0.7, "role": "主考"},
+        {"point_id": "B4U5S2P2", "weight": 0.3, "role": "兼考"}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,540 @@
+{
+  "paper_id": "SJ322031",
+  "source_file": "原卷/2017/2017_北京_答案_322031.rar",
+  "title": "2017年北京高考文综政治试题及答案",
+  "year": "2017",
+  "region": "北京",
+  "curriculum": "旧课标",
+  "status": "reviewed",
+  "questions": [
+    {
+      "no": "24",
+      "locator": "庙会公益集市",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B2U1S2P7",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B4U6S3P1",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "25",
+      "locator": "墨分五色",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "X3U8S1P1",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B4U7S2P1",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "26",
+      "locator": "经济全球化",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "X1U6S1P3",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "X1U6S1P1",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "27",
+      "locator": "熊猫光伏电站",
+      "confidence": "low",
+      "gap": "图12未抽出。",
+      "links": [
+        {
+          "point_id": "B4U3S3P7",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B4U2S2P3",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "28",
+      "locator": "太空干细胞",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B4U4S1P3",
+          "weight": 1,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "29",
+      "locator": "民法总则",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B3U7S2P1",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "X2U1S1P1",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "30",
+      "locator": "河长制排污许可",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B3U8S2P3",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B3U9S2P1",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "31",
+      "locator": "两会资料",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B3U3S1P1",
+          "weight": 0.4,
+          "role": "主考"
+        },
+        {
+          "point_id": "B3U5S2P2",
+          "weight": 0.3,
+          "role": "兼考"
+        },
+        {
+          "point_id": "B3U6S1P4",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "32",
+      "locator": "常备维和警队",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "X1U5S1P2",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "X1U3S1P4",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "33",
+      "locator": "共享单车",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B2U2S1P4",
+          "weight": 1,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "34",
+      "locator": "马太效应",
+      "confidence": "low",
+      "gap": "统编教材没有网络效应和需求方导致企业分化的独立考点。",
+      "links": [
+        {
+          "point_id": "B2U2S1P4",
+          "weight": 1,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "35",
+      "locator": "经济运行时段",
+      "confidence": "low",
+      "gap": "图13未抽出，统编教材没有凯恩斯主义与滞胀的独立考点。",
+      "links": [
+        {
+          "point_id": "B2U2S2P4",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B2U2S2P1",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "38(1)",
+      "locator": "公民参与回应",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B3U4S1P1",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B3U8S2P3",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "38(2)",
+      "locator": "外溢效应",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B2U3S2P8",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B2U3S1P5",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "38(3)",
+      "locator": "未来北京",
+      "confidence": "low",
+      "gap": "开放设问，哲学道理不唯一。",
+      "links": [
+        {
+          "point_id": "B4U2S2P3",
+          "weight": 0.4,
+          "role": "主考"
+        },
+        {
+          "point_id": "B4U3S1P4",
+          "weight": 0.3,
+          "role": "兼考"
+        },
+        {
+          "point_id": "B4U5S3P2",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "39(1)",
+      "locator": "需求弹性",
+      "confidence": "low",
+      "gap": "统编教材没有需求价格弹性的独立考点。",
+      "links": [
+        {
+          "point_id": "B2U2S1P4",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B2U4S1P9",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "41(3)",
+      "locator": "元青花传奇",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B4U8S2P1",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B4U8S2P2",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    }
+  ],
+  "points_fingerprint": "537551d1d9b7eeb09f297508b1508a34575ad41bcc241de1e7abcad837dd7f26",
+  "points": [
+    {
+      "point_id": "B2U2S1P4",
+      "name": "价格、供求、竞争机制",
+      "weight": 2.7,
+      "questions": [
+        "33",
+        "34",
+        "39(1)"
+      ]
+    },
+    {
+      "point_id": "B3U8S2P3",
+      "name": "建设法治政府",
+      "weight": 1.0,
+      "questions": [
+        "30",
+        "38(1)"
+      ]
+    },
+    {
+      "point_id": "B4U4S1P3",
+      "name": "实践是认识的来源和发展动力",
+      "weight": 1.0,
+      "questions": [
+        "28"
+      ]
+    },
+    {
+      "point_id": "B4U2S2P3",
+      "name": "人能够能动地认识和改造世界",
+      "weight": 0.9,
+      "questions": [
+        "27",
+        "38(3)"
+      ]
+    },
+    {
+      "point_id": "B2U2S2P4",
+      "name": "宏观调控的目标、任务与手段",
+      "weight": 0.7,
+      "questions": [
+        "35"
+      ]
+    },
+    {
+      "point_id": "B2U3S2P8",
+      "name": "乡村全面振兴与区域协调发展",
+      "weight": 0.7,
+      "questions": [
+        "38(2)"
+      ]
+    },
+    {
+      "point_id": "B3U7S2P1",
+      "name": "全面推进依法治国的总目标",
+      "weight": 0.7,
+      "questions": [
+        "29"
+      ]
+    },
+    {
+      "point_id": "X1U6S1P3",
+      "name": "生产力、利益追求与市场经济",
+      "weight": 0.7,
+      "questions": [
+        "26"
+      ]
+    },
+    {
+      "point_id": "B2U1S2P7",
+      "name": "企业经营成功的自身因素",
+      "weight": 0.5,
+      "questions": [
+        "24"
+      ]
+    },
+    {
+      "point_id": "B3U4S1P1",
+      "name": "全过程人民民主",
+      "weight": 0.5,
+      "questions": [
+        "38(1)"
+      ]
+    },
+    {
+      "point_id": "B3U9S2P1",
+      "name": "严格执法的内涵",
+      "weight": 0.5,
+      "questions": [
+        "30"
+      ]
+    },
+    {
+      "point_id": "B4U3S3P7",
+      "name": "具体问题具体分析",
+      "weight": 0.5,
+      "questions": [
+        "27"
+      ]
+    },
+    {
+      "point_id": "B4U6S3P1",
+      "name": "在劳动和奉献中创造人生价值",
+      "weight": 0.5,
+      "questions": [
+        "24"
+      ]
+    },
+    {
+      "point_id": "B4U7S2P1",
+      "name": "中华优秀传统文化的主要内容",
+      "weight": 0.5,
+      "questions": [
+        "25"
+      ]
+    },
+    {
+      "point_id": "B4U8S2P1",
+      "name": "文化交流推动文化发展",
+      "weight": 0.5,
+      "questions": [
+        "41(3)"
+      ]
+    },
+    {
+      "point_id": "B4U8S2P2",
+      "name": "文化交融是文化发展的必由之路",
+      "weight": 0.5,
+      "questions": [
+        "41(3)"
+      ]
+    },
+    {
+      "point_id": "X1U3S1P4",
+      "name": "中国推动世界和平与发展",
+      "weight": 0.5,
+      "questions": [
+        "32"
+      ]
+    },
+    {
+      "point_id": "X1U5S1P2",
+      "name": "宗旨、基本目标与和平共处五项原则",
+      "weight": 0.5,
+      "questions": [
+        "32"
+      ]
+    },
+    {
+      "point_id": "X3U8S1P1",
+      "name": "辩证思维的实质是矛盾分析",
+      "weight": 0.5,
+      "questions": [
+        "25"
+      ]
+    },
+    {
+      "point_id": "B3U3S1P1",
+      "name": "党的领导地位与领导方式（科学执政、民主执政、依法执政）",
+      "weight": 0.4,
+      "questions": [
+        "31"
+      ]
+    },
+    {
+      "point_id": "B2U2S2P1",
+      "name": "政府经济职能与宏观调控（市场监管、公共服务、财政政策）",
+      "weight": 0.3,
+      "questions": [
+        "35"
+      ]
+    },
+    {
+      "point_id": "B2U3S1P5",
+      "name": "协调发展",
+      "weight": 0.3,
+      "questions": [
+        "38(2)"
+      ]
+    },
+    {
+      "point_id": "B2U4S1P9",
+      "name": "居民收入增长与经济增长同步",
+      "weight": 0.3,
+      "questions": [
+        "39(1)"
+      ]
+    },
+    {
+      "point_id": "B3U5S2P2",
+      "name": "人民代表大会制度的含义",
+      "weight": 0.3,
+      "questions": [
+        "31"
+      ]
+    },
+    {
+      "point_id": "B3U6S1P4",
+      "name": "人民政协的性质",
+      "weight": 0.3,
+      "questions": [
+        "31"
+      ]
+    },
+    {
+      "point_id": "B4U3S1P4",
+      "name": "整体与部分的辩证关系",
+      "weight": 0.3,
+      "questions": [
+        "38(3)"
+      ]
+    },
+    {
+      "point_id": "B4U5S3P2",
+      "name": "人民群众是社会财富和社会变革的决定力量",
+      "weight": 0.3,
+      "questions": [
+        "38(3)"
+      ]
+    },
+    {
+      "point_id": "X1U6S1P1",
+      "name": "生产、贸易和金融全球化",
+      "weight": 0.3,
+      "questions": [
+        "26"
+      ]
+    },
+    {
+      "point_id": "X2U1S1P1",
+      "name": "民法典是社会生活的百科全书",
+      "weight": 0.3,
+      "questions": [
+        "29"
+      ]
+    }
+  ],
+  "updated": "2026-11-19"
+}

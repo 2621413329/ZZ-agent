@@ -1,0 +1,164 @@
+{
+  "paper_id": "SJ322006",
+  "title": "2014浙江高考文综政治试题及答案",
+  "source": "原卷/2014/2014_浙江_答案_322006.rar",
+  "year": 2014,
+  "region": "浙江",
+  "curriculum": "旧课标",
+  "status": "reviewed",
+  "questions": [
+    {
+      "no": "24",
+      "locator": "活鸡和鸡蛋",
+      "confidence": "high",
+      "links": [
+        {"point_id": "B2U2S1P4", "weight": 1, "role": "主考"}
+      ]
+    },
+    {
+      "no": "25",
+      "locator": "基本经济制度",
+      "confidence": "high",
+      "links": [
+        {"point_id": "B2U1S1P5", "weight": 0.7, "role": "主考"},
+        {"point_id": "B2U1S2P5", "weight": 0.3, "role": "兼考"}
+      ]
+    },
+    {
+      "no": "26",
+      "locator": "光伏产业补贴",
+      "confidence": "high",
+      "links": [
+        {"point_id": "B2U2S2P4", "weight": 1, "role": "主考"}
+      ]
+    },
+    {
+      "no": "27",
+      "locator": "善不积",
+      "confidence": "high",
+      "links": [
+        {"point_id": "B4U3S2P2", "weight": 0.7, "role": "主考"},
+        {"point_id": "B4U3S3P1", "weight": 0.3, "role": "兼考"}
+      ]
+    },
+    {
+      "no": "28",
+      "locator": "统一武器",
+      "confidence": "low",
+      "gap": "漫画《统一武器》未抽出，选项文字残缺。",
+      "links": [
+        {"point_id": "B4U3S1P4", "weight": 0.5, "role": "主考"},
+        {"point_id": "B4U4S1P1", "weight": 0.5, "role": "主考"}
+      ]
+    },
+    {
+      "no": "29",
+      "locator": "汉字载体",
+      "confidence": "high",
+      "links": [
+        {"point_id": "B4U7S1P2", "weight": 0.5, "role": "主考"},
+        {"point_id": "B4U5S2P1", "weight": 0.5, "role": "主考"}
+      ]
+    },
+    {
+      "no": "30",
+      "locator": "辨别音高",
+      "confidence": "high",
+      "links": [
+        {"point_id": "B4U4S2P2", "weight": 0.5, "role": "主考"},
+        {"point_id": "B4U4S1P4", "weight": 0.5, "role": "主考"}
+      ]
+    },
+    {
+      "no": "31",
+      "locator": "古村落",
+      "confidence": "high",
+      "links": [
+        {"point_id": "B4U8S1P3", "weight": 0.7, "role": "主考"},
+        {"point_id": "B4U7S2P4", "weight": 0.3, "role": "兼考"}
+      ]
+    },
+    {
+      "no": "32",
+      "locator": "行政体制改革",
+      "confidence": "high",
+      "links": [
+        {"point_id": "B2U2S2P1", "weight": 0.7, "role": "主考"},
+        {"point_id": "B3U8S2P3", "weight": 0.3, "role": "兼考"}
+      ]
+    },
+    {
+      "no": "33",
+      "locator": "英国下院议员",
+      "confidence": "high",
+      "links": [
+        {"point_id": "X1U1S2P5", "weight": 1, "role": "主考"}
+      ]
+    },
+    {
+      "no": "34",
+      "locator": "麦卡琴",
+      "confidence": "low",
+      "gap": "统编教材没有美国竞选捐款上限判例的独立考点。",
+      "links": [
+        {"point_id": "X1U1S3P2", "weight": 0.7, "role": "主考"},
+        {"point_id": "X1U1S3P4", "weight": 0.3, "role": "兼考"}
+      ]
+    },
+    {
+      "no": "35",
+      "locator": "克里米亚公投",
+      "confidence": "high",
+      "links": [
+        {"point_id": "X1U8S2P3", "weight": 0.7, "role": "主考"},
+        {"point_id": "X1U8S1P3", "weight": 0.3, "role": "兼考"}
+      ]
+    },
+    {
+      "no": "40(1)",
+      "locator": "五水共治",
+      "confidence": "low",
+      "gap": "生产总值与废水排放表、图未抽出。",
+      "links": [
+        {"point_id": "B2U3S1P6", "weight": 0.7, "role": "主考"},
+        {"point_id": "B2U3S2P3", "weight": 0.3, "role": "兼考"}
+      ]
+    },
+    {
+      "no": "40(2)",
+      "locator": "华丽转身",
+      "confidence": "high",
+      "links": [
+        {"point_id": "B2U1S2P7", "weight": 0.7, "role": "主考"},
+        {"point_id": "B2U3S1P4", "weight": 0.3, "role": "兼考"}
+      ]
+    },
+    {
+      "no": "40(3)",
+      "locator": "公民参与",
+      "confidence": "low",
+      "gap": "统编教材没有公民参与政治生活三项原则的独立表述。",
+      "links": [
+        {"point_id": "B3U8S1P2", "weight": 0.7, "role": "主考"},
+        {"point_id": "B3U7S2P3", "weight": 0.3, "role": "兼考"}
+      ]
+    },
+    {
+      "no": "41(1)",
+      "locator": "美食的创造",
+      "confidence": "high",
+      "links": [
+        {"point_id": "B4U2S2P3", "weight": 1, "role": "主考"}
+      ]
+    },
+    {
+      "no": "41(2)",
+      "locator": "美食文化",
+      "confidence": "high",
+      "links": [
+        {"point_id": "B4U7S1P3", "weight": 0.7, "role": "主考"},
+        {"point_id": "B4U7S1P1", "weight": 0.3, "role": "兼考"}
+      ]
+    }
+  ]
+}

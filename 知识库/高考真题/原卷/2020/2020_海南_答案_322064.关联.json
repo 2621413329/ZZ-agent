@@ -1,0 +1,834 @@
+{
+  "paper_id": "SJ322064",
+  "source_file": "原卷/2020/2020_海南_答案_322064.rar",
+  "title": "2020年海南省高考政治试题及答案",
+  "year": "2020",
+  "region": "海南",
+  "curriculum": "新教材",
+  "status": "reviewed",
+  "questions": [
+    {
+      "no": "1",
+      "locator": "人均GDP",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B1U4S1P1",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B2U3S2P1",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "2",
+      "locator": "黑金刚莲雾",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B2U3S1P4",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B2U2S1P4",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "3",
+      "locator": "返乡创业",
+      "confidence": "mid",
+      "links": [
+        {
+          "point_id": "B4U6S3P1",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B2U1S2P7",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ],
+      "gap": "没有就业观的独立考点，靠近劳动创造价值和自主经营。"
+    },
+    {
+      "no": "4",
+      "locator": "可支配收入",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B2U4S1P2",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B2U2S2P1",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "5",
+      "locator": "积极的财政",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B2U2S2P1",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B2U2S2P4",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "6",
+      "locator": "民主协商",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B3U6S3P3",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B3U4S1P1",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "7",
+      "locator": "积分银行",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B3U6S3P2",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B3U6S3P3",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "8",
+      "locator": "百姓点菜",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B3U6S3P3",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B3U8S2P2",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "9",
+      "locator": "失业补助",
+      "confidence": "mid",
+      "links": [
+        {
+          "point_id": "B2U4S2P1",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B3U2S1P3",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ],
+      "gap": "选项①残缺，靠近社会保障与对人民负责。"
+    },
+    {
+      "no": "10",
+      "locator": "互联网督查",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B3U8S2P3",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B3U8S1P2",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "11",
+      "locator": "中俄关系",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "X1U3S2P3",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "X1U3S2P1",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "12",
+      "locator": "中国东盟",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "X1U4S1P3",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "X1U8S3P3",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "13",
+      "locator": "绿色姨子军",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B4U7S3P3",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B4U7S3P2",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "14",
+      "locator": "中国马克思主义",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B1U3S2P5",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B4U1S3P4",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "15",
+      "locator": "天不变道",
+      "confidence": "mid",
+      "links": [
+        {
+          "point_id": "B4U1S2P5",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B4U3S2P1",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ],
+      "gap": "选项前半残缺，辩证法与形而上学这一对子仍可辨认。"
+    },
+    {
+      "no": "16",
+      "locator": "类星体氧气",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B4U2S1P5",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B4U2S2P3",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "17",
+      "locator": "黑洞照片",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B4U2S2P3",
+          "weight": 1,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "18",
+      "locator": "环岛铁路",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B4U4S1P2",
+          "weight": 1,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "19",
+      "locator": "橡胶精神",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B4U5S1P4",
+          "weight": 1,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "20",
+      "locator": "防疫工作",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B4U6S1P2",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B4U6S3P1",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "21",
+      "locator": "退出欧洲联盟",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "X1U1S2P3",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "X1U1S2P5",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "22",
+      "locator": "非洲自贸区",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "X1U8S3P4",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "X1U6S2P3",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "23",
+      "locator": "国家的本质",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "X1U1S1P2",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "X1U1S1P5",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "24",
+      "locator": "南繁育种",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B2U3S1P4",
+          "weight": 0.4,
+          "role": "主考"
+        },
+        {
+          "point_id": "B2U3S1P7",
+          "weight": 0.3,
+          "role": "兼考"
+        },
+        {
+          "point_id": "B2U3S1P9",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "25",
+      "locator": "更路簿",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B4U7S2P4",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B4U7S3P1",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "26(1)",
+      "locator": "特区立法权",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B3U9S1P1",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B3U5S1P3",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "26(2)",
+      "locator": "发扬创新",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B4U3S2P3",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B4U3S2P1",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    }
+  ],
+  "points_fingerprint": "537551d1d9b7eeb09f297508b1508a34575ad41bcc241de1e7abcad837dd7f26",
+  "points": [
+    {
+      "point_id": "B3U6S3P3",
+      "name": "基层的民主选举、协商、决策、管理、监督",
+      "weight": 1.7,
+      "questions": [
+        "6",
+        "7",
+        "8"
+      ]
+    },
+    {
+      "point_id": "B4U2S2P3",
+      "name": "人能够能动地认识和改造世界",
+      "weight": 1.3,
+      "questions": [
+        "16",
+        "17"
+      ]
+    },
+    {
+      "point_id": "B4U6S3P1",
+      "name": "在劳动和奉献中创造人生价值",
+      "weight": 1.2,
+      "questions": [
+        "3",
+        "20"
+      ]
+    },
+    {
+      "point_id": "B2U2S2P1",
+      "name": "政府经济职能与宏观调控（市场监管、公共服务、财政政策）",
+      "weight": 1.0,
+      "questions": [
+        "4",
+        "5"
+      ]
+    },
+    {
+      "point_id": "B4U4S1P2",
+      "name": "实践的含义与特点",
+      "weight": 1.0,
+      "questions": [
+        "18"
+      ]
+    },
+    {
+      "point_id": "B4U5S1P4",
+      "name": "社会意识的相对独立性",
+      "weight": 1.0,
+      "questions": [
+        "19"
+      ]
+    },
+    {
+      "point_id": "B2U3S1P4",
+      "name": "创新发展",
+      "weight": 0.9,
+      "questions": [
+        "2",
+        "24"
+      ]
+    },
+    {
+      "point_id": "B2U4S1P2",
+      "name": "初次分配与再分配（手段与环节的对应）",
+      "weight": 0.7,
+      "questions": [
+        "4"
+      ]
+    },
+    {
+      "point_id": "B2U4S2P1",
+      "name": "社会保障体系（社会保险的核心地位与多层次）",
+      "weight": 0.7,
+      "questions": [
+        "9"
+      ]
+    },
+    {
+      "point_id": "B3U6S3P2",
+      "name": "基层治理现代化（自治、法治、德治相结合）",
+      "weight": 0.7,
+      "questions": [
+        "7"
+      ]
+    },
+    {
+      "point_id": "B3U9S1P1",
+      "name": "科学立法（立法权限、立法质量、地方立法）",
+      "weight": 0.7,
+      "questions": [
+        "26(1)"
+      ]
+    },
+    {
+      "point_id": "B4U1S2P5",
+      "name": "唯心主义的两种形态与两个对子",
+      "weight": 0.7,
+      "questions": [
+        "15"
+      ]
+    },
+    {
+      "point_id": "B4U2S1P5",
+      "name": "世界的真正统一性在于物质性",
+      "weight": 0.7,
+      "questions": [
+        "16"
+      ]
+    },
+    {
+      "point_id": "B4U3S2P3",
+      "name": "辩证否定",
+      "weight": 0.7,
+      "questions": [
+        "26(2)"
+      ]
+    },
+    {
+      "point_id": "B4U7S3P3",
+      "name": "民族精神随时代发展而丰富",
+      "weight": 0.7,
+      "questions": [
+        "13"
+      ]
+    },
+    {
+      "point_id": "X1U1S1P2",
+      "name": "国家的阶级本质",
+      "weight": 0.7,
+      "questions": [
+        "23"
+      ]
+    },
+    {
+      "point_id": "X1U1S2P3",
+      "name": "民主共和制和君主立宪制",
+      "weight": 0.7,
+      "questions": [
+        "21"
+      ]
+    },
+    {
+      "point_id": "X1U3S2P3",
+      "name": "国家利益和国家实力起决定作用",
+      "weight": 0.7,
+      "questions": [
+        "11"
+      ]
+    },
+    {
+      "point_id": "X1U8S3P4",
+      "name": "非洲联盟联合自强",
+      "weight": 0.7,
+      "questions": [
+        "22"
+      ]
+    },
+    {
+      "point_id": "B4U3S2P1",
+      "name": "发展的实质与新事物必然战胜旧事物",
+      "weight": 0.6,
+      "questions": [
+        "15",
+        "26(2)"
+      ]
+    },
+    {
+      "point_id": "B1U3S2P5",
+      "name": "创立习近平新时代中国特色社会主义思想并进入新时代",
+      "weight": 0.5,
+      "questions": [
+        "14"
+      ]
+    },
+    {
+      "point_id": "B1U4S1P1",
+      "name": "新时代的历史方位与五方面内涵",
+      "weight": 0.5,
+      "questions": [
+        "1"
+      ]
+    },
+    {
+      "point_id": "B2U2S1P4",
+      "name": "价格、供求、竞争机制",
+      "weight": 0.5,
+      "questions": [
+        "2"
+      ]
+    },
+    {
+      "point_id": "B2U3S2P1",
+      "name": "高质量发展是首要任务",
+      "weight": 0.5,
+      "questions": [
+        "1"
+      ]
+    },
+    {
+      "point_id": "B3U8S1P2",
+      "name": "尊重和保障公民权利、规范国家权力",
+      "weight": 0.5,
+      "questions": [
+        "10"
+      ]
+    },
+    {
+      "point_id": "B3U8S2P3",
+      "name": "建设法治政府",
+      "weight": 0.5,
+      "questions": [
+        "10"
+      ]
+    },
+    {
+      "point_id": "B4U1S3P4",
+      "name": "马克思主义中国化时代化的理论成果",
+      "weight": 0.5,
+      "questions": [
+        "14"
+      ]
+    },
+    {
+      "point_id": "B4U6S1P2",
+      "name": "价值观的导向作用",
+      "weight": 0.5,
+      "questions": [
+        "20"
+      ]
+    },
+    {
+      "point_id": "B4U7S2P4",
+      "name": "中华优秀传统文化的当代价值",
+      "weight": 0.5,
+      "questions": [
+        "25"
+      ]
+    },
+    {
+      "point_id": "B4U7S3P1",
+      "name": "创造性转化与创新性发展",
+      "weight": 0.5,
+      "questions": [
+        "25"
+      ]
+    },
+    {
+      "point_id": "X1U4S1P3",
+      "name": "合作与共赢",
+      "weight": 0.5,
+      "questions": [
+        "12"
+      ]
+    },
+    {
+      "point_id": "X1U8S3P3",
+      "name": "东盟共同体",
+      "weight": 0.5,
+      "questions": [
+        "12"
+      ]
+    },
+    {
+      "point_id": "B2U1S2P7",
+      "name": "企业经营成功的自身因素",
+      "weight": 0.3,
+      "questions": [
+        "3"
+      ]
+    },
+    {
+      "point_id": "B2U2S2P4",
+      "name": "宏观调控的目标、任务与手段",
+      "weight": 0.3,
+      "questions": [
+        "5"
+      ]
+    },
+    {
+      "point_id": "B2U3S1P7",
+      "name": "开放发展",
+      "weight": 0.3,
+      "questions": [
+        "24"
+      ]
+    },
+    {
+      "point_id": "B2U3S1P9",
+      "name": "新发展理念是有机整体",
+      "weight": 0.3,
+      "questions": [
+        "24"
+      ]
+    },
+    {
+      "point_id": "B3U2S1P3",
+      "name": "根本立场、根本宗旨与三个务必",
+      "weight": 0.3,
+      "questions": [
+        "9"
+      ]
+    },
+    {
+      "point_id": "B3U4S1P1",
+      "name": "全过程人民民主",
+      "weight": 0.3,
+      "questions": [
+        "6"
+      ]
+    },
+    {
+      "point_id": "B3U5S1P3",
+      "name": "全国人大常委会与专门委员会",
+      "weight": 0.3,
+      "questions": [
+        "26(1)"
+      ]
+    },
+    {
+      "point_id": "B3U8S2P2",
+      "name": "公开公正、智能高效、廉洁诚信、人民满意",
+      "weight": 0.3,
+      "questions": [
+        "8"
+      ]
+    },
+    {
+      "point_id": "B4U7S3P2",
+      "name": "中华民族精神的内涵",
+      "weight": 0.3,
+      "questions": [
+        "13"
+      ]
+    },
+    {
+      "point_id": "X1U1S1P5",
+      "name": "民主与专政相互统一",
+      "weight": 0.3,
+      "questions": [
+        "23"
+      ]
+    },
+    {
+      "point_id": "X1U1S2P5",
+      "name": "议会制",
+      "weight": 0.3,
+      "questions": [
+        "21"
+      ]
+    },
+    {
+      "point_id": "X1U3S2P1",
+      "name": "国际关系的内容与基本形式",
+      "weight": 0.3,
+      "questions": [
+        "11"
+      ]
+    },
+    {
+      "point_id": "X1U6S2P3",
+      "name": "开放、包容、普惠、平衡、共赢",
+      "weight": 0.3,
+      "questions": [
+        "22"
+      ]
+    }
+  ],
+  "updated": "2026-11-19"
+}

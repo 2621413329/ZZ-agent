@@ -1,0 +1,542 @@
+{
+  "paper_id": "SJ321951",
+  "title": "2009年高考试题(天津卷)文综政治(word答案)",
+  "source": "原卷/2009/2009_天津_答案_321951.rar",
+  "year": "2009",
+  "region": "天津",
+  "curriculum": "旧课标",
+  "status": "reviewed",
+  "questions": [
+    {
+      "no": "1",
+      "locator": "新医改方案",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B2U4S2P2",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B2U4S1P11",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "2",
+      "locator": "家电下乡",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B2U1S2P7",
+          "weight": 1,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "3",
+      "locator": "汽车需求量",
+      "confidence": "low",
+      "gap": "需求曲线图未抽出。",
+      "links": [
+        {
+          "point_id": "B2U2S1P4",
+          "weight": 1,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "4",
+      "locator": "丝瓜南瓜",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B4U3S3P6",
+          "weight": 1,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "5",
+      "locator": "漫画赛跑",
+      "confidence": "low",
+      "gap": "漫画《赛跑》未抽出。",
+      "links": [
+        {
+          "point_id": "B4U6S3P3",
+          "weight": 1,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "6",
+      "locator": "改造方案",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B4U3S2P3",
+          "weight": 1,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "7",
+      "locator": "网友发帖",
+      "confidence": "low",
+      "gap": "统编教材没有社情民意反映制度的独立考点。",
+      "links": [
+        {
+          "point_id": "B3U6S3P3",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B3U8S2P2",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "8",
+      "locator": "学习型政党",
+      "confidence": "low",
+      "gap": "统编教材没有学习型政党建设的独立考点。",
+      "links": [
+        {
+          "point_id": "B3U2S2P6",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B3U2S1P2",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "9",
+      "locator": "读书活动",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B4U7S1P3",
+          "weight": 1,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "10",
+      "locator": "格萨尔王传",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B4U8S1P1",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B3U6S2P3",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "11",
+      "locator": "各民族文化",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B4U7S2P2",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B4U8S1P1",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "12(1)",
+      "locator": "图反映现象",
+      "confidence": "low",
+      "gap": "图2、图3未抽出。",
+      "links": [
+        {
+          "point_id": "B2U2S1P4",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B2U2S2P4",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "12(2)",
+      "locator": "促进经济增长",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B2U2S2P4",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B2U3S2P4",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "13",
+      "locator": "基本态势",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B2U2S2P2",
+          "weight": 0.4,
+          "role": "主考"
+        },
+        {
+          "point_id": "B2U1S1P5",
+          "weight": 0.3,
+          "role": "主考"
+        },
+        {
+          "point_id": "B2U2S2P4",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "14(1)",
+      "locator": "哲学道理",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B4U5S3P4",
+          "weight": 0.4,
+          "role": "主考"
+        },
+        {
+          "point_id": "B4U2S2P3",
+          "weight": 0.3,
+          "role": "兼考"
+        },
+        {
+          "point_id": "B4U3S3P5",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "14(2)",
+      "locator": "为人民服务",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B3U8S2P3",
+          "weight": 0.4,
+          "role": "主考"
+        },
+        {
+          "point_id": "B2U2S2P1",
+          "weight": 0.3,
+          "role": "主考"
+        },
+        {
+          "point_id": "B3U6S3P3",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "15(1)",
+      "locator": "传统美德",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B4U7S3P1",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B4U7S2P4",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "15(2)",
+      "locator": "大公无私",
+      "confidence": "low",
+      "gap": "统编教材没有大公无私与先公后私之争的独立考点。",
+      "links": [
+        {
+          "point_id": "B4U6S1P1",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B4U6S2P3",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    }
+  ],
+  "source_file": "原卷/2009/2009_天津_答案_321951.rar",
+  "points_fingerprint": "537551d1d9b7eeb09f297508b1508a34575ad41bcc241de1e7abcad837dd7f26",
+  "points": [
+    {
+      "point_id": "B2U2S1P4",
+      "name": "价格、供求、竞争机制",
+      "weight": 1.5,
+      "questions": [
+        "3",
+        "12(1)"
+      ]
+    },
+    {
+      "point_id": "B2U2S2P4",
+      "name": "宏观调控的目标、任务与手段",
+      "weight": 1.5,
+      "questions": [
+        "12(1)",
+        "12(2)",
+        "13"
+      ]
+    },
+    {
+      "point_id": "B2U1S2P7",
+      "name": "企业经营成功的自身因素",
+      "weight": 1.0,
+      "questions": [
+        "2"
+      ]
+    },
+    {
+      "point_id": "B3U6S3P3",
+      "name": "基层的民主选举、协商、决策、管理、监督",
+      "weight": 1.0,
+      "questions": [
+        "7",
+        "14(2)"
+      ]
+    },
+    {
+      "point_id": "B4U3S2P3",
+      "name": "辩证否定",
+      "weight": 1.0,
+      "questions": [
+        "6"
+      ]
+    },
+    {
+      "point_id": "B4U3S3P6",
+      "name": "两点论与重点论相统一",
+      "weight": 1.0,
+      "questions": [
+        "4"
+      ]
+    },
+    {
+      "point_id": "B4U6S3P3",
+      "name": "在砥砺自我中创造和实现价值",
+      "weight": 1.0,
+      "questions": [
+        "5"
+      ]
+    },
+    {
+      "point_id": "B4U7S1P3",
+      "name": "文化的功能",
+      "weight": 1.0,
+      "questions": [
+        "9"
+      ]
+    },
+    {
+      "point_id": "B4U8S1P1",
+      "name": "民族文化是民族的独特标识",
+      "weight": 1.0,
+      "questions": [
+        "10",
+        "11"
+      ]
+    },
+    {
+      "point_id": "B2U4S2P2",
+      "name": "社会保障的地位与作用",
+      "weight": 0.7,
+      "questions": [
+        "1"
+      ]
+    },
+    {
+      "point_id": "B3U2S2P6",
+      "name": "共产党员的先锋模范作用",
+      "weight": 0.7,
+      "questions": [
+        "8"
+      ]
+    },
+    {
+      "point_id": "B4U6S1P1",
+      "name": "人的价值在于对社会的贡献",
+      "weight": 0.7,
+      "questions": [
+        "15(2)"
+      ]
+    },
+    {
+      "point_id": "B4U7S2P2",
+      "name": "源远流长、博大精深与五个突出特性",
+      "weight": 0.7,
+      "questions": [
+        "11"
+      ]
+    },
+    {
+      "point_id": "B4U7S2P4",
+      "name": "中华优秀传统文化的当代价值",
+      "weight": 0.5,
+      "questions": [
+        "15(1)"
+      ]
+    },
+    {
+      "point_id": "B4U7S3P1",
+      "name": "创造性转化与创新性发展",
+      "weight": 0.5,
+      "questions": [
+        "15(1)"
+      ]
+    },
+    {
+      "point_id": "B2U2S2P2",
+      "name": "社会主义市场经济体制与党的领导",
+      "weight": 0.4,
+      "questions": [
+        "13"
+      ]
+    },
+    {
+      "point_id": "B3U8S2P3",
+      "name": "建设法治政府",
+      "weight": 0.4,
+      "questions": [
+        "14(2)"
+      ]
+    },
+    {
+      "point_id": "B4U5S3P4",
+      "name": "党的群众路线",
+      "weight": 0.4,
+      "questions": [
+        "14(1)"
+      ]
+    },
+    {
+      "point_id": "B2U1S1P5",
+      "name": "公有制为主体、多种所有制经济共同发展",
+      "weight": 0.3,
+      "questions": [
+        "13"
+      ]
+    },
+    {
+      "point_id": "B2U2S2P1",
+      "name": "政府经济职能与宏观调控（市场监管、公共服务、财政政策）",
+      "weight": 0.3,
+      "questions": [
+        "14(2)"
+      ]
+    },
+    {
+      "point_id": "B2U3S2P4",
+      "name": "构建新发展格局",
+      "weight": 0.3,
+      "questions": [
+        "12(2)"
+      ]
+    },
+    {
+      "point_id": "B2U4S1P11",
+      "name": "共同富裕的含义",
+      "weight": 0.3,
+      "questions": [
+        "1"
+      ]
+    },
+    {
+      "point_id": "B3U2S1P2",
+      "name": "党的性质",
+      "weight": 0.3,
+      "questions": [
+        "8"
+      ]
+    },
+    {
+      "point_id": "B3U6S2P3",
+      "name": "民族平等、民族团结、各民族共同繁荣",
+      "weight": 0.3,
+      "questions": [
+        "10"
+      ]
+    },
+    {
+      "point_id": "B3U8S2P2",
+      "name": "公开公正、智能高效、廉洁诚信、人民满意",
+      "weight": 0.3,
+      "questions": [
+        "7"
+      ]
+    },
+    {
+      "point_id": "B4U2S2P3",
+      "name": "人能够能动地认识和改造世界",
+      "weight": 0.3,
+      "questions": [
+        "14(1)"
+      ]
+    },
+    {
+      "point_id": "B4U3S3P5",
+      "name": "主要矛盾与矛盾的主要方面",
+      "weight": 0.3,
+      "questions": [
+        "14(1)"
+      ]
+    },
+    {
+      "point_id": "B4U6S2P3",
+      "name": "站在最广大人民的立场上",
+      "weight": 0.3,
+      "questions": [
+        "15(2)"
+      ]
+    }
+  ],
+  "updated": "2026-11-19"
+}

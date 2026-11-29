@@ -1,0 +1,400 @@
+{
+  "paper_id": "SJ302453",
+  "source_file": "原卷/2017/2017_北京海淀_答案_302453.rar",
+  "title": "2017年海淀区高三下学期文科综合期中试题及答案",
+  "year": "2017",
+  "region": "北京海淀",
+  "curriculum": "旧课标",
+  "status": "reviewed",
+  "questions": [
+    {
+      "no": "24",
+      "locator": "手写书信",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B4U7S1P3",
+          "weight": 1,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "25",
+      "locator": "五福追求",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B4U7S3P1",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B4U6S1P3",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "26",
+      "locator": "整体的功能",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B4U3S1P4",
+          "weight": 1,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "27",
+      "locator": "虚实相生",
+      "confidence": "low",
+      "links": [
+        {
+          "point_id": "B4U3S3P1",
+          "weight": 1,
+          "role": "主考"
+        }
+      ],
+      "gap": "选项在图中，未抽出。"
+    },
+    {
+      "no": "28",
+      "locator": "题干未抽出",
+      "confidence": "low",
+      "links": [],
+      "gap": "题干未抽出，不能判断考点。"
+    },
+    {
+      "no": "29",
+      "locator": "帕累托改进",
+      "confidence": "low",
+      "links": [
+        {
+          "point_id": "B2U2S1P2",
+          "weight": 1,
+          "role": "主考"
+        }
+      ],
+      "gap": "没有帕累托改进和分享经济的独立考点，只按资源配置对应。"
+    },
+    {
+      "no": "30",
+      "locator": "家庭资产象限",
+      "confidence": "low",
+      "links": [
+        {
+          "point_id": "B2U4S1P1",
+          "weight": 1,
+          "role": "主考"
+        }
+      ],
+      "gap": "象限图未抽出，没有家庭理财配置的独立考点。"
+    },
+    {
+      "no": "31",
+      "locator": "经济自由主义",
+      "confidence": "low",
+      "links": [
+        {
+          "point_id": "B2U2S1P2",
+          "weight": 1,
+          "role": "主考"
+        }
+      ],
+      "gap": "没有经济自由主义流派的独立考点，只按市场配置资源对应。"
+    },
+    {
+      "no": "32",
+      "locator": "我来国务院",
+      "confidence": "mid",
+      "links": [
+        {
+          "point_id": "B3U4S1P1",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B3U6S3P3",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ],
+      "gap": "没有民主广泛性真实性的独立考点。"
+    },
+    {
+      "no": "33",
+      "locator": "代表监督内刊",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B3U5S1P4",
+          "weight": 1,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "34",
+      "locator": "一带一路倡议",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "X1U7S2P3",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "X1U4S1P3",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "35",
+      "locator": "权力制约权力",
+      "confidence": "low",
+      "links": [
+        {
+          "point_id": "B3U8S1P2",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "X1U1S2P6",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ],
+      "gap": "没有三权分立的独立考点。"
+    },
+    {
+      "no": "38(1)",
+      "locator": "电子一条街",
+      "confidence": "low",
+      "links": [
+        {
+          "point_id": "B2U2S1P2",
+          "weight": 1,
+          "role": "主考"
+        }
+      ],
+      "gap": "中关村电子一条街变化的材料未抽出。"
+    },
+    {
+      "no": "38(2)",
+      "locator": "智慧社区",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B3U6S3P2",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B3U6S3P3",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "38(3)",
+      "locator": "古老街道",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B4U3S3P7",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B4U3S3P6",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "38(4)",
+      "locator": "展现中华文化",
+      "confidence": "mid",
+      "links": [
+        {
+          "point_id": "B4U7S2P2",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B4U8S1P3",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ],
+      "gap": "开放设问，海报只要求展现中华文化魅力。"
+    }
+  ],
+  "points_fingerprint": "537551d1d9b7eeb09f297508b1508a34575ad41bcc241de1e7abcad837dd7f26",
+  "points": [
+    {
+      "point_id": "B2U2S1P2",
+      "name": "资源配置与两种基本手段",
+      "weight": 3.0,
+      "questions": [
+        "29",
+        "31",
+        "38(1)"
+      ]
+    },
+    {
+      "point_id": "B2U4S1P1",
+      "name": "居民收入来源（劳动性、财产性、经营性、转移性）",
+      "weight": 1.0,
+      "questions": [
+        "30"
+      ]
+    },
+    {
+      "point_id": "B3U5S1P4",
+      "name": "人大代表的产生与职责",
+      "weight": 1.0,
+      "questions": [
+        "33"
+      ]
+    },
+    {
+      "point_id": "B4U3S1P4",
+      "name": "整体与部分的辩证关系",
+      "weight": 1.0,
+      "questions": [
+        "26"
+      ]
+    },
+    {
+      "point_id": "B4U3S3P1",
+      "name": "矛盾的同一性和斗争性",
+      "weight": 1.0,
+      "questions": [
+        "27"
+      ]
+    },
+    {
+      "point_id": "B4U7S1P3",
+      "name": "文化的功能",
+      "weight": 1.0,
+      "questions": [
+        "24"
+      ]
+    },
+    {
+      "point_id": "B3U4S1P1",
+      "name": "全过程人民民主",
+      "weight": 0.7,
+      "questions": [
+        "32"
+      ]
+    },
+    {
+      "point_id": "B3U6S3P2",
+      "name": "基层治理现代化（自治、法治、德治相结合）",
+      "weight": 0.7,
+      "questions": [
+        "38(2)"
+      ]
+    },
+    {
+      "point_id": "B3U8S1P2",
+      "name": "尊重和保障公民权利、规范国家权力",
+      "weight": 0.7,
+      "questions": [
+        "35"
+      ]
+    },
+    {
+      "point_id": "B4U3S3P7",
+      "name": "具体问题具体分析",
+      "weight": 0.7,
+      "questions": [
+        "38(3)"
+      ]
+    },
+    {
+      "point_id": "B4U7S2P2",
+      "name": "源远流长、博大精深与五个突出特性",
+      "weight": 0.7,
+      "questions": [
+        "38(4)"
+      ]
+    },
+    {
+      "point_id": "B4U7S3P1",
+      "name": "创造性转化与创新性发展",
+      "weight": 0.7,
+      "questions": [
+        "25"
+      ]
+    },
+    {
+      "point_id": "B3U6S3P3",
+      "name": "基层的民主选举、协商、决策、管理、监督",
+      "weight": 0.6,
+      "questions": [
+        "32",
+        "38(2)"
+      ]
+    },
+    {
+      "point_id": "X1U4S1P3",
+      "name": "合作与共赢",
+      "weight": 0.5,
+      "questions": [
+        "34"
+      ]
+    },
+    {
+      "point_id": "X1U7S2P3",
+      "name": "共建“一带一路”分享发展机遇",
+      "weight": 0.5,
+      "questions": [
+        "34"
+      ]
+    },
+    {
+      "point_id": "B4U3S3P6",
+      "name": "两点论与重点论相统一",
+      "weight": 0.3,
+      "questions": [
+        "38(3)"
+      ]
+    },
+    {
+      "point_id": "B4U6S1P3",
+      "name": "培育和践行社会主义核心价值观",
+      "weight": 0.3,
+      "questions": [
+        "25"
+      ]
+    },
+    {
+      "point_id": "B4U8S1P3",
+      "name": "文化多样性及其态度",
+      "weight": 0.3,
+      "questions": [
+        "38(4)"
+      ]
+    },
+    {
+      "point_id": "X1U1S2P6",
+      "name": "总统制与半总统制",
+      "weight": 0.3,
+      "questions": [
+        "35"
+      ]
+    }
+  ],
+  "updated": "2026-11-19"
+}

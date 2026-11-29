@@ -1,0 +1,537 @@
+{
+  "paper_id": "SJ322023",
+  "title": "2016年全国统一高考政治试卷（新课标ⅰ）（含解析版）",
+  "source": "原卷/2016/2016_新课标Ⅰ_含解析版_322023.rar",
+  "year": "2016",
+  "region": "新课标Ⅰ",
+  "curriculum": "旧课标",
+  "status": "reviewed",
+  "questions": [
+    {
+      "no": "1",
+      "locator": "互补品战略",
+      "confidence": "low",
+      "gap": "统编教材没有互补品经营战略的独立考点。",
+      "links": [
+        {
+          "point_id": "B2U2S1P4",
+          "weight": 1,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "2",
+      "locator": "养老保险",
+      "confidence": "low",
+      "gap": "统编教材没有养老保险基金投资组合的独立考点。",
+      "links": [
+        {
+          "point_id": "B2U4S2P10",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B2U4S2P1",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "3",
+      "locator": "生产补贴",
+      "confidence": "low",
+      "gap": "补贴前后供给曲线图未抽出。",
+      "links": [
+        {
+          "point_id": "B2U2S1P4",
+          "weight": 1,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "4",
+      "locator": "通货紧缩",
+      "confidence": "low",
+      "gap": "统编教材没有通货紧缩传导路径的独立考点。",
+      "links": [
+        {
+          "point_id": "B2U2S1P4",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B2U2S2P4",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "5",
+      "locator": "社区",
+      "confidence": "low",
+      "gap": "题干开头未抽出。",
+      "links": [
+        {
+          "point_id": "B3U6S3P1",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B3U6S3P2",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "6",
+      "locator": "特赦令",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B3U5S1P3",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B3U5S1P1",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "7",
+      "locator": "双语法官",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B3U6S2P3",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B3U9S3P2",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "8",
+      "locator": "华阴老腔",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B4U7S3P1",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B4U9S2P2",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "9",
+      "locator": "新型智库",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B4U4S2P3",
+          "weight": 1,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "10",
+      "locator": "七分成绩",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B4U3S3P5",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B4U3S3P6",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "11",
+      "locator": "和谐劳动关系",
+      "confidence": "low",
+      "gap": "统编教材没有劳动关系矛盾的独立考点。",
+      "links": [
+        {
+          "point_id": "B4U5S2P2",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B4U5S2P4",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "12",
+      "locator": "学习先进经验",
+      "confidence": "low",
+      "gap": "漫画《学习先进经验》未抽出。",
+      "links": [
+        {
+          "point_id": "B4U3S3P7",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B4U3S1P3",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "13(1)",
+      "locator": "一带一路",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "X1U7S2P3",
+          "weight": 0.4,
+          "role": "主考"
+        },
+        {
+          "point_id": "X1U4S1P3",
+          "weight": 0.3,
+          "role": "主考"
+        },
+        {
+          "point_id": "X1U5S1P2",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "13(2)",
+      "locator": "产能合作",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B2U3S2P9",
+          "weight": 0.4,
+          "role": "主考"
+        },
+        {
+          "point_id": "X1U6S2P1",
+          "weight": 0.3,
+          "role": "主考"
+        },
+        {
+          "point_id": "X1U6S2P3",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "14(1)",
+      "locator": "守护英雄",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B4U7S3P4",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B4U6S1P2",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "14(2)",
+      "locator": "学习英雄",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B4U6S3P1",
+          "weight": 0.4,
+          "role": "主考"
+        },
+        {
+          "point_id": "B4U6S3P3",
+          "weight": 0.3,
+          "role": "兼考"
+        },
+        {
+          "point_id": "B4U6S1P1",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    }
+  ],
+  "source_file": "原卷/2016/2016_新课标Ⅰ_含解析版_322023.rar",
+  "points_fingerprint": "537551d1d9b7eeb09f297508b1508a34575ad41bcc241de1e7abcad837dd7f26",
+  "points": [
+    {
+      "point_id": "B2U2S1P4",
+      "name": "价格、供求、竞争机制",
+      "weight": 2.5,
+      "questions": [
+        "1",
+        "3",
+        "4"
+      ]
+    },
+    {
+      "point_id": "B4U4S2P3",
+      "name": "追求真理是一个过程",
+      "weight": 1.0,
+      "questions": [
+        "9"
+      ]
+    },
+    {
+      "point_id": "B2U4S2P10",
+      "name": "全国社会保障基金",
+      "weight": 0.7,
+      "questions": [
+        "2"
+      ]
+    },
+    {
+      "point_id": "B3U5S1P3",
+      "name": "全国人大常委会与专门委员会",
+      "weight": 0.7,
+      "questions": [
+        "6"
+      ]
+    },
+    {
+      "point_id": "B3U6S2P3",
+      "name": "民族平等、民族团结、各民族共同繁荣",
+      "weight": 0.7,
+      "questions": [
+        "7"
+      ]
+    },
+    {
+      "point_id": "B4U3S3P5",
+      "name": "主要矛盾与矛盾的主要方面",
+      "weight": 0.7,
+      "questions": [
+        "10"
+      ]
+    },
+    {
+      "point_id": "B4U5S2P2",
+      "name": "生产关系一定要适应生产力状况",
+      "weight": 0.7,
+      "questions": [
+        "11"
+      ]
+    },
+    {
+      "point_id": "B4U7S3P1",
+      "name": "创造性转化与创新性发展",
+      "weight": 0.7,
+      "questions": [
+        "8"
+      ]
+    },
+    {
+      "point_id": "B4U7S3P4",
+      "name": "弘扬和培育民族精神",
+      "weight": 0.7,
+      "questions": [
+        "14(1)"
+      ]
+    },
+    {
+      "point_id": "B2U2S2P4",
+      "name": "宏观调控的目标、任务与手段",
+      "weight": 0.5,
+      "questions": [
+        "4"
+      ]
+    },
+    {
+      "point_id": "B3U6S3P1",
+      "name": "村委会/居委会的性质（基层群众性自治组织，非基层政权）",
+      "weight": 0.5,
+      "questions": [
+        "5"
+      ]
+    },
+    {
+      "point_id": "B3U6S3P2",
+      "name": "基层治理现代化（自治、法治、德治相结合）",
+      "weight": 0.5,
+      "questions": [
+        "5"
+      ]
+    },
+    {
+      "point_id": "B4U3S1P3",
+      "name": "联系的多样性",
+      "weight": 0.5,
+      "questions": [
+        "12"
+      ]
+    },
+    {
+      "point_id": "B4U3S3P7",
+      "name": "具体问题具体分析",
+      "weight": 0.5,
+      "questions": [
+        "12"
+      ]
+    },
+    {
+      "point_id": "B2U3S2P9",
+      "name": "扩大高水平对外开放",
+      "weight": 0.4,
+      "questions": [
+        "13(2)"
+      ]
+    },
+    {
+      "point_id": "B4U6S3P1",
+      "name": "在劳动和奉献中创造人生价值",
+      "weight": 0.4,
+      "questions": [
+        "14(2)"
+      ]
+    },
+    {
+      "point_id": "X1U7S2P3",
+      "name": "共建“一带一路”分享发展机遇",
+      "weight": 0.4,
+      "questions": [
+        "13(1)"
+      ]
+    },
+    {
+      "point_id": "B2U4S2P1",
+      "name": "社会保障体系（社会保险的核心地位与多层次）",
+      "weight": 0.3,
+      "questions": [
+        "2"
+      ]
+    },
+    {
+      "point_id": "B3U5S1P1",
+      "name": "全国人大的职权（立法权、决定权、任免权、监督权）与人大代表的权利（表决权等）",
+      "weight": 0.3,
+      "questions": [
+        "6"
+      ]
+    },
+    {
+      "point_id": "B3U9S3P2",
+      "name": "推进公正司法",
+      "weight": 0.3,
+      "questions": [
+        "7"
+      ]
+    },
+    {
+      "point_id": "B4U3S3P6",
+      "name": "两点论与重点论相统一",
+      "weight": 0.3,
+      "questions": [
+        "10"
+      ]
+    },
+    {
+      "point_id": "B4U5S2P4",
+      "name": "社会发展的总趋势",
+      "weight": 0.3,
+      "questions": [
+        "11"
+      ]
+    },
+    {
+      "point_id": "B4U6S1P1",
+      "name": "人的价值在于对社会的贡献",
+      "weight": 0.3,
+      "questions": [
+        "14(2)"
+      ]
+    },
+    {
+      "point_id": "B4U6S1P2",
+      "name": "价值观的导向作用",
+      "weight": 0.3,
+      "questions": [
+        "14(1)"
+      ]
+    },
+    {
+      "point_id": "B4U6S3P3",
+      "name": "在砥砺自我中创造和实现价值",
+      "weight": 0.3,
+      "questions": [
+        "14(2)"
+      ]
+    },
+    {
+      "point_id": "B4U9S2P2",
+      "name": "坚持以人民为中心的创作导向",
+      "weight": 0.3,
+      "questions": [
+        "8"
+      ]
+    },
+    {
+      "point_id": "X1U4S1P3",
+      "name": "合作与共赢",
+      "weight": 0.3,
+      "questions": [
+        "13(1)"
+      ]
+    },
+    {
+      "point_id": "X1U5S1P2",
+      "name": "宗旨、基本目标与和平共处五项原则",
+      "weight": 0.3,
+      "questions": [
+        "13(1)"
+      ]
+    },
+    {
+      "point_id": "X1U6S2P1",
+      "name": "两个市场、两种资源",
+      "weight": 0.3,
+      "questions": [
+        "13(2)"
+      ]
+    },
+    {
+      "point_id": "X1U6S2P3",
+      "name": "开放、包容、普惠、平衡、共赢",
+      "weight": 0.3,
+      "questions": [
+        "13(2)"
+      ]
+    }
+  ],
+  "updated": "2026-11-19"
+}

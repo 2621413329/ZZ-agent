@@ -1,0 +1,666 @@
+{
+  "paper_id": "SJ323778",
+  "source_file": "原卷/2022/2022_湖南_原卷版_323778.rar",
+  "title": "2022年湖南高考政治试题（原卷版）",
+  "year": "2022",
+  "region": "湖南",
+  "curriculum": "新教材",
+  "status": "reviewed",
+  "questions": [
+    {
+      "no": "1",
+      "locator": "轮胎数字化转型",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B2U1S2P7",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B2U2S1P4",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "2",
+      "locator": "资本规范发展",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B2U2S1P1",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B2U2S1P6",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "3",
+      "locator": "股份合作社",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B2U1S2P4",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B2U4S1P11",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "4",
+      "locator": "内在联系",
+      "confidence": "low",
+      "gap": "统一大市场与市场经济体制的关系图未抽出，具体环节无法核对。",
+      "links": [
+        {
+          "point_id": "B2U2S1P6",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B2U2S2P2",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "5",
+      "locator": "避暑民宿",
+      "confidence": "low",
+      "gap": "供给需求曲线图未抽出，只能按题干的季节性需求变化挂价格机制。",
+      "links": [
+        {
+          "point_id": "B2U2S1P4",
+          "weight": 1,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "6",
+      "locator": "社区提案",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B3U6S3P3",
+          "weight": 1,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "7",
+      "locator": "反向扫码",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B3U8S2P2",
+          "weight": 1,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "8",
+      "locator": "执法检查",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B3U5S1P1",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B3U8S1P1",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "9",
+      "locator": "中国青年行动",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "X1U5S2P1",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "X1U4S1P3",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "10",
+      "locator": "觉醒年代",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B3U2S1P1",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B4U7S3P2",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "11",
+      "locator": "湘桂古道",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B4U7S1P2",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B4U7S2P4",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "12",
+      "locator": "人生如天气",
+      "confidence": "low",
+      "gap": "漫画画面未抽出，标题只提示可预料与出乎意料，挂能动认识和规律。",
+      "links": [
+        {
+          "point_id": "B4U2S2P3",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B4U2S2P2",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "13",
+      "locator": "瓷器颜色",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B4U3S3P4",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B4U3S3P3",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "14",
+      "locator": "历史前进的车轮",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B4U3S2P4",
+          "weight": 1,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "15",
+      "locator": "生产方式交换方式",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B4U5S2P1",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B4U5S2P3",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "16",
+      "locator": "短道速滑",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B4U6S3P1",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B4U6S3P2",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "17(1)",
+      "locator": "居民消费率",
+      "confidence": "low",
+      "gap": "2001—2020年居民消费率折线图未抽出，只保留与若干国家的对照表。",
+      "links": [
+        {
+          "point_id": "B2U3S2P4",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B2U4S1P9",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "17(2)",
+      "locator": "促进消费",
+      "confidence": "mid",
+      "gap": "教材没有消费券和促消费政策的独立考点，减税、补贴和发放消费券靠近财政手段和扩大内需。",
+      "links": [
+        {
+          "point_id": "B2U2S2P1",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B2U3S2P4",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "18",
+      "locator": "网络征求意见",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B3U4S1P1",
+          "weight": 0.4,
+          "role": "主考"
+        },
+        {
+          "point_id": "B3U3S2P2",
+          "weight": 0.3,
+          "role": "兼考"
+        },
+        {
+          "point_id": "B4U5S3P4",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "19",
+      "locator": "联系客观性",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B4U3S1P2",
+          "weight": 1,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "20(1)",
+      "locator": "变与不变",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B4U7S2P3",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B4U7S3P1",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "20(2)",
+      "locator": "湖湘优秀传统",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B4U9S3P3",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B4U7S2P4",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    }
+  ],
+  "points_fingerprint": "537551d1d9b7eeb09f297508b1508a34575ad41bcc241de1e7abcad837dd7f26",
+  "points": [
+    {
+      "point_id": "B2U2S1P4",
+      "name": "价格、供求、竞争机制",
+      "weight": 1.3,
+      "questions": [
+        "1",
+        "5"
+      ]
+    },
+    {
+      "point_id": "B2U2S1P6",
+      "name": "统一开放、竞争有序的市场体系",
+      "weight": 1.2,
+      "questions": [
+        "2",
+        "4"
+      ]
+    },
+    {
+      "point_id": "B2U3S2P4",
+      "name": "构建新发展格局",
+      "weight": 1.0,
+      "questions": [
+        "17(1)",
+        "17(2)"
+      ]
+    },
+    {
+      "point_id": "B3U6S3P3",
+      "name": "基层的民主选举、协商、决策、管理、监督",
+      "weight": 1.0,
+      "questions": [
+        "6"
+      ]
+    },
+    {
+      "point_id": "B3U8S2P2",
+      "name": "公开公正、智能高效、廉洁诚信、人民满意",
+      "weight": 1.0,
+      "questions": [
+        "7"
+      ]
+    },
+    {
+      "point_id": "B4U3S1P2",
+      "name": "联系的客观性",
+      "weight": 1.0,
+      "questions": [
+        "19"
+      ]
+    },
+    {
+      "point_id": "B4U3S2P4",
+      "name": "前途是光明的，道路是曲折的",
+      "weight": 1.0,
+      "questions": [
+        "14"
+      ]
+    },
+    {
+      "point_id": "B4U7S2P4",
+      "name": "中华优秀传统文化的当代价值",
+      "weight": 0.8,
+      "questions": [
+        "11",
+        "20(2)"
+      ]
+    },
+    {
+      "point_id": "B2U1S2P7",
+      "name": "企业经营成功的自身因素",
+      "weight": 0.7,
+      "questions": [
+        "1"
+      ]
+    },
+    {
+      "point_id": "B2U2S2P1",
+      "name": "政府经济职能与宏观调控（市场监管、公共服务、财政政策）",
+      "weight": 0.7,
+      "questions": [
+        "17(2)"
+      ]
+    },
+    {
+      "point_id": "B3U5S1P1",
+      "name": "全国人大的职权（立法权、决定权、任免权、监督权）与人大代表的权利（表决权等）",
+      "weight": 0.7,
+      "questions": [
+        "8"
+      ]
+    },
+    {
+      "point_id": "B4U2S2P3",
+      "name": "人能够能动地认识和改造世界",
+      "weight": 0.7,
+      "questions": [
+        "12"
+      ]
+    },
+    {
+      "point_id": "B4U9S3P3",
+      "name": "推动文化事业文化产业，增强中华文明传播力影响力",
+      "weight": 0.7,
+      "questions": [
+        "20(2)"
+      ]
+    },
+    {
+      "point_id": "X1U5S2P1",
+      "name": "五个世界",
+      "weight": 0.7,
+      "questions": [
+        "9"
+      ]
+    },
+    {
+      "point_id": "B2U1S2P4",
+      "name": "发展壮大农村集体经济",
+      "weight": 0.5,
+      "questions": [
+        "3"
+      ]
+    },
+    {
+      "point_id": "B2U2S1P1",
+      "name": "市场调节的局限性（自发性、盲目性、滞后性）",
+      "weight": 0.5,
+      "questions": [
+        "2"
+      ]
+    },
+    {
+      "point_id": "B2U4S1P11",
+      "name": "共同富裕的含义",
+      "weight": 0.5,
+      "questions": [
+        "3"
+      ]
+    },
+    {
+      "point_id": "B3U2S1P1",
+      "name": "伟大建党精神",
+      "weight": 0.5,
+      "questions": [
+        "10"
+      ]
+    },
+    {
+      "point_id": "B4U3S3P3",
+      "name": "矛盾的特殊性",
+      "weight": 0.5,
+      "questions": [
+        "13"
+      ]
+    },
+    {
+      "point_id": "B4U3S3P4",
+      "name": "矛盾的普遍性与特殊性的关系",
+      "weight": 0.5,
+      "questions": [
+        "13"
+      ]
+    },
+    {
+      "point_id": "B4U5S2P1",
+      "name": "生产方式决定社会的性质和面貌",
+      "weight": 0.5,
+      "questions": [
+        "15"
+      ]
+    },
+    {
+      "point_id": "B4U5S2P3",
+      "name": "上层建筑一定要适应经济基础状况",
+      "weight": 0.5,
+      "questions": [
+        "15"
+      ]
+    },
+    {
+      "point_id": "B4U6S3P1",
+      "name": "在劳动和奉献中创造人生价值",
+      "weight": 0.5,
+      "questions": [
+        "16"
+      ]
+    },
+    {
+      "point_id": "B4U6S3P2",
+      "name": "在个人与社会的统一中实现价值",
+      "weight": 0.5,
+      "questions": [
+        "16"
+      ]
+    },
+    {
+      "point_id": "B4U7S1P2",
+      "name": "文化的相对独立性、载体与文化同文明的区别",
+      "weight": 0.5,
+      "questions": [
+        "11"
+      ]
+    },
+    {
+      "point_id": "B4U7S2P3",
+      "name": "有鉴别地对待、有批判地继承",
+      "weight": 0.5,
+      "questions": [
+        "20(1)"
+      ]
+    },
+    {
+      "point_id": "B4U7S3P1",
+      "name": "创造性转化与创新性发展",
+      "weight": 0.5,
+      "questions": [
+        "20(1)"
+      ]
+    },
+    {
+      "point_id": "B4U7S3P2",
+      "name": "中华民族精神的内涵",
+      "weight": 0.5,
+      "questions": [
+        "10"
+      ]
+    },
+    {
+      "point_id": "B3U4S1P1",
+      "name": "全过程人民民主",
+      "weight": 0.4,
+      "questions": [
+        "18"
+      ]
+    },
+    {
+      "point_id": "B2U2S2P2",
+      "name": "社会主义市场经济体制与党的领导",
+      "weight": 0.3,
+      "questions": [
+        "4"
+      ]
+    },
+    {
+      "point_id": "B2U4S1P9",
+      "name": "居民收入增长与经济增长同步",
+      "weight": 0.3,
+      "questions": [
+        "17(1)"
+      ]
+    },
+    {
+      "point_id": "B3U3S2P2",
+      "name": "科学执政、民主执政、依法执政",
+      "weight": 0.3,
+      "questions": [
+        "18"
+      ]
+    },
+    {
+      "point_id": "B3U8S1P1",
+      "name": "法治国家的内涵",
+      "weight": 0.3,
+      "questions": [
+        "8"
+      ]
+    },
+    {
+      "point_id": "B4U2S2P2",
+      "name": "规律是客观的、普遍的",
+      "weight": 0.3,
+      "questions": [
+        "12"
+      ]
+    },
+    {
+      "point_id": "B4U5S3P4",
+      "name": "党的群众路线",
+      "weight": 0.3,
+      "questions": [
+        "18"
+      ]
+    },
+    {
+      "point_id": "X1U4S1P3",
+      "name": "合作与共赢",
+      "weight": 0.3,
+      "questions": [
+        "9"
+      ]
+    }
+  ],
+  "updated": "2026-11-19"
+}

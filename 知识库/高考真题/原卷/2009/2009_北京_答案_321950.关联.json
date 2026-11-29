@@ -1,0 +1,169 @@
+{
+  "paper_id": "SJ321950",
+  "title": "2009年北京高考文综政治试题及答案",
+  "source": "原卷/2009/2009_北京_答案_321950.rar",
+  "year": "2009",
+  "region": "北京",
+  "curriculum": "旧课标",
+  "status": "reviewed",
+  "questions": [
+    {
+      "no": "24",
+      "locator": "蝴蝶效应",
+      "confidence": "high",
+      "links": [
+        {"point_id": "B4U3S1P1", "weight": 0.5, "role": "主考"},
+        {"point_id": "B4U3S1P4", "weight": 0.3, "role": "兼考"},
+        {"point_id": "B4U3S1P3", "weight": 0.2, "role": "兼考"}
+      ]
+    },
+    {
+      "no": "25",
+      "locator": "危机传导",
+      "confidence": "low",
+      "gap": "统编教材没有金融危机传导路径的独立考点。",
+      "links": [
+        {"point_id": "B2U2S1P4", "weight": 0.7, "role": "主考"},
+        {"point_id": "B4U3S1P1", "weight": 0.3, "role": "兼考"}
+      ]
+    },
+    {
+      "no": "26",
+      "locator": "外汇安全",
+      "confidence": "low",
+      "gap": "统编教材没有外汇储备安全的独立考点。",
+      "links": [
+        {"point_id": "X1U6S2P2", "weight": 0.7, "role": "主考"},
+        {"point_id": "B2U3S2P9", "weight": 0.3, "role": "兼考"}
+      ]
+    },
+    {
+      "no": "27",
+      "locator": "民告官",
+      "confidence": "high",
+      "links": [
+        {"point_id": "B3U8S1P2", "weight": 0.5, "role": "主考"},
+        {"point_id": "B3U8S2P3", "weight": 0.5, "role": "主考"}
+      ]
+    },
+    {
+      "no": "28",
+      "locator": "常设机关",
+      "confidence": "high",
+      "links": [
+        {"point_id": "B3U5S1P3", "weight": 1, "role": "主考"}
+      ]
+    },
+    {
+      "no": "29",
+      "locator": "车票价格",
+      "confidence": "low",
+      "gap": "车票价格与客运量的图形未抽出。",
+      "links": [
+        {"point_id": "B2U2S1P4", "weight": 1, "role": "主考"}
+      ]
+    },
+    {
+      "no": "30",
+      "locator": "营业税",
+      "confidence": "low",
+      "gap": "经营信息表未完整抽出，统编教材没有营业税计税的独立考点。",
+      "links": [
+        {"point_id": "X2U8S2P2", "weight": 1, "role": "主考"}
+      ]
+    },
+    {
+      "no": "31",
+      "locator": "大家出主意",
+      "confidence": "high",
+      "links": [
+        {"point_id": "B3U6S1P2", "weight": 0.5, "role": "主考"},
+        {"point_id": "B3U6S1P5", "weight": 0.5, "role": "主考"}
+      ]
+    },
+    {
+      "no": "32",
+      "locator": "甲型流感",
+      "confidence": "high",
+      "links": [
+        {"point_id": "X1U8S1P3", "weight": 0.5, "role": "主考"},
+        {"point_id": "X1U3S1P4", "weight": 0.5, "role": "主考"}
+      ]
+    },
+    {
+      "no": "33",
+      "locator": "血液PH",
+      "confidence": "low",
+      "gap": "血液酸碱度示意图未抽出。",
+      "links": [
+        {"point_id": "B4U3S2P2", "weight": 1, "role": "主考"}
+      ]
+    },
+    {
+      "no": "34",
+      "locator": "西部计划",
+      "confidence": "high",
+      "links": [
+        {"point_id": "B4U6S3P2", "weight": 0.7, "role": "主考"},
+        {"point_id": "B4U6S2P3", "weight": 0.3, "role": "兼考"}
+      ]
+    },
+    {
+      "no": "35",
+      "locator": "奶牛形象",
+      "confidence": "high",
+      "links": [
+        {"point_id": "B4U2S1P4", "weight": 0.5, "role": "主考"},
+        {"point_id": "B4U4S2P2", "weight": 0.5, "role": "主考"}
+      ]
+    },
+    {
+      "no": "38(1)",
+      "locator": "社会建设支出",
+      "confidence": "low",
+      "gap": "柱状图未抽出。",
+      "links": [
+        {"point_id": "B2U2S2P1", "weight": 0.4, "role": "主考"},
+        {"point_id": "B2U4S2P2", "weight": 0.3, "role": "兼考"},
+        {"point_id": "B2U3S1P5", "weight": 0.3, "role": "兼考"}
+      ]
+    },
+    {
+      "no": "38(2)",
+      "locator": "财政预算",
+      "confidence": "high",
+      "links": [
+        {"point_id": "B3U5S2P1", "weight": 0.5, "role": "主考"},
+        {"point_id": "B3U7S2P3", "weight": 0.5, "role": "主考"}
+      ]
+    },
+    {
+      "no": "38(3)",
+      "locator": "对立统一",
+      "confidence": "high",
+      "links": [
+        {"point_id": "B4U3S3P1", "weight": 1, "role": "主考"}
+      ]
+    },
+    {
+      "no": "39",
+      "locator": "中欧案例",
+      "confidence": "high",
+      "links": [
+        {"point_id": "X1U6S1P1", "weight": 0.4, "role": "主考"},
+        {"point_id": "X1U6S1P2", "weight": 0.3, "role": "主考"},
+        {"point_id": "B2U2S1P6", "weight": 0.3, "role": "兼考"}
+      ]
+    },
+    {
+      "no": "40",
+      "locator": "探索过程",
+      "confidence": "high",
+      "links": [
+        {"point_id": "B4U2S2P2", "weight": 0.4, "role": "主考"},
+        {"point_id": "B4U4S2P3", "weight": 0.3, "role": "主考"},
+        {"point_id": "B4U2S2P4", "weight": 0.3, "role": "兼考"}
+      ]
+    }
+  ]
+}

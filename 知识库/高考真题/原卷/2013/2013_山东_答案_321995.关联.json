@@ -1,0 +1,569 @@
+{
+  "paper_id": "SJ321995",
+  "title": "2013山东高考文综政治试题及答案",
+  "source": "原卷/2013/2013_山东_答案_321995.rar",
+  "year": "2013",
+  "region": "山东",
+  "curriculum": "旧课标",
+  "status": "reviewed",
+  "questions": [
+    {
+      "no": "17",
+      "locator": "政策性农业保险",
+      "confidence": "mid",
+      "gap": "统编教材没有政策性农业保险的独立考点。",
+      "links": [
+        {
+          "point_id": "B2U4S2P6",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B2U4S2P7",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "18",
+      "locator": "调控目标",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B2U2S2P4",
+          "weight": 1,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "19",
+      "locator": "铁路政企分开",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B3U8S2P3",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B2U1S2P1",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "20",
+      "locator": "社会主义市场经济体制",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B3U2S2P2",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B3U3S1P3",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "21",
+      "locator": "未成年人",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B4U9S3P2",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B4U9S3P3",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "22",
+      "locator": "青花瓷壶",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B4U8S2P1",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B4U8S3P2",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "23",
+      "locator": "跋涉的脚步",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B4U4S1P2",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B4U2S2P3",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "24",
+      "locator": "青翠的树叶",
+      "confidence": "mid",
+      "gap": "统编教材没有意识调节人体生理活动的独立表述。",
+      "links": [
+        {
+          "point_id": "B4U2S2P3",
+          "weight": 1,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "25",
+      "locator": "城市形象宣传",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B4U5S1P3",
+          "weight": 1,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "30(1)",
+      "locator": "研究与试验发展",
+      "confidence": "low",
+      "gap": "研发经费与经济发展表格未完整抽出。",
+      "links": [
+        {
+          "point_id": "B2U3S1P4",
+          "weight": 1,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "30(2)",
+      "locator": "推进科技创新措施",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B2U3S1P4",
+          "weight": 0.4,
+          "role": "主考"
+        },
+        {
+          "point_id": "B2U2S2P1",
+          "weight": 0.3,
+          "role": "兼考"
+        },
+        {
+          "point_id": "B2U1S2P7",
+          "weight": 0.2,
+          "role": "兼考"
+        },
+        {
+          "point_id": "B2U4S1P6",
+          "weight": 0.1,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "30(3)",
+      "locator": "政治生活的意义",
+      "confidence": "mid",
+      "gap": "材料三前半乱码，政务微博等后半可读。",
+      "links": [
+        {
+          "point_id": "B3U4S1P1",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B3U8S2P2",
+          "weight": 0.3,
+          "role": "兼考"
+        },
+        {
+          "point_id": "X1U3S2P2",
+          "weight": 0.2,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "31(1)",
+      "locator": "文化基因",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B4U8S1P1",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B4U7S2P4",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "31(2)",
+      "locator": "合理开发文化遗产",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B4U3S3P7",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B4U3S3P6",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "38(1)",
+      "locator": "民主集中制",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B3U5S2P1",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B3U5S1P2",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "38(2)",
+      "locator": "有利的国际环境",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "X1U5S1P2",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "X1U5S1P1",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "39(1)",
+      "locator": "道德原则",
+      "confidence": "low",
+      "gap": "道德原则表格未完整抽出，统编教材没有社会公德分类的独立考点。",
+      "links": [
+        {
+          "point_id": "B4U6S1P3",
+          "weight": 1,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "39(2)",
+      "locator": "交通文明",
+      "confidence": "mid",
+      "gap": "统编教材没有交通社会公德的独立情境，相近为依法治国与以德治国相结合。",
+      "links": [
+        {
+          "point_id": "B3U7S2P4",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B4U6S1P3",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    }
+  ],
+  "source_file": "原卷/2013/2013_山东_答案_321995.rar",
+  "points_fingerprint": "537551d1d9b7eeb09f297508b1508a34575ad41bcc241de1e7abcad837dd7f26",
+  "points": [
+    {
+      "point_id": "B4U2S2P3",
+      "name": "人能够能动地认识和改造世界",
+      "weight": 1.5,
+      "questions": [
+        "23",
+        "24"
+      ]
+    },
+    {
+      "point_id": "B2U3S1P4",
+      "name": "创新发展",
+      "weight": 1.4,
+      "questions": [
+        "30(1)",
+        "30(2)"
+      ]
+    },
+    {
+      "point_id": "B4U6S1P3",
+      "name": "培育和践行社会主义核心价值观",
+      "weight": 1.3,
+      "questions": [
+        "39(1)",
+        "39(2)"
+      ]
+    },
+    {
+      "point_id": "B2U2S2P4",
+      "name": "宏观调控的目标、任务与手段",
+      "weight": 1.0,
+      "questions": [
+        "18"
+      ]
+    },
+    {
+      "point_id": "B4U5S1P3",
+      "name": "社会存在决定社会意识",
+      "weight": 1.0,
+      "questions": [
+        "25"
+      ]
+    },
+    {
+      "point_id": "B2U4S2P6",
+      "name": "商业保险与社会保险的区别",
+      "weight": 0.7,
+      "questions": [
+        "17"
+      ]
+    },
+    {
+      "point_id": "B3U5S2P1",
+      "name": "民主集中制原则（人大与其他国家机关的关系）",
+      "weight": 0.7,
+      "questions": [
+        "38(1)"
+      ]
+    },
+    {
+      "point_id": "B3U7S2P4",
+      "name": "依法治国和以德治国相结合、从中国实际出发",
+      "weight": 0.7,
+      "questions": [
+        "39(2)"
+      ]
+    },
+    {
+      "point_id": "B4U8S2P1",
+      "name": "文化交流推动文化发展",
+      "weight": 0.7,
+      "questions": [
+        "22"
+      ]
+    },
+    {
+      "point_id": "X1U5S1P2",
+      "name": "宗旨、基本目标与和平共处五项原则",
+      "weight": 0.7,
+      "questions": [
+        "38(2)"
+      ]
+    },
+    {
+      "point_id": "B2U1S2P1",
+      "name": "国有企业改革与国有经济布局优化（重组、混合所有制辨析）",
+      "weight": 0.5,
+      "questions": [
+        "19"
+      ]
+    },
+    {
+      "point_id": "B3U2S2P2",
+      "name": "指导思想的与时俱进",
+      "weight": 0.5,
+      "questions": [
+        "20"
+      ]
+    },
+    {
+      "point_id": "B3U3S1P3",
+      "name": "坚持和加强党的全面领导",
+      "weight": 0.5,
+      "questions": [
+        "20"
+      ]
+    },
+    {
+      "point_id": "B3U4S1P1",
+      "name": "全过程人民民主",
+      "weight": 0.5,
+      "questions": [
+        "30(3)"
+      ]
+    },
+    {
+      "point_id": "B3U8S2P3",
+      "name": "建设法治政府",
+      "weight": 0.5,
+      "questions": [
+        "19"
+      ]
+    },
+    {
+      "point_id": "B4U3S3P6",
+      "name": "两点论与重点论相统一",
+      "weight": 0.5,
+      "questions": [
+        "31(2)"
+      ]
+    },
+    {
+      "point_id": "B4U3S3P7",
+      "name": "具体问题具体分析",
+      "weight": 0.5,
+      "questions": [
+        "31(2)"
+      ]
+    },
+    {
+      "point_id": "B4U4S1P2",
+      "name": "实践的含义与特点",
+      "weight": 0.5,
+      "questions": [
+        "23"
+      ]
+    },
+    {
+      "point_id": "B4U7S2P4",
+      "name": "中华优秀传统文化的当代价值",
+      "weight": 0.5,
+      "questions": [
+        "31(1)"
+      ]
+    },
+    {
+      "point_id": "B4U8S1P1",
+      "name": "民族文化是民族的独特标识",
+      "weight": 0.5,
+      "questions": [
+        "31(1)"
+      ]
+    },
+    {
+      "point_id": "B4U9S3P2",
+      "name": "培育核心价值观，提高道德和科学文化修养",
+      "weight": 0.5,
+      "questions": [
+        "21"
+      ]
+    },
+    {
+      "point_id": "B4U9S3P3",
+      "name": "推动文化事业文化产业，增强中华文明传播力影响力",
+      "weight": 0.5,
+      "questions": [
+        "21"
+      ]
+    },
+    {
+      "point_id": "B2U2S2P1",
+      "name": "政府经济职能与宏观调控（市场监管、公共服务、财政政策）",
+      "weight": 0.3,
+      "questions": [
+        "30(2)"
+      ]
+    },
+    {
+      "point_id": "B2U4S2P7",
+      "name": "社会保障要公平并照顾弱势群体",
+      "weight": 0.3,
+      "questions": [
+        "17"
+      ]
+    },
+    {
+      "point_id": "B3U5S1P2",
+      "name": "人民行使国家权力的机关",
+      "weight": 0.3,
+      "questions": [
+        "38(1)"
+      ]
+    },
+    {
+      "point_id": "B3U8S2P2",
+      "name": "公开公正、智能高效、廉洁诚信、人民满意",
+      "weight": 0.3,
+      "questions": [
+        "30(3)"
+      ]
+    },
+    {
+      "point_id": "B4U8S3P2",
+      "name": "面向世界，博采众长",
+      "weight": 0.3,
+      "questions": [
+        "22"
+      ]
+    },
+    {
+      "point_id": "X1U5S1P1",
+      "name": "独立自主是基本立场",
+      "weight": 0.3,
+      "questions": [
+        "38(2)"
+      ]
+    },
+    {
+      "point_id": "B2U1S2P7",
+      "name": "企业经营成功的自身因素",
+      "weight": 0.2,
+      "questions": [
+        "30(2)"
+      ]
+    },
+    {
+      "point_id": "X1U3S2P2",
+      "name": "国际法与综合国力较量",
+      "weight": 0.2,
+      "questions": [
+        "30(3)"
+      ]
+    },
+    {
+      "point_id": "B2U4S1P6",
+      "name": "生产要素按贡献参与分配",
+      "weight": 0.1,
+      "questions": [
+        "30(2)"
+      ]
+    }
+  ],
+  "updated": "2026-11-19"
+}

@@ -1,0 +1,155 @@
+{
+  "book_id": "B1",
+  "page_offset": 5,
+  "front_matter": [
+    { "file": "001.jpg", "role": "封面" },
+    { "file": "002.jpg", "role": "扉页" },
+    { "file": "003.jpg", "role": "版权页" },
+    { "file": "004.jpg", "role": "目录" },
+    { "file": "005.jpg", "role": "空白" }
+  ],
+  "units": [
+    {
+      "id": "B1U1",
+      "name": "第一课 社会主义从空想到科学、从理论到实践的发展",
+      "printed": [1, 19],
+      "files": ["006.jpg", "024.jpg"],
+      "sections": [
+        {
+          "id": "B1U1S1",
+          "name": "原始社会的解体和阶级社会的演进",
+          "printed": [1, 10],
+          "files": ["006.jpg", "015.jpg"],
+          "topics": [
+            { "name": "从原始社会到奴隶社会", "printed": 1, "file": "006.jpg" },
+            { "name": "从封建社会到资本主义社会", "printed": 5, "file": "010.jpg" },
+            { "name": "资本主义经济危机", "printed": 9, "file": "014.jpg" }
+          ]
+        },
+        {
+          "id": "B1U1S2",
+          "name": "科学社会主义的理论与实践",
+          "printed": [11, 19],
+          "files": ["016.jpg", "024.jpg"],
+          "topics": [
+            { "name": "科学社会主义产生的历史条件", "printed": 11, "file": "016.jpg" },
+            { "name": "科学社会主义的创立", "printed": 13, "file": "018.jpg" },
+            { "name": "社会主义从一国到多国的实践", "printed": 17, "file": "022.jpg" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "B1U2",
+      "name": "第二课 只有社会主义才能救中国",
+      "printed": [20, 30],
+      "files": ["025.jpg", "035.jpg"],
+      "sections": [
+        {
+          "id": "B1U2S1",
+          "name": "新民主主义革命的胜利",
+          "printed": [20, 24],
+          "files": ["025.jpg", "029.jpg"],
+          "topics": [
+            { "name": "悲怆的历程——近代中国探索复兴之路", "printed": 20, "file": "025.jpg" },
+            { "name": "胜利的征程——新民主主义革命", "printed": 22, "file": "027.jpg" }
+          ]
+        },
+        {
+          "id": "B1U2S2",
+          "name": "社会主义制度在中国的确立",
+          "printed": [25, 30],
+          "files": ["030.jpg", "035.jpg"],
+          "topics": [
+            { "name": "最为广泛而深刻的社会变革", "printed": 25, "file": "030.jpg" },
+            { "name": "从中华人民共和国成立到社会主义改造基本完成", "printed": 26, "file": "031.jpg" },
+            { "name": "在艰辛探索中前进", "printed": 27, "file": "032.jpg" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "B1U3",
+      "name": "第三课 只有中国特色社会主义才能发展中国",
+      "printed": [31, 41],
+      "files": ["036.jpg", "046.jpg"],
+      "sections": [
+        {
+          "id": "B1U3S1",
+          "name": "伟大的改革开放",
+          "printed": [31, 34],
+          "files": ["036.jpg", "039.jpg"],
+          "topics": [
+            { "name": "改革开放的进程", "printed": 31, "file": "036.jpg" },
+            { "name": "改革开放的意义", "printed": 34, "file": "039.jpg" }
+          ]
+        },
+        {
+          "id": "B1U3S2",
+          "name": "中国特色社会主义的创立、发展和完善",
+          "printed": [35, 41],
+          "files": ["040.jpg", "046.jpg"],
+          "topics": [
+            { "name": "改革开放以来党的全部理论和实践的主题", "printed": 35, "file": "040.jpg" },
+            { "name": "中国特色社会主义道路、理论、制度、文化", "printed": 38, "file": "043.jpg" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "B1U4",
+      "name": "第四课 只有坚持和发展中国特色社会主义才能实现中华民族伟大复兴",
+      "printed": [42, 65],
+      "files": ["047.jpg", "070.jpg"],
+      "sections": [
+        {
+          "id": "B1U4S1",
+          "name": "中国特色社会主义进入新时代",
+          "printed": [42, 46],
+          "files": ["047.jpg", "051.jpg"],
+          "topics": [
+            { "name": "新时代的科学内涵", "printed": 42, "file": "047.jpg" },
+            { "name": "新时代我国社会主要矛盾", "printed": 44, "file": "049.jpg" },
+            { "name": "新时代坚持和发展中国特色社会主义要一以贯之", "printed": 45, "file": "050.jpg" }
+          ]
+        },
+        {
+          "id": "B1U4S2",
+          "name": "实现中华民族伟大复兴的中国梦",
+          "printed": [47, 56],
+          "files": ["052.jpg", "061.jpg"],
+          "topics": [
+            { "name": "中国梦的本质是国家富强、民族振兴、人民幸福", "printed": 47, "file": "052.jpg" },
+            { "name": "新时代新征程中国共产党的使命任务", "printed": 50, "file": "055.jpg" },
+            { "name": "分两步走建成社会主义现代化强国", "printed": 52, "file": "057.jpg" }
+          ]
+        },
+        {
+          "id": "B1U4S3",
+          "name": "习近平新时代中国特色社会主义思想",
+          "printed": [57, 65],
+          "files": ["062.jpg", "070.jpg"],
+          "topics": [
+            { "name": "回答时代之问的科学理论", "printed": 57, "file": "062.jpg" },
+            { "name": "原创性的治国理政新理念新思想新战略", "printed": 59, "file": "064.jpg" },
+            { "name": "党和国家必须长期坚持的指导思想", "printed": 64, "file": "069.jpg" }
+          ]
+        }
+      ]
+    }
+  ],
+  "inquiries": [
+    {
+      "id": "B1I1",
+      "name": "综合探究一 回看走过的路 比较别人的路 远眺前行的路",
+      "printed": [66, 70],
+      "files": ["071.jpg", "075.jpg"]
+    },
+    {
+      "id": "B1I2",
+      "name": "综合探究二 方向决定道路 道路决定命运",
+      "printed": [71, 80],
+      "files": ["076.jpg", "085.jpg"]
+    }
+  ]
+}

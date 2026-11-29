@@ -1,0 +1,756 @@
+{
+  "book_id": "X1",
+  "page_offset": 5,
+  "note": "目按本册原图蓝字小标题写入。第四课课名是世界之问，第六课课名是走进经济全球化。第八课、第九课与前七课一样写入考点。",
+  "front_matter": [
+    {
+      "file": "001.jpg",
+      "role": "封面"
+    },
+    {
+      "file": "002.jpg",
+      "role": "扉页"
+    },
+    {
+      "file": "003.jpg",
+      "role": "版权页"
+    },
+    {
+      "file": "004.jpg",
+      "role": "目录上"
+    },
+    {
+      "file": "005.jpg",
+      "role": "目录下"
+    }
+  ],
+  "parts": [
+    {
+      "name": "第一单元 各具特色的国家",
+      "printed": 1,
+      "file": "006.jpg"
+    },
+    {
+      "name": "第二单元 世界多极化",
+      "printed": 25,
+      "file": "030.jpg"
+    },
+    {
+      "name": "第三单元 经济全球化",
+      "printed": 57,
+      "file": "062.jpg"
+    },
+    {
+      "name": "第四单元 国际组织",
+      "printed": 83,
+      "file": "088.jpg"
+    }
+  ],
+  "units": [
+    {
+      "id": "X1U1",
+      "name": "第一课 国体与政体",
+      "printed": [
+        2,
+        13
+      ],
+      "files": [
+        "007.jpg",
+        "018.jpg"
+      ],
+      "sections": [
+        {
+          "id": "X1U1S1",
+          "name": "国家是什么",
+          "printed": [
+            2,
+            6
+          ],
+          "files": [
+            "007.jpg",
+            "011.jpg"
+          ],
+          "topics": [
+            {
+              "name": "国家的本质",
+              "printed": 2,
+              "file": "007.jpg"
+            },
+            {
+              "name": "认识国体与政体",
+              "printed": 6,
+              "file": "011.jpg"
+            }
+          ]
+        },
+        {
+          "id": "X1U1S2",
+          "name": "国家的政权组织形式",
+          "printed": [
+            7,
+            10
+          ],
+          "files": [
+            "012.jpg",
+            "015.jpg"
+          ],
+          "topics": [
+            {
+              "name": "人民代表大会制度",
+              "printed": 7,
+              "file": "012.jpg"
+            },
+            {
+              "name": "民主共和制和君主立宪制",
+              "printed": 9,
+              "file": "014.jpg"
+            },
+            {
+              "name": "议会制和总统制",
+              "printed": 10,
+              "file": "015.jpg"
+            }
+          ]
+        },
+        {
+          "id": "X1U1S3",
+          "name": "政党和利益集团",
+          "printed": [
+            11,
+            13
+          ],
+          "files": [
+            "016.jpg",
+            "018.jpg"
+          ],
+          "topics": [
+            {
+              "name": "政党",
+              "printed": 11,
+              "file": "016.jpg"
+            },
+            {
+              "name": "利益集团",
+              "printed": 13,
+              "file": "018.jpg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "X1U2",
+      "name": "第二课 国家的结构形式",
+      "printed": [
+        14,
+        19
+      ],
+      "files": [
+        "019.jpg",
+        "024.jpg"
+      ],
+      "sections": [
+        {
+          "id": "X1U2S1",
+          "name": "主权统一与政权分层",
+          "printed": [
+            14,
+            16
+          ],
+          "files": [
+            "019.jpg",
+            "021.jpg"
+          ],
+          "topics": [
+            {
+              "name": "国家主权",
+              "printed": 14,
+              "file": "019.jpg"
+            },
+            {
+              "name": "中央与地方",
+              "printed": 16,
+              "file": "021.jpg"
+            }
+          ]
+        },
+        {
+          "id": "X1U2S2",
+          "name": "单一制和复合制",
+          "printed": [
+            17,
+            19
+          ],
+          "files": [
+            "022.jpg",
+            "024.jpg"
+          ],
+          "topics": [
+            {
+              "name": "单一制",
+              "printed": 17,
+              "file": "022.jpg"
+            },
+            {
+              "name": "复合制",
+              "printed": 18,
+              "file": "023.jpg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "X1U3",
+      "name": "第三课 多极化趋势",
+      "printed": [
+        26,
+        33
+      ],
+      "files": [
+        "031.jpg",
+        "038.jpg"
+      ],
+      "sections": [
+        {
+          "id": "X1U3S1",
+          "name": "世界多极化的发展",
+          "printed": [
+            26,
+            29
+          ],
+          "files": [
+            "031.jpg",
+            "034.jpg"
+          ],
+          "topics": [
+            {
+              "name": "世界多极化深入发展",
+              "printed": 26,
+              "file": "031.jpg"
+            },
+            {
+              "name": "世界主要力量",
+              "printed": 28,
+              "file": "033.jpg"
+            }
+          ]
+        },
+        {
+          "id": "X1U3S2",
+          "name": "国际关系",
+          "printed": [
+            30,
+            33
+          ],
+          "files": [
+            "035.jpg",
+            "038.jpg"
+          ],
+          "topics": [
+            {
+              "name": "认识国际关系",
+              "printed": 30,
+              "file": "035.jpg"
+            },
+            {
+              "name": "影响国际关系的主要因素",
+              "printed": 32,
+              "file": "037.jpg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "X1U4",
+      "name": "第四课 世界之问",
+      "printed": [
+        34,
+        41
+      ],
+      "files": [
+        "039.jpg",
+        "046.jpg"
+      ],
+      "sections": [
+        {
+          "id": "X1U4S1",
+          "name": "历史潮流",
+          "printed": [
+            34,
+            37
+          ],
+          "files": [
+            "039.jpg",
+            "042.jpg"
+          ],
+          "topics": [
+            {
+              "name": "和平与发展",
+              "printed": 34,
+              "file": "039.jpg"
+            },
+            {
+              "name": "合作与共赢",
+              "printed": 36,
+              "file": "041.jpg"
+            }
+          ]
+        },
+        {
+          "id": "X1U4S2",
+          "name": "挑战与应对",
+          "printed": [
+            38,
+            41
+          ],
+          "files": [
+            "043.jpg",
+            "046.jpg"
+          ],
+          "topics": [
+            {
+              "name": "历史潮流的主要障碍",
+              "printed": 38,
+              "file": "043.jpg"
+            },
+            {
+              "name": "推动国际秩序朝着更加公正合理的方向发展",
+              "printed": 40,
+              "file": "045.jpg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "X1U5",
+      "name": "第五课 中国的外交",
+      "printed": [
+        42,
+        50
+      ],
+      "files": [
+        "047.jpg",
+        "055.jpg"
+      ],
+      "sections": [
+        {
+          "id": "X1U5S1",
+          "name": "中国外交政策的形成与发展",
+          "printed": [
+            42,
+            46
+          ],
+          "files": [
+            "047.jpg",
+            "051.jpg"
+          ],
+          "topics": [
+            {
+              "name": "独立自主的和平外交政策",
+              "printed": 42,
+              "file": "047.jpg"
+            },
+            {
+              "name": "中国特色大国外交",
+              "printed": 44,
+              "file": "049.jpg"
+            }
+          ]
+        },
+        {
+          "id": "X1U5S2",
+          "name": "构建人类命运共同体",
+          "printed": [
+            47,
+            50
+          ],
+          "files": [
+            "052.jpg",
+            "055.jpg"
+          ],
+          "topics": [
+            {
+              "name": "人类命运共同体的内涵",
+              "printed": 47,
+              "file": "052.jpg"
+            },
+            {
+              "name": "中国智慧的生动实践",
+              "printed": 49,
+              "file": "054.jpg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "X1U6",
+      "name": "第六课 走进经济全球化",
+      "printed": [
+        58,
+        68
+      ],
+      "files": [
+        "063.jpg",
+        "073.jpg"
+      ],
+      "sections": [
+        {
+          "id": "X1U6S1",
+          "name": "认识经济全球化",
+          "printed": [
+            58,
+            63
+          ],
+          "files": [
+            "063.jpg",
+            "068.jpg"
+          ],
+          "topics": [
+            {
+              "name": "经济全球化的主要表现",
+              "printed": 58,
+              "file": "063.jpg"
+            },
+            {
+              "name": "影响经济全球化的主要因素",
+              "printed": 62,
+              "file": "067.jpg"
+            },
+            {
+              "name": "经济全球化的重要载体",
+              "printed": 63,
+              "file": "068.jpg"
+            }
+          ]
+        },
+        {
+          "id": "X1U6S2",
+          "name": "日益开放的世界经济",
+          "printed": [
+            64,
+            68
+          ],
+          "files": [
+            "069.jpg",
+            "073.jpg"
+          ],
+          "topics": [
+            {
+              "name": "经济全球化的机遇与挑战",
+              "printed": 64,
+              "file": "069.jpg"
+            },
+            {
+              "name": "让经济全球化更有活力",
+              "printed": 67,
+              "file": "072.jpg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "X1U7",
+      "name": "第七课 经济全球化与中国",
+      "printed": [
+        69,
+        76
+      ],
+      "files": [
+        "074.jpg",
+        "081.jpg"
+      ],
+      "sections": [
+        {
+          "id": "X1U7S1",
+          "name": "开放是当代中国的鲜明标识",
+          "printed": [
+            69,
+            72
+          ],
+          "files": [
+            "074.jpg",
+            "077.jpg"
+          ],
+          "topics": [
+            {
+              "name": "推进高水平对外开放",
+              "printed": 69,
+              "file": "074.jpg"
+            },
+            {
+              "name": "对外开放与自力更生",
+              "printed": 72,
+              "file": "077.jpg"
+            }
+          ]
+        },
+        {
+          "id": "X1U7S2",
+          "name": "做全球发展的贡献者",
+          "printed": [
+            73,
+            76
+          ],
+          "files": [
+            "078.jpg",
+            "081.jpg"
+          ],
+          "topics": [
+            {
+              "name": "世界经济发展的重要推动者",
+              "printed": 73,
+              "file": "078.jpg"
+            },
+            {
+              "name": "推动经济全球化发展",
+              "printed": 75,
+              "file": "080.jpg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "X1U8",
+      "name": "第八课 主要的国际组织",
+      "printed": [
+        84,
+        101
+      ],
+      "files": [
+        "089.jpg",
+        "106.jpg"
+      ],
+      "sections": [
+        {
+          "id": "X1U8S1",
+          "name": "日益重要的国际组织",
+          "printed": [
+            84,
+            87
+          ],
+          "files": [
+            "089.jpg",
+            "092.jpg"
+          ],
+          "topics": [
+            {
+              "name": "国际组织的分类与机构",
+              "printed": 84,
+              "file": "089.jpg"
+            },
+            {
+              "name": "国际组织的产生及作用",
+              "printed": 86,
+              "file": "091.jpg"
+            }
+          ]
+        },
+        {
+          "id": "X1U8S2",
+          "name": "联合国",
+          "printed": [
+            88,
+            93
+          ],
+          "files": [
+            "093.jpg",
+            "098.jpg"
+          ],
+          "topics": [
+            {
+              "name": "《联合国宪章》倡导的国际关系基本原则",
+              "printed": 88,
+              "file": "093.jpg"
+            },
+            {
+              "name": "联合国的主要机构",
+              "printed": 89,
+              "file": "094.jpg"
+            },
+            {
+              "name": "联合国的作用",
+              "printed": 91,
+              "file": "096.jpg"
+            }
+          ]
+        },
+        {
+          "id": "X1U8S3",
+          "name": "区域性国际组织",
+          "printed": [
+            94,
+            101
+          ],
+          "files": [
+            "099.jpg",
+            "106.jpg"
+          ],
+          "topics": [
+            {
+              "name": "欧洲联盟：区域一体化组织的典型",
+              "printed": 94,
+              "file": "099.jpg"
+            },
+            {
+              "name": "亚太经合组织",
+              "printed": 96,
+              "file": "101.jpg"
+            },
+            {
+              "name": "东南亚国家联盟",
+              "printed": 98,
+              "file": "103.jpg"
+            },
+            {
+              "name": "非洲联盟",
+              "printed": 100,
+              "file": "105.jpg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "X1U9",
+      "name": "第九课 中国与国际组织",
+      "printed": [
+        102,
+        112
+      ],
+      "files": [
+        "107.jpg",
+        "117.jpg"
+      ],
+      "sections": [
+        {
+          "id": "X1U9S1",
+          "name": "中国与联合国",
+          "printed": [
+            102,
+            105
+          ],
+          "files": [
+            "107.jpg",
+            "110.jpg"
+          ],
+          "topics": [
+            {
+              "name": "中国与联合国关系的历史演变",
+              "printed": 102,
+              "file": "107.jpg"
+            },
+            {
+              "name": "中国在联合国的地位和作用",
+              "printed": 104,
+              "file": "109.jpg"
+            }
+          ]
+        },
+        {
+          "id": "X1U9S2",
+          "name": "中国与新兴国际组织",
+          "printed": [
+            106,
+            112
+          ],
+          "files": [
+            "111.jpg",
+            "117.jpg"
+          ],
+          "topics": [
+            {
+              "name": "二十国集团",
+              "printed": 106,
+              "file": "111.jpg"
+            },
+            {
+              "name": "金砖国家",
+              "printed": 107,
+              "file": "112.jpg"
+            },
+            {
+              "name": "上海合作组织",
+              "printed": 109,
+              "file": "114.jpg"
+            },
+            {
+              "name": "亚洲基础设施投资银行",
+              "printed": 110,
+              "file": "115.jpg"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "inquiries": [
+    {
+      "id": "X1I1",
+      "name": "综合探究 国家安全与核心利益",
+      "printed": [
+        20,
+        24
+      ],
+      "files": [
+        "025.jpg",
+        "029.jpg"
+      ]
+    },
+    {
+      "id": "X1I2",
+      "name": "综合探究 贡献中国智慧",
+      "printed": [
+        51,
+        56
+      ],
+      "files": [
+        "056.jpg",
+        "061.jpg"
+      ]
+    },
+    {
+      "id": "X1I3",
+      "name": "综合探究 推进高水平对外开放 完善全球治理",
+      "printed": [
+        77,
+        82
+      ],
+      "files": [
+        "082.jpg",
+        "087.jpg"
+      ]
+    },
+    {
+      "id": "X1I4",
+      "name": "综合探究 国际视野及国际人才",
+      "printed": [
+        113,
+        118
+      ],
+      "files": [
+        "118.jpg",
+        "123.jpg"
+      ]
+    }
+  ],
+  "back_matter": [
+    {
+      "file": "124.jpg",
+      "role": "后记"
+    },
+    {
+      "file": "125.jpg",
+      "role": "图片致谢"
+    },
+    {
+      "file": "126.jpg",
+      "role": "封底"
+    }
+  ]
+}

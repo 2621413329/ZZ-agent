@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>考试诊断看板</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;
+background:#F7F6F3;color:#2C2C2A;font-size:14px;line-height:1.6}
+header{background:#fff;border-bottom:1px solid #E5E3DD;padding:16px 28px}
+header h1{margin:0 0 4px;font-size:19px;font-weight:500}
+.sub{color:#5F5E5A;font-size:12.5px}
+.sel{background:#fff;border-bottom:1px solid #E5E3DD;padding:12px 28px;display:flex;
+gap:10px;align-items:center;flex-wrap:wrap;position:sticky;top:0;z-index:9}
+.sel .lbl{font-size:12px;color:#888780;margin-right:2px}
+.chip{border:1px solid #D3D1C7;background:#fff;border-radius:16px;padding:5px 14px;
+font-size:13px;cursor:pointer;color:#2C2C2A;transition:.15s}
+.chip:hover{background:#F1EFE8}
+.chip.on{background:#2C2C2A;color:#fff;border-color:#2C2C2A}
+.chip .n{font-size:11px;opacity:.65;margin-left:4px}
+.sep{width:1px;height:22px;background:#E5E3DD;margin:0 6px}
+main{padding:20px 28px 60px;max-width:1180px}
+.kpi{display:grid;grid-template-columns:repeat(7,1fr);gap:10px;margin-bottom:16px}
+.kpi div{background:#fff;border:1px solid #E5E3DD;border-radius:8px;padding:10px 12px}
+.kpi .v{font-size:20px;font-weight:500;line-height:1.2}
+.kpi .k{font-size:11.5px;color:#888780;margin-top:2px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:14px}
+.card{background:#fff;border:1px solid #E5E3DD;border-radius:10px;padding:16px 18px}
+.card h2{margin:0 0 4px;font-size:14px;font-weight:500;display:flex;
+justify-content:space-between;align-items:baseline}
+.card h2 small{font-size:11.5px;color:#888780;font-weight:400}
+.vec{display:flex;flex-direction:column;gap:5px;max-height:340px;overflow-y:auto;padding-right:4px}
+.row{display:grid;grid-template-columns:152px 1fr 42px;gap:8px;align-items:center;font-size:12px}
+.row .nm{color:#3A3A38;line-height:1.3;max-height:2.6em;overflow:hidden}
+.track{height:9px;background:#F1EFE8;border-radius:5px;overflow:hidden}
+.track i{display:block;height:100%;border-radius:5px}
+.lv0 i{background:#E24B4A}.lv1 i{background:#EF9F27}.lv2 i{background:#639922}
+.row .v{text-align:right;font-size:12px;color:#5F5E5A;font-variant-numeric:tabular-nums}
+svg text{font-family:inherit}
+.mini{display:inline-block;font-size:11.5px;padding:1px 9px;border-radius:11px;
+border:1px solid #D3D1C7;cursor:pointer;margin-left:6px;color:#5F5E5A;font-weight:400}
+.mini:hover{background:#F1EFE8}
+.mini.on{background:#2C2C2A;color:#fff;border-color:#2C2C2A}
+.legend{font-size:11.5px;color:#888780;margin-top:8px;display:flex;gap:14px;flex-wrap:wrap}
+.legend i{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:4px}
+.btn{display:inline-block;border:1px solid #D3D1C7;border-radius:7px;padding:6px 13px;
+font-size:12.5px;color:#2C2C2A;text-decoration:none;margin:0 8px 8px 0;background:#fff}
+.btn:hover{background:#F1EFE8}
+.btn.off{opacity:.4;pointer-events:none}
+.review{background:#fff;border:1px solid #E5E3DD;border-radius:10px;padding:20px 24px}
+.review h2{font-size:15px;margin:18px 0 8px;font-weight:500;border-left:3px solid #2C2C2A;padding-left:8px}
+.review h3{font-size:13.5px;margin:14px 0 6px;font-weight:500;color:#444}
+.review h1{display:none}
+.review table{width:100%;border-collapse:collapse;font-size:12.5px;margin:8px 0}
+.review th{text-align:left;font-weight:500;color:#5F5E5A;border-bottom:1px solid #D3D1C7;
+padding:6px 8px;font-size:12px;background:#FAFAF8}
+.review td{padding:6px 8px;border-bottom:1px solid #F1EFE8;vertical-align:top}
+.review ul,.review ol{margin:6px 0;padding-left:22px}
+.review li{margin:3px 0}
+.review hr{border:none;border-top:1px solid #EFEDE7;margin:16px 0}
+.review b{font-weight:500}
+.review p{margin:6px 0}
+.note{background:#FBF8EF;border:1px solid #EDE3C8;border-radius:8px;padding:10px 14px;
+font-size:12.5px;color:#6B5A2E;margin-bottom:14px}
+.empty{color:#888780;padding:24px;text-align:center}
+footer{color:#888780;font-size:11.5px;padding:0 28px 30px;max-width:1180px}
+</style></head><body>
+<header>
+  <h1>考试诊断看板</h1>
+  <div class="sub">1 个班级 · 1 场考试 ·
+  生成于 2026-11-27　｜　先选班级，再选考试</div>
+</header>
+<div class="sel">
+  <span class="lbl">班级</span><span id="cbar"></span>
+  <span class="sep"></span>
+  <span class="lbl">考试</span><span id="ebar"></span>
+</div>
+<main id="main"></main>
+<footer>数据源：单场考试画像 + 学生画像层累积数据。区分度与主客观失衡名单属内部指标，不要放进学生材料。
+<br>本页是「看板」导出层，每次分析后自动重建；原始数据在 数据/ 下，勿在此目录手改任何文件。</footer>
+<script>
+const PAYLOAD = {"meta": {"schema": "exam-board/v1", "generated_at": "2026-11-27", "class_count": 1, "exam_count": 1, "source": "数据/ 下的单考画像与数据；本文件是「人看」导出层的接口"}, "classes": [{"tag": "A04", "name": "高2024级思想政治A04班", "student_count": 39, "exams": [{"exam_id": "E2026G3-01", "name": "华阳中学&香山中学 2026-2027 学年度上期第一次阶段性考试·高三政治", "date": "2026-10-09", "total_score": 100, "kpi": {"count": 39, "avg": 66.7, "max": 86, "min": 45, "median": 68, "pass_rate": 76.9, "excellent_rate": 2.6, "obj_rate": 80.3, "sub_rate": 54.1}, "points": [{"id": "B1U4S3P1", "name": "“十四个坚持”基本方略", "full": "“十四个坚持”基本方略（与名篇经典的对应）", "book": "必修1", "unit": "第四课 只有坚持和发展中国特色社会主义才能实现中华民族伟大复兴", "rate": 0.615, "level": 1, "score": 3, "loss": 1.2, "lv_count": {"0": 15, "1": 0, "2": 24}}, {"id": "B1U4S1P4", "name": "党在社会主义初级阶段的基本路线", "full": "党在社会主义初级阶段的基本路线（内容与生命线）", "book": "必修1", "unit": "第四课 只有坚持和发展中国特色社会主义才能实现中华民族伟大复兴", "rate": 0.744, "level": 1, "score": 3, "loss": 0.8, "lv_count": {"0": 10, "1": 0, "2": 29}}, {"id": "B1U1S1P1", "name": "资本主义生产关系的建立", "full": "资本主义生产关系的建立（资本原始积累的两个基本条件）", "book": "必修1", "unit": "第一课 社会主义从空想到科学、从理论到实践的发展", "rate": 0.872, "level": 2, "score": 3, "loss": 0.4, "lv_count": {"0": 5, "1": 0, "2": 34}}, {"id": "B1U3S1P1", "name": "十八大以来改革的顶层设计与系统性整体性重构", "full": "十八大以来改革的顶层设计与系统性整体性重构", "book": "必修1", "unit": "第三课 只有中国特色社会主义才能发展中国", "rate": 0.897, "level": 2, "score": 3, "loss": 0.3, "lv_count": {"0": 4, "1": 0, "2": 35}}, {"id": "B2U2S1P1", "name": "市场调节的局限性", "full": "市场调节的局限性（自发性、盲目性、滞后性）", "book": "必修2", "unit": "第二课 我国的社会主义市场经济体制", "rate": 0.535, "level": 1, "score": 23, "loss": 10.7, "lv_count": {"0": 16, "1": 23, "2": 0}}, {"id": "B2U2S2P1", "name": "政府经济职能与宏观调控", "full": "政府经济职能与宏观调控（市场监管、公共服务、财政政策）", "book": "必修2", "unit": "第二课 我国的社会主义市场经济体制", "rate": 0.535, "level": 1, "score": 23, "loss": 10.7, "lv_count": {"0": 16, "1": 23, "2": 0}}, {"id": "B2U4S1P1", "name": "居民收入来源", "full": "居民收入来源（劳动性、财产性、经营性、转移性）", "book": "必修2", "unit": "第四课 我国的个人收入分配与社会保障", "rate": 0.718, "level": 1, "score": 9, "loss": 2.5, "lv_count": {"0": 11, "1": 10, "2": 18}}, {"id": "B2U1S1P1", "name": "集体经济", "full": "集体经济（性质、作用、发展集体经济）", "book": "必修2", "unit": "第一课 我国的生产资料所有制", "rate": 0.667, "level": 1, "score": 6, "loss": 2.0, "lv_count": {"0": 8, "1": 10, "2": 21}}, {"id": "B2U1S2P1", "name": "国有企业改革与国有经济布局优化", "full": "国有企业改革与国有经济布局优化（重组、混合所有制辨析）", "book": "必修2", "unit": "第一课 我国的生产资料所有制", "rate": 0.859, "level": 2, "score": 6, "loss": 0.8, "lv_count": {"0": 1, "1": 9, "2": 29}}, {"id": "B2U4S1P2", "name": "初次分配与再分配", "full": "初次分配与再分配（手段与环节的对应）", "book": "必修2", "unit": "第四课 我国的个人收入分配与社会保障", "rate": 0.821, "level": 2, "score": 3, "loss": 0.5, "lv_count": {"0": 7, "1": 0, "2": 32}}, {"id": "B2U1S1P2", "name": "公有制主体地位与国有经济主导作用", "full": "公有制主体地位与国有经济主导作用", "book": "必修2", "unit": "第一课 我国的生产资料所有制", "rate": 0.821, "level": 2, "score": 3, "loss": 0.5, "lv_count": {"0": 7, "1": 0, "2": 32}}, {"id": "B2U1S1P3", "name": "非公有制经济的地位与政策", "full": "非公有制经济的地位与政策", "book": "必修2", "unit": "第一课 我国的生产资料所有制", "rate": 0.897, "level": 2, "score": 3, "loss": 0.3, "lv_count": {"0": 4, "1": 0, "2": 35}}, {"id": "B2U4S2P1", "name": "社会保障体系", "full": "社会保障体系（社会保险的核心地位与多层次）", "book": "必修2", "unit": "第四课 我国的个人收入分配与社会保障", "rate": 0.949, "level": 2, "score": 3, "loss": 0.2, "lv_count": {"0": 2, "1": 0, "2": 37}}, {"id": "B3U3S1P1", "name": "党的领导地位与领导方式", "full": "党的领导地位与领导方式（科学执政、民主执政、依法执政）", "book": "必修3", "unit": "第三课 坚持和加强党的全面领导", "rate": 0.536, "level": 1, "score": 20, "loss": 9.3, "lv_count": {"0": 7, "1": 32, "2": 0}}, {"id": "B3U6S3P1", "name": "村委会/居委会的性质", "full": "村委会/居委会的性质（基层群众性自治组织，非基层政权）", "book": "必修3", "unit": "第六课 我国的基本政治制度", "rate": 0.648, "level": 1, "score": 15, "loss": 5.3, "lv_count": {"0": 12, "1": 17, "2": 10}}, {"id": "B3U6S3P2", "name": "基层治理现代化", "full": "基层治理现代化（自治、法治、德治相结合）", "book": "必修3", "unit": "第六课 我国的基本政治制度", "rate": 0.605, "level": 1, "score": 12, "loss": 4.7, "lv_count": {"0": 4, "1": 30, "2": 5}}, {"id": "B3U4S1P1", "name": "全过程人民民主", "full": "全过程人民民主", "book": "必修3", "unit": "第四课 人民民主专政的社会主义国家", "rate": 0.623, "level": 1, "score": 10, "loss": 3.8, "lv_count": {"0": 4, "1": 29, "2": 6}}, {"id": "B3U5S1P1", "name": "全国人大的职权", "full": "全国人大的职权（立法权、决定权、任免权、监督权）与人大代表的权利（表决权等）", "book": "必修3", "unit": "第五课 我国的根本政治制度", "rate": 0.735, "level": 1, "score": 13, "loss": 3.4, "lv_count": {"0": 6, "1": 6, "2": 27}}, {"id": "B3U9S1P1", "name": "科学立法", "full": "科学立法（立法权限、立法质量、地方立法）", "book": "必修3", "unit": "第九课 全面推进依法治国的基本要求", "rate": 0.773, "level": 1, "score": 13, "loss": 2.9, "lv_count": {"0": 3, "1": 8, "2": 28}}, {"id": "B3U5S2P1", "name": "民主集中制原则", "full": "民主集中制原则（人大与其他国家机关的关系）", "book": "必修3", "unit": "第五课 我国的根本政治制度", "rate": 0.846, "level": 2, "score": 3, "loss": 0.5, "lv_count": {"0": 6, "1": 0, "2": 33}}, {"id": "B3U8S3P1", "name": "法治社会建设", "full": "法治社会建设（法治宣传教育、公共法律服务体系）", "book": "必修3", "unit": "第八课 法治中国建设", "rate": 0.897, "level": 2, "score": 3, "loss": 0.3, "lv_count": {"0": 4, "1": 0, "2": 35}}, {"id": "B3U9S4P1", "name": "全民守法", "full": "全民守法（增强法治意识、营造法治环境）", "book": "必修3", "unit": "第九课 全面推进依法治国的基本要求", "rate": 0.897, "level": 2, "score": 3, "loss": 0.3, "lv_count": {"0": 4, "1": 0, "2": 35}}, {"id": "B3U3S2P1", "name": "全面从严治党", "full": "全面从严治党（作风建设、小事小节、抓早抓小）", "book": "必修3", "unit": "第三课 坚持和加强党的全面领导", "rate": 0.949, "level": 2, "score": 3, "loss": 0.2, "lv_count": {"0": 2, "1": 0, "2": 37}}], "abilities": [{"name": "理解", "rate": 0.827, "score": 1404.0}, {"name": "识记", "rate": 0.615, "score": 117.0}, {"name": "分析", "rate": 0.769, "score": 351.0}, {"name": "综合运用", "rate": 0.541, "score": 2028.0}], "questions": [{"no": 1, "type": "单选", "score": 3, "rate": 0.872, "disc": 0.18, "answer": "A", "ability": "理解", "top_wrong": "B", "top_wrong_n": 3, "top_wrong_pct": 7.7, "trap": "③否认历史必然性；④美化原始积累", "dist": {"B": 3, "C": 2}}, {"no": 2, "type": "单选", "score": 3, "rate": 0.897, "disc": 0.09, "answer": "B", "ability": "理解", "top_wrong": "D", "top_wrong_n": 4, "top_wrong_pct": 10.3, "trap": "②把国家顶层设计说成基层自发实践；④夸大已实现程度", "dist": {"D": 4}}, {"no": 3, "type": "单选", "score": 3, "rate": 0.744, "disc": 0.36, "answer": "B", "ability": "理解", "top_wrong": "D", "top_wrong_n": 8, "top_wrong_pct": 20.5, "trap": "②因果倒置", "dist": {"D": 8, "A": 2}}, {"no": 4, "type": "单选", "score": 3, "rate": 0.615, "disc": 0.55, "answer": "A", "ability": "识记", "top_wrong": "B", "top_wrong_n": 8, "top_wrong_pct": 20.5, "trap": "②王阳明立志说对应\"全面从严治党\"", "dist": {"B": 8, "C": 7}}, {"no": 5, "type": "单选", "score": 3, "rate": 0.821, "disc": 0.27, "answer": "C", "ability": "理解", "top_wrong": "D", "top_wrong_n": 4, "top_wrong_pct": 10.3, "trap": "①国企间合并≠混合所有制改革；③单个重组事件≠完善生产资料所有制", "dist": {"D": 4, "A": 3}}, {"no": 6, "type": "单选", "score": 3, "rate": 0.59, "disc": 0.45, "answer": "C", "ability": "理解", "top_wrong": "D", "top_wrong_n": 12, "top_wrong_pct": 30.8, "trap": "①\"鼓励支持引导\"是针对于非公有制经济；③流转的是使用权非所有权，宅基地归集体", "dist": {"D": 12, "A": 3, "B": 1}}, {"no": 7, "type": "单选", "score": 3, "rate": 0.59, "disc": 0.55, "answer": "D", "ability": "分析", "top_wrong": "C", "top_wrong_n": 8, "top_wrong_pct": 20.5, "trap": "①\"减少自发性\"不等于\"减少盲目性\"；③生产效率提高不必然增加利润", "dist": {"A": 5, "C": 8, "B": 3}}, {"no": 8, "type": "单选", "score": 3, "rate": 0.949, "disc": 0.18, "answer": "D", "ability": "理解", "top_wrong": "B", "top_wrong_n": 1, "top_wrong_pct": 2.6, "trap": "①制度宗旨是保障养老非保值增值；③个人养老金不是社会保障最主要形式", "dist": {"B": 1, "C": 1}}, {"no": 9, "type": "单选", "score": 3, "rate": 0.897, "disc": 0.27, "answer": "C", "ability": "分析", "top_wrong": "A", "top_wrong_n": 4, "top_wrong_pct": 10.3, "trap": "①突破核心技术→优化布局", "dist": {"A": 4}}, {"no": 10, "type": "单选", "score": 3, "rate": 0.744, "disc": 0.55, "answer": "B", "ability": "理解", "top_wrong": "A", "top_wrong_n": 6, "top_wrong_pct": 15.4, "trap": "②分红属按要素分配，不是转移性收入；③\"城乡同步发展\"表述错误", "dist": {"D": 2, "C": 2, "A": 6}}, {"no": 11, "type": "单选", "score": 3, "rate": 0.821, "disc": 0.27, "answer": "B", "ability": "分析", "top_wrong": "C", "top_wrong_n": 4, "top_wrong_pct": 10.3, "trap": "①用再分配手段", "dist": {"C": 4, "A": 2, "D": 1}}, {"no": 12, "type": "单选", "score": 3, "rate": 0.949, "disc": -0.09, "answer": "B", "ability": "理解", "top_wrong": "A", "top_wrong_n": 2, "top_wrong_pct": 5.1, "trap": "②\"关键少数\"是抓主要矛盾，不指向小事小节；④指向监督体系，不指向小节", "dist": {"A": 2}}, {"no": 13, "type": "单选", "score": 3, "rate": 0.846, "disc": 0.36, "answer": "C", "ability": "理解", "top_wrong": "A", "top_wrong_n": 6, "top_wrong_pct": 15.4, "trap": "①审查批准规划是最高决定权，非表决权", "dist": {"A": 6}}, {"no": 14, "type": "单选", "score": 3, "rate": 0.692, "disc": 0.36, "answer": "B", "ability": "理解", "top_wrong": "D", "top_wrong_n": 9, "top_wrong_pct": 23.1, "trap": "②村委会是基层群众性自治组织，非基层政权；③是对自治制度的完善，非\"创新\"", "dist": {"D": 9, "A": 2, "C": 1}}, {"no": 15, "type": "单选", "score": 3, "rate": 0.923, "disc": 0.0, "answer": "C", "ability": "理解", "top_wrong": "D", "top_wrong_n": 2, "top_wrong_pct": 5.1, "trap": "①\"下移立法权\"是伪命题", "dist": {"D": 2, "A": 1}}, {"no": 16, "type": "单选", "score": 3, "rate": 0.897, "disc": 0.18, "answer": "D", "ability": "理解", "top_wrong": "C", "top_wrong_n": 4, "top_wrong_pct": 10.3, "trap": "①是普法形式创新，不是普法内容创新；②普法对象未转变为普法主体", "dist": {"C": 4}}, {"no": 17, "type": "主观", "score": 10, "rate": 0.623, "disc": 0.06, "answer": null, "ability": "综合运用", "top_wrong": null, "top_wrong_n": 0, "top_wrong_pct": 0, "trap": "", "dist": {}}, {"no": 18, "type": "主观", "score": 10, "rate": 0.392, "disc": 0.11, "answer": null, "ability": "综合运用", "top_wrong": null, "top_wrong_n": 0, "top_wrong_pct": 0, "trap": "", "dist": {}}, {"no": 19, "type": "主观", "score": 12, "rate": 0.605, "disc": 0.25, "answer": null, "ability": "综合运用", "top_wrong": null, "top_wrong_n": 0, "top_wrong_pct": 0, "trap": "", "dist": {}}, {"no": 20, "type": "主观", "score": 10, "rate": 0.623, "disc": 0.22, "answer": null, "ability": "综合运用", "top_wrong": null, "top_wrong_n": 0, "top_wrong_pct": 0, "trap": "", "dist": {}}, {"no": 21, "type": "主观", "score": 10, "rate": 0.449, "disc": 0.11, "answer": null, "ability": "综合运用", "top_wrong": null, "top_wrong_n": 0, "top_wrong_pct": 0, "trap": "", "dist": {}}], "flags": {"sub_strong": [{"name": "苏梓睿", "obj": 0.5, "sub": 0.62, "gap": 0.12}, {"name": "陈飞宇", "obj": 0.56, "sub": 0.5, "gap": -0.06}, {"name": "张康杰", "obj": 0.5, "sub": 0.4, "gap": -0.1}], "obj_strong": [{"name": "周榆滨", "obj": 0.88, "sub": 0.42, "gap": -0.45}, {"name": "曾凯旗", "obj": 0.88, "sub": 0.44, "gap": -0.43}, {"name": "许文娅", "obj": 1.0, "sub": 0.58, "gap": -0.42}]}, "notes": ["表内得分率按40人折算，明细实为39人，推测1人缺考或导出遗漏，需教师确认", "第19题涂芳旎、邓嘉雯两人分数未在名单中出现，依据分数段人数与班级得分率反算，判定为满分12分", "文件无总分列，total 由客观分+主观五项之和计算", "17/18/20/21题各分数段人数合计均为39，五题合计1097分与班级得分率反算一致，数据校验通过"], "review_md": "# 高2024级思想政治A04班 · 讲评要点\n\n考试：华阳中学&香山中学 2026-2027 学年度上期第一次阶段性考试·高三政治（2026-10-09）　总分 100　班级均分 66.7　覆盖考点 23 个\n\n---\n\n## 一、必讲 4 题\n\n| 题号 | 分值 | 班级得分率 | 最集中错选 | 讲什么 | 怎么讲 |\n|---|---|---|---|---|---|\n| 7 | 3 | 0.59 | C 选项（8 人，21%） | ①\"减少自发性\"不等于\"减少盲目性\" | 画传导链，逐一检验每个箭头是否成立 |\n| 14 | 3 | 0.69 | D 选项（9 人，23%） | ②村委会是基层群众性自治组织，非基层政权 | 先钉性质（自治组织还是政权机关），再谈它做什么 |\n| 17 | 10 | 0.62 | — | 以\"沙盒监管\"为例，分析其优化创新生态的内在逻辑 | 拆标准答案采分点，逐点对照自答缺哪点 |\n| 18 | 10 | 0.39 | — | 如何治理AI数据投毒黑色产业链、规范数字经济发展 | 拆标准答案采分点，逐点对照自答缺哪点 |\n\n## 二、全班共补 3 个考点\n\n| 考点 | 册次 | 关联分值 | 班级得分率 | 补法 |\n|---|---|---|---|---|\n| 市场调节的局限性 | 必修2 | 23 | 0.54 | 三性各配一个生活实例，只辨差别不背定义 |\n| 政府经济职能与宏观调控 | 必修2 | 23 | 0.54 | 列工具—目标对应表：谁用、对谁、解决什么 |\n| 党的领导地位与领导方式 | 必修3 | 20 | 0.54 | 主体—职权对照：党做什么、国家机关做什么 |\n\n## 三、分层任务\n\n| 层次 | 人数 | 主攻考点 | 课后任务 |\n|---|---|---|---|\n| 上段 | 10 | 党的领导地位与领导方式、市场调节的局限性、政府经济职能与宏观调控 | 限时完成 3 道变式，重点在表述完整 |\n| 中段 | 19 | 市场调节的局限性、政府经济职能与宏观调控、党的领导地位与领导方式 | 补 2 个考点辨析，各写 3 句完整表述 |\n| 下段 | 10 | “十四个坚持”基本方略、集体经济、市场调节的局限性 | 回到课本原句，只练识记与判断 |\n\n## 四、课堂 40 分钟\n\n| 时间 | 环节 | 做什么 |\n|---|---|---|\n| 0–3′ | 概览 | 亮出本次 3 个问题：市场调节的局限性、政府经济职能与宏观调控、党的领导地位与领导方式 |\n| 3–8′ | 必讲第 7 题 | 画传导链，逐一检验每个箭头是否成立 |\n| 8–13′ | 必讲第 14 题 | 先钉性质（自治组织还是政权机关），再谈它做什么 |\n| 13–18′ | 必讲第 17 题 | 拆标准答案采分点，逐点对照自答缺哪点 |\n| 18–23′ | 必讲第 18 题 | 拆标准答案采分点，逐点对照自答缺哪点 |\n| 23–32′ | 考点辨析 | 上表 3 个考点，只讲差别 |\n| 32–37′ | 分层任务 | 各层做对应练习，巡批上下两端 |\n| 37–40′ | 当堂检测 | 3 题当堂收，只查本次讲过的点 |\n\n## 五、当堂检测\n\n题库暂无变式，从本卷同考点另选一题，或改设问角度重做。\n", "links": {"review": "A04/班级讲评_E2026G3-01_A04.md", "dashboard": "A04/仪表盘_E2026G3-01_A04.html", "xlsx": "A04/学生知识点画像_E2026G3-01_A04.xlsx", "students": "A04/学生画像_A04.html"}, "review_html": "<h1>高2024级思想政治A04班 · 讲评要点<\/h1>\n<p>考试：华阳中学&amp;香山中学 2026-2027 学年度上期第一次阶段性考试·高三政治（2026-10-09）　总分 100　班级均分 66.7　覆盖考点 23 个<\/p>\n<hr>\n<h2>一、必讲 4 题<\/h2>\n<table><thead><tr><th>题号<\/th><th>分值<\/th><th>班级得分率<\/th><th>最集中错选<\/th><th>讲什么<\/th><th>怎么讲<\/th><\/tr><\/thead><tbody>\n<tr><td>7<\/td><td>3<\/td><td>0.59<\/td><td>C 选项（8 人，21%）<\/td><td>①\"减少自发性\"不等于\"减少盲目性\"<\/td><td>画传导链，逐一检验每个箭头是否成立<\/td><\/tr>\n<tr><td>14<\/td><td>3<\/td><td>0.69<\/td><td>D 选项（9 人，23%）<\/td><td>②村委会是基层群众性自治组织，非基层政权<\/td><td>先钉性质（自治组织还是政权机关），再谈它做什么<\/td><\/tr>\n<tr><td>17<\/td><td>10<\/td><td>0.62<\/td><td>—<\/td><td>以\"沙盒监管\"为例，分析其优化创新生态的内在逻辑<\/td><td>拆标准答案采分点，逐点对照自答缺哪点<\/td><\/tr>\n<tr><td>18<\/td><td>10<\/td><td>0.39<\/td><td>—<\/td><td>如何治理AI数据投毒黑色产业链、规范数字经济发展<\/td><td>拆标准答案采分点，逐点对照自答缺哪点<\/td><\/tr>\n<\/tbody><\/table>\n<h2>二、全班共补 3 个考点<\/h2>\n<table><thead><tr><th>考点<\/th><th>册次<\/th><th>关联分值<\/th><th>班级得分率<\/th><th>补法<\/th><\/tr><\/thead><tbody>\n<tr><td>市场调节的局限性<\/td><td>必修2<\/td><td>23<\/td><td>0.54<\/td><td>三性各配一个生活实例，只辨差别不背定义<\/td><\/tr>\n<tr><td>政府经济职能与宏观调控<\/td><td>必修2<\/td><td>23<\/td><td>0.54<\/td><td>列工具—目标对应表：谁用、对谁、解决什么<\/td><\/tr>\n<tr><td>党的领导地位与领导方式<\/td><td>必修3<\/td><td>20<\/td><td>0.54<\/td><td>主体—职权对照：党做什么、国家机关做什么<\/td><\/tr>\n<\/tbody><\/table>\n<h2>三、分层任务<\/h2>\n<table><thead><tr><th>层次<\/th><th>人数<\/th><th>主攻考点<\/th><th>课后任务<\/th><\/tr><\/thead><tbody>\n<tr><td>上段<\/td><td>10<\/td><td>党的领导地位与领导方式、市场调节的局限性、政府经济职能与宏观调控<\/td><td>限时完成 3 道变式，重点在表述完整<\/td><\/tr>\n<tr><td>中段<\/td><td>19<\/td><td>市场调节的局限性、政府经济职能与宏观调控、党的领导地位与领导方式<\/td><td>补 2 个考点辨析，各写 3 句完整表述<\/td><\/tr>\n<tr><td>下段<\/td><td>10<\/td><td>“十四个坚持”基本方略、集体经济、市场调节的局限性<\/td><td>回到课本原句，只练识记与判断<\/td><\/tr>\n<\/tbody><\/table>\n<h2>四、课堂 40 分钟<\/h2>\n<table><thead><tr><th>时间<\/th><th>环节<\/th><th>做什么<\/th><\/tr><\/thead><tbody>\n<tr><td>0–3′<\/td><td>概览<\/td><td>亮出本次 3 个问题：市场调节的局限性、政府经济职能与宏观调控、党的领导地位与领导方式<\/td><\/tr>\n<tr><td>3–8′<\/td><td>必讲第 7 题<\/td><td>画传导链，逐一检验每个箭头是否成立<\/td><\/tr>\n<tr><td>8–13′<\/td><td>必讲第 14 题<\/td><td>先钉性质（自治组织还是政权机关），再谈它做什么<\/td><\/tr>\n<tr><td>13–18′<\/td><td>必讲第 17 题<\/td><td>拆标准答案采分点，逐点对照自答缺哪点<\/td><\/tr>\n<tr><td>18–23′<\/td><td>必讲第 18 题<\/td><td>拆标准答案采分点，逐点对照自答缺哪点<\/td><\/tr>\n<tr><td>23–32′<\/td><td>考点辨析<\/td><td>上表 3 个考点，只讲差别<\/td><\/tr>\n<tr><td>32–37′<\/td><td>分层任务<\/td><td>各层做对应练习，巡批上下两端<\/td><\/tr>\n<tr><td>37–40′<\/td><td>当堂检测<\/td><td>3 题当堂收，只查本次讲过的点<\/td><\/tr>\n<\/tbody><\/table>\n<h2>五、当堂检测<\/h2>\n<p>题库暂无变式，从本卷同考点另选一题，或改设问角度重做。<\/p>"}]}]};
+
+const D = PAYLOAD;
+let ci = 0, ei = 0, vecMode = 'point';
+const LV = ['未掌握','薄弱','掌握'];
+const TREND = {up:'↑',down:'↓',flat:'→',new:'新'};
+
+function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]))}
+
+function classBar(){
+  document.getElementById('cbar').innerHTML = D.classes.map((c,i)=>
+    `<button class="chip ${i===ci?'on':''}" onclick="pickClass(${i})">${esc(c.tag)}
+     <span class="n">${c.student_count}人</span></button>`).join('');
+}
+function examBar(){
+  const c = D.classes[ci];
+  document.getElementById('ebar').innerHTML = c.exams.map((e,i)=>
+    `<button class="chip ${i===ei?'on':''}" onclick="pickExam(${i})">
+     ${esc(e.exam_id)}<span class="n">${esc(e.date||'')}</span></button>`).join('');
+}
+function abilityRows(abs){
+  if(!abs || !abs.length) return '<div class="empty">本场没有能力维度数据</div>';
+  return abs.map(a=>{
+    const lv = a.rate>=0.8?2:(a.rate>=0.5?1:0);
+    return `<div class="row" title="${esc(a.name)}｜关联 ${a.score} 分">
+      <span class="nm">${esc(a.name)}</span>
+      <span class="track lv${lv}"><i style="width:${Math.max(2,Math.round(a.rate*100))}%"></i></span>
+      <span class="v">${Math.round(a.rate*100)}%</span></div>`}).join('');
+}
+function abilityNote(e){
+  if(!e.abilities || !e.abilities.length) return '';
+  const ab = e.abilities.slice().sort((a,b)=>a.rate-b.rate)[0];
+  const qs = (e.questions||[]).filter(q=>q.ability===ab.name)
+             .sort((a,b)=>a.rate-b.rate).slice(0,2);
+  const qtxt = qs.length ? `对应第 ${qs.map(q=>q.no).join('、')} 题（得分率 ${qs.map(q=>Math.round(q.rate*100)+'%').join('、')}）` : '';
+  return `<div class="note" style="margin:10px 0 0;font-size:12px">
+    最弱能力：<b>${esc(ab.name)}</b> ${Math.round(ab.rate*100)}%　${qtxt}</div>`;
+}
+function switchVec(m){vecMode=m;render();}
+function pickClass(i){ci=i;ei=0;classBar();examBar();render();}
+function pickExam(i){ei=i;examBar();render();}
+
+function vecRows(pts){
+  if(!pts.length) return '<div class="empty">本场没有可用的考点数据</div>';
+  return pts.map(p=>`<div class="row" title="${esc(p.full)}｜关联 ${p.score} 分｜未掌握${p.lv_count['0']}/薄弱${p.lv_count['1']}/掌握${p.lv_count['2']} 人">
+    <span class="nm">${esc(p.name)}</span>
+    <span class="track lv${p.level}"><i style="width:${Math.max(2,Math.round(p.rate*100))}%"></i></span>
+    <span class="v">${Math.round(p.rate*100)}%</span></div>`).join('');
+}
+
+function scatter(qs){
+  if(!qs.length) return '<div class="empty">本场没有逐题数据</div>';
+  const W=460,H=330,pad={l:42,r:14,t:16,b:42};
+  const dmin=Math.min(-0.05, Math.min(...qs.map(q=>q.disc))-0.03);
+  const dmax=Math.max(0.45, Math.max(...qs.map(q=>q.disc))+0.06);
+  const x=v=>pad.l+Math.max(0,Math.min(1,v))*(W-pad.l-pad.r);
+  const y=v=>pad.t+(dmax-Math.max(dmin,Math.min(dmax,v)))/(dmax-dmin)*(H-pad.t-pad.b);
+  let g=`<svg viewBox="0 0 ${W} ${H}" width="100%" height="300">`;
+  [0,0.3].forEach(v=>{ if(v>dmin&&v<dmax)
+    g+=`<line x1="${pad.l}" y1="${y(v)}" x2="${W-pad.r}" y2="${y(v)}" stroke="${v===0?'#C9C7BF':'#EDEBE4'}" stroke-dasharray="${v===0?'4 3':'2 4'}"/>`;
+  });
+  [0,0.5,1].forEach(v=>{
+    g+=`<line x1="${x(v)}" y1="${pad.t}" x2="${x(v)}" y2="${H-pad.b}" stroke="#F1EFE8"/>`;
+    g+=`<text x="${x(v)}" y="${H-pad.b+16}" font-size="9.5" fill="#A8A69E" text-anchor="middle">${v*100}%</text>`;
+  });
+  g+=`<line x1="${x(0.8)}" y1="${pad.t}" x2="${x(0.8)}" y2="${H-pad.b}" stroke="#B9D3A8" stroke-dasharray="3 3"/>`;
+  g+=`<text x="${x(0.8)+3}" y="${pad.t+9}" font-size="9" fill="#7BA05B">80% 掌握线</text>`;
+  g+=`<text x="${W-pad.r}" y="${H-6}" font-size="10" fill="#888780" text-anchor="end">得分率 →</text>`;
+  g+=`<text x="8" y="${pad.t+8}" font-size="10" fill="#888780">区分度</text>`;
+  g+=`<text x="${pad.l-6}" y="${y(0)+3}" font-size="9.5" fill="#A8A69E" text-anchor="end">0</text>`;
+  g+=`<text x="${pad.l-6}" y="${y(0.3)+3}" font-size="9.5" fill="#C0BEB6" text-anchor="end">.3</text>`;
+  qs.forEach(q=>{
+    const cx=x(q.rate), cy=y(q.disc);
+    const sub=q.type!=='单选';
+    const col=sub?'#EF9F27':(q.disc>=0.3?'#185FA5':(q.disc<=0.1?'#D64545':'#7A7870'));
+    g+=`<circle cx="${cx}" cy="${cy}" r="5.5" fill="${col}" fill-opacity=".88" stroke="#fff" stroke-width="1.5"><title>第${q.no}题 ${esc(q.type)}｜得分率 ${Math.round(q.rate*100)}%｜区分度 ${q.disc}${q.top_wrong?`｜最多错选 ${q.top_wrong}(${q.top_wrong_n}人,${q.top_wrong_pct}%)`:''}${q.trap?`｜${esc(q.trap)}`:''}</title></circle>`;
+    g+=`<text x="${cx+7}" y="${cy-6}" font-size="9.5" fill="#5F5E5A">${q.no}</text>`;
+  });
+  g+='</svg>';
+  return g+`<div class="legend">
+    <span><i style="background:#185FA5"></i>客观·区分好(≥0.3)</span>
+    <span><i style="background:#D64545"></i>客观·区分差(≤0.1，讲了不涨分)</span>
+    <span><i style="background:#EF9F27"></i>主观题</span>
+    <span>0 线以下＝高分组反而不如低分组</span></div>`;
+}
+
+function render(){
+  const c = D.classes[ci]; if(!c) return;
+  const e = c.exams[ei]; if(!e){document.getElementById('main').innerHTML='<div class="empty">该班暂无考试数据</div>';return}
+  const k = e.kpi;
+  const kpi = `<div class="kpi">
+    <div><div class="v">${k.count}</div><div class="k">实考人数</div></div>
+    <div><div class="v">${k.avg}</div><div class="k">平均分</div></div>
+    <div><div class="v">${k.max}</div><div class="k">最高</div></div>
+    <div><div class="v">${k.min}</div><div class="k">最低</div></div>
+    <div><div class="v">${k.pass_rate}%</div><div class="k">及格率(≥60)</div></div>
+    <div><div class="v">${k.obj_rate==null?'—':k.obj_rate+'%'}</div><div class="k">客观得分率</div></div>
+    <div><div class="v">${k.sub_rate==null?'—':k.sub_rate+'%'}</div><div class="k">主观得分率</div></div>
+  </div>`;
+
+  const notes = (e.notes||[]).length
+    ? `<div class="note"><b>数据说明：</b>${e.notes.map(esc).join('；')}</div>` : '';
+
+  const links = `<div class="card" style="margin-bottom:14px"><h2>配套文件 <small>来自 看板/${c.tag}/</small></h2>
+    <a class="btn ${e.links.review?'':'off'}" href="${e.links.review||'#'}" target="_blank">讲评意见原文（md）</a>
+    <a class="btn ${e.links.dashboard?'':'off'}" href="${e.links.dashboard||'#'}" target="_blank">诊断仪表盘（可筛选学生）</a>
+    <a class="btn ${e.links.students?'':'off'}" href="${e.links.students||'#'}" target="_blank">学生学情画像（跨考试）</a>
+    <a class="btn ${e.links.xlsx?'':'off'}" href="${e.links.xlsx||'#'}" target="_blank">学生知识点画像（Excel）</a>
+    <div class="legend" style="margin-top:6px">打不开 md 的用浏览器另存为 txt；Excel 需本机 Office/WPS</div></div>`;
+
+  const review = e.review_md
+    ? `<div class="review">${e.review_html}</div>`
+    : `<div class="card"><div class="empty">本场还没有班级讲评意见<br>
+       <span style="font-size:12px">可单独运行：build_class_review.py --project &lt;材料目录&gt; --class ${c.tag}</span></div></div>`;
+
+  document.getElementById('main').innerHTML = kpi + notes +
+    `<div class="grid">
+       <div class="card"><h2>掌握向量 <small>
+           <span class="mini ${vecMode==='point'?'on':''}" onclick="switchVec('point')">按考点</span>
+           <span class="mini ${vecMode==='ability'?'on':''}" onclick="switchVec('ability')">按能力</span>
+         </small></h2>
+         <div class="vec">${vecMode==='point'?vecRows(e.points):abilityRows(e.abilities)}</div>
+         ${vecMode==='ability'?abilityNote(e):''}
+         <div class="legend"><span>${vecMode==='point'?e.points.length+' 个考点':e.abilities.length+' 类能力'} · 全班平均得分率${vecMode==='point'?'（列表可滚动）':''}</span>
+           <span><i style="background:#E24B4A"></i>&lt;50%</span>
+           <span><i style="background:#EF9F27"></i>50–79%</span>
+           <span><i style="background:#639922"></i>≥80%</span></div></div>
+       <div class="card"><h2>逐题四象限 <small>得分率 × 区分度（内部指标）</small></h2>
+         ${scatter(e.questions)}
+         <div class="legend">落在「低得分率 + 低区分度」＝全班一起错，属于教学盲区，优先补</div></div>
+     </div>` + links + review;
+}
+
+classBar();examBar();render();
+
+</script></body></html>

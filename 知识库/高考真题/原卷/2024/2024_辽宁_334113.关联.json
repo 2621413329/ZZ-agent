@@ -1,0 +1,787 @@
+{
+  "paper_id": "SJ334113",
+  "source_file": "原卷/2024/2024_辽宁_334113.rar",
+  "title": "2024年高考政治试卷（辽宁）",
+  "year": "2024",
+  "region": "辽宁",
+  "curriculum": "新教材",
+  "status": "reviewed",
+  "questions": [
+    {
+      "no": "1",
+      "locator": "两个必然",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B1U1S2P6",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B4U5S2P2",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "2",
+      "locator": "新质生产力",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B2U3S2P2",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B2U1S1P6",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "3",
+      "locator": "城镇化率",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B2U3S2P6",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B2U3S2P4",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "4",
+      "locator": "耕地红线",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B2U2S2P4",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B2U3S2P8",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "5",
+      "locator": "攻坚团队",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B3U2S2P6",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B3U3S1P3",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "6",
+      "locator": "督事制度",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B3U4S1P1",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B3U5S1P4",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "7",
+      "locator": "大病救助",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B2U4S2P4",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B3U6S3P2",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "8",
+      "locator": "载乐俑",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B4U8S2P1",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B4U7S1P1",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "9",
+      "locator": "杨柳依依",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B4U2S2P3",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B4U2S2P4",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "10",
+      "locator": "找差距",
+      "confidence": "low",
+      "gap": "领奖台漫画未抽出，兔子错在量变、表象、实在性还是外因无法核定；教材也没有单列实在性与生成性。",
+      "links": [
+        {
+          "point_id": "B4U3S3P6",
+          "weight": 1.0,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "11",
+      "locator": "专利合作条约",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "X2U2S2P2",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "X1U7S2P1",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "12",
+      "locator": "水资源紧张",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "X1U4S2P2",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "X1U4S1P1",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "13",
+      "locator": "合作经营合同",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "X2U7S1P1",
+          "weight": 0.4,
+          "role": "主考"
+        },
+        {
+          "point_id": "X2U7S1P2",
+          "weight": 0.3,
+          "role": "兼考"
+        },
+        {
+          "point_id": "X2U3S1P3",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "14",
+      "locator": "紫光大桥",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "X2U2S2P1",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "X2U1S1P2",
+          "weight": 0.3,
+          "role": "兼考"
+        },
+        {
+          "point_id": "X2U1S1P3",
+          "weight": 0.2,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "15",
+      "locator": "视频大模型",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "X3U6S2P1",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "X3U5S2P1",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "16",
+      "locator": "劳动选修课",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "X3U6S2P2",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "X3U6S2P1",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "17",
+      "locator": "检护民生",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B3U4S1P2",
+          "weight": 0.4,
+          "role": "主考"
+        },
+        {
+          "point_id": "B3U4S2P2",
+          "weight": 0.3,
+          "role": "兼考"
+        },
+        {
+          "point_id": "B3U8S3P3",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "18",
+      "locator": "概不退换",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "X2U8S2P1",
+          "weight": 0.4,
+          "role": "主考"
+        },
+        {
+          "point_id": "X2U4S1P3",
+          "weight": 0.4,
+          "role": "主考"
+        },
+        {
+          "point_id": "X2U3S1P1",
+          "weight": 0.2,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "19(1)",
+      "locator": "冰上丝绸之路",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "X1U6S2P1",
+          "weight": 0.4,
+          "role": "主考"
+        },
+        {
+          "point_id": "B2U3S2P9",
+          "weight": 0.3,
+          "role": "兼考"
+        },
+        {
+          "point_id": "X1U4S1P3",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "19(2)",
+      "locator": "冰上龙舟",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B4U3S1P4",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B4U6S1P3",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "19(3)",
+      "locator": "龙舟竞渡",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "X3U10S1P2",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "X3U10S1P1",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "19(4)",
+      "locator": "文化载体",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B4U7S2P4",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B4U9S3P3",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    }
+  ],
+  "points_fingerprint": "537551d1d9b7eeb09f297508b1508a34575ad41bcc241de1e7abcad837dd7f26",
+  "points": [
+    {
+      "point_id": "B4U3S3P6",
+      "name": "两点论与重点论相统一",
+      "weight": 1.0,
+      "questions": [
+        "10"
+      ]
+    },
+    {
+      "point_id": "X3U6S2P1",
+      "name": "换质、换位与换质位",
+      "weight": 1.0,
+      "questions": [
+        "15",
+        "16"
+      ]
+    },
+    {
+      "point_id": "B2U2S2P4",
+      "name": "宏观调控的目标、任务与手段",
+      "weight": 0.7,
+      "questions": [
+        "4"
+      ]
+    },
+    {
+      "point_id": "B2U3S2P2",
+      "name": "新质生产力",
+      "weight": 0.7,
+      "questions": [
+        "2"
+      ]
+    },
+    {
+      "point_id": "B2U3S2P6",
+      "name": "现代化经济体系",
+      "weight": 0.7,
+      "questions": [
+        "3"
+      ]
+    },
+    {
+      "point_id": "B2U4S2P4",
+      "name": "社会救助",
+      "weight": 0.7,
+      "questions": [
+        "7"
+      ]
+    },
+    {
+      "point_id": "B4U3S1P4",
+      "name": "整体与部分的辩证关系",
+      "weight": 0.7,
+      "questions": [
+        "19(2)"
+      ]
+    },
+    {
+      "point_id": "B4U7S2P4",
+      "name": "中华优秀传统文化的当代价值",
+      "weight": 0.7,
+      "questions": [
+        "19(4)"
+      ]
+    },
+    {
+      "point_id": "B4U8S2P1",
+      "name": "文化交流推动文化发展",
+      "weight": 0.7,
+      "questions": [
+        "8"
+      ]
+    },
+    {
+      "point_id": "X1U4S2P2",
+      "name": "传统安全与非传统安全",
+      "weight": 0.7,
+      "questions": [
+        "12"
+      ]
+    },
+    {
+      "point_id": "X3U10S1P2",
+      "name": "辩证的否定是扬弃",
+      "weight": 0.7,
+      "questions": [
+        "19(3)"
+      ]
+    },
+    {
+      "point_id": "X3U6S2P2",
+      "name": "三段论的项和规则",
+      "weight": 0.7,
+      "questions": [
+        "16"
+      ]
+    },
+    {
+      "point_id": "B1U1S2P6",
+      "name": "《共产党宣言》的发表与两个必然",
+      "weight": 0.5,
+      "questions": [
+        "1"
+      ]
+    },
+    {
+      "point_id": "B3U2S2P6",
+      "name": "共产党员的先锋模范作用",
+      "weight": 0.5,
+      "questions": [
+        "5"
+      ]
+    },
+    {
+      "point_id": "B3U3S1P3",
+      "name": "坚持和加强党的全面领导",
+      "weight": 0.5,
+      "questions": [
+        "5"
+      ]
+    },
+    {
+      "point_id": "B3U4S1P1",
+      "name": "全过程人民民主",
+      "weight": 0.5,
+      "questions": [
+        "6"
+      ]
+    },
+    {
+      "point_id": "B3U5S1P4",
+      "name": "人大代表的产生与职责",
+      "weight": 0.5,
+      "questions": [
+        "6"
+      ]
+    },
+    {
+      "point_id": "B4U2S2P3",
+      "name": "人能够能动地认识和改造世界",
+      "weight": 0.5,
+      "questions": [
+        "9"
+      ]
+    },
+    {
+      "point_id": "B4U2S2P4",
+      "name": "尊重客观规律是发挥主观能动性的前提",
+      "weight": 0.5,
+      "questions": [
+        "9"
+      ]
+    },
+    {
+      "point_id": "B4U5S2P2",
+      "name": "生产关系一定要适应生产力状况",
+      "weight": 0.5,
+      "questions": [
+        "1"
+      ]
+    },
+    {
+      "point_id": "X1U7S2P1",
+      "name": "受益者与贡献者",
+      "weight": 0.5,
+      "questions": [
+        "11"
+      ]
+    },
+    {
+      "point_id": "X2U2S2P1",
+      "name": "著作权的内容与保护期",
+      "weight": 0.5,
+      "questions": [
+        "14"
+      ]
+    },
+    {
+      "point_id": "X2U2S2P2",
+      "name": "专利以公开换保护",
+      "weight": 0.5,
+      "questions": [
+        "11"
+      ]
+    },
+    {
+      "point_id": "B3U4S1P2",
+      "name": "我国的国体",
+      "weight": 0.4,
+      "questions": [
+        "17"
+      ]
+    },
+    {
+      "point_id": "X1U6S2P1",
+      "name": "两个市场、两种资源",
+      "weight": 0.4,
+      "questions": [
+        "19(1)"
+      ]
+    },
+    {
+      "point_id": "X2U4S1P3",
+      "name": "过错推定、无过错责任与劝阻吸烟",
+      "weight": 0.4,
+      "questions": [
+        "18"
+      ]
+    },
+    {
+      "point_id": "X2U7S1P1",
+      "name": "劳动法保护劳动者",
+      "weight": 0.4,
+      "questions": [
+        "13"
+      ]
+    },
+    {
+      "point_id": "X2U8S2P1",
+      "name": "消费者的权利与维权途径",
+      "weight": 0.4,
+      "questions": [
+        "18"
+      ]
+    },
+    {
+      "point_id": "B2U1S1P6",
+      "name": "习近平经济思想",
+      "weight": 0.3,
+      "questions": [
+        "2"
+      ]
+    },
+    {
+      "point_id": "B2U3S2P4",
+      "name": "构建新发展格局",
+      "weight": 0.3,
+      "questions": [
+        "3"
+      ]
+    },
+    {
+      "point_id": "B2U3S2P8",
+      "name": "乡村全面振兴与区域协调发展",
+      "weight": 0.3,
+      "questions": [
+        "4"
+      ]
+    },
+    {
+      "point_id": "B2U3S2P9",
+      "name": "扩大高水平对外开放",
+      "weight": 0.3,
+      "questions": [
+        "19(1)"
+      ]
+    },
+    {
+      "point_id": "B3U4S2P2",
+      "name": "人民民主专政的对内对外职能",
+      "weight": 0.3,
+      "questions": [
+        "17"
+      ]
+    },
+    {
+      "point_id": "B3U6S3P2",
+      "name": "基层治理现代化（自治、法治、德治相结合）",
+      "weight": 0.3,
+      "questions": [
+        "7"
+      ]
+    },
+    {
+      "point_id": "B3U8S3P3",
+      "name": "建设法治社会的意义",
+      "weight": 0.3,
+      "questions": [
+        "17"
+      ]
+    },
+    {
+      "point_id": "B4U6S1P3",
+      "name": "培育和践行社会主义核心价值观",
+      "weight": 0.3,
+      "questions": [
+        "19(2)"
+      ]
+    },
+    {
+      "point_id": "B4U7S1P1",
+      "name": "文化的内涵及其与经济、政治的关系",
+      "weight": 0.3,
+      "questions": [
+        "8"
+      ]
+    },
+    {
+      "point_id": "B4U9S3P3",
+      "name": "推动文化事业文化产业，增强中华文明传播力影响力",
+      "weight": 0.3,
+      "questions": [
+        "19(4)"
+      ]
+    },
+    {
+      "point_id": "X1U4S1P1",
+      "name": "和平与发展是时代主题",
+      "weight": 0.3,
+      "questions": [
+        "12"
+      ]
+    },
+    {
+      "point_id": "X1U4S1P3",
+      "name": "合作与共赢",
+      "weight": 0.3,
+      "questions": [
+        "19(1)"
+      ]
+    },
+    {
+      "point_id": "X2U1S1P2",
+      "name": "民事主体与民事行为能力",
+      "weight": 0.3,
+      "questions": [
+        "14"
+      ]
+    },
+    {
+      "point_id": "X2U3S1P3",
+      "name": "有效合同的条件",
+      "weight": 0.3,
+      "questions": [
+        "13"
+      ]
+    },
+    {
+      "point_id": "X2U7S1P2",
+      "name": "书面劳动合同",
+      "weight": 0.3,
+      "questions": [
+        "13"
+      ]
+    },
+    {
+      "point_id": "X3U10S1P1",
+      "name": "肯定方面与否定方面",
+      "weight": 0.3,
+      "questions": [
+        "19(3)"
+      ]
+    },
+    {
+      "point_id": "X3U5S2P1",
+      "name": "性质判断的结构与种类",
+      "weight": 0.3,
+      "questions": [
+        "15"
+      ]
+    },
+    {
+      "point_id": "X2U1S1P3",
+      "name": "民事法律关系的客体与内容",
+      "weight": 0.2,
+      "questions": [
+        "14"
+      ]
+    },
+    {
+      "point_id": "X2U3S1P1",
+      "name": "合同与格式条款",
+      "weight": 0.2,
+      "questions": [
+        "18"
+      ]
+    }
+  ],
+  "updated": "2026-11-19"
+}

@@ -1,0 +1,28 @@
+{
+  "paper_id": "SJ321998",
+  "title": "2014年高考试题(天津卷)文综政治(word答案)",
+  "source": "原卷/2014/2014_天津_答案_321998.rar",
+  "year": 2014,
+  "region": "天津",
+  "curriculum": "旧课标",
+  "status": "reviewed",
+  "questions": [
+    {"no": "1", "locator": "入股流转", "confidence": "high", "links": [{"point_id": "B2U4S1P6", "weight": 0.7, "role": "主考"}, {"point_id": "B2U4S1P1", "weight": 0.3, "role": "兼考"}]},
+    {"no": "2", "locator": "年化收益率", "confidence": "low", "gap": "统编教材没有银行理财收益计算的独立考点。", "links": [{"point_id": "B2U4S1P1", "weight": 1, "role": "主考"}]},
+    {"no": "3", "locator": "兑美元汇率", "confidence": "low", "gap": "汇率图未抽出，统编没有汇率变动对进出口的独立考点。", "links": [{"point_id": "B2U3S2P9", "weight": 1, "role": "主考"}]},
+    {"no": "4", "locator": "二维平面", "confidence": "high", "links": [{"point_id": "B4U2S2P3", "weight": 1, "role": "主考"}]},
+    {"no": "5", "locator": "如此创新", "confidence": "low", "gap": "漫画及选项后半未抽出。", "links": [{"point_id": "B4U2S2P2", "weight": 1, "role": "主考"}]},
+    {"no": "6", "locator": "PX低毒", "confidence": "high", "links": [{"point_id": "B4U6S2P1", "weight": 0.7, "role": "主考"}, {"point_id": "B4U4S1P4", "weight": 0.3, "role": "兼考"}]},
+    {"no": "7", "locator": "基层民主协商", "confidence": "high", "links": [{"point_id": "B3U6S3P3", "weight": 0.7, "role": "主考"}, {"point_id": "B3U4S1P1", "weight": 0.3, "role": "兼考"}]},
+    {"no": "8", "locator": "新疆各民族", "confidence": "high", "links": [{"point_id": "B3U6S2P3", "weight": 0.7, "role": "主考"}, {"point_id": "B3U6S2P5", "weight": 0.3, "role": "兼考"}]},
+    {"no": "9", "locator": "中法建交", "confidence": "high", "links": [{"point_id": "X1U4S2P3", "weight": 0.7, "role": "主考"}, {"point_id": "X1U3S1P4", "weight": 0.3, "role": "兼考"}]},
+    {"no": "10", "locator": "中国化佛教", "confidence": "high", "links": [{"point_id": "B4U7S2P2", "weight": 0.5, "role": "主考"}, {"point_id": "B4U8S3P3", "weight": 0.5, "role": "主考"}]},
+    {"no": "11", "locator": "达尔文", "confidence": "low", "gap": "统编教材没有科学文化修养与思想道德修养关系的独立考点。", "links": [{"point_id": "B4U9S3P2", "weight": 1, "role": "主考"}]},
+    {"no": "12(1)", "locator": "机器人换人", "confidence": "low", "gap": "题干中段乱码，后文可辨产业合理性。", "links": [{"point_id": "B2U3S1P4", "weight": 0.7, "role": "主考"}, {"point_id": "B2U3S2P7", "weight": 0.3, "role": "兼考"}]},
+    {"no": "12(2)", "locator": "价值是由机器人", "confidence": "low", "gap": "统编教材没有劳动二重性、价值源泉的独立考点。", "links": [{"point_id": "B2U4S1P7", "weight": 1, "role": "主考"}]},
+    {"no": "12(3)", "locator": "矛盾基本属性", "confidence": "high", "links": [{"point_id": "B4U3S3P1", "weight": 1, "role": "主考"}]},
+    {"no": "13", "locator": "联系服务群众", "confidence": "high", "links": [{"point_id": "B3U2S1P3", "weight": 0.5, "role": "主考"}, {"point_id": "B4U5S3P4", "weight": 0.5, "role": "主考"}]},
+    {"no": "14(1)", "locator": "文化走亲", "confidence": "high", "links": [{"point_id": "B4U9S2P2", "weight": 0.7, "role": "主考"}, {"point_id": "B4U8S2P1", "weight": 0.3, "role": "兼考"}]},
+    {"no": "14(2)", "locator": "紫砂壶", "confidence": "high", "links": [{"point_id": "X2U2S2P1", "weight": 0.7, "role": "主考"}, {"point_id": "X2U8S2P1", "weight": 0.3, "role": "兼考"}]}
+  ]
+}

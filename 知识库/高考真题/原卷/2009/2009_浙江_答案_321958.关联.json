@@ -1,0 +1,497 @@
+{
+  "paper_id": "SJ321958",
+  "title": "2009浙江高考文综政治试题及答案",
+  "source": "原卷/2009/2009_浙江_答案_321958.rar",
+  "year": "2009",
+  "region": "浙江",
+  "curriculum": "旧课标",
+  "status": "reviewed",
+  "questions": [
+    {
+      "no": "24",
+      "locator": "价值尺度",
+      "confidence": "low",
+      "gap": "统编教材没有价值尺度与货币职能的独立考点。",
+      "links": [
+        {
+          "point_id": "B2U2S1P7",
+          "weight": 1,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "25",
+      "locator": "手机产业链",
+      "confidence": "low",
+      "gap": "统编教材没有消费对生产反作用的独立考点。",
+      "links": [
+        {
+          "point_id": "B2U2S1P4",
+          "weight": 1,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "26",
+      "locator": "自主品牌",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B2U1S2P7",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B2U3S1P4",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "27",
+      "locator": "投资股票",
+      "confidence": "low",
+      "gap": "统编教材没有投资风险与收益关系的独立考点。",
+      "links": [
+        {
+          "point_id": "B2U4S1P1",
+          "weight": 1,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "28",
+      "locator": "价格调节生产",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B2U2S1P4",
+          "weight": 1,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "29",
+      "locator": "不战而衰",
+      "confidence": "low",
+      "gap": "启示类选项残缺，运动与静止、量变与质变混在一起。",
+      "links": [
+        {
+          "point_id": "B4U2S2P1",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B4U3S2P2",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "30",
+      "locator": "漫画落潮",
+      "confidence": "low",
+      "gap": "漫画《落潮》未抽出。",
+      "links": [
+        {
+          "point_id": "B4U2S2P3",
+          "weight": 1,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "31",
+      "locator": "保护商贾",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B4U5S1P3",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B4U2S1P4",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "32",
+      "locator": "冰川豹蛛",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B4U4S2P3",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B4U3S1P2",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "33",
+      "locator": "流行中国话",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B4U8S2P1",
+          "weight": 1,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "34",
+      "locator": "网络互动",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B3U3S2P2",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B3U2S1P5",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "35",
+      "locator": "两党入阁",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "X1U1S3P2",
+          "weight": 1,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "40(1)",
+      "locator": "贸易保护",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "X1U8S1P3",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "X1U6S2P3",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "40(2)",
+      "locator": "经济全球化",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "X1U6S1P1",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "X1U6S2P1",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "41(1)",
+      "locator": "大学生村官",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B3U2S1P3",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B3U6S3P2",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "41(2)",
+      "locator": "木雕工艺",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B4U7S1P1",
+          "weight": 0.4,
+          "role": "主考"
+        },
+        {
+          "point_id": "B4U7S3P1",
+          "weight": 0.3,
+          "role": "主考"
+        },
+        {
+          "point_id": "B4U9S3P2",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "41(3)",
+      "locator": "精彩人生",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B4U6S3P1",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B4U6S3P2",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    }
+  ],
+  "source_file": "原卷/2009/2009_浙江_答案_321958.rar",
+  "points_fingerprint": "537551d1d9b7eeb09f297508b1508a34575ad41bcc241de1e7abcad837dd7f26",
+  "points": [
+    {
+      "point_id": "B2U2S1P4",
+      "name": "价格、供求、竞争机制",
+      "weight": 2.0,
+      "questions": [
+        "25",
+        "28"
+      ]
+    },
+    {
+      "point_id": "B2U2S1P7",
+      "name": "主要由市场决定价格",
+      "weight": 1.0,
+      "questions": [
+        "24"
+      ]
+    },
+    {
+      "point_id": "B2U4S1P1",
+      "name": "居民收入来源（劳动性、财产性、经营性、转移性）",
+      "weight": 1.0,
+      "questions": [
+        "27"
+      ]
+    },
+    {
+      "point_id": "B4U2S2P3",
+      "name": "人能够能动地认识和改造世界",
+      "weight": 1.0,
+      "questions": [
+        "30"
+      ]
+    },
+    {
+      "point_id": "B4U8S2P1",
+      "name": "文化交流推动文化发展",
+      "weight": 1.0,
+      "questions": [
+        "33"
+      ]
+    },
+    {
+      "point_id": "X1U1S3P2",
+      "name": "资本主义政党制度的性质",
+      "weight": 1.0,
+      "questions": [
+        "35"
+      ]
+    },
+    {
+      "point_id": "B2U1S2P7",
+      "name": "企业经营成功的自身因素",
+      "weight": 0.7,
+      "questions": [
+        "26"
+      ]
+    },
+    {
+      "point_id": "B3U2S1P3",
+      "name": "根本立场、根本宗旨与三个务必",
+      "weight": 0.7,
+      "questions": [
+        "41(1)"
+      ]
+    },
+    {
+      "point_id": "B3U3S2P2",
+      "name": "科学执政、民主执政、依法执政",
+      "weight": 0.7,
+      "questions": [
+        "34"
+      ]
+    },
+    {
+      "point_id": "B4U2S2P1",
+      "name": "运动是物质的存在方式",
+      "weight": 0.7,
+      "questions": [
+        "29"
+      ]
+    },
+    {
+      "point_id": "B4U5S1P3",
+      "name": "社会存在决定社会意识",
+      "weight": 0.7,
+      "questions": [
+        "31"
+      ]
+    },
+    {
+      "point_id": "X1U8S1P3",
+      "name": "作用与被大国控制的局限",
+      "weight": 0.7,
+      "questions": [
+        "40(1)"
+      ]
+    },
+    {
+      "point_id": "B4U3S1P2",
+      "name": "联系的客观性",
+      "weight": 0.5,
+      "questions": [
+        "32"
+      ]
+    },
+    {
+      "point_id": "B4U4S2P3",
+      "name": "追求真理是一个过程",
+      "weight": 0.5,
+      "questions": [
+        "32"
+      ]
+    },
+    {
+      "point_id": "B4U6S3P1",
+      "name": "在劳动和奉献中创造人生价值",
+      "weight": 0.5,
+      "questions": [
+        "41(3)"
+      ]
+    },
+    {
+      "point_id": "B4U6S3P2",
+      "name": "在个人与社会的统一中实现价值",
+      "weight": 0.5,
+      "questions": [
+        "41(3)"
+      ]
+    },
+    {
+      "point_id": "X1U6S1P1",
+      "name": "生产、贸易和金融全球化",
+      "weight": 0.5,
+      "questions": [
+        "40(2)"
+      ]
+    },
+    {
+      "point_id": "X1U6S2P1",
+      "name": "两个市场、两种资源",
+      "weight": 0.5,
+      "questions": [
+        "40(2)"
+      ]
+    },
+    {
+      "point_id": "B4U7S1P1",
+      "name": "文化的内涵及其与经济、政治的关系",
+      "weight": 0.4,
+      "questions": [
+        "41(2)"
+      ]
+    },
+    {
+      "point_id": "B2U3S1P4",
+      "name": "创新发展",
+      "weight": 0.3,
+      "questions": [
+        "26"
+      ]
+    },
+    {
+      "point_id": "B3U2S1P5",
+      "name": "群众路线与党的基本路线",
+      "weight": 0.3,
+      "questions": [
+        "34"
+      ]
+    },
+    {
+      "point_id": "B3U6S3P2",
+      "name": "基层治理现代化（自治、法治、德治相结合）",
+      "weight": 0.3,
+      "questions": [
+        "41(1)"
+      ]
+    },
+    {
+      "point_id": "B4U2S1P4",
+      "name": "意识是人脑对物质世界的反映",
+      "weight": 0.3,
+      "questions": [
+        "31"
+      ]
+    },
+    {
+      "point_id": "B4U3S2P2",
+      "name": "量变与质变",
+      "weight": 0.3,
+      "questions": [
+        "29"
+      ]
+    },
+    {
+      "point_id": "B4U7S3P1",
+      "name": "创造性转化与创新性发展",
+      "weight": 0.3,
+      "questions": [
+        "41(2)"
+      ]
+    },
+    {
+      "point_id": "B4U9S3P2",
+      "name": "培育核心价值观，提高道德和科学文化修养",
+      "weight": 0.3,
+      "questions": [
+        "41(2)"
+      ]
+    },
+    {
+      "point_id": "X1U6S2P3",
+      "name": "开放、包容、普惠、平衡、共赢",
+      "weight": 0.3,
+      "questions": [
+        "40(1)"
+      ]
+    }
+  ],
+  "updated": "2026-11-19"
+}

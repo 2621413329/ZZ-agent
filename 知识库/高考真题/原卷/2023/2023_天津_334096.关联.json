@@ -1,0 +1,583 @@
+{
+  "paper_id": "SJ334096",
+  "source_file": "原卷/2023/2023_天津_334096.rar",
+  "title": "2023年高考政治试卷（天津）",
+  "year": "2023",
+  "region": "天津",
+  "curriculum": "新教材",
+  "status": "reviewed",
+  "questions": [
+    {
+      "no": "1",
+      "locator": "中国化时代化的马",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B1U4S3P8",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B1U3S2P8",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "2",
+      "locator": "晋江经验",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B1U4S2P6",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B2U2S2P3",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "3",
+      "locator": "代表委员收集意见",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B3U4S1P1",
+          "weight": 1,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "4",
+      "locator": "司法公开",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B3U9S3P2",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B3U9S3P1",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "5",
+      "locator": "为发展中国家做事",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "X1U5S1P3",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "X1U7S2P1",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "6",
+      "locator": "以竹代塑",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B4U2S2P5",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B4U2S2P4",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "7",
+      "locator": "生活挑战短视频",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B4U6S1P1",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B4U6S3P2",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "8",
+      "locator": "剪纸清廉",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B4U9S2P4",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B4U6S1P3",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "9",
+      "locator": "创造性转化例证",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B4U7S3P1",
+          "weight": 1,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "10",
+      "locator": "新能源汽车种概念",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "X3U4S1P2",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "X3U4S1P1",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "11",
+      "locator": "观棋自相矛盾",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "X3U2S2P2",
+          "weight": 1,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "12",
+      "locator": "限时免单未兑现",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "X2U3S2P3",
+          "weight": 1,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "13",
+      "locator": "法定节假日不得休",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "X2U7S2P1",
+          "weight": 1,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "14",
+      "locator": "蓟州民宿振兴",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B2U3S2P8",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B2U1S2P4",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "15",
+      "locator": "做好土特产文章",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B4U3S1P3",
+          "weight": 0.4,
+          "role": "主考"
+        },
+        {
+          "point_id": "B4U3S1P5",
+          "weight": 0.3,
+          "role": "兼考"
+        },
+        {
+          "point_id": "B4U3S1P4",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "16",
+      "locator": "铸心工程",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B3U3S1P1",
+          "weight": 0.4,
+          "role": "主考"
+        },
+        {
+          "point_id": "B3U2S2P6",
+          "weight": 0.3,
+          "role": "兼考"
+        },
+        {
+          "point_id": "B4U9S2P1",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "17",
+      "locator": "奔赴外太空构想",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "X3U13S1P1",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "X3U13S1P2",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "18",
+      "locator": "全球治理要守法",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "X1U5S2P1",
+          "weight": 0.4,
+          "role": "主考"
+        },
+        {
+          "point_id": "X1U4S2P3",
+          "weight": 0.3,
+          "role": "兼考"
+        },
+        {
+          "point_id": "X1U6S2P3",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    }
+  ],
+  "points_fingerprint": "537551d1d9b7eeb09f297508b1508a34575ad41bcc241de1e7abcad837dd7f26",
+  "points": [
+    {
+      "point_id": "B3U4S1P1",
+      "name": "全过程人民民主",
+      "weight": 1.0,
+      "questions": [
+        "3"
+      ]
+    },
+    {
+      "point_id": "B4U7S3P1",
+      "name": "创造性转化与创新性发展",
+      "weight": 1.0,
+      "questions": [
+        "9"
+      ]
+    },
+    {
+      "point_id": "X2U3S2P3",
+      "name": "违约责任、违约金与定金",
+      "weight": 1.0,
+      "questions": [
+        "12"
+      ]
+    },
+    {
+      "point_id": "X2U7S2P1",
+      "name": "劳动报酬、工时与加班",
+      "weight": 1.0,
+      "questions": [
+        "13"
+      ]
+    },
+    {
+      "point_id": "X3U2S2P2",
+      "name": "矛盾律",
+      "weight": 1.0,
+      "questions": [
+        "11"
+      ]
+    },
+    {
+      "point_id": "B1U4S2P6",
+      "name": "中国式现代化的特色与本质要求",
+      "weight": 0.7,
+      "questions": [
+        "2"
+      ]
+    },
+    {
+      "point_id": "B3U9S3P2",
+      "name": "推进公正司法",
+      "weight": 0.7,
+      "questions": [
+        "4"
+      ]
+    },
+    {
+      "point_id": "B4U2S2P5",
+      "name": "一切从实际出发，实事求是",
+      "weight": 0.7,
+      "questions": [
+        "6"
+      ]
+    },
+    {
+      "point_id": "B4U6S1P1",
+      "name": "人的价值在于对社会的贡献",
+      "weight": 0.7,
+      "questions": [
+        "7"
+      ]
+    },
+    {
+      "point_id": "B1U3S2P8",
+      "name": "理论体系回答基本问题并实现中国化时代化新飞跃",
+      "weight": 0.5,
+      "questions": [
+        "1"
+      ]
+    },
+    {
+      "point_id": "B1U4S3P8",
+      "name": "行动指南根本遵循与指导地位不动摇",
+      "weight": 0.5,
+      "questions": [
+        "1"
+      ]
+    },
+    {
+      "point_id": "B2U1S2P4",
+      "name": "发展壮大农村集体经济",
+      "weight": 0.5,
+      "questions": [
+        "14"
+      ]
+    },
+    {
+      "point_id": "B2U3S2P8",
+      "name": "乡村全面振兴与区域协调发展",
+      "weight": 0.5,
+      "questions": [
+        "14"
+      ]
+    },
+    {
+      "point_id": "B4U6S1P3",
+      "name": "培育和践行社会主义核心价值观",
+      "weight": 0.5,
+      "questions": [
+        "8"
+      ]
+    },
+    {
+      "point_id": "B4U9S2P4",
+      "name": "融通不同资源，实现综合创新",
+      "weight": 0.5,
+      "questions": [
+        "8"
+      ]
+    },
+    {
+      "point_id": "X1U5S1P3",
+      "name": "中国特色大国外交与习近平外交思想",
+      "weight": 0.5,
+      "questions": [
+        "5"
+      ]
+    },
+    {
+      "point_id": "X1U7S2P1",
+      "name": "受益者与贡献者",
+      "weight": 0.5,
+      "questions": [
+        "5"
+      ]
+    },
+    {
+      "point_id": "X3U13S1P1",
+      "name": "超前思维是先知先觉",
+      "weight": 0.5,
+      "questions": [
+        "17"
+      ]
+    },
+    {
+      "point_id": "X3U13S1P2",
+      "name": "探索性、预测性与不确定性",
+      "weight": 0.5,
+      "questions": [
+        "17"
+      ]
+    },
+    {
+      "point_id": "X3U4S1P1",
+      "name": "内涵与外延",
+      "weight": 0.5,
+      "questions": [
+        "10"
+      ]
+    },
+    {
+      "point_id": "X3U4S1P2",
+      "name": "概念的外延关系",
+      "weight": 0.5,
+      "questions": [
+        "10"
+      ]
+    },
+    {
+      "point_id": "B3U3S1P1",
+      "name": "党的领导地位与领导方式（科学执政、民主执政、依法执政）",
+      "weight": 0.4,
+      "questions": [
+        "16"
+      ]
+    },
+    {
+      "point_id": "B4U3S1P3",
+      "name": "联系的多样性",
+      "weight": 0.4,
+      "questions": [
+        "15"
+      ]
+    },
+    {
+      "point_id": "X1U5S2P1",
+      "name": "五个世界",
+      "weight": 0.4,
+      "questions": [
+        "18"
+      ]
+    },
+    {
+      "point_id": "B2U2S2P3",
+      "name": "共同富裕目标与两方面优势",
+      "weight": 0.3,
+      "questions": [
+        "2"
+      ]
+    },
+    {
+      "point_id": "B3U2S2P6",
+      "name": "共产党员的先锋模范作用",
+      "weight": 0.3,
+      "questions": [
+        "16"
+      ]
+    },
+    {
+      "point_id": "B3U9S3P1",
+      "name": "公正司法的内涵",
+      "weight": 0.3,
+      "questions": [
+        "4"
+      ]
+    },
+    {
+      "point_id": "B4U2S2P4",
+      "name": "尊重客观规律是发挥主观能动性的前提",
+      "weight": 0.3,
+      "questions": [
+        "6"
+      ]
+    },
+    {
+      "point_id": "B4U3S1P4",
+      "name": "整体与部分的辩证关系",
+      "weight": 0.3,
+      "questions": [
+        "15"
+      ]
+    },
+    {
+      "point_id": "B4U3S1P5",
+      "name": "掌握系统优化的方法",
+      "weight": 0.3,
+      "questions": [
+        "15"
+      ]
+    },
+    {
+      "point_id": "B4U6S3P2",
+      "name": "在个人与社会的统一中实现价值",
+      "weight": 0.3,
+      "questions": [
+        "7"
+      ]
+    },
+    {
+      "point_id": "B4U9S2P1",
+      "name": "坚定理想信念，坚持自信自立",
+      "weight": 0.3,
+      "questions": [
+        "16"
+      ]
+    },
+    {
+      "point_id": "X1U4S2P3",
+      "name": "推动国际秩序更加公正合理",
+      "weight": 0.3,
+      "questions": [
+        "18"
+      ]
+    },
+    {
+      "point_id": "X1U6S2P3",
+      "name": "开放、包容、普惠、平衡、共赢",
+      "weight": 0.3,
+      "questions": [
+        "18"
+      ]
+    }
+  ],
+  "updated": "2026-11-19"
+}

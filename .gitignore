@@ -1,0 +1,15 @@
+# macOS
+.DS_Store
+
+# 打包冗余
+知识库.zip
+
+# 工程/缓存目录
+.workbuddy/
+.codebuddy/
+
+# 编译缓存与二进制
+__pycache__/
+*.pyc
+*.exe
+*.dll

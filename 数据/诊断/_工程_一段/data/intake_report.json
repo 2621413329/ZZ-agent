@@ -1,0 +1,896 @@
+{
+  "project": "/Users/jiaruiwu/Desktop/高中政治｜备课资料/🌟06 2026-2027｜高三总复习/12-错题诊断/数据/诊断/A04班-吴佳芮",
+  "work_dir": "/Users/jiaruiwu/Desktop/高中政治｜备课资料/🌟06 2026-2027｜高三总复习/12-错题诊断/数据/诊断/_工程_一段",
+  "intake_dir": "/Users/jiaruiwu/Desktop/高中政治｜备课资料/🌟06 2026-2027｜高三总复习/12-错题诊断/数据/诊断/A04班-吴佳芮",
+  "file_count": 43,
+  "files": [
+    {
+      "name": "严萌_专项练习.docx",
+      "ext": ".docx",
+      "size_kb": 39.6,
+      "kind": "questions",
+      "ok": true,
+      "paragraphs": 69,
+      "chars": 2542,
+      "images": 0,
+      "tables": 1,
+      "head": [
+        "严萌的专项练习",
+        "A04班 · 吴佳芮",
+        "只练这次错题涉及到、尚未掌握的考点。"
+      ]
+    },
+    {
+      "name": "余孟茜_专项练习.docx",
+      "ext": ".docx",
+      "size_kb": 39.7,
+      "kind": "questions",
+      "ok": true,
+      "paragraphs": 73,
+      "chars": 2646,
+      "images": 0,
+      "tables": 1,
+      "head": [
+        "余孟茜的专项练习",
+        "A04班 · 吴佳芮",
+        "只练这次错题涉及到、尚未掌握的考点。"
+      ]
+    },
+    {
+      "name": "余程熠_专项练习.docx",
+      "ext": ".docx",
+      "size_kb": 40.7,
+      "kind": "questions",
+      "ok": true,
+      "paragraphs": 83,
+      "chars": 3380,
+      "images": 0,
+      "tables": 1,
+      "head": [
+        "余程熠的专项练习",
+        "A04班 · 吴佳芮",
+        "只练这次错题涉及到、尚未掌握的考点。"
+      ]
+    },
+    {
+      "name": "冯彦斌_专项练习.docx",
+      "ext": ".docx",
+      "size_kb": 40.0,
+      "kind": "questions",
+      "ok": true,
+      "paragraphs": 75,
+      "chars": 2830,
+      "images": 0,
+      "tables": 1,
+      "head": [
+        "冯彦斌的专项练习",
+        "A04班 · 吴佳芮",
+        "只练这次错题涉及到、尚未掌握的考点。"
+      ]
+    },
+    {
+      "name": "吴紫萱_专项练习.docx",
+      "ext": ".docx",
+      "size_kb": 39.5,
+      "kind": "questions",
+      "ok": true,
+      "paragraphs": 61,
+      "chars": 2368,
+      "images": 0,
+      "tables": 1,
+      "head": [
+        "吴紫萱的专项练习",
+        "A04班 · 吴佳芮",
+        "只练这次错题涉及到、尚未掌握的考点。"
+      ]
+    },
+    {
+      "name": "周嘉雨_专项练习.docx",
+      "ext": ".docx",
+      "size_kb": 39.6,
+      "kind": "questions",
+      "ok": true,
+      "paragraphs": 73,
+      "chars": 2631,
+      "images": 0,
+      "tables": 1,
+      "head": [
+        "周嘉雨的专项练习",
+        "A04班 · 吴佳芮",
+        "只练这次错题涉及到、尚未掌握的考点。"
+      ]
+    },
+    {
+      "name": "周榆滨_专项练习.docx",
+      "ext": ".docx",
+      "size_kb": 39.6,
+      "kind": "questions",
+      "ok": true,
+      "paragraphs": 69,
+      "chars": 2536,
+      "images": 0,
+      "tables": 1,
+      "head": [
+        "周榆滨的专项练习",
+        "A04班 · 吴佳芮",
+        "只练这次错题涉及到、尚未掌握的考点。"
+      ]
+    },
+    {
+      "name": "周辛玥_专项练习.docx",
+      "ext": ".docx",
+      "size_kb": 39.6,
+      "kind": "questions",
+      "ok": true,
+      "paragraphs": 69,
+      "chars": 2545,
+      "images": 0,
+      "tables": 1,
+      "head": [
+        "周辛玥的专项练习",
+        "A04班 · 吴佳芮",
+        "只练这次错题涉及到、尚未掌握的考点。"
+      ]
+    },
+    {
+      "name": "学生答题明细_[行政班][教学班]高三上期第一次阶段性考试10.9-10.10_高三年级思想政治A04班-吴佳芮.xlsx",
+      "ext": ".xlsx",
+      "size_kb": 15.2,
+      "kind": "scores",
+      "ok": true,
+      "sheet_count": 3,
+      "sheets": [
+        {
+          "name": "【学生明细 - 题号排序】",
+          "rows": 70,
+          "cols": 8,
+          "preview": [
+            [
+              "[行政班][教学班]高三上期第一次阶段性",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ],
+            [
+              "题号",
+              "题型",
+              "年级得分率",
+              "班级得分率",
+              "答对人数",
+              "答错人数",
+              "答错学生名单",
+              ""
+            ],
+            [
+              "1",
+              "单选题",
+              "83.78%",
+              "85%",
+              "A：34",
+              "B：3",
+              "余孟茜、陈菁雯、陈飞宇",
+              ""
+            ],
+            [
+              "1",
+              "单选题",
+              "83.78%",
+              "85%",
+              "A：34",
+              "C：2",
+              "杨雅琳、张康杰",
+              ""
+            ]
+          ]
+        },
+        {
+          "name": "【学生明细 - 得分率排序】",
+          "rows": 70,
+          "cols": 8,
+          "preview": [
+            [
+              "[行政班][教学班]高三上期第一次阶段性",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ],
+            [
+              "题号",
+              "题型",
+              "年级得分率",
+              "班级得分率",
+              "答对人数",
+              "答错人数",
+              "答错学生名单",
+              ""
+            ],
+            [
+              "18",
+              "主观题",
+              "33.38%",
+              "38.25%",
+              "0",
+              "[0,3)：5",
+              "罗昊瑞(2分)、周榆滨(2分)、曾凯旗(",
+              ""
+            ],
+            [
+              "18",
+              "主观题",
+              "33.38%",
+              "38.25%",
+              "0",
+              "[3,6)：27",
+              "陈飞宇(5分)、苏绍琨(5分)、王秋榆(",
+              ""
+            ]
+          ]
+        },
+        {
+          "name": "高三思想政治A04班-吴佳芮客观题填涂",
+          "rows": 42,
+          "cols": 21,
+          "preview": [
+            [
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ],
+            [
+              "准考证号",
+              "姓名",
+              "科目",
+              "客观分",
+              "1",
+              "2",
+              "3",
+              "4",
+              "5",
+              "6",
+              "7",
+              "8"
+            ],
+            [
+              "客观题答案",
+              "",
+              "思想政治",
+              "48",
+              "A",
+              "B",
+              "B",
+              "A",
+              "C",
+              "C",
+              "D",
+              "D"
+            ],
+            [
+              "45731673",
+              "罗昊瑞",
+              "思想政治",
+              "30",
+              "A",
+              "B",
+              "D",
+              "B",
+              "C",
+              "D",
+              "A",
+              "D"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "官亦涵_专项练习.docx",
+      "ext": ".docx",
+      "size_kb": 39.6,
+      "kind": "questions",
+      "ok": true,
+      "paragraphs": 69,
+      "chars": 2535,
+      "images": 0,
+      "tables": 1,
+      "head": [
+        "官亦涵的专项练习",
+        "A04班 · 吴佳芮",
+        "只练这次错题涉及到、尚未掌握的考点。"
+      ]
+    },
+    {
+      "name": "张康杰_专项练习.docx",
+      "ext": ".docx",
+      "size_kb": 40.7,
+      "kind": "questions",
+      "ok": true,
+      "paragraphs": 95,
+      "chars": 3595,
+      "images": 0,
+      "tables": 1,
+      "head": [
+        "张康杰的专项练习",
+        "A04班 · 吴佳芮",
+        "只练这次错题涉及到、尚未掌握的考点。"
+      ]
+    },
+    {
+      "name": "张来新_专项练习.docx",
+      "ext": ".docx",
+      "size_kb": 40.5,
+      "kind": "questions",
+      "ok": true,
+      "paragraphs": 85,
+      "chars": 3304,
+      "images": 0,
+      "tables": 1,
+      "head": [
+        "张来新的专项练习",
+        "A04班 · 吴佳芮",
+        "只练这次错题涉及到、尚未掌握的考点。"
+      ]
+    },
+    {
+      "name": "张雨佳_专项练习.docx",
+      "ext": ".docx",
+      "size_kb": 40.4,
+      "kind": "questions",
+      "ok": true,
+      "paragraphs": 89,
+      "chars": 3301,
+      "images": 0,
+      "tables": 1,
+      "head": [
+        "张雨佳的专项练习",
+        "A04班 · 吴佳芮",
+        "只练这次错题涉及到、尚未掌握的考点。"
+      ]
+    },
+    {
+      "name": "彭幸_专项练习.docx",
+      "ext": ".docx",
+      "size_kb": 40.1,
+      "kind": "questions",
+      "ok": true,
+      "paragraphs": 87,
+      "chars": 3125,
+      "images": 0,
+      "tables": 1,
+      "head": [
+        "彭幸的专项练习",
+        "A04班 · 吴佳芮",
+        "只练这次错题涉及到、尚未掌握的考点。"
+      ]
+    },
+    {
+      "name": "徐鑫玥_专项练习.docx",
+      "ext": ".docx",
+      "size_kb": 39.5,
+      "kind": "questions",
+      "ok": true,
+      "paragraphs": 61,
+      "chars": 2365,
+      "images": 0,
+      "tables": 1,
+      "head": [
+        "徐鑫玥的专项练习",
+        "A04班 · 吴佳芮",
+        "只练这次错题涉及到、尚未掌握的考点。"
+      ]
+    },
+    {
+      "name": "文芷熙_专项练习.docx",
+      "ext": ".docx",
+      "size_kb": 40.0,
+      "kind": "questions",
+      "ok": true,
+      "paragraphs": 79,
+      "chars": 2886,
+      "images": 0,
+      "tables": 1,
+      "head": [
+        "文芷熙的专项练习",
+        "A04班 · 吴佳芮",
+        "只练这次错题涉及到、尚未掌握的考点。"
+      ]
+    },
+    {
+      "name": "曾凯旗_专项练习.docx",
+      "ext": ".docx",
+      "size_kb": 39.9,
+      "kind": "questions",
+      "ok": true,
+      "paragraphs": 71,
+      "chars": 2750,
+      "images": 0,
+      "tables": 1,
+      "head": [
+        "曾凯旗的专项练习",
+        "A04班 · 吴佳芮",
+        "只练这次错题涉及到、尚未掌握的考点。"
+      ]
+    },
+    {
+      "name": "李邦婧宜_专项练习.docx",
+      "ext": ".docx",
+      "size_kb": 39.8,
+      "kind": "questions",
+      "ok": true,
+      "paragraphs": 85,
+      "chars": 2887,
+      "images": 0,
+      "tables": 1,
+      "head": [
+        "李邦婧宜的专项练习",
+        "A04班 · 吴佳芮",
+        "只练这次错题涉及到、尚未掌握的考点。"
+      ]
+    },
+    {
+      "name": "杨雅琳_专项练习.docx",
+      "ext": ".docx",
+      "size_kb": 39.6,
+      "kind": "questions",
+      "ok": true,
+      "paragraphs": 65,
+      "chars": 2458,
+      "images": 0,
+      "tables": 1,
+      "head": [
+        "杨雅琳的专项练习",
+        "A04班 · 吴佳芮",
+        "只练这次错题涉及到、尚未掌握的考点。"
+      ]
+    },
+    {
+      "name": "江志远_专项练习.docx",
+      "ext": ".docx",
+      "size_kb": 39.9,
+      "kind": "questions",
+      "ok": true,
+      "paragraphs": 75,
+      "chars": 2832,
+      "images": 0,
+      "tables": 1,
+      "head": [
+        "江志远的专项练习",
+        "A04班 · 吴佳芮",
+        "只练这次错题涉及到、尚未掌握的考点。"
+      ]
+    },
+    {
+      "name": "涂芳旎_专项练习.docx",
+      "ext": ".docx",
+      "size_kb": 39.0,
+      "kind": "questions",
+      "ok": true,
+      "paragraphs": 50,
+      "chars": 1922,
+      "images": 0,
+      "tables": 1,
+      "head": [
+        "涂芳旎的专项练习",
+        "A04班 · 吴佳芮",
+        "只练这次错题涉及到、尚未掌握的考点。"
+      ]
+    },
+    {
+      "name": "游馥瑞_专项练习.docx",
+      "ext": ".docx",
+      "size_kb": 40.4,
+      "kind": "questions",
+      "ok": true,
+      "paragraphs": 81,
+      "chars": 3205,
+      "images": 0,
+      "tables": 1,
+      "head": [
+        "游馥瑞的专项练习",
+        "A04班 · 吴佳芮",
+        "只练这次错题涉及到、尚未掌握的考点。"
+      ]
+    },
+    {
+      "name": "王秋榆_专项练习.docx",
+      "ext": ".docx",
+      "size_kb": 39.6,
+      "kind": "questions",
+      "ok": true,
+      "paragraphs": 69,
+      "chars": 2555,
+      "images": 0,
+      "tables": 1,
+      "head": [
+        "王秋榆的专项练习",
+        "A04班 · 吴佳芮",
+        "只练这次错题涉及到、尚未掌握的考点。"
+      ]
+    },
+    {
+      "name": "王茜_专项练习.docx",
+      "ext": ".docx",
+      "size_kb": 39.9,
+      "kind": "questions",
+      "ok": true,
+      "paragraphs": 72,
+      "chars": 2766,
+      "images": 0,
+      "tables": 1,
+      "head": [
+        "王茜的专项练习",
+        "A04班 · 吴佳芮",
+        "只练这次错题涉及到、尚未掌握的考点。"
+      ]
+    },
+    {
+      "name": "王蔚莼_专项练习.docx",
+      "ext": ".docx",
+      "size_kb": 40.4,
+      "kind": "questions",
+      "ok": true,
+      "paragraphs": 77,
+      "chars": 3113,
+      "images": 0,
+      "tables": 1,
+      "head": [
+        "王蔚莼的专项练习",
+        "A04班 · 吴佳芮",
+        "只练这次错题涉及到、尚未掌握的考点。"
+      ]
+    },
+    {
+      "name": "田雨鑫_专项练习.docx",
+      "ext": ".docx",
+      "size_kb": 39.6,
+      "kind": "questions",
+      "ok": true,
+      "paragraphs": 65,
+      "chars": 2456,
+      "images": 0,
+      "tables": 1,
+      "head": [
+        "田雨鑫的专项练习",
+        "A04班 · 吴佳芮",
+        "只练这次错题涉及到、尚未掌握的考点。"
+      ]
+    },
+    {
+      "name": "罗昊瑞_专项练习.docx",
+      "ext": ".docx",
+      "size_kb": 40.0,
+      "kind": "questions",
+      "ok": true,
+      "paragraphs": 83,
+      "chars": 3020,
+      "images": 0,
+      "tables": 1,
+      "head": [
+        "罗昊瑞的专项练习",
+        "A04班 · 吴佳芮",
+        "只练这次错题涉及到、尚未掌握的考点。"
+      ]
+    },
+    {
+      "name": "苏梓睿_专项练习.docx",
+      "ext": ".docx",
+      "size_kb": 40.2,
+      "kind": "questions",
+      "ok": true,
+      "paragraphs": 91,
+      "chars": 3201,
+      "images": 0,
+      "tables": 1,
+      "head": [
+        "苏梓睿的专项练习",
+        "A04班 · 吴佳芮",
+        "只练这次错题涉及到、尚未掌握的考点。"
+      ]
+    },
+    {
+      "name": "苏绍琨_专项练习.docx",
+      "ext": ".docx",
+      "size_kb": 40.3,
+      "kind": "questions",
+      "ok": true,
+      "paragraphs": 81,
+      "chars": 3088,
+      "images": 0,
+      "tables": 1,
+      "head": [
+        "苏绍琨的专项练习",
+        "A04班 · 吴佳芮",
+        "只练这次错题涉及到、尚未掌握的考点。"
+      ]
+    },
+    {
+      "name": "许文娅_专项练习.docx",
+      "ext": ".docx",
+      "size_kb": 39.5,
+      "kind": "questions",
+      "ok": true,
+      "paragraphs": 61,
+      "chars": 2360,
+      "images": 0,
+      "tables": 1,
+      "head": [
+        "许文娅的专项练习",
+        "A04班 · 吴佳芮",
+        "只练这次错题涉及到、尚未掌握的考点。"
+      ]
+    },
+    {
+      "name": "试题集合.docx",
+      "ext": ".docx",
+      "size_kb": 42.4,
+      "kind": "questions",
+      "ok": true,
+      "paragraphs": 136,
+      "chars": 5232,
+      "images": 0,
+      "tables": 1,
+      "head": [
+        "试题集合",
+        "A04班 · 吴佳芮",
+        "全班。覆盖这次错题所涉及的考点。"
+      ]
+    },
+    {
+      "name": "赖俊鹏_专项练习.docx",
+      "ext": ".docx",
+      "size_kb": 40.3,
+      "kind": "questions",
+      "ok": true,
+      "paragraphs": 85,
+      "chars": 3200,
+      "images": 0,
+      "tables": 1,
+      "head": [
+        "赖俊鹏的专项练习",
+        "A04班 · 吴佳芮",
+        "只练这次错题涉及到、尚未掌握的考点。"
+      ]
+    },
+    {
+      "name": "邓嘉雯_专项练习.docx",
+      "ext": ".docx",
+      "size_kb": 39.1,
+      "kind": "questions",
+      "ok": true,
+      "paragraphs": 58,
+      "chars": 2102,
+      "images": 0,
+      "tables": 1,
+      "head": [
+        "邓嘉雯的专项练习",
+        "A04班 · 吴佳芮",
+        "只练这次错题涉及到、尚未掌握的考点。"
+      ]
+    },
+    {
+      "name": "邓婉怡_专项练习.docx",
+      "ext": ".docx",
+      "size_kb": 39.5,
+      "kind": "questions",
+      "ok": true,
+      "paragraphs": 61,
+      "chars": 2360,
+      "images": 0,
+      "tables": 1,
+      "head": [
+        "邓婉怡的专项练习",
+        "A04班 · 吴佳芮",
+        "只练这次错题涉及到、尚未掌握的考点。"
+      ]
+    },
+    {
+      "name": "郭若冰_专项练习.docx",
+      "ext": ".docx",
+      "size_kb": 39.9,
+      "kind": "questions",
+      "ok": true,
+      "paragraphs": 68,
+      "chars": 2677,
+      "images": 0,
+      "tables": 1,
+      "head": [
+        "郭若冰的专项练习",
+        "A04班 · 吴佳芮",
+        "只练这次错题涉及到、尚未掌握的考点。"
+      ]
+    },
+    {
+      "name": "陈康萍_专项练习.docx",
+      "ext": ".docx",
+      "size_kb": 40.0,
+      "kind": "questions",
+      "ok": true,
+      "paragraphs": 79,
+      "chars": 2920,
+      "images": 0,
+      "tables": 1,
+      "head": [
+        "陈康萍的专项练习",
+        "A04班 · 吴佳芮",
+        "只练这次错题涉及到、尚未掌握的考点。"
+      ]
+    },
+    {
+      "name": "陈忆萌_专项练习.docx",
+      "ext": ".docx",
+      "size_kb": 39.6,
+      "kind": "questions",
+      "ok": true,
+      "paragraphs": 69,
+      "chars": 2551,
+      "images": 0,
+      "tables": 1,
+      "head": [
+        "陈忆萌的专项练习",
+        "A04班 · 吴佳芮",
+        "只练这次错题涉及到、尚未掌握的考点。"
+      ]
+    },
+    {
+      "name": "陈菁雯_专项练习.docx",
+      "ext": ".docx",
+      "size_kb": 40.3,
+      "kind": "questions",
+      "ok": true,
+      "paragraphs": 85,
+      "chars": 3176,
+      "images": 0,
+      "tables": 1,
+      "head": [
+        "陈菁雯的专项练习",
+        "A04班 · 吴佳芮",
+        "只练这次错题涉及到、尚未掌握的考点。"
+      ]
+    },
+    {
+      "name": "陈飞宇_专项练习.docx",
+      "ext": ".docx",
+      "size_kb": 40.1,
+      "kind": "questions",
+      "ok": true,
+      "paragraphs": 87,
+      "chars": 3121,
+      "images": 0,
+      "tables": 1,
+      "head": [
+        "陈飞宇的专项练习",
+        "A04班 · 吴佳芮",
+        "只练这次错题涉及到、尚未掌握的考点。"
+      ]
+    },
+    {
+      "name": "韩嘉豪_专项练习.docx",
+      "ext": ".docx",
+      "size_kb": 39.6,
+      "kind": "questions",
+      "ok": true,
+      "paragraphs": 69,
+      "chars": 2543,
+      "images": 0,
+      "tables": 1,
+      "head": [
+        "韩嘉豪的专项练习",
+        "A04班 · 吴佳芮",
+        "只练这次错题涉及到、尚未掌握的考点。"
+      ]
+    },
+    {
+      "name": "高2024级政治学科第一次阶段性考试.docx",
+      "ext": ".docx",
+      "size_kb": 23696.1,
+      "kind": "questions",
+      "ok": true,
+      "paragraphs": 122,
+      "chars": 6237,
+      "images": 3,
+      "tables": 3,
+      "head": [
+        "华阳中学&香山中学 2026- 2027 学年度上期第一次阶段性考试",
+        "高三试题  ",
+        "命题人：陈思璇 周美玲   审题人：吴扬"
+      ]
+    },
+    {
+      "name": "高2024级第一次阶段性考试答案.pdf",
+      "ext": ".pdf",
+      "size_kb": 564.8,
+      "kind": "answers",
+      "ok": true,
+      "pages": 4,
+      "chars": 5537,
+      "text_extractable": true,
+      "head": "华阳中学&香山中学 2026-2027 学年度上期第一次阶段性考试 高三政治试题解析 1.【答案】A 【详解】①：资本原始积累的核心是通过暴力将劳动者与生产资料分离，产生了大量失去生产资料、只能靠出卖劳 动力维持生存的自由劳动者，正确。②："
+    },
+    {
+      "name": "黄诗杰_专项练习.docx",
+      "ext": ".docx",
+      "size_kb": 40.0,
+      "kind": "questions",
+      "ok": true,
+      "paragraphs": 75,
+      "chars": 2823,
+      "images": 0,
+      "tables": 1,
+      "head": [
+        "黄诗杰的专项练习",
+        "A04班 · 吴佳芮",
+        "只练这次错题涉及到、尚未掌握的考点。"
+      ]
+    }
+  ],
+  "by_kind": {
+    "questions": [
+      "严萌_专项练习.docx",
+      "余孟茜_专项练习.docx",
+      "余程熠_专项练习.docx",
+      "冯彦斌_专项练习.docx",
+      "吴紫萱_专项练习.docx",
+      "周嘉雨_专项练习.docx",
+      "周榆滨_专项练习.docx",
+      "周辛玥_专项练习.docx",
+      "官亦涵_专项练习.docx",
+      "张康杰_专项练习.docx",
+      "张来新_专项练习.docx",
+      "张雨佳_专项练习.docx",
+      "彭幸_专项练习.docx",
+      "徐鑫玥_专项练习.docx",
+      "文芷熙_专项练习.docx",
+      "曾凯旗_专项练习.docx",
+      "李邦婧宜_专项练习.docx",
+      "杨雅琳_专项练习.docx",
+      "江志远_专项练习.docx",
+      "涂芳旎_专项练习.docx",
+      "游馥瑞_专项练习.docx",
+      "王秋榆_专项练习.docx",
+      "王茜_专项练习.docx",
+      "王蔚莼_专项练习.docx",
+      "田雨鑫_专项练习.docx",
+      "罗昊瑞_专项练习.docx",
+      "苏梓睿_专项练习.docx",
+      "苏绍琨_专项练习.docx",
+      "许文娅_专项练习.docx",
+      "试题集合.docx",
+      "赖俊鹏_专项练习.docx",
+      "邓嘉雯_专项练习.docx",
+      "邓婉怡_专项练习.docx",
+      "郭若冰_专项练习.docx",
+      "陈康萍_专项练习.docx",
+      "陈忆萌_专项练习.docx",
+      "陈菁雯_专项练习.docx",
+      "陈飞宇_专项练习.docx",
+      "韩嘉豪_专项练习.docx",
+      "高2024级政治学科第一次阶段性考试.docx",
+      "黄诗杰_专项练习.docx"
+    ],
+    "answers": [
+      "高2024级第一次阶段性考试答案.pdf"
+    ],
+    "scores": [
+      "学生答题明细_[行政班][教学班]高三上期第一次阶段性考试10.9-10.10_高三年级思想政治A04班-吴佳芮.xlsx"
+    ],
+    "unknown": []
+  },
+  "blocking": [],
+  "warnings": []
+}

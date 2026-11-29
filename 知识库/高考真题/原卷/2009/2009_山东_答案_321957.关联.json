@@ -1,0 +1,677 @@
+{
+  "paper_id": "SJ321957",
+  "title": "2009山东高考文综政治试题及答案",
+  "source": "原卷/2009/2009_山东_答案_321957.rar",
+  "year": "2009",
+  "region": "山东",
+  "curriculum": "旧课标",
+  "status": "reviewed",
+  "questions": [
+    {
+      "no": "17",
+      "locator": "自来水价格",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B2U2S2P4",
+          "weight": 0.4,
+          "role": "主考"
+        },
+        {
+          "point_id": "B2U2S1P4",
+          "weight": 0.3,
+          "role": "主考"
+        },
+        {
+          "point_id": "B2U3S1P6",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "18",
+      "locator": "中国智造",
+      "confidence": "low",
+      "gap": "逆向题考价格由价值决定，统编教材没有该独立考点。",
+      "links": [
+        {
+          "point_id": "B2U2S1P7",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B2U3S1P4",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "19",
+      "locator": "居民会议",
+      "confidence": "low",
+      "gap": "统编教材没有公民行使权利不得损害他人权利的独立考点。",
+      "links": [
+        {
+          "point_id": "B3U8S1P2",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B3U6S3P1",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "20",
+      "locator": "文化典籍",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B4U7S2P2",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B4U7S2P3",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "21",
+      "locator": "格萨尔王传",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B3U6S2P4",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B4U8S1P1",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "22",
+      "locator": "人与自然",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B4U7S2P1",
+          "weight": 1,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "23",
+      "locator": "十大流行语",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B4U5S1P3",
+          "weight": 1,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "24",
+      "locator": "物种变异",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B4U3S2P2",
+          "weight": 0.4,
+          "role": "主考"
+        },
+        {
+          "point_id": "B4U3S2P3",
+          "weight": 0.3,
+          "role": "兼考"
+        },
+        {
+          "point_id": "B4U2S2P1",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "25",
+      "locator": "隐形衣",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B4U2S2P3",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B4U4S1P2",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "28(1)",
+      "locator": "税收增速",
+      "confidence": "low",
+      "gap": "图10未抽出。",
+      "links": [
+        {
+          "point_id": "B2U2S2P1",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B2U2S2P4",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "28(2)",
+      "locator": "出口退税",
+      "confidence": "low",
+      "gap": "表4中三种税收政策未完整抽出。",
+      "links": [
+        {
+          "point_id": "B2U2S2P1",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B2U3S2P9",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "28(3)",
+      "locator": "政府宗旨",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B3U8S2P2",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B2U3S1P1",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "28(4)",
+      "locator": "结构性减税",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B4U2S2P5",
+          "weight": 0.4,
+          "role": "主考"
+        },
+        {
+          "point_id": "B4U3S3P7",
+          "weight": 0.3,
+          "role": "主考"
+        },
+        {
+          "point_id": "B4U2S2P3",
+          "weight": 0.2,
+          "role": "兼考"
+        },
+        {
+          "point_id": "B4U3S1P5",
+          "weight": 0.1,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "29(1)",
+      "locator": "规划过程",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B3U3S1P1",
+          "weight": 0.3,
+          "role": "主考"
+        },
+        {
+          "point_id": "B3U5S2P3",
+          "weight": 0.3,
+          "role": "主考"
+        },
+        {
+          "point_id": "B2U2S2P1",
+          "weight": 0.2,
+          "role": "兼考"
+        },
+        {
+          "point_id": "B3U5S2P1",
+          "weight": 0.2,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "29(2)",
+      "locator": "人文环境",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B4U7S1P1",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B4U9S3P3",
+          "weight": 0.3,
+          "role": "兼考"
+        },
+        {
+          "point_id": "B4U9S3P2",
+          "weight": 0.2,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "36(1)",
+      "locator": "安理会决议",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "X1U8S2P4",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "X1U9S1P2",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "36(2)",
+      "locator": "打击海盗",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "X1U5S1P2",
+          "weight": 0.4,
+          "role": "主考"
+        },
+        {
+          "point_id": "X1U8S2P1",
+          "weight": 0.3,
+          "role": "主考"
+        },
+        {
+          "point_id": "X1U3S2P3",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "37(1)",
+      "locator": "环境质量",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B3U7S2P4",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B4U9S3P2",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "37(2)",
+      "locator": "保护环境",
+      "confidence": "low",
+      "gap": "统编教材没有环境道德责任的独立考点。",
+      "links": [
+        {
+          "point_id": "B2U3S1P6",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B3U7S2P4",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    }
+  ],
+  "source_file": "原卷/2009/2009_山东_答案_321957.rar",
+  "points_fingerprint": "537551d1d9b7eeb09f297508b1508a34575ad41bcc241de1e7abcad837dd7f26",
+  "points": [
+    {
+      "point_id": "B2U2S2P1",
+      "name": "政府经济职能与宏观调控（市场监管、公共服务、财政政策）",
+      "weight": 1.4,
+      "questions": [
+        "28(1)",
+        "28(2)",
+        "29(1)"
+      ]
+    },
+    {
+      "point_id": "B2U3S1P6",
+      "name": "绿色发展",
+      "weight": 1.0,
+      "questions": [
+        "17",
+        "37(2)"
+      ]
+    },
+    {
+      "point_id": "B4U5S1P3",
+      "name": "社会存在决定社会意识",
+      "weight": 1.0,
+      "questions": [
+        "23"
+      ]
+    },
+    {
+      "point_id": "B4U7S2P1",
+      "name": "中华优秀传统文化的主要内容",
+      "weight": 1.0,
+      "questions": [
+        "22"
+      ]
+    },
+    {
+      "point_id": "B2U2S2P4",
+      "name": "宏观调控的目标、任务与手段",
+      "weight": 0.9,
+      "questions": [
+        "17",
+        "28(1)"
+      ]
+    },
+    {
+      "point_id": "B3U7S2P4",
+      "name": "依法治国和以德治国相结合、从中国实际出发",
+      "weight": 0.8,
+      "questions": [
+        "37(1)",
+        "37(2)"
+      ]
+    },
+    {
+      "point_id": "B2U2S1P7",
+      "name": "主要由市场决定价格",
+      "weight": 0.7,
+      "questions": [
+        "18"
+      ]
+    },
+    {
+      "point_id": "B3U8S1P2",
+      "name": "尊重和保障公民权利、规范国家权力",
+      "weight": 0.7,
+      "questions": [
+        "19"
+      ]
+    },
+    {
+      "point_id": "B3U8S2P2",
+      "name": "公开公正、智能高效、廉洁诚信、人民满意",
+      "weight": 0.7,
+      "questions": [
+        "28(3)"
+      ]
+    },
+    {
+      "point_id": "B4U2S2P3",
+      "name": "人能够能动地认识和改造世界",
+      "weight": 0.7,
+      "questions": [
+        "25",
+        "28(4)"
+      ]
+    },
+    {
+      "point_id": "B4U7S2P2",
+      "name": "源远流长、博大精深与五个突出特性",
+      "weight": 0.7,
+      "questions": [
+        "20"
+      ]
+    },
+    {
+      "point_id": "B4U9S3P2",
+      "name": "培育核心价值观，提高道德和科学文化修养",
+      "weight": 0.7,
+      "questions": [
+        "29(2)",
+        "37(1)"
+      ]
+    },
+    {
+      "point_id": "X1U8S2P4",
+      "name": "集体安全与可持续发展",
+      "weight": 0.7,
+      "questions": [
+        "36(1)"
+      ]
+    },
+    {
+      "point_id": "B3U6S2P4",
+      "name": "自治地方、自治机关与自治权",
+      "weight": 0.5,
+      "questions": [
+        "21"
+      ]
+    },
+    {
+      "point_id": "B4U4S1P2",
+      "name": "实践的含义与特点",
+      "weight": 0.5,
+      "questions": [
+        "25"
+      ]
+    },
+    {
+      "point_id": "B4U7S1P1",
+      "name": "文化的内涵及其与经济、政治的关系",
+      "weight": 0.5,
+      "questions": [
+        "29(2)"
+      ]
+    },
+    {
+      "point_id": "B4U8S1P1",
+      "name": "民族文化是民族的独特标识",
+      "weight": 0.5,
+      "questions": [
+        "21"
+      ]
+    },
+    {
+      "point_id": "B4U2S2P5",
+      "name": "一切从实际出发，实事求是",
+      "weight": 0.4,
+      "questions": [
+        "28(4)"
+      ]
+    },
+    {
+      "point_id": "B4U3S2P2",
+      "name": "量变与质变",
+      "weight": 0.4,
+      "questions": [
+        "24"
+      ]
+    },
+    {
+      "point_id": "X1U5S1P2",
+      "name": "宗旨、基本目标与和平共处五项原则",
+      "weight": 0.4,
+      "questions": [
+        "36(2)"
+      ]
+    },
+    {
+      "point_id": "B2U2S1P4",
+      "name": "价格、供求、竞争机制",
+      "weight": 0.3,
+      "questions": [
+        "17"
+      ]
+    },
+    {
+      "point_id": "B2U3S1P1",
+      "name": "发展为了人民、依靠人民、成果由人民共享",
+      "weight": 0.3,
+      "questions": [
+        "28(3)"
+      ]
+    },
+    {
+      "point_id": "B2U3S1P4",
+      "name": "创新发展",
+      "weight": 0.3,
+      "questions": [
+        "18"
+      ]
+    },
+    {
+      "point_id": "B2U3S2P9",
+      "name": "扩大高水平对外开放",
+      "weight": 0.3,
+      "questions": [
+        "28(2)"
+      ]
+    },
+    {
+      "point_id": "B3U3S1P1",
+      "name": "党的领导地位与领导方式（科学执政、民主执政、依法执政）",
+      "weight": 0.3,
+      "questions": [
+        "29(1)"
+      ]
+    },
+    {
+      "point_id": "B3U5S2P3",
+      "name": "人民代表大会制度是根本政治制度",
+      "weight": 0.3,
+      "questions": [
+        "29(1)"
+      ]
+    },
+    {
+      "point_id": "B3U6S3P1",
+      "name": "村委会/居委会的性质（基层群众性自治组织，非基层政权）",
+      "weight": 0.3,
+      "questions": [
+        "19"
+      ]
+    },
+    {
+      "point_id": "B4U2S2P1",
+      "name": "运动是物质的存在方式",
+      "weight": 0.3,
+      "questions": [
+        "24"
+      ]
+    },
+    {
+      "point_id": "B4U3S2P3",
+      "name": "辩证否定",
+      "weight": 0.3,
+      "questions": [
+        "24"
+      ]
+    },
+    {
+      "point_id": "B4U3S3P7",
+      "name": "具体问题具体分析",
+      "weight": 0.3,
+      "questions": [
+        "28(4)"
+      ]
+    },
+    {
+      "point_id": "B4U7S2P3",
+      "name": "有鉴别地对待、有批判地继承",
+      "weight": 0.3,
+      "questions": [
+        "20"
+      ]
+    },
+    {
+      "point_id": "B4U9S3P3",
+      "name": "推动文化事业文化产业，增强中华文明传播力影响力",
+      "weight": 0.3,
+      "questions": [
+        "29(2)"
+      ]
+    },
+    {
+      "point_id": "X1U3S2P3",
+      "name": "国家利益和国家实力起决定作用",
+      "weight": 0.3,
+      "questions": [
+        "36(2)"
+      ]
+    },
+    {
+      "point_id": "X1U8S2P1",
+      "name": "最具普遍性、代表性和权威性",
+      "weight": 0.3,
+      "questions": [
+        "36(2)"
+      ]
+    },
+    {
+      "point_id": "X1U9S1P2",
+      "name": "常任理事国的职责",
+      "weight": 0.3,
+      "questions": [
+        "36(1)"
+      ]
+    },
+    {
+      "point_id": "B3U5S2P1",
+      "name": "民主集中制原则（人大与其他国家机关的关系）",
+      "weight": 0.2,
+      "questions": [
+        "29(1)"
+      ]
+    },
+    {
+      "point_id": "B4U3S1P5",
+      "name": "掌握系统优化的方法",
+      "weight": 0.1,
+      "questions": [
+        "28(4)"
+      ]
+    }
+  ],
+  "updated": "2026-11-19"
+}

@@ -1,0 +1,762 @@
+{
+  "book_id": "B3",
+  "page_offset": 5,
+  "front_matter": [
+    {
+      "file": "001.jpg",
+      "role": "封面"
+    },
+    {
+      "file": "002.jpg",
+      "role": "扉页"
+    },
+    {
+      "file": "003.jpg",
+      "role": "版权页"
+    },
+    {
+      "file": "004.jpg",
+      "role": "目录上"
+    },
+    {
+      "file": "005.jpg",
+      "role": "目录下"
+    }
+  ],
+  "parts": [
+    {
+      "name": "第一单元 中国共产党的领导",
+      "printed": 1,
+      "file": "006.jpg"
+    },
+    {
+      "name": "第二单元 人民当家作主",
+      "printed": 35,
+      "file": "040.jpg"
+    },
+    {
+      "name": "第三单元 全面依法治国",
+      "printed": 73,
+      "file": "078.jpg"
+    }
+  ],
+  "units": [
+    {
+      "id": "B3U1",
+      "name": "第一课 历史和人民的选择",
+      "printed": [
+        2,
+        14
+      ],
+      "files": [
+        "007.jpg",
+        "019.jpg"
+      ],
+      "sections": [
+        {
+          "id": "B3U1S1",
+          "name": "中华人民共和国成立前各种政治力量",
+          "printed": [
+            2,
+            7
+          ],
+          "files": [
+            "007.jpg",
+            "012.jpg"
+          ],
+          "topics": [
+            {
+              "name": "近代中国的基本国情和主要矛盾",
+              "printed": 3,
+              "file": "008.jpg"
+            },
+            {
+              "name": "各种政治力量解决中国问题的方案",
+              "printed": 5,
+              "file": "010.jpg"
+            },
+            {
+              "name": "没有共产党就没有新中国",
+              "printed": 7,
+              "file": "012.jpg"
+            }
+          ]
+        },
+        {
+          "id": "B3U1S2",
+          "name": "中国共产党领导人民站起来、富起来、强起来",
+          "printed": [
+            8,
+            14
+          ],
+          "files": [
+            "013.jpg",
+            "019.jpg"
+          ],
+          "topics": [
+            {
+              "name": "建立新中国 中国人民站起来",
+              "printed": 9,
+              "file": "014.jpg"
+            },
+            {
+              "name": "实行改革开放 走向民富国强",
+              "printed": 11,
+              "file": "016.jpg"
+            },
+            {
+              "name": "进入新时代 踏上新征程",
+              "printed": 13,
+              "file": "018.jpg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "B3U2",
+      "name": "第二课 中国共产党的先进性",
+      "printed": [
+        15,
+        24
+      ],
+      "files": [
+        "020.jpg",
+        "029.jpg"
+      ],
+      "sections": [
+        {
+          "id": "B3U2S1",
+          "name": "始终坚持以人民为中心",
+          "printed": [
+            15,
+            19
+          ],
+          "files": [
+            "020.jpg",
+            "024.jpg"
+          ],
+          "topics": [
+            {
+              "name": "党的性质和宗旨",
+              "printed": 16,
+              "file": "021.jpg"
+            },
+            {
+              "name": "党的执政理念",
+              "printed": 17,
+              "file": "022.jpg"
+            }
+          ]
+        },
+        {
+          "id": "B3U2S2",
+          "name": "始终走在时代前列",
+          "printed": [
+            20,
+            24
+          ],
+          "files": [
+            "025.jpg",
+            "029.jpg"
+          ],
+          "topics": [
+            {
+              "name": "党的指导思想与时俱进",
+              "printed": 20,
+              "file": "025.jpg"
+            },
+            {
+              "name": "坚持解放思想、实事求是、与时俱进、求真务实",
+              "printed": 22,
+              "file": "027.jpg"
+            },
+            {
+              "name": "发挥共产党员的先锋模范作用",
+              "printed": 23,
+              "file": "028.jpg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "B3U3",
+      "name": "第三课 坚持和加强党的全面领导",
+      "printed": [
+        25,
+        31
+      ],
+      "files": [
+        "030.jpg",
+        "036.jpg"
+      ],
+      "sections": [
+        {
+          "id": "B3U3S1",
+          "name": "坚持党的领导",
+          "printed": [
+            25,
+            27
+          ],
+          "files": [
+            "030.jpg",
+            "032.jpg"
+          ],
+          "topics": [
+            {
+              "name": "中国共产党是中国特色社会主义事业的领导核心",
+              "printed": 25,
+              "file": "030.jpg"
+            },
+            {
+              "name": "新时代坚持和加强党的全面领导",
+              "printed": 26,
+              "file": "031.jpg"
+            }
+          ]
+        },
+        {
+          "id": "B3U3S2",
+          "name": "巩固党的长期执政地位",
+          "printed": [
+            28,
+            31
+          ],
+          "files": [
+            "033.jpg",
+            "036.jpg"
+          ],
+          "topics": [
+            {
+              "name": "坚持全面从严治党",
+              "printed": 29,
+              "file": "034.jpg"
+            },
+            {
+              "name": "坚持科学执政、民主执政、依法执政",
+              "printed": 30,
+              "file": "035.jpg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "B3U4",
+      "name": "第四课 人民民主专政的社会主义国家",
+      "printed": [
+        36,
+        43
+      ],
+      "files": [
+        "041.jpg",
+        "048.jpg"
+      ],
+      "sections": [
+        {
+          "id": "B3U4S1",
+          "name": "人民民主专政的本质：人民当家作主",
+          "printed": [
+            36,
+            40
+          ],
+          "files": [
+            "041.jpg",
+            "045.jpg"
+          ],
+          "topics": [
+            {
+              "name": "我国的国体",
+              "printed": 37,
+              "file": "042.jpg"
+            },
+            {
+              "name": "全过程人民民主",
+              "printed": 38,
+              "file": "043.jpg"
+            }
+          ]
+        },
+        {
+          "id": "B3U4S2",
+          "name": "坚持人民民主专政",
+          "printed": [
+            41,
+            43
+          ],
+          "files": [
+            "046.jpg",
+            "048.jpg"
+          ],
+          "topics": [
+            {
+              "name": "坚持民主与专政的统一",
+              "printed": 41,
+              "file": "046.jpg"
+            },
+            {
+              "name": "社会主义现代化建设的可靠保障",
+              "printed": 43,
+              "file": "048.jpg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "B3U5",
+      "name": "第五课 我国的根本政治制度",
+      "printed": [
+        44,
+        53
+      ],
+      "files": [
+        "049.jpg",
+        "058.jpg"
+      ],
+      "sections": [
+        {
+          "id": "B3U5S1",
+          "name": "人民代表大会：我国的国家权力机关",
+          "printed": [
+            44,
+            48
+          ],
+          "files": [
+            "049.jpg",
+            "053.jpg"
+          ],
+          "topics": [
+            {
+              "name": "人民行使国家权力的机关",
+              "printed": 45,
+              "file": "050.jpg"
+            },
+            {
+              "name": "肩负人民重托的人大代表",
+              "printed": 48,
+              "file": "053.jpg"
+            }
+          ]
+        },
+        {
+          "id": "B3U5S2",
+          "name": "人民代表大会制度：我国的根本政治制度",
+          "printed": [
+            49,
+            53
+          ],
+          "files": [
+            "054.jpg",
+            "058.jpg"
+          ],
+          "topics": [
+            {
+              "name": "我国的政权组织形式",
+              "printed": 50,
+              "file": "055.jpg"
+            },
+            {
+              "name": "人民代表大会制度的优势",
+              "printed": 51,
+              "file": "056.jpg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "B3U6",
+      "name": "第六课 我国的基本政治制度",
+      "printed": [
+        54,
+        69
+      ],
+      "files": [
+        "059.jpg",
+        "074.jpg"
+      ],
+      "sections": [
+        {
+          "id": "B3U6S1",
+          "name": "中国共产党领导的多党合作和政治协商制度",
+          "printed": [
+            54,
+            58
+          ],
+          "files": [
+            "059.jpg",
+            "063.jpg"
+          ],
+          "topics": [
+            {
+              "name": "中国特色社会主义政党制度",
+              "printed": 54,
+              "file": "059.jpg"
+            },
+            {
+              "name": "中国人民政治协商会议",
+              "printed": 57,
+              "file": "062.jpg"
+            }
+          ]
+        },
+        {
+          "id": "B3U6S2",
+          "name": "民族区域自治制度",
+          "printed": [
+            59,
+            64
+          ],
+          "files": [
+            "064.jpg",
+            "069.jpg"
+          ],
+          "topics": [
+            {
+              "name": "我国是统一的多民族国家",
+              "printed": 59,
+              "file": "064.jpg"
+            },
+            {
+              "name": "符合国情的民族区域自治",
+              "printed": 60,
+              "file": "065.jpg"
+            },
+            {
+              "name": "我国的宗教政策与法律",
+              "printed": 63,
+              "file": "068.jpg"
+            }
+          ]
+        },
+        {
+          "id": "B3U6S3",
+          "name": "基层群众自治制度",
+          "printed": [
+            65,
+            69
+          ],
+          "files": [
+            "070.jpg",
+            "074.jpg"
+          ],
+          "topics": [
+            {
+              "name": "我国基层群众自治的组织形式",
+              "printed": 66,
+              "file": "071.jpg"
+            },
+            {
+              "name": "人民群众直接行使民主权利的生动实践",
+              "printed": 67,
+              "file": "072.jpg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "B3U7",
+      "name": "第七课 治国理政的基本方式",
+      "printed": [
+        74,
+        83
+      ],
+      "files": [
+        "079.jpg",
+        "088.jpg"
+      ],
+      "sections": [
+        {
+          "id": "B3U7S1",
+          "name": "我国法治建设的历程",
+          "printed": [
+            74,
+            79
+          ],
+          "files": [
+            "079.jpg",
+            "084.jpg"
+          ],
+          "topics": [
+            {
+              "name": "我国法律发展的历史",
+              "printed": 74,
+              "file": "079.jpg"
+            },
+            {
+              "name": "马克思主义是我国法治建设的理论基础",
+              "printed": 75,
+              "file": "080.jpg"
+            },
+            {
+              "name": "新中国法治建设的成就",
+              "printed": 77,
+              "file": "082.jpg"
+            }
+          ]
+        },
+        {
+          "id": "B3U7S2",
+          "name": "全面推进依法治国的总目标与原则",
+          "printed": [
+            80,
+            83
+          ],
+          "files": [
+            "085.jpg",
+            "088.jpg"
+          ],
+          "topics": [
+            {
+              "name": "全面推进依法治国的总目标",
+              "printed": 81,
+              "file": "086.jpg"
+            },
+            {
+              "name": "全面推进依法治国的原则",
+              "printed": 82,
+              "file": "087.jpg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "B3U8",
+      "name": "第八课 法治中国建设",
+      "printed": [
+        84,
+        96
+      ],
+      "files": [
+        "089.jpg",
+        "101.jpg"
+      ],
+      "sections": [
+        {
+          "id": "B3U8S1",
+          "name": "法治国家",
+          "printed": [
+            84,
+            88
+          ],
+          "files": [
+            "089.jpg",
+            "093.jpg"
+          ],
+          "topics": [
+            {
+              "name": "法治国家的内涵",
+              "printed": 85,
+              "file": "090.jpg"
+            },
+            {
+              "name": "建设法治国家",
+              "printed": 87,
+              "file": "092.jpg"
+            }
+          ]
+        },
+        {
+          "id": "B3U8S2",
+          "name": "法治政府",
+          "printed": [
+            89,
+            92
+          ],
+          "files": [
+            "094.jpg",
+            "097.jpg"
+          ],
+          "topics": [
+            {
+              "name": "法治政府的内涵",
+              "printed": 89,
+              "file": "094.jpg"
+            },
+            {
+              "name": "建设法治政府",
+              "printed": 92,
+              "file": "097.jpg"
+            }
+          ]
+        },
+        {
+          "id": "B3U8S3",
+          "name": "法治社会",
+          "printed": [
+            93,
+            96
+          ],
+          "files": [
+            "098.jpg",
+            "101.jpg"
+          ],
+          "topics": [
+            {
+              "name": "法治社会的内涵",
+              "printed": 93,
+              "file": "098.jpg"
+            },
+            {
+              "name": "建设法治社会",
+              "printed": 95,
+              "file": "100.jpg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "B3U9",
+      "name": "第九课 全面推进依法治国的基本要求",
+      "printed": [
+        97,
+        109
+      ],
+      "files": [
+        "102.jpg",
+        "114.jpg"
+      ],
+      "sections": [
+        {
+          "id": "B3U9S1",
+          "name": "科学立法",
+          "printed": [
+            97,
+            99
+          ],
+          "files": [
+            "102.jpg",
+            "104.jpg"
+          ],
+          "topics": [
+            {
+              "name": "科学立法的内涵",
+              "printed": 98,
+              "file": "103.jpg"
+            },
+            {
+              "name": "推进科学立法",
+              "printed": 99,
+              "file": "104.jpg"
+            }
+          ]
+        },
+        {
+          "id": "B3U9S2",
+          "name": "严格执法",
+          "printed": [
+            100,
+            102
+          ],
+          "files": [
+            "105.jpg",
+            "107.jpg"
+          ],
+          "topics": [
+            {
+              "name": "严格执法的内涵",
+              "printed": 101,
+              "file": "106.jpg"
+            },
+            {
+              "name": "推进严格执法",
+              "printed": 102,
+              "file": "107.jpg"
+            }
+          ]
+        },
+        {
+          "id": "B3U9S3",
+          "name": "公正司法",
+          "printed": [
+            103,
+            106
+          ],
+          "files": [
+            "108.jpg",
+            "111.jpg"
+          ],
+          "topics": [
+            {
+              "name": "公正司法的内涵",
+              "printed": 104,
+              "file": "109.jpg"
+            },
+            {
+              "name": "推进公正司法",
+              "printed": 105,
+              "file": "110.jpg"
+            }
+          ]
+        },
+        {
+          "id": "B3U9S4",
+          "name": "全民守法",
+          "printed": [
+            107,
+            109
+          ],
+          "files": [
+            "112.jpg",
+            "114.jpg"
+          ],
+          "topics": [
+            {
+              "name": "全民守法的内涵",
+              "printed": 107,
+              "file": "112.jpg"
+            },
+            {
+              "name": "推进全民守法",
+              "printed": 108,
+              "file": "113.jpg"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "inquiries": [
+    {
+      "id": "B3I1",
+      "name": "综合探究 始终走在时代前列的中国共产党",
+      "printed": [
+        32,
+        34
+      ],
+      "files": [
+        "037.jpg",
+        "039.jpg"
+      ]
+    },
+    {
+      "id": "B3I2",
+      "name": "综合探究 在党的领导下实现人民当家作主",
+      "printed": [
+        70,
+        72
+      ],
+      "files": [
+        "075.jpg",
+        "077.jpg"
+      ]
+    },
+    {
+      "id": "B3I3",
+      "name": "综合探究 坚持党的领导、人民当家作主、依法治国有机统一",
+      "printed": [
+        110,
+        116
+      ],
+      "files": [
+        "115.jpg",
+        "121.jpg"
+      ]
+    }
+  ]
+}

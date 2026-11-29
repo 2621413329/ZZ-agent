@@ -1,0 +1,28 @@
+{
+  "paper_id": "SJ322016",
+  "title": "2015浙江高考文综政治试题及答案",
+  "source": "原卷/2015/2015_浙江_答案_322016.rar",
+  "year": 2015,
+  "region": "浙江",
+  "curriculum": "旧课标",
+  "status": "reviewed",
+  "questions": [
+    {"no": "24", "locator": "凑单购买", "confidence": "low", "gap": "统编教材没有理性消费、适度消费原则的独立考点。", "links": [{"point_id": "B2U4S1P1", "weight": 1, "role": "主考"}]},
+    {"no": "25", "locator": "注册制", "confidence": "high", "links": [{"point_id": "B2U2S1P2", "weight": 0.7, "role": "主考"}, {"point_id": "B2U2S2P5", "weight": 0.3, "role": "兼考"}]},
+    {"no": "26", "locator": "中国制造", "confidence": "high", "links": [{"point_id": "B2U2S2P4", "weight": 0.7, "role": "主考"}, {"point_id": "B2U3S1P4", "weight": 0.3, "role": "兼考"}]},
+    {"no": "27", "locator": "金木水火土", "confidence": "high", "links": [{"point_id": "B4U1S2P4", "weight": 0.5, "role": "主考"}, {"point_id": "B4U4S2P3", "weight": 0.5, "role": "主考"}]},
+    {"no": "28", "locator": "乌鸦喝水", "confidence": "low", "gap": "漫画未抽出。", "links": [{"point_id": "B4U3S2P3", "weight": 0.7, "role": "主考"}, {"point_id": "B4U2S2P5", "weight": 0.3, "role": "兼考"}]},
+    {"no": "29", "locator": "绿色GDP", "confidence": "high", "links": [{"point_id": "B4U2S2P3", "weight": 0.5, "role": "主考"}, {"point_id": "B4U3S2P3", "weight": 0.5, "role": "主考"}]},
+    {"no": "30", "locator": "统筹谋划", "confidence": "high", "links": [{"point_id": "B4U3S1P4", "weight": 0.5, "role": "主考"}, {"point_id": "B4U3S3P5", "weight": 0.5, "role": "主考"}]},
+    {"no": "31", "locator": "基本养老保险", "confidence": "high", "links": [{"point_id": "B2U4S2P1", "weight": 0.5, "role": "主考"}, {"point_id": "B3U7S2P3", "weight": 0.5, "role": "主考"}]},
+    {"no": "32", "locator": "干预司法", "confidence": "high", "links": [{"point_id": "B3U3S1P1", "weight": 0.5, "role": "主考"}, {"point_id": "B3U9S3P1", "weight": 0.5, "role": "主考"}]},
+    {"no": "33", "locator": "引导宗教", "confidence": "high", "links": [{"point_id": "B3U6S2P7", "weight": 0.7, "role": "主考"}, {"point_id": "B3U6S2P6", "weight": 0.3, "role": "兼考"}]},
+    {"no": "34", "locator": "够酷够嗨", "confidence": "high", "links": [{"point_id": "B4U7S1P3", "weight": 0.7, "role": "主考"}, {"point_id": "B4U9S3P2", "weight": 0.3, "role": "兼考"}]},
+    {"no": "35", "locator": "红军战士雕像", "confidence": "high", "links": [{"point_id": "B4U7S3P2", "weight": 0.5, "role": "主考"}, {"point_id": "B3U8S2P3", "weight": 0.5, "role": "主考"}]},
+    {"no": "40(1)", "locator": "礼堂文化", "confidence": "high", "links": [{"point_id": "B4U7S2P3", "weight": 0.7, "role": "主考"}, {"point_id": "B4U7S3P1", "weight": 0.3, "role": "兼考"}]},
+    {"no": "40(2)", "locator": "转化为礼堂", "confidence": "high", "links": [{"point_id": "B4U5S1P4", "weight": 0.5, "role": "主考"}, {"point_id": "B4U6S1P3", "weight": 0.5, "role": "主考"}]},
+    {"no": "41(1)", "locator": "国民经济状况", "confidence": "low", "gap": "国内生产总值和毕业生就业图表未完整抽出。", "links": [{"point_id": "B2U3S2P1", "weight": 0.7, "role": "主考"}, {"point_id": "B2U3S2P3", "weight": 0.3, "role": "兼考"}]},
+    {"no": "41(2)", "locator": "创业创新", "confidence": "high", "links": [{"point_id": "B2U3S1P4", "weight": 0.5, "role": "主考"}, {"point_id": "B4U6S3P1", "weight": 0.5, "role": "主考"}]},
+    {"no": "41(3)", "locator": "就业创业工作", "confidence": "high", "links": [{"point_id": "B2U2S2P1", "weight": 0.7, "role": "主考"}, {"point_id": "B3U2S1P3", "weight": 0.3, "role": "兼考"}]}
+  ]
+}

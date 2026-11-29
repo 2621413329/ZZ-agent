@@ -1,0 +1,484 @@
+{
+  "paper_id": "SJ322052",
+  "source_file": "原卷/2019/2019_天津_答案_322052.rar",
+  "title": "2019年高考试题(天津卷)文综政治(word答案)",
+  "year": "2019",
+  "region": "天津",
+  "curriculum": "旧课标",
+  "status": "reviewed",
+  "questions": [
+    {
+      "no": "1",
+      "locator": "根本制度保障",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B1U3S2P9",
+          "weight": 1,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "2",
+      "locator": "起草过程中",
+      "confidence": "mid",
+      "links": [
+        {
+          "point_id": "B3U3S1P1",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B3U9S1P3",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ],
+      "gap": "条例名称被截断，仍能看出党的领导和立法征求意见。"
+    },
+    {
+      "no": "3",
+      "locator": "减贫成绩单",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "X1U3S1P4",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B2U3S1P8",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "4",
+      "locator": "弥补财政缺口",
+      "confidence": "mid",
+      "links": [
+        {
+          "point_id": "B2U2S2P1",
+          "weight": 1,
+          "role": "主考"
+        }
+      ],
+      "gap": "没有财政收入来源和弥补缺口的专门考点，按财政政策对应。"
+    },
+    {
+      "no": "5",
+      "locator": "粮票退出",
+      "confidence": "low",
+      "links": [
+        {
+          "point_id": "B4U5S2P2",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B2U2S1P2",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ],
+      "gap": "说明粮票退出原因的图未抽出。"
+    },
+    {
+      "no": "6",
+      "locator": "投资总收益",
+      "confidence": "low",
+      "links": [],
+      "gap": "收益算式被截断，且没有储蓄利息和股票买卖收益的计算考点。"
+    },
+    {
+      "no": "7",
+      "locator": "歌诗合为事而作",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B4U9S2P3",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B4U7S2P3",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "8",
+      "locator": "开设中文课程",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B4U8S2P1",
+          "weight": 1,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "9",
+      "locator": "世界观和方法论",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B4U1S3P3",
+          "weight": 1,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "10",
+      "locator": "漫画心病",
+      "confidence": "low",
+      "links": [],
+      "gap": "漫画《心病》未抽出，不能确定对应哪一成语。"
+    },
+    {
+      "no": "11",
+      "locator": "无知的部分",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B4U3S3P1",
+          "weight": 1,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "12(1)",
+      "locator": "提取经济信息",
+      "confidence": "low",
+      "links": [],
+      "gap": "材料一未抽出，不能对应具体经济信息。"
+    },
+    {
+      "no": "12(2)",
+      "locator": "新沙集",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B2U3S2P8",
+          "weight": 0.4,
+          "role": "主考"
+        },
+        {
+          "point_id": "B2U2S2P5",
+          "weight": 0.3,
+          "role": "兼考"
+        },
+        {
+          "point_id": "B2U3S1P4",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "12(3)",
+      "locator": "重视商品质量",
+      "confidence": "mid",
+      "links": [
+        {
+          "point_id": "B2U1S2P7",
+          "weight": 1,
+          "role": "主考"
+        }
+      ],
+      "gap": "旧题常从使用价值作答，教材没有商品二因素，按企业经营因素对应。"
+    },
+    {
+      "no": "13(1)",
+      "locator": "规划纲要",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B4U3S1P5",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B4U3S3P6",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "13(2)",
+      "locator": "文化之旅",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B4U7S1P3",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B4U7S2P4",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "14",
+      "locator": "政法领域",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B3U9S3P1",
+          "weight": 0.4,
+          "role": "主考"
+        },
+        {
+          "point_id": "B3U9S2P1",
+          "weight": 0.3,
+          "role": "兼考"
+        },
+        {
+          "point_id": "B3U8S3P1",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "15",
+      "locator": "不辜负这个伟大时代",
+      "confidence": "mid",
+      "links": [
+        {
+          "point_id": "B1U4S2P9",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B4U6S3P3",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ],
+      "gap": "开放式列举，每点不超过二十字，原理不唯一。"
+    }
+  ],
+  "points_fingerprint": "537551d1d9b7eeb09f297508b1508a34575ad41bcc241de1e7abcad837dd7f26",
+  "points": [
+    {
+      "point_id": "B1U3S2P9",
+      "name": "中国特色社会主义制度与治理体系的最大优势",
+      "weight": 1.0,
+      "questions": [
+        "1"
+      ]
+    },
+    {
+      "point_id": "B2U1S2P7",
+      "name": "企业经营成功的自身因素",
+      "weight": 1.0,
+      "questions": [
+        "12(3)"
+      ]
+    },
+    {
+      "point_id": "B2U2S2P1",
+      "name": "政府经济职能与宏观调控（市场监管、公共服务、财政政策）",
+      "weight": 1.0,
+      "questions": [
+        "4"
+      ]
+    },
+    {
+      "point_id": "B4U1S3P3",
+      "name": "马克思主义哲学的基本特征",
+      "weight": 1.0,
+      "questions": [
+        "9"
+      ]
+    },
+    {
+      "point_id": "B4U3S3P1",
+      "name": "矛盾的同一性和斗争性",
+      "weight": 1.0,
+      "questions": [
+        "11"
+      ]
+    },
+    {
+      "point_id": "B4U8S2P1",
+      "name": "文化交流推动文化发展",
+      "weight": 1.0,
+      "questions": [
+        "8"
+      ]
+    },
+    {
+      "point_id": "B1U4S2P9",
+      "name": "中国梦靠一代代青年接力奋斗",
+      "weight": 0.7,
+      "questions": [
+        "15"
+      ]
+    },
+    {
+      "point_id": "B4U5S2P2",
+      "name": "生产关系一定要适应生产力状况",
+      "weight": 0.7,
+      "questions": [
+        "5"
+      ]
+    },
+    {
+      "point_id": "B4U7S1P3",
+      "name": "文化的功能",
+      "weight": 0.7,
+      "questions": [
+        "13(2)"
+      ]
+    },
+    {
+      "point_id": "X1U3S1P4",
+      "name": "中国推动世界和平与发展",
+      "weight": 0.7,
+      "questions": [
+        "3"
+      ]
+    },
+    {
+      "point_id": "B3U3S1P1",
+      "name": "党的领导地位与领导方式（科学执政、民主执政、依法执政）",
+      "weight": 0.5,
+      "questions": [
+        "2"
+      ]
+    },
+    {
+      "point_id": "B3U9S1P3",
+      "name": "推进科学立法",
+      "weight": 0.5,
+      "questions": [
+        "2"
+      ]
+    },
+    {
+      "point_id": "B4U3S1P5",
+      "name": "掌握系统优化的方法",
+      "weight": 0.5,
+      "questions": [
+        "13(1)"
+      ]
+    },
+    {
+      "point_id": "B4U3S3P6",
+      "name": "两点论与重点论相统一",
+      "weight": 0.5,
+      "questions": [
+        "13(1)"
+      ]
+    },
+    {
+      "point_id": "B4U7S2P3",
+      "name": "有鉴别地对待、有批判地继承",
+      "weight": 0.5,
+      "questions": [
+        "7"
+      ]
+    },
+    {
+      "point_id": "B4U9S2P3",
+      "name": "立足时代之基，回答时代问题",
+      "weight": 0.5,
+      "questions": [
+        "7"
+      ]
+    },
+    {
+      "point_id": "B2U3S2P8",
+      "name": "乡村全面振兴与区域协调发展",
+      "weight": 0.4,
+      "questions": [
+        "12(2)"
+      ]
+    },
+    {
+      "point_id": "B3U9S3P1",
+      "name": "公正司法的内涵",
+      "weight": 0.4,
+      "questions": [
+        "14"
+      ]
+    },
+    {
+      "point_id": "B2U2S1P2",
+      "name": "资源配置与两种基本手段",
+      "weight": 0.3,
+      "questions": [
+        "5"
+      ]
+    },
+    {
+      "point_id": "B2U2S2P5",
+      "name": "有效市场和有为政府",
+      "weight": 0.3,
+      "questions": [
+        "12(2)"
+      ]
+    },
+    {
+      "point_id": "B2U3S1P4",
+      "name": "创新发展",
+      "weight": 0.3,
+      "questions": [
+        "12(2)"
+      ]
+    },
+    {
+      "point_id": "B2U3S1P8",
+      "name": "共享发展",
+      "weight": 0.3,
+      "questions": [
+        "3"
+      ]
+    },
+    {
+      "point_id": "B3U8S3P1",
+      "name": "法治社会建设（法治宣传教育、公共法律服务体系）",
+      "weight": 0.3,
+      "questions": [
+        "14"
+      ]
+    },
+    {
+      "point_id": "B3U9S2P1",
+      "name": "严格执法的内涵",
+      "weight": 0.3,
+      "questions": [
+        "14"
+      ]
+    },
+    {
+      "point_id": "B4U6S3P3",
+      "name": "在砥砺自我中创造和实现价值",
+      "weight": 0.3,
+      "questions": [
+        "15"
+      ]
+    },
+    {
+      "point_id": "B4U7S2P4",
+      "name": "中华优秀传统文化的当代价值",
+      "weight": 0.3,
+      "questions": [
+        "13(2)"
+      ]
+    }
+  ],
+  "updated": "2026-11-19"
+}

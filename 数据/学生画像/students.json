@@ -1,0 +1,199 @@
+{
+  "students": [
+    {
+      "student_id": "S-A04-001",
+      "name": "罗昊瑞",
+      "class_tag": "A04"
+    },
+    {
+      "student_id": "S-A04-002",
+      "name": "曾凯旗",
+      "class_tag": "A04"
+    },
+    {
+      "student_id": "S-A04-003",
+      "name": "彭幸",
+      "class_tag": "A04"
+    },
+    {
+      "student_id": "S-A04-004",
+      "name": "田雨鑫",
+      "class_tag": "A04"
+    },
+    {
+      "student_id": "S-A04-005",
+      "name": "王秋榆",
+      "class_tag": "A04"
+    },
+    {
+      "student_id": "S-A04-006",
+      "name": "文芷熙",
+      "class_tag": "A04"
+    },
+    {
+      "student_id": "S-A04-007",
+      "name": "郭若冰",
+      "class_tag": "A04"
+    },
+    {
+      "student_id": "S-A04-008",
+      "name": "赖俊鹏",
+      "class_tag": "A04"
+    },
+    {
+      "student_id": "S-A04-009",
+      "name": "吴紫萱",
+      "class_tag": "A04"
+    },
+    {
+      "student_id": "S-A04-010",
+      "name": "许文娅",
+      "class_tag": "A04"
+    },
+    {
+      "student_id": "S-A04-011",
+      "name": "冯彦斌",
+      "class_tag": "A04"
+    },
+    {
+      "student_id": "S-A04-012",
+      "name": "官亦涵",
+      "class_tag": "A04"
+    },
+    {
+      "student_id": "S-A04-013",
+      "name": "周辛玥",
+      "class_tag": "A04"
+    },
+    {
+      "student_id": "S-A04-014",
+      "name": "涂芳旎",
+      "class_tag": "A04"
+    },
+    {
+      "student_id": "S-A04-015",
+      "name": "周嘉雨",
+      "class_tag": "A04"
+    },
+    {
+      "student_id": "S-A04-016",
+      "name": "邓嘉雯",
+      "class_tag": "A04"
+    },
+    {
+      "student_id": "S-A04-017",
+      "name": "徐鑫玥",
+      "class_tag": "A04"
+    },
+    {
+      "student_id": "S-A04-018",
+      "name": "陈飞宇",
+      "class_tag": "A04"
+    },
+    {
+      "student_id": "S-A04-019",
+      "name": "陈康萍",
+      "class_tag": "A04"
+    },
+    {
+      "student_id": "S-A04-020",
+      "name": "陈忆萌",
+      "class_tag": "A04"
+    },
+    {
+      "student_id": "S-A04-021",
+      "name": "余程熠",
+      "class_tag": "A04"
+    },
+    {
+      "student_id": "S-A04-022",
+      "name": "严萌",
+      "class_tag": "A04"
+    },
+    {
+      "student_id": "S-A04-023",
+      "name": "邓婉怡",
+      "class_tag": "A04"
+    },
+    {
+      "student_id": "S-A04-024",
+      "name": "苏梓睿",
+      "class_tag": "A04"
+    },
+    {
+      "student_id": "S-A04-025",
+      "name": "周榆滨",
+      "class_tag": "A04"
+    },
+    {
+      "student_id": "S-A04-026",
+      "name": "陈菁雯",
+      "class_tag": "A04"
+    },
+    {
+      "student_id": "S-A04-027",
+      "name": "韩嘉豪",
+      "class_tag": "A04"
+    },
+    {
+      "student_id": "S-A04-028",
+      "name": "王蔚莼",
+      "class_tag": "A04"
+    },
+    {
+      "student_id": "S-A04-029",
+      "name": "杨雅琳",
+      "class_tag": "A04"
+    },
+    {
+      "student_id": "S-A04-030",
+      "name": "江志远",
+      "class_tag": "A04"
+    },
+    {
+      "student_id": "S-A04-031",
+      "name": "游馥瑞",
+      "class_tag": "A04"
+    },
+    {
+      "student_id": "S-A04-032",
+      "name": "张康杰",
+      "class_tag": "A04"
+    },
+    {
+      "student_id": "S-A04-033",
+      "name": "黄诗杰",
+      "class_tag": "A04"
+    },
+    {
+      "student_id": "S-A04-034",
+      "name": "李邦婧宜",
+      "class_tag": "A04"
+    },
+    {
+      "student_id": "S-A04-035",
+      "name": "苏绍琨",
+      "class_tag": "A04"
+    },
+    {
+      "student_id": "S-A04-036",
+      "name": "张来新",
+      "class_tag": "A04"
+    },
+    {
+      "student_id": "S-A04-037",
+      "name": "张雨佳",
+      "class_tag": "A04"
+    },
+    {
+      "student_id": "S-A04-038",
+      "name": "余孟茜",
+      "class_tag": "A04"
+    },
+    {
+      "student_id": "S-A04-039",
+      "name": "王茜",
+      "class_tag": "A04"
+    }
+  ]
+}

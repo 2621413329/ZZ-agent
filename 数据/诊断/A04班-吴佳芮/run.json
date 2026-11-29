@@ -1,0 +1,26 @@
+{
+  "exam": {
+    "id": "",
+    "name": "",
+    "date": "",
+    "total_score": null,
+    "duration_min": null,
+    "objective_score": null,
+    "subjective_score": null,
+    "scope_books": [],
+    "scope_note": ""
+  },
+  "class": {
+    "name": "A04班",
+    "teacher": "吴佳芮",
+    "tag": "A04"
+  },
+  "kb": "../../../知识库",
+  "output_dir": ".",
+  "layout": "single_directory",
+  "materials": {
+    "questions": "高2024级政治学科第一次阶段性考试.docx",
+    "answers": "高2024级第一次阶段性考试答案.pdf",
+    "scores": "学生答题明细_[行政班][教学班]高三上期第一次阶段性考试10.9-10.10_高三年级思想政治A04班-吴佳芮.xlsx"
+  }
+}

@@ -1,0 +1,2 @@
+7-Zip 24.09 (x64), Igor Pavlov, https://www.7-zip.org/
+这些文件用来在本机解开试卷 rar。许可是 GNU LGPL。

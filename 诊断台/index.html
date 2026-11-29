@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>错题诊断</title>
+<style>
+:root{
+  --ink:#1c1915; --ink2:#4e483f; --muted:#6f675c; --line:#e4dcd0;
+  --bg:#f3efe6; --card:#fbf8f3; --accent:#1e3a34; --accent-l:#e6efe9;
+  --bad:#8d3a2f; --mid:#8a5a12; --good:#1f6b4a;
+  --bad-bg:#f8ebe6; --mid-bg:#f8f0df; --good-bg:#e7f2eb;
+}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);
+  background:
+    radial-gradient(900px 320px at 0 -40px, rgba(30,58,52,.07), transparent 55%),
+    var(--bg);
+  font:15px/1.75 "PingFang SC","Source Han Sans SC","Noto Sans SC","Microsoft YaHei",sans-serif}
+h1,h2,h3{margin:0;font-weight:500}
+button,input{font:inherit}
+button{cursor:pointer}
+a{color:var(--accent)}
+.wrap{max-width:1080px;margin:0 auto;padding:0 28px 72px}
+header{padding:56px 0 8px}
+.kicker{margin:0 0 14px;color:var(--muted);font-size:12px;letter-spacing:.28em}
+header h1{font-family:"Songti SC","Source Han Serif SC","Noto Serif SC","STSong",serif;
+  font-size:42px;font-weight:500;letter-spacing:.08em;line-height:1.2}
+header .lead{margin:16px 0 0;max-width:680px;color:var(--ink2);font-size:15px}
+.intro{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:32px}
+.intro section{background:rgba(255,252,247,.72);border:1px solid var(--line);border-radius:18px;padding:22px 22px 20px}
+.idx{margin:0 0 14px;color:var(--accent);font-family:"Songti SC","Noto Serif SC",serif;font-size:13px;letter-spacing:.18em}
+.intro h2{font-family:"Songti SC","Noto Serif SC",serif;font-size:18px;letter-spacing:.06em;margin-bottom:8px}
+.intro p{margin:0;color:var(--ink2);font-size:13.5px;line-height:1.75}
+main{display:grid;grid-template-columns:1.12fr .88fr;gap:18px;padding-top:28px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:26px 26px 22px;
+  box-shadow:0 18px 40px rgba(70,48,20,.04)}
+.card h2{font-family:"Songti SC","Noto Serif SC",serif;font-size:20px;letter-spacing:.06em;margin:26px 0 12px}
+.card h2:first-child{margin-top:0}
+.hint{color:var(--muted);font-size:12.5px;margin:8px 0 0;line-height:1.7}
+label{display:block;margin:4px 0 0;color:var(--muted);font-size:12px;letter-spacing:.12em}
+input[type=text]{width:100%;margin-top:4px;padding:10px 2px 11px;border:0;border-bottom:1px solid var(--line);
+  border-radius:0;background:transparent;color:var(--ink);font-size:16px}
+input[type=text]:focus{outline:none;border-bottom-color:var(--accent)}
+input[type=text]::placeholder{color:#b3aa9e}
+.file{display:flex;justify-content:space-between;gap:16px;align-items:center;padding:13px 0;border-bottom:1px solid var(--line)}
+.file b{font-weight:500;letter-spacing:.08em}
+.file input{max-width:230px;color:var(--muted);font-size:12px}
+.file input::file-selector-button{font:inherit;margin-right:8px;padding:6px 12px;border:1px solid var(--line);
+  border-radius:999px;background:#fff;color:var(--ink2);cursor:pointer}
+.msg{min-height:1.4em;margin:12px 0 0;font-size:13px}
+.msg.ok{color:var(--good)}
+.msg.bad{color:var(--bad)}
+.parsed{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}
+.parsed[hidden]{display:none}
+.parsed div{background:#f3efe6;border-radius:12px;padding:10px 12px}
+.parsed span{display:block;color:var(--muted);font-size:12px;letter-spacing:.12em}
+.parsed b{font-weight:500}
+code{font-family:ui-monospace,Consolas,monospace;font-size:12px}
+.actions{display:flex;align-items:center;gap:14px;margin-top:22px}
+button.primary{background:var(--accent);color:#f7f3ea;border:0;border-radius:999px;padding:11px 22px;letter-spacing:.08em}
+button.primary:disabled{opacity:.38;cursor:default}
+button.primary:not(:disabled):hover{background:#16302b}
+.banner{border-radius:14px;padding:14px 16px;background:#f3efe6;color:var(--ink2);line-height:1.7}
+.banner.waiting{background:var(--mid-bg);color:var(--mid)}
+.banner.done{background:var(--good-bg);color:var(--good)}
+.banner.blocked,.banner.bad_name,.banner.need_files{background:var(--bad-bg);color:var(--bad)}
+.path{color:var(--muted);font-size:12px;word-break:break-all;margin:12px 0 4px}
+ul.files,ul.jobs{list-style:none;padding:0;margin:4px 0 0}
+ul.files li{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:1px solid var(--line)}
+.kind{color:var(--muted);font-size:12px;white-space:nowrap}
+.check{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-bottom:1px solid var(--line)}
+.check i{font-style:normal;color:var(--muted);font-size:13px}
+.check.ready i{color:var(--good)}
+.jobs{margin-top:18px}
+.job{width:100%;text-align:left;background:transparent;border:0;border-bottom:1px solid var(--line);
+  border-radius:0;padding:14px 2px;margin:0;display:flex;justify-content:space-between;gap:12px;align-items:center}
+.job:hover{color:var(--accent)}
+.tag{font-size:12px;padding:2px 8px;border-radius:999px;white-space:nowrap;letter-spacing:.04em}
+.t-good{background:var(--good-bg);color:var(--good)}
+.t-mid{background:var(--mid-bg);color:var(--mid)}
+.t-bad{background:var(--bad-bg);color:var(--bad)}
+.toast{position:fixed;left:50%;bottom:28px;transform:translateX(-50%);background:var(--accent);color:#f7f3ea;
+  padding:12px 20px;border-radius:999px;letter-spacing:.04em;box-shadow:0 12px 30px rgba(30,58,52,.18);z-index:5}
+footer{color:var(--muted);font-size:12px;margin-top:22px;letter-spacing:.02em}
+@media(max-width:860px){
+  header h1{font-size:34px}
+  main,.intro{grid-template-columns:1fr}
+  .file{flex-direction:column;align-items:flex-start}
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <p class="kicker">高中思想政治</p>
+    <h1>错题诊断</h1>
+    <p class="lead">为授课教师而设。一次考试的试题、答案与小分汇于一处，据学生尚未掌握的考点，从高考试题中编成练习。</p>
+    <div class="intro">
+      <section>
+        <p class="idx">01</p>
+        <h2>这是什么</h2>
+        <p>每次考试单独成档，目录名自定。本页只在这台电脑上打开，成绩留在本地。</p>
+      </section>
+      <section>
+        <p class="idx">02</p>
+        <h2>会产生什么</h2>
+        <p>使用高考试题，针对当前学生没有掌握的考点，生成一套试题集合。</p>
+      </section>
+      <section>
+        <p class="idx">03</p>
+        <h2>怎么用</h2>
+        <p>写下目录名，放入试题、答案和学生小分，建立目录即可生成。完成后在右侧取这一份教师用试题集合。</p>
+      </section>
+    </div>
+  </div>
+</header>
+<div class="wrap">
+<main>
+  <form class="card" id="form">
+    <h2>目录</h2>
+    <label for="folder">目录名</label>
+    <input id="folder" type="text" maxlength="80" placeholder="例如一段，或高2024级思想政治A04班－吴佳芮" autocomplete="off">
+    <p class="hint">用来分开每次考试。名称自定，只要能作为文件夹使用。</p>
+    <p id="name-msg" class="msg"></p>
+    <div class="parsed" id="parsed" hidden>
+      <div><span>班级</span><b id="class-name"></b></div>
+      <div><span>教师</span><b id="teacher-name"></b></div>
+    </div>
+    <h2>材料</h2>
+    <div class="file"><b>试题</b><input id="f-questions" type="file" accept=".docx,.doc,.pdf"></div>
+    <div class="file"><b>答案</b><input id="f-answers" type="file" accept=".pdf,.docx,.doc"></div>
+    <div class="file"><b>学生小分</b><input id="f-scores" type="file" accept=".xlsx,.xls"></div>
+    <p class="hint">试题宜用 Word，以便读出题干。答案用 PDF 或 Word。小分用 Excel，表中保留「客观题答案」一行。生成时交给当前登录的 Grok agent 组卷，通常需要一两分钟。</p>
+    <div class="actions">
+      <button class="primary" id="save" type="submit" disabled>建立目录并生成</button>
+      <span class="hint" id="save-hint"></span>
+    </div>
+  </form>
+  <section class="card">
+    <h2>试题集合</h2>
+    <div id="banner" class="banner">待填写目录名与三份材料。</div>
+    <p class="path" id="path"></p>
+    <div id="checks"></div>
+    <h2>文件</h2>
+    <ul class="files" id="files"></ul>
+  </section>
+</main>
+<section class="jobs card">
+  <h2>已有目录</h2>
+  <p class="hint">点开目录即可查看。</p>
+  <div id="jobs"></div>
+</section>
+<footer>仅供本机使用。试题集合保存在诊断目录下的班级文件夹中。</footer>
+</div>
+<div id="toast" class="toast" hidden></div>
+<script>
+const folderInput = document.querySelector("#folder");
+const nameMsg = document.querySelector("#name-msg");
+const parsedBox = document.querySelector("#parsed");
+const saveBtn = document.querySelector("#save");
+const saveHint = document.querySelector("#save-hint");
+const banner = document.querySelector("#banner");
+const pathLine = document.querySelector("#path");
+const filesBox = document.querySelector("#files");
+const checksBox = document.querySelector("#checks");
+const jobsBox = document.querySelector("#jobs");
+const toast = document.querySelector("#toast");
+const picked = {questions: null, answers: null, scores: null};
+let nameInfo = null;
+let current = null;
+let lastPhase = "";
+let pollTimer = 0;
+let typingTimer = 0;
+
+document.querySelector("#f-questions").addEventListener("change", (e) => { picked.questions = e.target.files[0] || null; refreshButton(); });
+document.querySelector("#f-answers").addEventListener("change", (e) => { picked.answers = e.target.files[0] || null; refreshButton(); });
+document.querySelector("#f-scores").addEventListener("change", (e) => { picked.scores = e.target.files[0] || null; refreshButton(); });
+
+folderInput.addEventListener("input", () => {
+  clearTimeout(typingTimer);
+  typingTimer = setTimeout(onName, 180);
+});
+
+document.querySelector("#form").addEventListener("submit", (e) => {
+  e.preventDefault();
+  save();
+});
+
+async function onName() {
+  const raw = folderInput.value;
+  if (!raw.trim()) {
+    nameInfo = null;
+    current = null;
+    nameMsg.textContent = "";
+    nameMsg.className = "msg";
+    parsedBox.hidden = true;
+    renderStatus(null);
+    refreshButton();
+    return;
+  }
+  const info = await api("/api/validate?name=" + encodeURIComponent(raw));
+  nameInfo = info;
+  nameMsg.textContent = info.message || "";
+  nameMsg.className = "msg " + (info.ok ? "ok" : "bad");
+  parsedBox.hidden = !(info.ok && info.teacher_name);
+  document.querySelector("#class-name").textContent = info.class_name || "";
+  document.querySelector("#teacher-name").textContent = info.teacher_name || "";
+  if (!info.ok) {
+    current = null;
+    renderStatus(null);
+    refreshButton();
+    return;
+  }
+  current = await api("/api/status?folder=" + encodeURIComponent(info.folder_name));
+  renderStatus(current);
+  refreshButton();
+}
+
+function refreshButton() {
+  const rolesReady = ["questions", "answers", "scores"].every((role) => {
+    if (picked[role]) return true;
+    return current && current.materials && current.materials[role];
+  });
+  const ok = Boolean(nameInfo && nameInfo.ok && rolesReady);
+  saveBtn.disabled = !ok || saveBtn.dataset.busy === "1";
+  saveHint.textContent = ok ? "将保存材料，并按尚未掌握的考点生成试题集合。" : "";
+}
+
+function renderStatus(data) {
+  const phase = data && data.phase ? data.phase : "";
+  if (data && data.phase === "done" && lastPhase && lastPhase !== "done") {
+    showToast(data.message || "生成完成");
+  }
+  lastPhase = phase || lastPhase;
+  banner.className = "banner" + (phase ? " " + phase : "");
+  banner.textContent = data ? data.message : "待填写目录名与三份材料。";
+  if (data && data.relative) {
+    pathLine.textContent = data.relative + (data.absolute ? "　" + data.absolute : "");
+  } else {
+    pathLine.textContent = "";
+  }
+  checksBox.innerHTML = "";
+  (data && data.outputs ? data.outputs : []).forEach((item) => {
+    const row = document.createElement("div");
+    row.className = "check" + (item.ready ? " ready" : "");
+    row.innerHTML = "<span></span><i></i>";
+    row.querySelector("span").textContent = item.label;
+    row.querySelector("i").textContent = item.ready ? (item.file || "已生成") : (item.stale ? "待重新生成" : "等待生成");
+    checksBox.appendChild(row);
+  });
+  filesBox.innerHTML = "";
+  const files = data && data.files ? data.files : [];
+  if (!files.length) {
+    const li = document.createElement("li");
+    li.textContent = data && data.exists ? "此目录尚无文件。" : "尚无文件。";
+    filesBox.appendChild(li);
+    return;
+  }
+  files.forEach((file) => {
+    const li = document.createElement("li");
+    const left = document.createElement("span");
+    if (data && data.name_ok && !file.name.endsWith("/")) {
+      const a = document.createElement("a");
+      a.href = "/api/file?folder=" + encodeURIComponent(data.folder_name) + "&name=" + encodeURIComponent(file.name);
+      a.textContent = file.name;
+      a.target = "_blank";
+      left.appendChild(a);
+    } else {
+      left.textContent = file.name;
+    }
+    const right = document.createElement("span");
+    right.className = "kind";
+    right.textContent = file.kind + (file.size ? " · " + sizeText(file.size) : "");
+    li.appendChild(left);
+    li.appendChild(right);
+    filesBox.appendChild(li);
+  });
+}
+
+function sizeText(n) {
+  if (n < 1024) return n + " B";
+  if (n < 1024 * 1024) return (n / 1024).toFixed(1) + " KB";
+  return (n / 1024 / 1024).toFixed(1) + " MB";
+}
+
+async function save() {
+  if (saveBtn.disabled) return;
+  saveBtn.dataset.busy = "1";
+  saveBtn.disabled = true;
+  saveHint.textContent = "正在请模型组卷，请稍候…";
+  try {
+    const files = [];
+    for (const role of ["questions", "answers", "scores"]) {
+      const file = picked[role];
+      if (!file) continue;
+      if (file.size > 32 * 1024 * 1024) throw new Error(file.name + " 超过 32MB。");
+      files.push({role, name: file.name, data_base64: await fileToB64(file)});
+    }
+    const data = await api("/api/prepare", {
+      method: "POST",
+      headers: {"Content-Type": "application/json"},
+      body: JSON.stringify({folder_name: folderInput.value, files})
+    });
+    if (!data.ok && !["waiting", "need_files", "done", "blocked"].includes(data.phase)) {
+      throw new Error(data.message || "没有保存成。");
+    }
+    current = data;
+    if (data.folder_name) folderInput.value = data.folder_name;
+    renderStatus(current);
+    saveHint.textContent = data.phase === "done" ? "试题集合已写入此目录。" : "";
+    loadJobs();
+    startPoll();
+  } catch (err) {
+    banner.className = "banner bad_name";
+    banner.textContent = err.message || "没有保存成。";
+    saveHint.textContent = "";
+  } finally {
+    saveBtn.dataset.busy = "0";
+    refreshButton();
+  }
+}
+
+function fileToB64(file) {
+  return new Promise((resolve, reject) => {
+    const reader = new FileReader();
+    reader.onload = () => {
+      const text = String(reader.result || "");
+      resolve(text.slice(text.indexOf(",") + 1));
+    };
+    reader.onerror = () => reject(new Error(file.name + " 没有读出来。"));
+    reader.readAsDataURL(file);
+  });
+}
+
+async function loadJobs() {
+  let data;
+  try {
+    data = await api("/api/jobs");
+  } catch (err) {
+    jobsBox.textContent = err.message;
+    return;
+  }
+  jobsBox.innerHTML = "";
+  const jobs = data.jobs || [];
+  if (!jobs.length) {
+    jobsBox.innerHTML = "<p class='hint'>尚无班级目录。</p>";
+    return;
+  }
+  jobs.forEach((job) => {
+    const btn = document.createElement("button");
+    btn.type = "button";
+    btn.className = "job";
+    const name = document.createElement("span");
+    name.textContent = job.folder_name;
+    const tag = document.createElement("span");
+    tag.className = "tag " + tagClass(job.phase);
+    tag.textContent = tagText(job.phase);
+    btn.appendChild(name);
+    btn.appendChild(tag);
+    btn.addEventListener("click", () => {
+      folderInput.value = job.folder_name;
+      onName();
+    });
+    jobsBox.appendChild(btn);
+  });
+}
+
+function tagClass(phase) {
+  if (phase === "done") return "t-good";
+  if (phase === "waiting" || phase === "need_files") return "t-mid";
+  return "t-bad";
+}
+function tagText(phase) {
+  return {
+    done: "已生成",
+    waiting: "待生成",
+    need_files: "待补齐",
+    blocked: "未完成",
+    bad_name: "名称不宜",
+    empty: "空目录"
+  }[phase] || "未完成";
+}
+
+function startPoll() {
+  clearInterval(pollTimer);
+  pollTimer = setInterval(async () => {
+    if (!current || !current.folder_name || !current.name_ok) return;
+    if (document.hidden) return;
+    let data;
+    try {
+      data = await api("/api/status?folder=" + encodeURIComponent(current.folder_name));
+    } catch (err) {
+      banner.className = "banner bad_name";
+      banner.textContent = err.message;
+      return;
+    }
+    const prev = current.phase;
+    current = data;
+    renderStatus(current);
+    if (data.phase !== prev) loadJobs();
+  }, 3000);
+}
+
+function showToast(text) {
+  toast.hidden = false;
+  toast.textContent = text;
+  clearTimeout(showToast._t);
+  showToast._t = setTimeout(() => { toast.hidden = true; }, 6000);
+}
+
+async function api(url, options) {
+  let response;
+  try {
+    response = await fetch(url, options);
+  } catch (err) {
+    throw new Error("页面未连上。请由「启动诊断台.bat」打开。");
+  }
+  const data = await response.json();
+  if (!response.ok) throw new Error(data.message || "请求没有完成。");
+  return data;
+}
+
+loadJobs();
+startPoll();
+</script>
+</body>
+</html>

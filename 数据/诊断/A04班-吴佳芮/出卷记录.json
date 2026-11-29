@@ -1,0 +1,3192 @@
+{
+  "exam": "E2026G3-01",
+  "class": "A04班",
+  "students": {
+    "班级": [
+      {
+        "issued": "2026-11-20",
+        "file": "试题集合.docx",
+        "status": "current",
+        "reason": "对准全班错题所涉及的考点。",
+        "questions": [
+          {
+            "paper_id": "SJ323933",
+            "no": "4",
+            "year": "2023",
+            "region": "湖北",
+            "locator": "限塑令"
+          },
+          {
+            "paper_id": "SJ334831",
+            "no": "3",
+            "year": "2026",
+            "region": "云南",
+            "locator": "低空飞行"
+          },
+          {
+            "paper_id": "SJ323786",
+            "no": "3",
+            "year": "2022",
+            "region": "辽宁",
+            "locator": "红色基因"
+          },
+          {
+            "paper_id": "SJ334831",
+            "no": "17(1)",
+            "year": "2026",
+            "region": "云南",
+            "locator": "滇中引水"
+          },
+          {
+            "paper_id": "SJ334131",
+            "no": "5",
+            "year": "2025",
+            "region": "全国",
+            "locator": "议政代表会"
+          },
+          {
+            "paper_id": "SJ334830",
+            "no": "3",
+            "year": "2026",
+            "region": "陕晋青宁",
+            "locator": "流动图书车"
+          },
+          {
+            "paper_id": "SJ334831",
+            "no": "7",
+            "year": "2026",
+            "region": "云南",
+            "locator": "小切口"
+          },
+          {
+            "paper_id": "SJ334828",
+            "no": "7",
+            "year": "2026",
+            "region": "湖北",
+            "locator": "黄金4分钟"
+          },
+          {
+            "paper_id": "SJ334114",
+            "no": "16(2)",
+            "year": "2024",
+            "region": "山东",
+            "locator": "嵌入式服务"
+          },
+          {
+            "paper_id": "SJ334825",
+            "no": "4",
+            "year": "2026",
+            "region": "河北",
+            "locator": "再生资源"
+          },
+          {
+            "paper_id": "SJ323780",
+            "no": "11",
+            "year": "2022",
+            "region": "北京",
+            "locator": "最低工资标准"
+          },
+          {
+            "paper_id": "SJ323921",
+            "no": "15",
+            "year": "2023",
+            "region": "浙江1月",
+            "locator": "民生实事项目"
+          },
+          {
+            "paper_id": "SJ334826",
+            "no": "8",
+            "year": "2026",
+            "region": "河南",
+            "locator": "豫你有援"
+          },
+          {
+            "paper_id": "SJ334105",
+            "no": "9",
+            "year": "2024",
+            "region": "贵州",
+            "locator": "指尖普法"
+          },
+          {
+            "paper_id": "SJ334091",
+            "no": "3",
+            "year": "2023",
+            "region": "广东",
+            "locator": "养老保险全国统筹"
+          },
+          {
+            "paper_id": "SJ334136",
+            "no": "9",
+            "year": "2025",
+            "region": "浙江1月",
+            "locator": "为基层减负"
+          },
+          {
+            "paper_id": "SJ334090",
+            "no": "18(1)",
+            "year": "2023",
+            "region": "福建",
+            "locator": "作风建设"
+          }
+        ]
+      }
+    ],
+    "罗昊瑞": [
+      {
+        "issued": "2026-11-20",
+        "file": "罗昊瑞_专项练习.docx",
+        "status": "current",
+        "reason": "对准罗昊瑞这次错题涉及的考点。",
+        "questions": [
+          {
+            "paper_id": "SJ323933",
+            "no": "4",
+            "year": "2023",
+            "region": "湖北",
+            "locator": "限塑令"
+          },
+          {
+            "paper_id": "SJ334831",
+            "no": "3",
+            "year": "2026",
+            "region": "云南",
+            "locator": "低空飞行"
+          },
+          {
+            "paper_id": "SJ323786",
+            "no": "3",
+            "year": "2022",
+            "region": "辽宁",
+            "locator": "红色基因"
+          },
+          {
+            "paper_id": "SJ334831",
+            "no": "17(1)",
+            "year": "2026",
+            "region": "云南",
+            "locator": "滇中引水"
+          },
+          {
+            "paper_id": "SJ334131",
+            "no": "5",
+            "year": "2025",
+            "region": "全国",
+            "locator": "议政代表会"
+          },
+          {
+            "paper_id": "SJ334830",
+            "no": "3",
+            "year": "2026",
+            "region": "陕晋青宁",
+            "locator": "流动图书车"
+          },
+          {
+            "paper_id": "SJ334831",
+            "no": "7",
+            "year": "2026",
+            "region": "云南",
+            "locator": "小切口"
+          },
+          {
+            "paper_id": "SJ334828",
+            "no": "7",
+            "year": "2026",
+            "region": "湖北",
+            "locator": "黄金4分钟"
+          },
+          {
+            "paper_id": "SJ334114",
+            "no": "16(2)",
+            "year": "2024",
+            "region": "山东",
+            "locator": "嵌入式服务"
+          },
+          {
+            "paper_id": "SJ323780",
+            "no": "11",
+            "year": "2022",
+            "region": "北京",
+            "locator": "最低工资标准"
+          }
+        ]
+      }
+    ],
+    "曾凯旗": [
+      {
+        "issued": "2026-11-20",
+        "file": "曾凯旗_专项练习.docx",
+        "status": "current",
+        "reason": "对准曾凯旗这次错题涉及的考点。",
+        "questions": [
+          {
+            "paper_id": "SJ323933",
+            "no": "4",
+            "year": "2023",
+            "region": "湖北",
+            "locator": "限塑令"
+          },
+          {
+            "paper_id": "SJ334831",
+            "no": "3",
+            "year": "2026",
+            "region": "云南",
+            "locator": "低空飞行"
+          },
+          {
+            "paper_id": "SJ323786",
+            "no": "3",
+            "year": "2022",
+            "region": "辽宁",
+            "locator": "红色基因"
+          },
+          {
+            "paper_id": "SJ334831",
+            "no": "17(1)",
+            "year": "2026",
+            "region": "云南",
+            "locator": "滇中引水"
+          },
+          {
+            "paper_id": "SJ334131",
+            "no": "5",
+            "year": "2025",
+            "region": "全国",
+            "locator": "议政代表会"
+          },
+          {
+            "paper_id": "SJ334830",
+            "no": "3",
+            "year": "2026",
+            "region": "陕晋青宁",
+            "locator": "流动图书车"
+          },
+          {
+            "paper_id": "SJ334831",
+            "no": "7",
+            "year": "2026",
+            "region": "云南",
+            "locator": "小切口"
+          },
+          {
+            "paper_id": "SJ334828",
+            "no": "7",
+            "year": "2026",
+            "region": "湖北",
+            "locator": "黄金4分钟"
+          },
+          {
+            "paper_id": "SJ334114",
+            "no": "16(2)",
+            "year": "2024",
+            "region": "山东",
+            "locator": "嵌入式服务"
+          },
+          {
+            "paper_id": "SJ334825",
+            "no": "4",
+            "year": "2026",
+            "region": "河北",
+            "locator": "再生资源"
+          }
+        ]
+      }
+    ],
+    "彭幸": [
+      {
+        "issued": "2026-11-20",
+        "file": "彭幸_专项练习.docx",
+        "status": "current",
+        "reason": "对准彭幸这次错题涉及的考点。",
+        "questions": [
+          {
+            "paper_id": "SJ323933",
+            "no": "4",
+            "year": "2023",
+            "region": "湖北",
+            "locator": "限塑令"
+          },
+          {
+            "paper_id": "SJ334831",
+            "no": "3",
+            "year": "2026",
+            "region": "云南",
+            "locator": "低空飞行"
+          },
+          {
+            "paper_id": "SJ323786",
+            "no": "3",
+            "year": "2022",
+            "region": "辽宁",
+            "locator": "红色基因"
+          },
+          {
+            "paper_id": "SJ334831",
+            "no": "17(1)",
+            "year": "2026",
+            "region": "云南",
+            "locator": "滇中引水"
+          },
+          {
+            "paper_id": "SJ334131",
+            "no": "5",
+            "year": "2025",
+            "region": "全国",
+            "locator": "议政代表会"
+          },
+          {
+            "paper_id": "SJ334830",
+            "no": "3",
+            "year": "2026",
+            "region": "陕晋青宁",
+            "locator": "流动图书车"
+          },
+          {
+            "paper_id": "SJ334831",
+            "no": "7",
+            "year": "2026",
+            "region": "云南",
+            "locator": "小切口"
+          },
+          {
+            "paper_id": "SJ334828",
+            "no": "7",
+            "year": "2026",
+            "region": "湖北",
+            "locator": "黄金4分钟"
+          },
+          {
+            "paper_id": "SJ334114",
+            "no": "16(2)",
+            "year": "2024",
+            "region": "山东",
+            "locator": "嵌入式服务"
+          },
+          {
+            "paper_id": "SJ334091",
+            "no": "3",
+            "year": "2023",
+            "region": "广东",
+            "locator": "养老保险全国统筹"
+          }
+        ]
+      }
+    ],
+    "田雨鑫": [
+      {
+        "issued": "2026-11-20",
+        "file": "田雨鑫_专项练习.docx",
+        "status": "current",
+        "reason": "对准田雨鑫这次错题涉及的考点。",
+        "questions": [
+          {
+            "paper_id": "SJ323933",
+            "no": "4",
+            "year": "2023",
+            "region": "湖北",
+            "locator": "限塑令"
+          },
+          {
+            "paper_id": "SJ334831",
+            "no": "3",
+            "year": "2026",
+            "region": "云南",
+            "locator": "低空飞行"
+          },
+          {
+            "paper_id": "SJ323786",
+            "no": "3",
+            "year": "2022",
+            "region": "辽宁",
+            "locator": "红色基因"
+          },
+          {
+            "paper_id": "SJ334831",
+            "no": "17(1)",
+            "year": "2026",
+            "region": "云南",
+            "locator": "滇中引水"
+          },
+          {
+            "paper_id": "SJ334131",
+            "no": "5",
+            "year": "2025",
+            "region": "全国",
+            "locator": "议政代表会"
+          },
+          {
+            "paper_id": "SJ334830",
+            "no": "3",
+            "year": "2026",
+            "region": "陕晋青宁",
+            "locator": "流动图书车"
+          },
+          {
+            "paper_id": "SJ334831",
+            "no": "7",
+            "year": "2026",
+            "region": "云南",
+            "locator": "小切口"
+          },
+          {
+            "paper_id": "SJ334828",
+            "no": "7",
+            "year": "2026",
+            "region": "湖北",
+            "locator": "黄金4分钟"
+          },
+          {
+            "paper_id": "SJ334114",
+            "no": "16(2)",
+            "year": "2024",
+            "region": "山东",
+            "locator": "嵌入式服务"
+          }
+        ]
+      }
+    ],
+    "王秋榆": [
+      {
+        "issued": "2026-11-20",
+        "file": "王秋榆_专项练习.docx",
+        "status": "current",
+        "reason": "对准王秋榆这次错题涉及的考点。",
+        "questions": [
+          {
+            "paper_id": "SJ323933",
+            "no": "4",
+            "year": "2023",
+            "region": "湖北",
+            "locator": "限塑令"
+          },
+          {
+            "paper_id": "SJ334831",
+            "no": "3",
+            "year": "2026",
+            "region": "云南",
+            "locator": "低空飞行"
+          },
+          {
+            "paper_id": "SJ323786",
+            "no": "3",
+            "year": "2022",
+            "region": "辽宁",
+            "locator": "红色基因"
+          },
+          {
+            "paper_id": "SJ334831",
+            "no": "17(1)",
+            "year": "2026",
+            "region": "云南",
+            "locator": "滇中引水"
+          },
+          {
+            "paper_id": "SJ334131",
+            "no": "5",
+            "year": "2025",
+            "region": "全国",
+            "locator": "议政代表会"
+          },
+          {
+            "paper_id": "SJ334830",
+            "no": "3",
+            "year": "2026",
+            "region": "陕晋青宁",
+            "locator": "流动图书车"
+          },
+          {
+            "paper_id": "SJ334831",
+            "no": "7",
+            "year": "2026",
+            "region": "云南",
+            "locator": "小切口"
+          },
+          {
+            "paper_id": "SJ334828",
+            "no": "7",
+            "year": "2026",
+            "region": "湖北",
+            "locator": "黄金4分钟"
+          },
+          {
+            "paper_id": "SJ334114",
+            "no": "16(2)",
+            "year": "2024",
+            "region": "山东",
+            "locator": "嵌入式服务"
+          }
+        ]
+      }
+    ],
+    "文芷熙": [
+      {
+        "issued": "2026-11-20",
+        "file": "文芷熙_专项练习.docx",
+        "status": "current",
+        "reason": "对准文芷熙这次错题涉及的考点。",
+        "questions": [
+          {
+            "paper_id": "SJ323933",
+            "no": "4",
+            "year": "2023",
+            "region": "湖北",
+            "locator": "限塑令"
+          },
+          {
+            "paper_id": "SJ334831",
+            "no": "3",
+            "year": "2026",
+            "region": "云南",
+            "locator": "低空飞行"
+          },
+          {
+            "paper_id": "SJ323786",
+            "no": "3",
+            "year": "2022",
+            "region": "辽宁",
+            "locator": "红色基因"
+          },
+          {
+            "paper_id": "SJ334831",
+            "no": "17(1)",
+            "year": "2026",
+            "region": "云南",
+            "locator": "滇中引水"
+          },
+          {
+            "paper_id": "SJ334131",
+            "no": "5",
+            "year": "2025",
+            "region": "全国",
+            "locator": "议政代表会"
+          },
+          {
+            "paper_id": "SJ334830",
+            "no": "3",
+            "year": "2026",
+            "region": "陕晋青宁",
+            "locator": "流动图书车"
+          },
+          {
+            "paper_id": "SJ334831",
+            "no": "7",
+            "year": "2026",
+            "region": "云南",
+            "locator": "小切口"
+          },
+          {
+            "paper_id": "SJ334828",
+            "no": "7",
+            "year": "2026",
+            "region": "湖北",
+            "locator": "黄金4分钟"
+          },
+          {
+            "paper_id": "SJ334114",
+            "no": "16(2)",
+            "year": "2024",
+            "region": "山东",
+            "locator": "嵌入式服务"
+          },
+          {
+            "paper_id": "SJ323921",
+            "no": "15",
+            "year": "2023",
+            "region": "浙江1月",
+            "locator": "民生实事项目"
+          }
+        ]
+      }
+    ],
+    "郭若冰": [
+      {
+        "issued": "2026-11-20",
+        "file": "郭若冰_专项练习.docx",
+        "status": "current",
+        "reason": "对准郭若冰这次错题涉及的考点。",
+        "questions": [
+          {
+            "paper_id": "SJ323933",
+            "no": "4",
+            "year": "2023",
+            "region": "湖北",
+            "locator": "限塑令"
+          },
+          {
+            "paper_id": "SJ334831",
+            "no": "3",
+            "year": "2026",
+            "region": "云南",
+            "locator": "低空飞行"
+          },
+          {
+            "paper_id": "SJ323786",
+            "no": "3",
+            "year": "2022",
+            "region": "辽宁",
+            "locator": "红色基因"
+          },
+          {
+            "paper_id": "SJ334831",
+            "no": "17(1)",
+            "year": "2026",
+            "region": "云南",
+            "locator": "滇中引水"
+          },
+          {
+            "paper_id": "SJ334131",
+            "no": "5",
+            "year": "2025",
+            "region": "全国",
+            "locator": "议政代表会"
+          },
+          {
+            "paper_id": "SJ334830",
+            "no": "3",
+            "year": "2026",
+            "region": "陕晋青宁",
+            "locator": "流动图书车"
+          },
+          {
+            "paper_id": "SJ334831",
+            "no": "7",
+            "year": "2026",
+            "region": "云南",
+            "locator": "小切口"
+          },
+          {
+            "paper_id": "SJ334828",
+            "no": "7",
+            "year": "2026",
+            "region": "湖北",
+            "locator": "黄金4分钟"
+          },
+          {
+            "paper_id": "SJ334114",
+            "no": "16(2)",
+            "year": "2024",
+            "region": "山东",
+            "locator": "嵌入式服务"
+          },
+          {
+            "paper_id": "SJ334136",
+            "no": "9",
+            "year": "2025",
+            "region": "浙江1月",
+            "locator": "为基层减负"
+          },
+          {
+            "paper_id": "SJ334090",
+            "no": "18(1)",
+            "year": "2023",
+            "region": "福建",
+            "locator": "作风建设"
+          }
+        ]
+      }
+    ],
+    "赖俊鹏": [
+      {
+        "issued": "2026-11-20",
+        "file": "赖俊鹏_专项练习.docx",
+        "status": "current",
+        "reason": "对准赖俊鹏这次错题涉及的考点。",
+        "questions": [
+          {
+            "paper_id": "SJ323933",
+            "no": "4",
+            "year": "2023",
+            "region": "湖北",
+            "locator": "限塑令"
+          },
+          {
+            "paper_id": "SJ334831",
+            "no": "3",
+            "year": "2026",
+            "region": "云南",
+            "locator": "低空飞行"
+          },
+          {
+            "paper_id": "SJ323786",
+            "no": "3",
+            "year": "2022",
+            "region": "辽宁",
+            "locator": "红色基因"
+          },
+          {
+            "paper_id": "SJ334831",
+            "no": "17(1)",
+            "year": "2026",
+            "region": "云南",
+            "locator": "滇中引水"
+          },
+          {
+            "paper_id": "SJ334131",
+            "no": "5",
+            "year": "2025",
+            "region": "全国",
+            "locator": "议政代表会"
+          },
+          {
+            "paper_id": "SJ334830",
+            "no": "3",
+            "year": "2026",
+            "region": "陕晋青宁",
+            "locator": "流动图书车"
+          },
+          {
+            "paper_id": "SJ334831",
+            "no": "7",
+            "year": "2026",
+            "region": "云南",
+            "locator": "小切口"
+          },
+          {
+            "paper_id": "SJ334828",
+            "no": "7",
+            "year": "2026",
+            "region": "湖北",
+            "locator": "黄金4分钟"
+          },
+          {
+            "paper_id": "SJ334114",
+            "no": "16(2)",
+            "year": "2024",
+            "region": "山东",
+            "locator": "嵌入式服务"
+          },
+          {
+            "paper_id": "SJ334825",
+            "no": "4",
+            "year": "2026",
+            "region": "河北",
+            "locator": "再生资源"
+          },
+          {
+            "paper_id": "SJ323921",
+            "no": "15",
+            "year": "2023",
+            "region": "浙江1月",
+            "locator": "民生实事项目"
+          }
+        ]
+      }
+    ],
+    "吴紫萱": [
+      {
+        "issued": "2026-11-20",
+        "file": "吴紫萱_专项练习.docx",
+        "status": "current",
+        "reason": "对准吴紫萱这次错题涉及的考点。",
+        "questions": [
+          {
+            "paper_id": "SJ323933",
+            "no": "4",
+            "year": "2023",
+            "region": "湖北",
+            "locator": "限塑令"
+          },
+          {
+            "paper_id": "SJ334831",
+            "no": "3",
+            "year": "2026",
+            "region": "云南",
+            "locator": "低空飞行"
+          },
+          {
+            "paper_id": "SJ323786",
+            "no": "3",
+            "year": "2022",
+            "region": "辽宁",
+            "locator": "红色基因"
+          },
+          {
+            "paper_id": "SJ334831",
+            "no": "17(1)",
+            "year": "2026",
+            "region": "云南",
+            "locator": "滇中引水"
+          },
+          {
+            "paper_id": "SJ334131",
+            "no": "5",
+            "year": "2025",
+            "region": "全国",
+            "locator": "议政代表会"
+          },
+          {
+            "paper_id": "SJ334830",
+            "no": "3",
+            "year": "2026",
+            "region": "陕晋青宁",
+            "locator": "流动图书车"
+          },
+          {
+            "paper_id": "SJ334831",
+            "no": "7",
+            "year": "2026",
+            "region": "云南",
+            "locator": "小切口"
+          },
+          {
+            "paper_id": "SJ334828",
+            "no": "7",
+            "year": "2026",
+            "region": "湖北",
+            "locator": "黄金4分钟"
+          },
+          {
+            "paper_id": "SJ334114",
+            "no": "16(2)",
+            "year": "2024",
+            "region": "山东",
+            "locator": "嵌入式服务"
+          }
+        ]
+      }
+    ],
+    "许文娅": [
+      {
+        "issued": "2026-11-20",
+        "file": "许文娅_专项练习.docx",
+        "status": "current",
+        "reason": "对准许文娅这次错题涉及的考点。",
+        "questions": [
+          {
+            "paper_id": "SJ323933",
+            "no": "4",
+            "year": "2023",
+            "region": "湖北",
+            "locator": "限塑令"
+          },
+          {
+            "paper_id": "SJ334831",
+            "no": "3",
+            "year": "2026",
+            "region": "云南",
+            "locator": "低空飞行"
+          },
+          {
+            "paper_id": "SJ323786",
+            "no": "3",
+            "year": "2022",
+            "region": "辽宁",
+            "locator": "红色基因"
+          },
+          {
+            "paper_id": "SJ334831",
+            "no": "17(1)",
+            "year": "2026",
+            "region": "云南",
+            "locator": "滇中引水"
+          },
+          {
+            "paper_id": "SJ334131",
+            "no": "5",
+            "year": "2025",
+            "region": "全国",
+            "locator": "议政代表会"
+          },
+          {
+            "paper_id": "SJ334830",
+            "no": "3",
+            "year": "2026",
+            "region": "陕晋青宁",
+            "locator": "流动图书车"
+          },
+          {
+            "paper_id": "SJ334831",
+            "no": "7",
+            "year": "2026",
+            "region": "云南",
+            "locator": "小切口"
+          },
+          {
+            "paper_id": "SJ334828",
+            "no": "7",
+            "year": "2026",
+            "region": "湖北",
+            "locator": "黄金4分钟"
+          },
+          {
+            "paper_id": "SJ334114",
+            "no": "16(2)",
+            "year": "2024",
+            "region": "山东",
+            "locator": "嵌入式服务"
+          }
+        ]
+      }
+    ],
+    "冯彦斌": [
+      {
+        "issued": "2026-11-20",
+        "file": "冯彦斌_专项练习.docx",
+        "status": "current",
+        "reason": "对准冯彦斌这次错题涉及的考点。",
+        "questions": [
+          {
+            "paper_id": "SJ323933",
+            "no": "4",
+            "year": "2023",
+            "region": "湖北",
+            "locator": "限塑令"
+          },
+          {
+            "paper_id": "SJ334831",
+            "no": "3",
+            "year": "2026",
+            "region": "云南",
+            "locator": "低空飞行"
+          },
+          {
+            "paper_id": "SJ323786",
+            "no": "3",
+            "year": "2022",
+            "region": "辽宁",
+            "locator": "红色基因"
+          },
+          {
+            "paper_id": "SJ334831",
+            "no": "17(1)",
+            "year": "2026",
+            "region": "云南",
+            "locator": "滇中引水"
+          },
+          {
+            "paper_id": "SJ334131",
+            "no": "5",
+            "year": "2025",
+            "region": "全国",
+            "locator": "议政代表会"
+          },
+          {
+            "paper_id": "SJ334830",
+            "no": "3",
+            "year": "2026",
+            "region": "陕晋青宁",
+            "locator": "流动图书车"
+          },
+          {
+            "paper_id": "SJ334831",
+            "no": "7",
+            "year": "2026",
+            "region": "云南",
+            "locator": "小切口"
+          },
+          {
+            "paper_id": "SJ334828",
+            "no": "7",
+            "year": "2026",
+            "region": "湖北",
+            "locator": "黄金4分钟"
+          },
+          {
+            "paper_id": "SJ334114",
+            "no": "16(2)",
+            "year": "2024",
+            "region": "山东",
+            "locator": "嵌入式服务"
+          },
+          {
+            "paper_id": "SJ334825",
+            "no": "4",
+            "year": "2026",
+            "region": "河北",
+            "locator": "再生资源"
+          }
+        ]
+      }
+    ],
+    "官亦涵": [
+      {
+        "issued": "2026-11-20",
+        "file": "官亦涵_专项练习.docx",
+        "status": "current",
+        "reason": "对准官亦涵这次错题涉及的考点。",
+        "questions": [
+          {
+            "paper_id": "SJ323933",
+            "no": "4",
+            "year": "2023",
+            "region": "湖北",
+            "locator": "限塑令"
+          },
+          {
+            "paper_id": "SJ334831",
+            "no": "3",
+            "year": "2026",
+            "region": "云南",
+            "locator": "低空飞行"
+          },
+          {
+            "paper_id": "SJ323786",
+            "no": "3",
+            "year": "2022",
+            "region": "辽宁",
+            "locator": "红色基因"
+          },
+          {
+            "paper_id": "SJ334831",
+            "no": "17(1)",
+            "year": "2026",
+            "region": "云南",
+            "locator": "滇中引水"
+          },
+          {
+            "paper_id": "SJ334131",
+            "no": "5",
+            "year": "2025",
+            "region": "全国",
+            "locator": "议政代表会"
+          },
+          {
+            "paper_id": "SJ334830",
+            "no": "3",
+            "year": "2026",
+            "region": "陕晋青宁",
+            "locator": "流动图书车"
+          },
+          {
+            "paper_id": "SJ334831",
+            "no": "7",
+            "year": "2026",
+            "region": "云南",
+            "locator": "小切口"
+          },
+          {
+            "paper_id": "SJ334828",
+            "no": "7",
+            "year": "2026",
+            "region": "湖北",
+            "locator": "黄金4分钟"
+          },
+          {
+            "paper_id": "SJ334114",
+            "no": "16(2)",
+            "year": "2024",
+            "region": "山东",
+            "locator": "嵌入式服务"
+          }
+        ]
+      }
+    ],
+    "周辛玥": [
+      {
+        "issued": "2026-11-20",
+        "file": "周辛玥_专项练习.docx",
+        "status": "current",
+        "reason": "对准周辛玥这次错题涉及的考点。",
+        "questions": [
+          {
+            "paper_id": "SJ323933",
+            "no": "4",
+            "year": "2023",
+            "region": "湖北",
+            "locator": "限塑令"
+          },
+          {
+            "paper_id": "SJ334831",
+            "no": "3",
+            "year": "2026",
+            "region": "云南",
+            "locator": "低空飞行"
+          },
+          {
+            "paper_id": "SJ323786",
+            "no": "3",
+            "year": "2022",
+            "region": "辽宁",
+            "locator": "红色基因"
+          },
+          {
+            "paper_id": "SJ334831",
+            "no": "17(1)",
+            "year": "2026",
+            "region": "云南",
+            "locator": "滇中引水"
+          },
+          {
+            "paper_id": "SJ334131",
+            "no": "5",
+            "year": "2025",
+            "region": "全国",
+            "locator": "议政代表会"
+          },
+          {
+            "paper_id": "SJ334830",
+            "no": "3",
+            "year": "2026",
+            "region": "陕晋青宁",
+            "locator": "流动图书车"
+          },
+          {
+            "paper_id": "SJ334831",
+            "no": "7",
+            "year": "2026",
+            "region": "云南",
+            "locator": "小切口"
+          },
+          {
+            "paper_id": "SJ334828",
+            "no": "7",
+            "year": "2026",
+            "region": "湖北",
+            "locator": "黄金4分钟"
+          },
+          {
+            "paper_id": "SJ334114",
+            "no": "16(2)",
+            "year": "2024",
+            "region": "山东",
+            "locator": "嵌入式服务"
+          }
+        ]
+      }
+    ],
+    "涂芳旎": [
+      {
+        "issued": "2026-11-20",
+        "file": "涂芳旎_专项练习.docx",
+        "status": "current",
+        "reason": "对准涂芳旎这次错题涉及的考点。",
+        "questions": [
+          {
+            "paper_id": "SJ323933",
+            "no": "4",
+            "year": "2023",
+            "region": "湖北",
+            "locator": "限塑令"
+          },
+          {
+            "paper_id": "SJ334831",
+            "no": "3",
+            "year": "2026",
+            "region": "云南",
+            "locator": "低空飞行"
+          },
+          {
+            "paper_id": "SJ323786",
+            "no": "3",
+            "year": "2022",
+            "region": "辽宁",
+            "locator": "红色基因"
+          },
+          {
+            "paper_id": "SJ334831",
+            "no": "17(1)",
+            "year": "2026",
+            "region": "云南",
+            "locator": "滇中引水"
+          },
+          {
+            "paper_id": "SJ334131",
+            "no": "5",
+            "year": "2025",
+            "region": "全国",
+            "locator": "议政代表会"
+          },
+          {
+            "paper_id": "SJ334830",
+            "no": "3",
+            "year": "2026",
+            "region": "陕晋青宁",
+            "locator": "流动图书车"
+          },
+          {
+            "paper_id": "SJ334831",
+            "no": "7",
+            "year": "2026",
+            "region": "云南",
+            "locator": "小切口"
+          }
+        ]
+      }
+    ],
+    "周嘉雨": [
+      {
+        "issued": "2026-11-20",
+        "file": "周嘉雨_专项练习.docx",
+        "status": "current",
+        "reason": "对准周嘉雨这次错题涉及的考点。",
+        "questions": [
+          {
+            "paper_id": "SJ323933",
+            "no": "4",
+            "year": "2023",
+            "region": "湖北",
+            "locator": "限塑令"
+          },
+          {
+            "paper_id": "SJ334831",
+            "no": "3",
+            "year": "2026",
+            "region": "云南",
+            "locator": "低空飞行"
+          },
+          {
+            "paper_id": "SJ323786",
+            "no": "3",
+            "year": "2022",
+            "region": "辽宁",
+            "locator": "红色基因"
+          },
+          {
+            "paper_id": "SJ334831",
+            "no": "17(1)",
+            "year": "2026",
+            "region": "云南",
+            "locator": "滇中引水"
+          },
+          {
+            "paper_id": "SJ334131",
+            "no": "5",
+            "year": "2025",
+            "region": "全国",
+            "locator": "议政代表会"
+          },
+          {
+            "paper_id": "SJ334830",
+            "no": "3",
+            "year": "2026",
+            "region": "陕晋青宁",
+            "locator": "流动图书车"
+          },
+          {
+            "paper_id": "SJ334831",
+            "no": "7",
+            "year": "2026",
+            "region": "云南",
+            "locator": "小切口"
+          },
+          {
+            "paper_id": "SJ334828",
+            "no": "7",
+            "year": "2026",
+            "region": "湖北",
+            "locator": "黄金4分钟"
+          },
+          {
+            "paper_id": "SJ334114",
+            "no": "16(2)",
+            "year": "2024",
+            "region": "山东",
+            "locator": "嵌入式服务"
+          }
+        ]
+      }
+    ],
+    "邓嘉雯": [
+      {
+        "issued": "2026-11-20",
+        "file": "邓嘉雯_专项练习.docx",
+        "status": "current",
+        "reason": "对准邓嘉雯这次错题涉及的考点。",
+        "questions": [
+          {
+            "paper_id": "SJ323933",
+            "no": "4",
+            "year": "2023",
+            "region": "湖北",
+            "locator": "限塑令"
+          },
+          {
+            "paper_id": "SJ334831",
+            "no": "3",
+            "year": "2026",
+            "region": "云南",
+            "locator": "低空飞行"
+          },
+          {
+            "paper_id": "SJ323786",
+            "no": "3",
+            "year": "2022",
+            "region": "辽宁",
+            "locator": "红色基因"
+          },
+          {
+            "paper_id": "SJ334831",
+            "no": "17(1)",
+            "year": "2026",
+            "region": "云南",
+            "locator": "滇中引水"
+          },
+          {
+            "paper_id": "SJ334131",
+            "no": "5",
+            "year": "2025",
+            "region": "全国",
+            "locator": "议政代表会"
+          },
+          {
+            "paper_id": "SJ334830",
+            "no": "3",
+            "year": "2026",
+            "region": "陕晋青宁",
+            "locator": "流动图书车"
+          },
+          {
+            "paper_id": "SJ334831",
+            "no": "7",
+            "year": "2026",
+            "region": "云南",
+            "locator": "小切口"
+          }
+        ]
+      }
+    ],
+    "徐鑫玥": [
+      {
+        "issued": "2026-11-20",
+        "file": "徐鑫玥_专项练习.docx",
+        "status": "current",
+        "reason": "对准徐鑫玥这次错题涉及的考点。",
+        "questions": [
+          {
+            "paper_id": "SJ323933",
+            "no": "4",
+            "year": "2023",
+            "region": "湖北",
+            "locator": "限塑令"
+          },
+          {
+            "paper_id": "SJ334831",
+            "no": "3",
+            "year": "2026",
+            "region": "云南",
+            "locator": "低空飞行"
+          },
+          {
+            "paper_id": "SJ323786",
+            "no": "3",
+            "year": "2022",
+            "region": "辽宁",
+            "locator": "红色基因"
+          },
+          {
+            "paper_id": "SJ334831",
+            "no": "17(1)",
+            "year": "2026",
+            "region": "云南",
+            "locator": "滇中引水"
+          },
+          {
+            "paper_id": "SJ334131",
+            "no": "5",
+            "year": "2025",
+            "region": "全国",
+            "locator": "议政代表会"
+          },
+          {
+            "paper_id": "SJ334830",
+            "no": "3",
+            "year": "2026",
+            "region": "陕晋青宁",
+            "locator": "流动图书车"
+          },
+          {
+            "paper_id": "SJ334831",
+            "no": "7",
+            "year": "2026",
+            "region": "云南",
+            "locator": "小切口"
+          },
+          {
+            "paper_id": "SJ334828",
+            "no": "7",
+            "year": "2026",
+            "region": "湖北",
+            "locator": "黄金4分钟"
+          },
+          {
+            "paper_id": "SJ334114",
+            "no": "16(2)",
+            "year": "2024",
+            "region": "山东",
+            "locator": "嵌入式服务"
+          }
+        ]
+      }
+    ],
+    "陈飞宇": [
+      {
+        "issued": "2026-11-20",
+        "file": "陈飞宇_专项练习.docx",
+        "status": "current",
+        "reason": "对准陈飞宇这次错题涉及的考点。",
+        "questions": [
+          {
+            "paper_id": "SJ323933",
+            "no": "4",
+            "year": "2023",
+            "region": "湖北",
+            "locator": "限塑令"
+          },
+          {
+            "paper_id": "SJ334831",
+            "no": "3",
+            "year": "2026",
+            "region": "云南",
+            "locator": "低空飞行"
+          },
+          {
+            "paper_id": "SJ323786",
+            "no": "3",
+            "year": "2022",
+            "region": "辽宁",
+            "locator": "红色基因"
+          },
+          {
+            "paper_id": "SJ334831",
+            "no": "17(1)",
+            "year": "2026",
+            "region": "云南",
+            "locator": "滇中引水"
+          },
+          {
+            "paper_id": "SJ334131",
+            "no": "5",
+            "year": "2025",
+            "region": "全国",
+            "locator": "议政代表会"
+          },
+          {
+            "paper_id": "SJ334830",
+            "no": "3",
+            "year": "2026",
+            "region": "陕晋青宁",
+            "locator": "流动图书车"
+          },
+          {
+            "paper_id": "SJ334831",
+            "no": "7",
+            "year": "2026",
+            "region": "云南",
+            "locator": "小切口"
+          },
+          {
+            "paper_id": "SJ334828",
+            "no": "7",
+            "year": "2026",
+            "region": "湖北",
+            "locator": "黄金4分钟"
+          },
+          {
+            "paper_id": "SJ334114",
+            "no": "16(2)",
+            "year": "2024",
+            "region": "山东",
+            "locator": "嵌入式服务"
+          },
+          {
+            "paper_id": "SJ334825",
+            "no": "4",
+            "year": "2026",
+            "region": "河北",
+            "locator": "再生资源"
+          }
+        ]
+      }
+    ],
+    "陈康萍": [
+      {
+        "issued": "2026-11-20",
+        "file": "陈康萍_专项练习.docx",
+        "status": "current",
+        "reason": "对准陈康萍这次错题涉及的考点。",
+        "questions": [
+          {
+            "paper_id": "SJ323933",
+            "no": "4",
+            "year": "2023",
+            "region": "湖北",
+            "locator": "限塑令"
+          },
+          {
+            "paper_id": "SJ334831",
+            "no": "3",
+            "year": "2026",
+            "region": "云南",
+            "locator": "低空飞行"
+          },
+          {
+            "paper_id": "SJ323786",
+            "no": "3",
+            "year": "2022",
+            "region": "辽宁",
+            "locator": "红色基因"
+          },
+          {
+            "paper_id": "SJ334831",
+            "no": "17(1)",
+            "year": "2026",
+            "region": "云南",
+            "locator": "滇中引水"
+          },
+          {
+            "paper_id": "SJ334131",
+            "no": "5",
+            "year": "2025",
+            "region": "全国",
+            "locator": "议政代表会"
+          },
+          {
+            "paper_id": "SJ334830",
+            "no": "3",
+            "year": "2026",
+            "region": "陕晋青宁",
+            "locator": "流动图书车"
+          },
+          {
+            "paper_id": "SJ334831",
+            "no": "7",
+            "year": "2026",
+            "region": "云南",
+            "locator": "小切口"
+          },
+          {
+            "paper_id": "SJ334828",
+            "no": "7",
+            "year": "2026",
+            "region": "湖北",
+            "locator": "黄金4分钟"
+          },
+          {
+            "paper_id": "SJ334114",
+            "no": "16(2)",
+            "year": "2024",
+            "region": "山东",
+            "locator": "嵌入式服务"
+          },
+          {
+            "paper_id": "SJ334825",
+            "no": "4",
+            "year": "2026",
+            "region": "河北",
+            "locator": "再生资源"
+          }
+        ]
+      }
+    ],
+    "陈忆萌": [
+      {
+        "issued": "2026-11-20",
+        "file": "陈忆萌_专项练习.docx",
+        "status": "current",
+        "reason": "对准陈忆萌这次错题涉及的考点。",
+        "questions": [
+          {
+            "paper_id": "SJ323933",
+            "no": "4",
+            "year": "2023",
+            "region": "湖北",
+            "locator": "限塑令"
+          },
+          {
+            "paper_id": "SJ334831",
+            "no": "3",
+            "year": "2026",
+            "region": "云南",
+            "locator": "低空飞行"
+          },
+          {
+            "paper_id": "SJ323786",
+            "no": "3",
+            "year": "2022",
+            "region": "辽宁",
+            "locator": "红色基因"
+          },
+          {
+            "paper_id": "SJ334831",
+            "no": "17(1)",
+            "year": "2026",
+            "region": "云南",
+            "locator": "滇中引水"
+          },
+          {
+            "paper_id": "SJ334131",
+            "no": "5",
+            "year": "2025",
+            "region": "全国",
+            "locator": "议政代表会"
+          },
+          {
+            "paper_id": "SJ334830",
+            "no": "3",
+            "year": "2026",
+            "region": "陕晋青宁",
+            "locator": "流动图书车"
+          },
+          {
+            "paper_id": "SJ334831",
+            "no": "7",
+            "year": "2026",
+            "region": "云南",
+            "locator": "小切口"
+          },
+          {
+            "paper_id": "SJ334828",
+            "no": "7",
+            "year": "2026",
+            "region": "湖北",
+            "locator": "黄金4分钟"
+          },
+          {
+            "paper_id": "SJ334114",
+            "no": "16(2)",
+            "year": "2024",
+            "region": "山东",
+            "locator": "嵌入式服务"
+          }
+        ]
+      }
+    ],
+    "余程熠": [
+      {
+        "issued": "2026-11-20",
+        "file": "余程熠_专项练习.docx",
+        "status": "current",
+        "reason": "对准余程熠这次错题涉及的考点。",
+        "questions": [
+          {
+            "paper_id": "SJ323933",
+            "no": "4",
+            "year": "2023",
+            "region": "湖北",
+            "locator": "限塑令"
+          },
+          {
+            "paper_id": "SJ334831",
+            "no": "3",
+            "year": "2026",
+            "region": "云南",
+            "locator": "低空飞行"
+          },
+          {
+            "paper_id": "SJ323786",
+            "no": "3",
+            "year": "2022",
+            "region": "辽宁",
+            "locator": "红色基因"
+          },
+          {
+            "paper_id": "SJ334831",
+            "no": "17(1)",
+            "year": "2026",
+            "region": "云南",
+            "locator": "滇中引水"
+          },
+          {
+            "paper_id": "SJ334131",
+            "no": "5",
+            "year": "2025",
+            "region": "全国",
+            "locator": "议政代表会"
+          },
+          {
+            "paper_id": "SJ334830",
+            "no": "3",
+            "year": "2026",
+            "region": "陕晋青宁",
+            "locator": "流动图书车"
+          },
+          {
+            "paper_id": "SJ334831",
+            "no": "7",
+            "year": "2026",
+            "region": "云南",
+            "locator": "小切口"
+          },
+          {
+            "paper_id": "SJ334828",
+            "no": "7",
+            "year": "2026",
+            "region": "湖北",
+            "locator": "黄金4分钟"
+          },
+          {
+            "paper_id": "SJ334114",
+            "no": "16(2)",
+            "year": "2024",
+            "region": "山东",
+            "locator": "嵌入式服务"
+          },
+          {
+            "paper_id": "SJ323921",
+            "no": "15",
+            "year": "2023",
+            "region": "浙江1月",
+            "locator": "民生实事项目"
+          },
+          {
+            "paper_id": "SJ334826",
+            "no": "8",
+            "year": "2026",
+            "region": "河南",
+            "locator": "豫你有援"
+          },
+          {
+            "paper_id": "SJ334105",
+            "no": "9",
+            "year": "2024",
+            "region": "贵州",
+            "locator": "指尖普法"
+          }
+        ]
+      }
+    ],
+    "严萌": [
+      {
+        "issued": "2026-11-20",
+        "file": "严萌_专项练习.docx",
+        "status": "current",
+        "reason": "对准严萌这次错题涉及的考点。",
+        "questions": [
+          {
+            "paper_id": "SJ323933",
+            "no": "4",
+            "year": "2023",
+            "region": "湖北",
+            "locator": "限塑令"
+          },
+          {
+            "paper_id": "SJ334831",
+            "no": "3",
+            "year": "2026",
+            "region": "云南",
+            "locator": "低空飞行"
+          },
+          {
+            "paper_id": "SJ323786",
+            "no": "3",
+            "year": "2022",
+            "region": "辽宁",
+            "locator": "红色基因"
+          },
+          {
+            "paper_id": "SJ334831",
+            "no": "17(1)",
+            "year": "2026",
+            "region": "云南",
+            "locator": "滇中引水"
+          },
+          {
+            "paper_id": "SJ334131",
+            "no": "5",
+            "year": "2025",
+            "region": "全国",
+            "locator": "议政代表会"
+          },
+          {
+            "paper_id": "SJ334830",
+            "no": "3",
+            "year": "2026",
+            "region": "陕晋青宁",
+            "locator": "流动图书车"
+          },
+          {
+            "paper_id": "SJ334831",
+            "no": "7",
+            "year": "2026",
+            "region": "云南",
+            "locator": "小切口"
+          },
+          {
+            "paper_id": "SJ334828",
+            "no": "7",
+            "year": "2026",
+            "region": "湖北",
+            "locator": "黄金4分钟"
+          },
+          {
+            "paper_id": "SJ334114",
+            "no": "16(2)",
+            "year": "2024",
+            "region": "山东",
+            "locator": "嵌入式服务"
+          }
+        ]
+      }
+    ],
+    "邓婉怡": [
+      {
+        "issued": "2026-11-20",
+        "file": "邓婉怡_专项练习.docx",
+        "status": "current",
+        "reason": "对准邓婉怡这次错题涉及的考点。",
+        "questions": [
+          {
+            "paper_id": "SJ323933",
+            "no": "4",
+            "year": "2023",
+            "region": "湖北",
+            "locator": "限塑令"
+          },
+          {
+            "paper_id": "SJ334831",
+            "no": "3",
+            "year": "2026",
+            "region": "云南",
+            "locator": "低空飞行"
+          },
+          {
+            "paper_id": "SJ323786",
+            "no": "3",
+            "year": "2022",
+            "region": "辽宁",
+            "locator": "红色基因"
+          },
+          {
+            "paper_id": "SJ334831",
+            "no": "17(1)",
+            "year": "2026",
+            "region": "云南",
+            "locator": "滇中引水"
+          },
+          {
+            "paper_id": "SJ334131",
+            "no": "5",
+            "year": "2025",
+            "region": "全国",
+            "locator": "议政代表会"
+          },
+          {
+            "paper_id": "SJ334830",
+            "no": "3",
+            "year": "2026",
+            "region": "陕晋青宁",
+            "locator": "流动图书车"
+          },
+          {
+            "paper_id": "SJ334831",
+            "no": "7",
+            "year": "2026",
+            "region": "云南",
+            "locator": "小切口"
+          },
+          {
+            "paper_id": "SJ334828",
+            "no": "7",
+            "year": "2026",
+            "region": "湖北",
+            "locator": "黄金4分钟"
+          },
+          {
+            "paper_id": "SJ334114",
+            "no": "16(2)",
+            "year": "2024",
+            "region": "山东",
+            "locator": "嵌入式服务"
+          }
+        ]
+      }
+    ],
+    "苏梓睿": [
+      {
+        "issued": "2026-11-20",
+        "file": "苏梓睿_专项练习.docx",
+        "status": "current",
+        "reason": "对准苏梓睿这次错题涉及的考点。",
+        "questions": [
+          {
+            "paper_id": "SJ323933",
+            "no": "4",
+            "year": "2023",
+            "region": "湖北",
+            "locator": "限塑令"
+          },
+          {
+            "paper_id": "SJ334831",
+            "no": "3",
+            "year": "2026",
+            "region": "云南",
+            "locator": "低空飞行"
+          },
+          {
+            "paper_id": "SJ323786",
+            "no": "3",
+            "year": "2022",
+            "region": "辽宁",
+            "locator": "红色基因"
+          },
+          {
+            "paper_id": "SJ334831",
+            "no": "17(1)",
+            "year": "2026",
+            "region": "云南",
+            "locator": "滇中引水"
+          },
+          {
+            "paper_id": "SJ334131",
+            "no": "5",
+            "year": "2025",
+            "region": "全国",
+            "locator": "议政代表会"
+          },
+          {
+            "paper_id": "SJ334830",
+            "no": "3",
+            "year": "2026",
+            "region": "陕晋青宁",
+            "locator": "流动图书车"
+          },
+          {
+            "paper_id": "SJ334831",
+            "no": "7",
+            "year": "2026",
+            "region": "云南",
+            "locator": "小切口"
+          },
+          {
+            "paper_id": "SJ334828",
+            "no": "7",
+            "year": "2026",
+            "region": "湖北",
+            "locator": "黄金4分钟"
+          },
+          {
+            "paper_id": "SJ334114",
+            "no": "16(2)",
+            "year": "2024",
+            "region": "山东",
+            "locator": "嵌入式服务"
+          },
+          {
+            "paper_id": "SJ334825",
+            "no": "4",
+            "year": "2026",
+            "region": "河北",
+            "locator": "再生资源"
+          }
+        ]
+      }
+    ],
+    "周榆滨": [
+      {
+        "issued": "2026-11-20",
+        "file": "周榆滨_专项练习.docx",
+        "status": "current",
+        "reason": "对准周榆滨这次错题涉及的考点。",
+        "questions": [
+          {
+            "paper_id": "SJ323933",
+            "no": "4",
+            "year": "2023",
+            "region": "湖北",
+            "locator": "限塑令"
+          },
+          {
+            "paper_id": "SJ334831",
+            "no": "3",
+            "year": "2026",
+            "region": "云南",
+            "locator": "低空飞行"
+          },
+          {
+            "paper_id": "SJ323786",
+            "no": "3",
+            "year": "2022",
+            "region": "辽宁",
+            "locator": "红色基因"
+          },
+          {
+            "paper_id": "SJ334831",
+            "no": "17(1)",
+            "year": "2026",
+            "region": "云南",
+            "locator": "滇中引水"
+          },
+          {
+            "paper_id": "SJ334131",
+            "no": "5",
+            "year": "2025",
+            "region": "全国",
+            "locator": "议政代表会"
+          },
+          {
+            "paper_id": "SJ334830",
+            "no": "3",
+            "year": "2026",
+            "region": "陕晋青宁",
+            "locator": "流动图书车"
+          },
+          {
+            "paper_id": "SJ334831",
+            "no": "7",
+            "year": "2026",
+            "region": "云南",
+            "locator": "小切口"
+          },
+          {
+            "paper_id": "SJ334828",
+            "no": "7",
+            "year": "2026",
+            "region": "湖北",
+            "locator": "黄金4分钟"
+          },
+          {
+            "paper_id": "SJ334114",
+            "no": "16(2)",
+            "year": "2024",
+            "region": "山东",
+            "locator": "嵌入式服务"
+          }
+        ]
+      }
+    ],
+    "陈菁雯": [
+      {
+        "issued": "2026-11-20",
+        "file": "陈菁雯_专项练习.docx",
+        "status": "current",
+        "reason": "对准陈菁雯这次错题涉及的考点。",
+        "questions": [
+          {
+            "paper_id": "SJ323933",
+            "no": "4",
+            "year": "2023",
+            "region": "湖北",
+            "locator": "限塑令"
+          },
+          {
+            "paper_id": "SJ334831",
+            "no": "3",
+            "year": "2026",
+            "region": "云南",
+            "locator": "低空飞行"
+          },
+          {
+            "paper_id": "SJ323786",
+            "no": "3",
+            "year": "2022",
+            "region": "辽宁",
+            "locator": "红色基因"
+          },
+          {
+            "paper_id": "SJ334831",
+            "no": "17(1)",
+            "year": "2026",
+            "region": "云南",
+            "locator": "滇中引水"
+          },
+          {
+            "paper_id": "SJ334131",
+            "no": "5",
+            "year": "2025",
+            "region": "全国",
+            "locator": "议政代表会"
+          },
+          {
+            "paper_id": "SJ334830",
+            "no": "3",
+            "year": "2026",
+            "region": "陕晋青宁",
+            "locator": "流动图书车"
+          },
+          {
+            "paper_id": "SJ334831",
+            "no": "7",
+            "year": "2026",
+            "region": "云南",
+            "locator": "小切口"
+          },
+          {
+            "paper_id": "SJ334828",
+            "no": "7",
+            "year": "2026",
+            "region": "湖北",
+            "locator": "黄金4分钟"
+          },
+          {
+            "paper_id": "SJ334114",
+            "no": "16(2)",
+            "year": "2024",
+            "region": "山东",
+            "locator": "嵌入式服务"
+          },
+          {
+            "paper_id": "SJ323780",
+            "no": "11",
+            "year": "2022",
+            "region": "北京",
+            "locator": "最低工资标准"
+          },
+          {
+            "paper_id": "SJ323921",
+            "no": "15",
+            "year": "2023",
+            "region": "浙江1月",
+            "locator": "民生实事项目"
+          }
+        ]
+      }
+    ],
+    "韩嘉豪": [
+      {
+        "issued": "2026-11-20",
+        "file": "韩嘉豪_专项练习.docx",
+        "status": "current",
+        "reason": "对准韩嘉豪这次错题涉及的考点。",
+        "questions": [
+          {
+            "paper_id": "SJ323933",
+            "no": "4",
+            "year": "2023",
+            "region": "湖北",
+            "locator": "限塑令"
+          },
+          {
+            "paper_id": "SJ334831",
+            "no": "3",
+            "year": "2026",
+            "region": "云南",
+            "locator": "低空飞行"
+          },
+          {
+            "paper_id": "SJ323786",
+            "no": "3",
+            "year": "2022",
+            "region": "辽宁",
+            "locator": "红色基因"
+          },
+          {
+            "paper_id": "SJ334831",
+            "no": "17(1)",
+            "year": "2026",
+            "region": "云南",
+            "locator": "滇中引水"
+          },
+          {
+            "paper_id": "SJ334131",
+            "no": "5",
+            "year": "2025",
+            "region": "全国",
+            "locator": "议政代表会"
+          },
+          {
+            "paper_id": "SJ334830",
+            "no": "3",
+            "year": "2026",
+            "region": "陕晋青宁",
+            "locator": "流动图书车"
+          },
+          {
+            "paper_id": "SJ334831",
+            "no": "7",
+            "year": "2026",
+            "region": "云南",
+            "locator": "小切口"
+          },
+          {
+            "paper_id": "SJ334828",
+            "no": "7",
+            "year": "2026",
+            "region": "湖北",
+            "locator": "黄金4分钟"
+          },
+          {
+            "paper_id": "SJ334114",
+            "no": "16(2)",
+            "year": "2024",
+            "region": "山东",
+            "locator": "嵌入式服务"
+          }
+        ]
+      }
+    ],
+    "王蔚莼": [
+      {
+        "issued": "2026-11-20",
+        "file": "王蔚莼_专项练习.docx",
+        "status": "current",
+        "reason": "对准王蔚莼这次错题涉及的考点。",
+        "questions": [
+          {
+            "paper_id": "SJ323933",
+            "no": "4",
+            "year": "2023",
+            "region": "湖北",
+            "locator": "限塑令"
+          },
+          {
+            "paper_id": "SJ334831",
+            "no": "3",
+            "year": "2026",
+            "region": "云南",
+            "locator": "低空飞行"
+          },
+          {
+            "paper_id": "SJ323786",
+            "no": "3",
+            "year": "2022",
+            "region": "辽宁",
+            "locator": "红色基因"
+          },
+          {
+            "paper_id": "SJ334831",
+            "no": "17(1)",
+            "year": "2026",
+            "region": "云南",
+            "locator": "滇中引水"
+          },
+          {
+            "paper_id": "SJ334131",
+            "no": "5",
+            "year": "2025",
+            "region": "全国",
+            "locator": "议政代表会"
+          },
+          {
+            "paper_id": "SJ334830",
+            "no": "3",
+            "year": "2026",
+            "region": "陕晋青宁",
+            "locator": "流动图书车"
+          },
+          {
+            "paper_id": "SJ334831",
+            "no": "7",
+            "year": "2026",
+            "region": "云南",
+            "locator": "小切口"
+          },
+          {
+            "paper_id": "SJ334828",
+            "no": "7",
+            "year": "2026",
+            "region": "湖北",
+            "locator": "黄金4分钟"
+          },
+          {
+            "paper_id": "SJ334114",
+            "no": "16(2)",
+            "year": "2024",
+            "region": "山东",
+            "locator": "嵌入式服务"
+          },
+          {
+            "paper_id": "SJ334826",
+            "no": "8",
+            "year": "2026",
+            "region": "河南",
+            "locator": "豫你有援"
+          },
+          {
+            "paper_id": "SJ334105",
+            "no": "9",
+            "year": "2024",
+            "region": "贵州",
+            "locator": "指尖普法"
+          }
+        ]
+      }
+    ],
+    "杨雅琳": [
+      {
+        "issued": "2026-11-20",
+        "file": "杨雅琳_专项练习.docx",
+        "status": "current",
+        "reason": "对准杨雅琳这次错题涉及的考点。",
+        "questions": [
+          {
+            "paper_id": "SJ323933",
+            "no": "4",
+            "year": "2023",
+            "region": "湖北",
+            "locator": "限塑令"
+          },
+          {
+            "paper_id": "SJ334831",
+            "no": "3",
+            "year": "2026",
+            "region": "云南",
+            "locator": "低空飞行"
+          },
+          {
+            "paper_id": "SJ323786",
+            "no": "3",
+            "year": "2022",
+            "region": "辽宁",
+            "locator": "红色基因"
+          },
+          {
+            "paper_id": "SJ334831",
+            "no": "17(1)",
+            "year": "2026",
+            "region": "云南",
+            "locator": "滇中引水"
+          },
+          {
+            "paper_id": "SJ334131",
+            "no": "5",
+            "year": "2025",
+            "region": "全国",
+            "locator": "议政代表会"
+          },
+          {
+            "paper_id": "SJ334830",
+            "no": "3",
+            "year": "2026",
+            "region": "陕晋青宁",
+            "locator": "流动图书车"
+          },
+          {
+            "paper_id": "SJ334831",
+            "no": "7",
+            "year": "2026",
+            "region": "云南",
+            "locator": "小切口"
+          },
+          {
+            "paper_id": "SJ334828",
+            "no": "7",
+            "year": "2026",
+            "region": "湖北",
+            "locator": "黄金4分钟"
+          },
+          {
+            "paper_id": "SJ334114",
+            "no": "16(2)",
+            "year": "2024",
+            "region": "山东",
+            "locator": "嵌入式服务"
+          }
+        ]
+      }
+    ],
+    "江志远": [
+      {
+        "issued": "2026-11-20",
+        "file": "江志远_专项练习.docx",
+        "status": "current",
+        "reason": "对准江志远这次错题涉及的考点。",
+        "questions": [
+          {
+            "paper_id": "SJ323933",
+            "no": "4",
+            "year": "2023",
+            "region": "湖北",
+            "locator": "限塑令"
+          },
+          {
+            "paper_id": "SJ334831",
+            "no": "3",
+            "year": "2026",
+            "region": "云南",
+            "locator": "低空飞行"
+          },
+          {
+            "paper_id": "SJ323786",
+            "no": "3",
+            "year": "2022",
+            "region": "辽宁",
+            "locator": "红色基因"
+          },
+          {
+            "paper_id": "SJ334831",
+            "no": "17(1)",
+            "year": "2026",
+            "region": "云南",
+            "locator": "滇中引水"
+          },
+          {
+            "paper_id": "SJ334131",
+            "no": "5",
+            "year": "2025",
+            "region": "全国",
+            "locator": "议政代表会"
+          },
+          {
+            "paper_id": "SJ334830",
+            "no": "3",
+            "year": "2026",
+            "region": "陕晋青宁",
+            "locator": "流动图书车"
+          },
+          {
+            "paper_id": "SJ334831",
+            "no": "7",
+            "year": "2026",
+            "region": "云南",
+            "locator": "小切口"
+          },
+          {
+            "paper_id": "SJ334828",
+            "no": "7",
+            "year": "2026",
+            "region": "湖北",
+            "locator": "黄金4分钟"
+          },
+          {
+            "paper_id": "SJ334114",
+            "no": "16(2)",
+            "year": "2024",
+            "region": "山东",
+            "locator": "嵌入式服务"
+          },
+          {
+            "paper_id": "SJ323780",
+            "no": "11",
+            "year": "2022",
+            "region": "北京",
+            "locator": "最低工资标准"
+          }
+        ]
+      }
+    ],
+    "游馥瑞": [
+      {
+        "issued": "2026-11-20",
+        "file": "游馥瑞_专项练习.docx",
+        "status": "current",
+        "reason": "对准游馥瑞这次错题涉及的考点。",
+        "questions": [
+          {
+            "paper_id": "SJ323933",
+            "no": "4",
+            "year": "2023",
+            "region": "湖北",
+            "locator": "限塑令"
+          },
+          {
+            "paper_id": "SJ334831",
+            "no": "3",
+            "year": "2026",
+            "region": "云南",
+            "locator": "低空飞行"
+          },
+          {
+            "paper_id": "SJ323786",
+            "no": "3",
+            "year": "2022",
+            "region": "辽宁",
+            "locator": "红色基因"
+          },
+          {
+            "paper_id": "SJ334831",
+            "no": "17(1)",
+            "year": "2026",
+            "region": "云南",
+            "locator": "滇中引水"
+          },
+          {
+            "paper_id": "SJ334131",
+            "no": "5",
+            "year": "2025",
+            "region": "全国",
+            "locator": "议政代表会"
+          },
+          {
+            "paper_id": "SJ334830",
+            "no": "3",
+            "year": "2026",
+            "region": "陕晋青宁",
+            "locator": "流动图书车"
+          },
+          {
+            "paper_id": "SJ334831",
+            "no": "7",
+            "year": "2026",
+            "region": "云南",
+            "locator": "小切口"
+          },
+          {
+            "paper_id": "SJ334828",
+            "no": "7",
+            "year": "2026",
+            "region": "湖北",
+            "locator": "黄金4分钟"
+          },
+          {
+            "paper_id": "SJ334114",
+            "no": "16(2)",
+            "year": "2024",
+            "region": "山东",
+            "locator": "嵌入式服务"
+          },
+          {
+            "paper_id": "SJ334826",
+            "no": "8",
+            "year": "2026",
+            "region": "河南",
+            "locator": "豫你有援"
+          },
+          {
+            "paper_id": "SJ334105",
+            "no": "9",
+            "year": "2024",
+            "region": "贵州",
+            "locator": "指尖普法"
+          }
+        ]
+      }
+    ],
+    "张康杰": [
+      {
+        "issued": "2026-11-20",
+        "file": "张康杰_专项练习.docx",
+        "status": "current",
+        "reason": "对准张康杰这次错题涉及的考点。",
+        "questions": [
+          {
+            "paper_id": "SJ323933",
+            "no": "4",
+            "year": "2023",
+            "region": "湖北",
+            "locator": "限塑令"
+          },
+          {
+            "paper_id": "SJ334831",
+            "no": "3",
+            "year": "2026",
+            "region": "云南",
+            "locator": "低空飞行"
+          },
+          {
+            "paper_id": "SJ323786",
+            "no": "3",
+            "year": "2022",
+            "region": "辽宁",
+            "locator": "红色基因"
+          },
+          {
+            "paper_id": "SJ334831",
+            "no": "17(1)",
+            "year": "2026",
+            "region": "云南",
+            "locator": "滇中引水"
+          },
+          {
+            "paper_id": "SJ334131",
+            "no": "5",
+            "year": "2025",
+            "region": "全国",
+            "locator": "议政代表会"
+          },
+          {
+            "paper_id": "SJ334830",
+            "no": "3",
+            "year": "2026",
+            "region": "陕晋青宁",
+            "locator": "流动图书车"
+          },
+          {
+            "paper_id": "SJ334831",
+            "no": "7",
+            "year": "2026",
+            "region": "云南",
+            "locator": "小切口"
+          },
+          {
+            "paper_id": "SJ334828",
+            "no": "7",
+            "year": "2026",
+            "region": "湖北",
+            "locator": "黄金4分钟"
+          },
+          {
+            "paper_id": "SJ334114",
+            "no": "16(2)",
+            "year": "2024",
+            "region": "山东",
+            "locator": "嵌入式服务"
+          },
+          {
+            "paper_id": "SJ323780",
+            "no": "11",
+            "year": "2022",
+            "region": "北京",
+            "locator": "最低工资标准"
+          },
+          {
+            "paper_id": "SJ323921",
+            "no": "15",
+            "year": "2023",
+            "region": "浙江1月",
+            "locator": "民生实事项目"
+          },
+          {
+            "paper_id": "SJ334091",
+            "no": "3",
+            "year": "2023",
+            "region": "广东",
+            "locator": "养老保险全国统筹"
+          }
+        ]
+      }
+    ],
+    "黄诗杰": [
+      {
+        "issued": "2026-11-20",
+        "file": "黄诗杰_专项练习.docx",
+        "status": "current",
+        "reason": "对准黄诗杰这次错题涉及的考点。",
+        "questions": [
+          {
+            "paper_id": "SJ323933",
+            "no": "4",
+            "year": "2023",
+            "region": "湖北",
+            "locator": "限塑令"
+          },
+          {
+            "paper_id": "SJ334831",
+            "no": "3",
+            "year": "2026",
+            "region": "云南",
+            "locator": "低空飞行"
+          },
+          {
+            "paper_id": "SJ323786",
+            "no": "3",
+            "year": "2022",
+            "region": "辽宁",
+            "locator": "红色基因"
+          },
+          {
+            "paper_id": "SJ334831",
+            "no": "17(1)",
+            "year": "2026",
+            "region": "云南",
+            "locator": "滇中引水"
+          },
+          {
+            "paper_id": "SJ334131",
+            "no": "5",
+            "year": "2025",
+            "region": "全国",
+            "locator": "议政代表会"
+          },
+          {
+            "paper_id": "SJ334830",
+            "no": "3",
+            "year": "2026",
+            "region": "陕晋青宁",
+            "locator": "流动图书车"
+          },
+          {
+            "paper_id": "SJ334831",
+            "no": "7",
+            "year": "2026",
+            "region": "云南",
+            "locator": "小切口"
+          },
+          {
+            "paper_id": "SJ334828",
+            "no": "7",
+            "year": "2026",
+            "region": "湖北",
+            "locator": "黄金4分钟"
+          },
+          {
+            "paper_id": "SJ334114",
+            "no": "16(2)",
+            "year": "2024",
+            "region": "山东",
+            "locator": "嵌入式服务"
+          },
+          {
+            "paper_id": "SJ323780",
+            "no": "11",
+            "year": "2022",
+            "region": "北京",
+            "locator": "最低工资标准"
+          }
+        ]
+      }
+    ],
+    "李邦婧宜": [
+      {
+        "issued": "2026-11-20",
+        "file": "李邦婧宜_专项练习.docx",
+        "status": "current",
+        "reason": "对准李邦婧宜这次错题涉及的考点。",
+        "questions": [
+          {
+            "paper_id": "SJ323933",
+            "no": "4",
+            "year": "2023",
+            "region": "湖北",
+            "locator": "限塑令"
+          },
+          {
+            "paper_id": "SJ334831",
+            "no": "3",
+            "year": "2026",
+            "region": "云南",
+            "locator": "低空飞行"
+          },
+          {
+            "paper_id": "SJ323786",
+            "no": "3",
+            "year": "2022",
+            "region": "辽宁",
+            "locator": "红色基因"
+          },
+          {
+            "paper_id": "SJ334831",
+            "no": "17(1)",
+            "year": "2026",
+            "region": "云南",
+            "locator": "滇中引水"
+          },
+          {
+            "paper_id": "SJ334131",
+            "no": "5",
+            "year": "2025",
+            "region": "全国",
+            "locator": "议政代表会"
+          },
+          {
+            "paper_id": "SJ334830",
+            "no": "3",
+            "year": "2026",
+            "region": "陕晋青宁",
+            "locator": "流动图书车"
+          },
+          {
+            "paper_id": "SJ334831",
+            "no": "7",
+            "year": "2026",
+            "region": "云南",
+            "locator": "小切口"
+          },
+          {
+            "paper_id": "SJ334828",
+            "no": "7",
+            "year": "2026",
+            "region": "湖北",
+            "locator": "黄金4分钟"
+          },
+          {
+            "paper_id": "SJ334114",
+            "no": "16(2)",
+            "year": "2024",
+            "region": "山东",
+            "locator": "嵌入式服务"
+          }
+        ]
+      }
+    ],
+    "苏绍琨": [
+      {
+        "issued": "2026-11-20",
+        "file": "苏绍琨_专项练习.docx",
+        "status": "current",
+        "reason": "对准苏绍琨这次错题涉及的考点。",
+        "questions": [
+          {
+            "paper_id": "SJ323933",
+            "no": "4",
+            "year": "2023",
+            "region": "湖北",
+            "locator": "限塑令"
+          },
+          {
+            "paper_id": "SJ334831",
+            "no": "3",
+            "year": "2026",
+            "region": "云南",
+            "locator": "低空飞行"
+          },
+          {
+            "paper_id": "SJ323786",
+            "no": "3",
+            "year": "2022",
+            "region": "辽宁",
+            "locator": "红色基因"
+          },
+          {
+            "paper_id": "SJ334831",
+            "no": "17(1)",
+            "year": "2026",
+            "region": "云南",
+            "locator": "滇中引水"
+          },
+          {
+            "paper_id": "SJ334131",
+            "no": "5",
+            "year": "2025",
+            "region": "全国",
+            "locator": "议政代表会"
+          },
+          {
+            "paper_id": "SJ334830",
+            "no": "3",
+            "year": "2026",
+            "region": "陕晋青宁",
+            "locator": "流动图书车"
+          },
+          {
+            "paper_id": "SJ334831",
+            "no": "7",
+            "year": "2026",
+            "region": "云南",
+            "locator": "小切口"
+          },
+          {
+            "paper_id": "SJ334828",
+            "no": "7",
+            "year": "2026",
+            "region": "湖北",
+            "locator": "黄金4分钟"
+          },
+          {
+            "paper_id": "SJ334114",
+            "no": "16(2)",
+            "year": "2024",
+            "region": "山东",
+            "locator": "嵌入式服务"
+          },
+          {
+            "paper_id": "SJ323780",
+            "no": "11",
+            "year": "2022",
+            "region": "北京",
+            "locator": "最低工资标准"
+          },
+          {
+            "paper_id": "SJ323921",
+            "no": "15",
+            "year": "2023",
+            "region": "浙江1月",
+            "locator": "民生实事项目"
+          }
+        ]
+      }
+    ],
+    "张来新": [
+      {
+        "issued": "2026-11-20",
+        "file": "张来新_专项练习.docx",
+        "status": "current",
+        "reason": "对准张来新这次错题涉及的考点。",
+        "questions": [
+          {
+            "paper_id": "SJ323933",
+            "no": "4",
+            "year": "2023",
+            "region": "湖北",
+            "locator": "限塑令"
+          },
+          {
+            "paper_id": "SJ334831",
+            "no": "3",
+            "year": "2026",
+            "region": "云南",
+            "locator": "低空飞行"
+          },
+          {
+            "paper_id": "SJ323786",
+            "no": "3",
+            "year": "2022",
+            "region": "辽宁",
+            "locator": "红色基因"
+          },
+          {
+            "paper_id": "SJ334831",
+            "no": "17(1)",
+            "year": "2026",
+            "region": "云南",
+            "locator": "滇中引水"
+          },
+          {
+            "paper_id": "SJ334131",
+            "no": "5",
+            "year": "2025",
+            "region": "全国",
+            "locator": "议政代表会"
+          },
+          {
+            "paper_id": "SJ334830",
+            "no": "3",
+            "year": "2026",
+            "region": "陕晋青宁",
+            "locator": "流动图书车"
+          },
+          {
+            "paper_id": "SJ334831",
+            "no": "7",
+            "year": "2026",
+            "region": "云南",
+            "locator": "小切口"
+          },
+          {
+            "paper_id": "SJ334828",
+            "no": "7",
+            "year": "2026",
+            "region": "湖北",
+            "locator": "黄金4分钟"
+          },
+          {
+            "paper_id": "SJ334114",
+            "no": "16(2)",
+            "year": "2024",
+            "region": "山东",
+            "locator": "嵌入式服务"
+          },
+          {
+            "paper_id": "SJ334826",
+            "no": "8",
+            "year": "2026",
+            "region": "河南",
+            "locator": "豫你有援"
+          },
+          {
+            "paper_id": "SJ334105",
+            "no": "9",
+            "year": "2024",
+            "region": "贵州",
+            "locator": "指尖普法"
+          }
+        ]
+      }
+    ],
+    "张雨佳": [
+      {
+        "issued": "2026-11-20",
+        "file": "张雨佳_专项练习.docx",
+        "status": "current",
+        "reason": "对准张雨佳这次错题涉及的考点。",
+        "questions": [
+          {
+            "paper_id": "SJ323933",
+            "no": "4",
+            "year": "2023",
+            "region": "湖北",
+            "locator": "限塑令"
+          },
+          {
+            "paper_id": "SJ334831",
+            "no": "3",
+            "year": "2026",
+            "region": "云南",
+            "locator": "低空飞行"
+          },
+          {
+            "paper_id": "SJ323786",
+            "no": "3",
+            "year": "2022",
+            "region": "辽宁",
+            "locator": "红色基因"
+          },
+          {
+            "paper_id": "SJ334831",
+            "no": "17(1)",
+            "year": "2026",
+            "region": "云南",
+            "locator": "滇中引水"
+          },
+          {
+            "paper_id": "SJ334131",
+            "no": "5",
+            "year": "2025",
+            "region": "全国",
+            "locator": "议政代表会"
+          },
+          {
+            "paper_id": "SJ334830",
+            "no": "3",
+            "year": "2026",
+            "region": "陕晋青宁",
+            "locator": "流动图书车"
+          },
+          {
+            "paper_id": "SJ334831",
+            "no": "7",
+            "year": "2026",
+            "region": "云南",
+            "locator": "小切口"
+          },
+          {
+            "paper_id": "SJ334828",
+            "no": "7",
+            "year": "2026",
+            "region": "湖北",
+            "locator": "黄金4分钟"
+          },
+          {
+            "paper_id": "SJ334114",
+            "no": "16(2)",
+            "year": "2024",
+            "region": "山东",
+            "locator": "嵌入式服务"
+          },
+          {
+            "paper_id": "SJ334825",
+            "no": "4",
+            "year": "2026",
+            "region": "河北",
+            "locator": "再生资源"
+          },
+          {
+            "paper_id": "SJ323780",
+            "no": "11",
+            "year": "2022",
+            "region": "北京",
+            "locator": "最低工资标准"
+          }
+        ]
+      }
+    ],
+    "余孟茜": [
+      {
+        "issued": "2026-11-20",
+        "file": "余孟茜_专项练习.docx",
+        "status": "current",
+        "reason": "对准余孟茜这次错题涉及的考点。",
+        "questions": [
+          {
+            "paper_id": "SJ323933",
+            "no": "4",
+            "year": "2023",
+            "region": "湖北",
+            "locator": "限塑令"
+          },
+          {
+            "paper_id": "SJ334831",
+            "no": "3",
+            "year": "2026",
+            "region": "云南",
+            "locator": "低空飞行"
+          },
+          {
+            "paper_id": "SJ323786",
+            "no": "3",
+            "year": "2022",
+            "region": "辽宁",
+            "locator": "红色基因"
+          },
+          {
+            "paper_id": "SJ334831",
+            "no": "17(1)",
+            "year": "2026",
+            "region": "云南",
+            "locator": "滇中引水"
+          },
+          {
+            "paper_id": "SJ334131",
+            "no": "5",
+            "year": "2025",
+            "region": "全国",
+            "locator": "议政代表会"
+          },
+          {
+            "paper_id": "SJ334830",
+            "no": "3",
+            "year": "2026",
+            "region": "陕晋青宁",
+            "locator": "流动图书车"
+          },
+          {
+            "paper_id": "SJ334831",
+            "no": "7",
+            "year": "2026",
+            "region": "云南",
+            "locator": "小切口"
+          },
+          {
+            "paper_id": "SJ334828",
+            "no": "7",
+            "year": "2026",
+            "region": "湖北",
+            "locator": "黄金4分钟"
+          },
+          {
+            "paper_id": "SJ334114",
+            "no": "16(2)",
+            "year": "2024",
+            "region": "山东",
+            "locator": "嵌入式服务"
+          }
+        ]
+      }
+    ],
+    "王茜": [
+      {
+        "issued": "2026-11-20",
+        "file": "王茜_专项练习.docx",
+        "status": "current",
+        "reason": "对准王茜这次错题涉及的考点。",
+        "questions": [
+          {
+            "paper_id": "SJ323933",
+            "no": "4",
+            "year": "2023",
+            "region": "湖北",
+            "locator": "限塑令"
+          },
+          {
+            "paper_id": "SJ334831",
+            "no": "3",
+            "year": "2026",
+            "region": "云南",
+            "locator": "低空飞行"
+          },
+          {
+            "paper_id": "SJ323786",
+            "no": "3",
+            "year": "2022",
+            "region": "辽宁",
+            "locator": "红色基因"
+          },
+          {
+            "paper_id": "SJ334831",
+            "no": "17(1)",
+            "year": "2026",
+            "region": "云南",
+            "locator": "滇中引水"
+          },
+          {
+            "paper_id": "SJ334131",
+            "no": "5",
+            "year": "2025",
+            "region": "全国",
+            "locator": "议政代表会"
+          },
+          {
+            "paper_id": "SJ334830",
+            "no": "3",
+            "year": "2026",
+            "region": "陕晋青宁",
+            "locator": "流动图书车"
+          },
+          {
+            "paper_id": "SJ334831",
+            "no": "7",
+            "year": "2026",
+            "region": "云南",
+            "locator": "小切口"
+          },
+          {
+            "paper_id": "SJ334828",
+            "no": "7",
+            "year": "2026",
+            "region": "湖北",
+            "locator": "黄金4分钟"
+          },
+          {
+            "paper_id": "SJ334114",
+            "no": "16(2)",
+            "year": "2024",
+            "region": "山东",
+            "locator": "嵌入式服务"
+          },
+          {
+            "paper_id": "SJ334136",
+            "no": "9",
+            "year": "2025",
+            "region": "浙江1月",
+            "locator": "为基层减负"
+          },
+          {
+            "paper_id": "SJ334090",
+            "no": "18(1)",
+            "year": "2023",
+            "region": "福建",
+            "locator": "作风建设"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,657 @@
+{
+  "paper_id": "MK2401",
+  "source_file": "原卷/2024/2024_安徽_MK2401.docx",
+  "title": "安徽省江淮十校2024届高三上学期第二次联考模拟预测政治试题",
+  "year": "2024",
+  "region": "安徽",
+  "curriculum": "新教材",
+  "status": "reviewed",
+  "questions": [
+    {
+      "no": "1",
+      "locator": "共产党宣言",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B1U1S2P6",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B4U1S3P4",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "2",
+      "locator": "资本主义危机",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B1U1S1P12",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B1U1S2P6",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "3",
+      "locator": "现代化时间点",
+      "confidence": "low",
+      "gap": "时间轴图没有抽出，年份和事项的对应不确定。",
+      "links": [
+        {
+          "point_id": "B1U4S2P6",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B1U3S1P7",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "4",
+      "locator": "改革开放进程",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B1U3S1P3",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B1U3S1P5",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "5",
+      "locator": "非凡十年",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B1U4S2P4",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B1U4S3P7",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "6",
+      "locator": "两个结合",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B4U1S3P4",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B1U3S2P7",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "7",
+      "locator": "三个务必",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B3U2S1P3",
+          "weight": 1,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "8",
+      "locator": "主题教育",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B1U4S3P7",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B1U4S3P8",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "9",
+      "locator": "航天科技集团",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B2U1S1P9",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B2U1S1P2",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "10",
+      "locator": "三社融合",
+      "confidence": "mid",
+      "gap": "教材没有单独的农业社会化服务考点，挂农村集体经济和乡村振兴。",
+      "links": [
+        {
+          "point_id": "B2U1S2P4",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B2U3S2P8",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "11",
+      "locator": "股票注册制",
+      "confidence": "mid",
+      "gap": "教材没有资本市场注册制考点，挂市场机制和市场体系。",
+      "links": [
+        {
+          "point_id": "B2U2S1P4",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B2U2S1P6",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "12",
+      "locator": "减税降费",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B2U2S2P4",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B2U4S2P2",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "13",
+      "locator": "先进制造业",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B2U3S2P5",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B2U3S2P7",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "14",
+      "locator": "跨境电商",
+      "confidence": "mid",
+      "gap": "教材没有单独的跨境电商考点，挂高水平对外开放。",
+      "links": [
+        {
+          "point_id": "B2U3S2P9",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "X1U7S1P2",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "15",
+      "locator": "缩小收入差距",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B2U4S1P11",
+          "weight": 0.4,
+          "role": "主考"
+        },
+        {
+          "point_id": "B2U4S1P4",
+          "weight": 0.3,
+          "role": "兼考"
+        },
+        {
+          "point_id": "B2U4S1P6",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "16",
+      "locator": "最低生活保障",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B2U4S2P7",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B2U4S2P3",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "17",
+      "locator": "现代化道路",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B1U4S2P6",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B1U3S2P7",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "18",
+      "locator": "汇聚中国梦",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B1U4S2P2",
+          "weight": 0.4,
+          "role": "主考"
+        },
+        {
+          "point_id": "B1U4S2P1",
+          "weight": 0.3,
+          "role": "兼考"
+        },
+        {
+          "point_id": "B1U4S2P3",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "19(1)",
+      "locator": "新能源产量",
+      "confidence": "mid",
+      "gap": "设问只要求概括图表信息，教材没有单独的读表考点。",
+      "links": [
+        {
+          "point_id": "B2U3S2P7",
+          "weight": 1,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "19(2)",
+      "locator": "四个持续",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B2U2S2P2",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B2U2S2P5",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "20",
+      "locator": "文旅融合",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B2U3S2P7",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B2U3S2P8",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    }
+  ],
+  "points_fingerprint": "537551d1d9b7eeb09f297508b1508a34575ad41bcc241de1e7abcad837dd7f26",
+  "points": [
+    {
+      "point_id": "B2U3S2P7",
+      "name": "实体经济与现代化产业体系",
+      "weight": 2.2,
+      "questions": [
+        "13",
+        "19(1)",
+        "20"
+      ]
+    },
+    {
+      "point_id": "B1U4S2P6",
+      "name": "中国式现代化的特色与本质要求",
+      "weight": 1.2,
+      "questions": [
+        "3",
+        "17"
+      ]
+    },
+    {
+      "point_id": "B1U4S3P7",
+      "name": "习近平新时代中国特色社会主义思想的历史地位",
+      "weight": 1.2,
+      "questions": [
+        "5",
+        "8"
+      ]
+    },
+    {
+      "point_id": "B4U1S3P4",
+      "name": "马克思主义中国化时代化的理论成果",
+      "weight": 1.2,
+      "questions": [
+        "1",
+        "6"
+      ]
+    },
+    {
+      "point_id": "B3U2S1P3",
+      "name": "根本立场、根本宗旨与三个务必",
+      "weight": 1.0,
+      "questions": [
+        "7"
+      ]
+    },
+    {
+      "point_id": "B1U1S2P6",
+      "name": "《共产党宣言》的发表与两个必然",
+      "weight": 0.8,
+      "questions": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "point_id": "B1U1S1P12",
+      "name": "资本主义社会基本矛盾的历史趋势",
+      "weight": 0.7,
+      "questions": [
+        "2"
+      ]
+    },
+    {
+      "point_id": "B2U1S2P4",
+      "name": "发展壮大农村集体经济",
+      "weight": 0.7,
+      "questions": [
+        "10"
+      ]
+    },
+    {
+      "point_id": "B2U2S1P4",
+      "name": "价格、供求、竞争机制",
+      "weight": 0.7,
+      "questions": [
+        "11"
+      ]
+    },
+    {
+      "point_id": "B2U2S2P4",
+      "name": "宏观调控的目标、任务与手段",
+      "weight": 0.7,
+      "questions": [
+        "12"
+      ]
+    },
+    {
+      "point_id": "B2U3S2P9",
+      "name": "扩大高水平对外开放",
+      "weight": 0.7,
+      "questions": [
+        "14"
+      ]
+    },
+    {
+      "point_id": "B2U4S2P7",
+      "name": "社会保障要公平并照顾弱势群体",
+      "weight": 0.7,
+      "questions": [
+        "16"
+      ]
+    },
+    {
+      "point_id": "B1U3S2P7",
+      "name": "中国特色社会主义道路的内涵和唯一正确道路",
+      "weight": 0.6,
+      "questions": [
+        "6",
+        "17"
+      ]
+    },
+    {
+      "point_id": "B2U3S2P8",
+      "name": "乡村全面振兴与区域协调发展",
+      "weight": 0.6,
+      "questions": [
+        "10",
+        "20"
+      ]
+    },
+    {
+      "point_id": "B1U3S1P3",
+      "name": "十一届三中全会伟大转折与对外开放格局形成",
+      "weight": 0.5,
+      "questions": [
+        "4"
+      ]
+    },
+    {
+      "point_id": "B1U3S1P5",
+      "name": "南方谈话、十四大与入世标志改革开放进入新阶段",
+      "weight": 0.5,
+      "questions": [
+        "4"
+      ]
+    },
+    {
+      "point_id": "B1U3S1P7",
+      "name": "改革开放是重要法宝、必由之路和关键一招",
+      "weight": 0.5,
+      "questions": [
+        "3"
+      ]
+    },
+    {
+      "point_id": "B1U4S2P4",
+      "name": "初心使命与四个伟大的关系",
+      "weight": 0.5,
+      "questions": [
+        "5"
+      ]
+    },
+    {
+      "point_id": "B2U1S1P2",
+      "name": "公有制主体地位与国有经济主导作用",
+      "weight": 0.5,
+      "questions": [
+        "9"
+      ]
+    },
+    {
+      "point_id": "B2U1S1P9",
+      "name": "国有企业的地位",
+      "weight": 0.5,
+      "questions": [
+        "9"
+      ]
+    },
+    {
+      "point_id": "B2U2S2P2",
+      "name": "社会主义市场经济体制与党的领导",
+      "weight": 0.5,
+      "questions": [
+        "19(2)"
+      ]
+    },
+    {
+      "point_id": "B2U2S2P5",
+      "name": "有效市场和有为政府",
+      "weight": 0.5,
+      "questions": [
+        "19(2)"
+      ]
+    },
+    {
+      "point_id": "B2U3S2P5",
+      "name": "供给侧结构性改革",
+      "weight": 0.5,
+      "questions": [
+        "13"
+      ]
+    },
+    {
+      "point_id": "B1U4S2P2",
+      "name": "人民是中国梦的主体创造者和享有者",
+      "weight": 0.4,
+      "questions": [
+        "18"
+      ]
+    },
+    {
+      "point_id": "B2U4S1P11",
+      "name": "共同富裕的含义",
+      "weight": 0.4,
+      "questions": [
+        "15"
+      ]
+    },
+    {
+      "point_id": "B1U4S2P1",
+      "name": "中国梦的本质是国家富强民族振兴人民幸福",
+      "weight": 0.3,
+      "questions": [
+        "18"
+      ]
+    },
+    {
+      "point_id": "B1U4S2P3",
+      "name": "中国梦是每个人的梦并与世界梦相通",
+      "weight": 0.3,
+      "questions": [
+        "18"
+      ]
+    },
+    {
+      "point_id": "B1U4S3P8",
+      "name": "行动指南根本遵循与指导地位不动摇",
+      "weight": 0.3,
+      "questions": [
+        "8"
+      ]
+    },
+    {
+      "point_id": "B2U2S1P6",
+      "name": "统一开放、竞争有序的市场体系",
+      "weight": 0.3,
+      "questions": [
+        "11"
+      ]
+    },
+    {
+      "point_id": "B2U4S1P4",
+      "name": "按劳分配的内容与意义",
+      "weight": 0.3,
+      "questions": [
+        "15"
+      ]
+    },
+    {
+      "point_id": "B2U4S1P6",
+      "name": "生产要素按贡献参与分配",
+      "weight": 0.3,
+      "questions": [
+        "15"
+      ]
+    },
+    {
+      "point_id": "B2U4S2P2",
+      "name": "社会保障的地位与作用",
+      "weight": 0.3,
+      "questions": [
+        "12"
+      ]
+    },
+    {
+      "point_id": "B2U4S2P3",
+      "name": "社会保障体系的构成",
+      "weight": 0.3,
+      "questions": [
+        "16"
+      ]
+    },
+    {
+      "point_id": "X1U7S1P2",
+      "name": "制度型开放与贸易强国",
+      "weight": 0.3,
+      "questions": [
+        "14"
+      ]
+    }
+  ],
+  "updated": "2026-11-24"
+}

@@ -1,0 +1,172 @@
+{
+  "paper_id": "SJ322005",
+  "title": "2014山东高考文综政治试题及答案",
+  "source": "原卷/2014/2014_山东_答案_322005.rar",
+  "year": 2014,
+  "region": "山东",
+  "curriculum": "旧课标",
+  "status": "reviewed",
+  "questions": [
+    {
+      "no": "24",
+      "locator": "种粮农民直接补贴",
+      "confidence": "low",
+      "gap": "统编教材没有种粮补贴调动积极性的独立考点。",
+      "links": [
+        {"point_id": "B2U4S1P2", "weight": 0.7, "role": "主考"},
+        {"point_id": "B2U3S2P8", "weight": 0.3, "role": "兼考"}
+      ]
+    },
+    {
+      "no": "25",
+      "locator": "年平均汇率",
+      "confidence": "low",
+      "gap": "汇率表未完整抽出，统编没有汇率升贬值对进出口的独立考点。",
+      "links": [
+        {"point_id": "B2U3S2P9", "weight": 1, "role": "主考"}
+      ]
+    },
+    {
+      "no": "26",
+      "locator": "阶梯价格制度",
+      "confidence": "high",
+      "links": [
+        {"point_id": "B2U2S1P4", "weight": 0.7, "role": "主考"},
+        {"point_id": "B2U2S2P4", "weight": 0.3, "role": "兼考"}
+      ]
+    },
+    {
+      "no": "27",
+      "locator": "政治课要讨论",
+      "confidence": "high",
+      "links": [
+        {"point_id": "B3U6S1P1", "weight": 0.4, "role": "主考"},
+        {"point_id": "B3U6S2P4", "weight": 0.3, "role": "兼考"},
+        {"point_id": "B3U6S3P1", "weight": 0.3, "role": "兼考"}
+      ]
+    },
+    {
+      "no": "28",
+      "locator": "负面清单",
+      "confidence": "high",
+      "links": [
+        {"point_id": "B2U2S2P1", "weight": 0.7, "role": "主考"},
+        {"point_id": "B2U2S2P5", "weight": 0.3, "role": "兼考"}
+      ]
+    },
+    {
+      "no": "29",
+      "locator": "平等对话",
+      "confidence": "high",
+      "links": [
+        {"point_id": "X1U5S1P2", "weight": 0.7, "role": "主考"},
+        {"point_id": "X1U3S2P3", "weight": 0.3, "role": "兼考"}
+      ]
+    },
+    {
+      "no": "30",
+      "locator": "新农村文化建设",
+      "confidence": "high",
+      "links": [
+        {"point_id": "B4U9S3P3", "weight": 1, "role": "主考"}
+      ]
+    },
+    {
+      "no": "31",
+      "locator": "志愿者队伍",
+      "confidence": "high",
+      "links": [
+        {"point_id": "B4U6S1P3", "weight": 0.7, "role": "主考"},
+        {"point_id": "B4U6S3P2", "weight": 0.3, "role": "兼考"}
+      ]
+    },
+    {
+      "no": "32",
+      "locator": "大道鲁商",
+      "confidence": "high",
+      "links": [
+        {"point_id": "B4U7S1P3", "weight": 1, "role": "主考"}
+      ]
+    },
+    {
+      "no": "33",
+      "locator": "朱陆之争",
+      "confidence": "high",
+      "links": [
+        {"point_id": "B4U1S2P5", "weight": 1, "role": "主考"}
+      ]
+    },
+    {
+      "no": "34",
+      "locator": "从60分进步",
+      "confidence": "high",
+      "links": [
+        {"point_id": "B4U3S2P2", "weight": 1, "role": "主考"}
+      ]
+    },
+    {
+      "no": "35",
+      "locator": "物质结构",
+      "confidence": "low",
+      "gap": "题干前半乱码，后文可辨认识过程。",
+      "links": [
+        {"point_id": "B4U4S2P3", "weight": 1, "role": "主考"}
+      ]
+    },
+    {
+      "no": "40(1)",
+      "locator": "电子商务发展",
+      "confidence": "low",
+      "gap": "数据表未抽出，统编没有电子商务经济意义的独立考点。",
+      "links": [
+        {"point_id": "B2U2S1P5", "weight": 0.7, "role": "主考"},
+        {"point_id": "B2U3S1P4", "weight": 0.3, "role": "兼考"}
+      ]
+    },
+    {
+      "no": "40(2)",
+      "locator": "网络售假",
+      "confidence": "high",
+      "links": [
+        {"point_id": "B2U2S2P1", "weight": 0.7, "role": "主考"},
+        {"point_id": "B2U2S1P6", "weight": 0.3, "role": "兼考"}
+      ]
+    },
+    {
+      "no": "41(1)",
+      "locator": "如何发挥作用",
+      "confidence": "high",
+      "links": [
+        {"point_id": "B3U3S1P1", "weight": 0.5, "role": "主考"},
+        {"point_id": "B3U5S1P1", "weight": 0.5, "role": "主考"}
+      ]
+    },
+    {
+      "no": "41(2)",
+      "locator": "修改环境保护法",
+      "confidence": "high",
+      "links": [
+        {"point_id": "B4U5S2P3", "weight": 0.5, "role": "主考"},
+        {"point_id": "B4U5S3P1", "weight": 0.5, "role": "主考"}
+      ]
+    },
+    {
+      "no": "42(1)",
+      "locator": "客观规律与主观",
+      "confidence": "high",
+      "links": [
+        {"point_id": "B4U2S2P4", "weight": 0.7, "role": "主考"},
+        {"point_id": "B4U2S2P3", "weight": 0.3, "role": "兼考"}
+      ]
+    },
+    {
+      "no": "42(2)",
+      "locator": "美丽中国",
+      "confidence": "high",
+      "links": [
+        {"point_id": "B4U7S3P1", "weight": 0.5, "role": "主考"},
+        {"point_id": "B4U7S2P2", "weight": 0.5, "role": "主考"}
+      ]
+    }
+  ]
+}

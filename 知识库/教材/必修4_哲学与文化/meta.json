@@ -1,0 +1,28 @@
+{
+  "id": "B4",
+  "title": "普通高中教科书·思想政治必修4 哲学与文化",
+  "short_name": "必修4 哲学与文化",
+  "subject": "思想政治",
+  "stage": "普通高中",
+  "grade": "高中年级",
+  "edition": "统编版",
+  "approved_year": 2019,
+  "publisher": "人民教育出版社",
+  "organizer": "教育部组织编写",
+  "isbn": "978-7-107-34195-3",
+  "editors": {
+    "editor_in_chief": "张异宾",
+    "volume_editors": ["孙熙国", "张亮"],
+    "writers": ["石芳", "李成旺", "杨增崇", "吴玉军", "梁侠"]
+  },
+  "source": {
+    "platform": "国家中小学智慧教育平台",
+    "content_id": "561cdda2-8f90-4b13-b987-8d8c3bb9e554",
+    "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=561cdda2-8f90-4b13-b987-8d8c3bb9e554&catalogType=tchMaterial&subCatalog=tchMaterial",
+    "ingested": "2026-11-16",
+    "file_pages": 134,
+    "page_offset": 5,
+    "page_rule": "印刷页 = 文件页号 - 5；印刷第1页对应 pages/006.jpg"
+  },
+  "usage": "仅供本项目教学诊断与个人学习核对知识点，不外传、不另作他用。"
+}

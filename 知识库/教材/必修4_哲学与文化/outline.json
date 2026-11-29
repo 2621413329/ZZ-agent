@@ -1,0 +1,873 @@
+{
+  "book_id": "B4",
+  "page_offset": 5,
+  "front_matter": [
+    {
+      "file": "001.jpg",
+      "role": "封面"
+    },
+    {
+      "file": "002.jpg",
+      "role": "扉页"
+    },
+    {
+      "file": "003.jpg",
+      "role": "版权页"
+    },
+    {
+      "file": "004.jpg",
+      "role": "目录上"
+    },
+    {
+      "file": "005.jpg",
+      "role": "目录下"
+    }
+  ],
+  "parts": [
+    {
+      "name": "第一单元 探索世界与把握规律",
+      "printed": 1,
+      "file": "006.jpg"
+    },
+    {
+      "name": "第二单元 认识社会与价值选择",
+      "printed": 47,
+      "file": "052.jpg"
+    },
+    {
+      "name": "第三单元 文化传承与文化创新",
+      "printed": 89,
+      "file": "094.jpg"
+    }
+  ],
+  "units": [
+    {
+      "id": "B4U1",
+      "name": "第一课 时代精神的精华",
+      "printed": [
+        2,
+        16
+      ],
+      "files": [
+        "007.jpg",
+        "021.jpg"
+      ],
+      "sections": [
+        {
+          "id": "B4U1S1",
+          "name": "追求智慧的学问",
+          "printed": [
+            2,
+            7
+          ],
+          "files": [
+            "007.jpg",
+            "012.jpg"
+          ],
+          "topics": [
+            {
+              "name": "哲学的起源",
+              "printed": 2,
+              "file": "007.jpg"
+            },
+            {
+              "name": "哲学是系统化理论化的世界观",
+              "printed": 4,
+              "file": "009.jpg"
+            },
+            {
+              "name": "哲学是对自然、社会和思维知识的概括和总结",
+              "printed": 6,
+              "file": "011.jpg"
+            }
+          ]
+        },
+        {
+          "id": "B4U1S2",
+          "name": "哲学的基本问题",
+          "printed": [
+            8,
+            10
+          ],
+          "files": [
+            "013.jpg",
+            "015.jpg"
+          ],
+          "topics": [
+            {
+              "name": "什么是哲学的基本问题",
+              "printed": 8,
+              "file": "013.jpg"
+            },
+            {
+              "name": "为什么思维和存在的关系问题是哲学的基本问题",
+              "printed": 9,
+              "file": "014.jpg"
+            },
+            {
+              "name": "唯物主义和唯心主义",
+              "printed": 9,
+              "file": "014.jpg"
+            }
+          ]
+        },
+        {
+          "id": "B4U1S3",
+          "name": "科学的世界观和方法论",
+          "printed": [
+            11,
+            16
+          ],
+          "files": [
+            "016.jpg",
+            "021.jpg"
+          ],
+          "topics": [
+            {
+              "name": "马克思主义哲学的历史使命",
+              "printed": 11,
+              "file": "016.jpg"
+            },
+            {
+              "name": "马克思主义哲学的基本特征",
+              "printed": 13,
+              "file": "018.jpg"
+            },
+            {
+              "name": "马克思主义中国化时代化的重大理论成果",
+              "printed": 14,
+              "file": "019.jpg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "B4U2",
+      "name": "第二课 探究世界的本质",
+      "printed": [
+        17,
+        26
+      ],
+      "files": [
+        "022.jpg",
+        "031.jpg"
+      ],
+      "sections": [
+        {
+          "id": "B4U2S1",
+          "name": "世界的物质性",
+          "printed": [
+            17,
+            20
+          ],
+          "files": [
+            "022.jpg",
+            "025.jpg"
+          ],
+          "topics": [
+            {
+              "name": "自然界的物质性",
+              "printed": 17,
+              "file": "022.jpg"
+            },
+            {
+              "name": "人类社会的物质性",
+              "printed": 18,
+              "file": "023.jpg"
+            },
+            {
+              "name": "意识是物质世界长期发展的产物",
+              "printed": 19,
+              "file": "024.jpg"
+            }
+          ]
+        },
+        {
+          "id": "B4U2S2",
+          "name": "运动的规律性",
+          "printed": [
+            21,
+            26
+          ],
+          "files": [
+            "026.jpg",
+            "031.jpg"
+          ],
+          "topics": [
+            {
+              "name": "规律是客观的",
+              "printed": 21,
+              "file": "026.jpg"
+            },
+            {
+              "name": "正确发挥主观能动性",
+              "printed": 23,
+              "file": "028.jpg"
+            },
+            {
+              "name": "一切从实际出发，实事求是",
+              "printed": 24,
+              "file": "029.jpg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "B4U3",
+      "name": "第三课 把握世界的规律",
+      "printed": [
+        27,
+        43
+      ],
+      "files": [
+        "032.jpg",
+        "048.jpg"
+      ],
+      "sections": [
+        {
+          "id": "B4U3S1",
+          "name": "世界是普遍联系的",
+          "printed": [
+            27,
+            30
+          ],
+          "files": [
+            "032.jpg",
+            "035.jpg"
+          ],
+          "topics": [
+            {
+              "name": "联系的普遍性、客观性与多样性",
+              "printed": 27,
+              "file": "032.jpg"
+            },
+            {
+              "name": "用联系的观点看问题",
+              "printed": 29,
+              "file": "034.jpg"
+            }
+          ]
+        },
+        {
+          "id": "B4U3S2",
+          "name": "世界是永恒发展的",
+          "printed": [
+            31,
+            35
+          ],
+          "files": [
+            "036.jpg",
+            "040.jpg"
+          ],
+          "topics": [
+            {
+              "name": "唯物辩证法的发展观",
+              "printed": 31,
+              "file": "036.jpg"
+            },
+            {
+              "name": "用发展的观点看问题",
+              "printed": 33,
+              "file": "038.jpg"
+            }
+          ]
+        },
+        {
+          "id": "B4U3S3",
+          "name": "唯物辩证法的实质与核心",
+          "printed": [
+            36,
+            43
+          ],
+          "files": [
+            "041.jpg",
+            "048.jpg"
+          ],
+          "topics": [
+            {
+              "name": "事物发展的源泉和动力",
+              "printed": 36,
+              "file": "041.jpg"
+            },
+            {
+              "name": "矛盾问题的精髓",
+              "printed": 37,
+              "file": "042.jpg"
+            },
+            {
+              "name": "用对立统一的观点看问题",
+              "printed": 40,
+              "file": "045.jpg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "B4U4",
+      "name": "第四课 探索认识的奥秘",
+      "printed": [
+        48,
+        57
+      ],
+      "files": [
+        "053.jpg",
+        "062.jpg"
+      ],
+      "sections": [
+        {
+          "id": "B4U4S1",
+          "name": "人的认识从何而来",
+          "printed": [
+            48,
+            52
+          ],
+          "files": [
+            "053.jpg",
+            "057.jpg"
+          ],
+          "topics": [
+            {
+              "name": "认识与实践",
+              "printed": 48,
+              "file": "053.jpg"
+            },
+            {
+              "name": "实践是认识的基础",
+              "printed": 50,
+              "file": "055.jpg"
+            }
+          ]
+        },
+        {
+          "id": "B4U4S2",
+          "name": "在实践中追求和发展真理",
+          "printed": [
+            53,
+            57
+          ],
+          "files": [
+            "058.jpg",
+            "062.jpg"
+          ],
+          "topics": [
+            {
+              "name": "真理是客观的",
+              "printed": 53,
+              "file": "058.jpg"
+            },
+            {
+              "name": "真理是具体的有条件的",
+              "printed": 54,
+              "file": "059.jpg"
+            },
+            {
+              "name": "追求真理是一个过程",
+              "printed": 55,
+              "file": "060.jpg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "B4U5",
+      "name": "第五课 寻觅社会的真谛",
+      "printed": [
+        58,
+        70
+      ],
+      "files": [
+        "063.jpg",
+        "075.jpg"
+      ],
+      "sections": [
+        {
+          "id": "B4U5S1",
+          "name": "社会历史的本质",
+          "printed": [
+            58,
+            61
+          ],
+          "files": [
+            "063.jpg",
+            "066.jpg"
+          ],
+          "topics": [
+            {
+              "name": "社会生活在本质上是实践的",
+              "printed": 58,
+              "file": "063.jpg"
+            },
+            {
+              "name": "社会存在与社会意识",
+              "printed": 60,
+              "file": "065.jpg"
+            }
+          ]
+        },
+        {
+          "id": "B4U5S2",
+          "name": "社会历史的发展",
+          "printed": [
+            62,
+            65
+          ],
+          "files": [
+            "067.jpg",
+            "070.jpg"
+          ],
+          "topics": [
+            {
+              "name": "社会历史发展的规律",
+              "printed": 62,
+              "file": "067.jpg"
+            },
+            {
+              "name": "社会历史发展的总趋势",
+              "printed": 64,
+              "file": "069.jpg"
+            }
+          ]
+        },
+        {
+          "id": "B4U5S3",
+          "name": "社会历史的主体",
+          "printed": [
+            66,
+            70
+          ],
+          "files": [
+            "071.jpg",
+            "075.jpg"
+          ],
+          "topics": [
+            {
+              "name": "人民群众是历史的创造者",
+              "printed": 66,
+              "file": "071.jpg"
+            },
+            {
+              "name": "群众观点与群众路线",
+              "printed": 68,
+              "file": "073.jpg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "B4U6",
+      "name": "第六课 实现人生的价值",
+      "printed": [
+        71,
+        84
+      ],
+      "files": [
+        "076.jpg",
+        "089.jpg"
+      ],
+      "sections": [
+        {
+          "id": "B4U6S1",
+          "name": "价值与价值观",
+          "printed": [
+            71,
+            74
+          ],
+          "files": [
+            "076.jpg",
+            "079.jpg"
+          ],
+          "topics": [
+            {
+              "name": "人的价值",
+              "printed": 71,
+              "file": "076.jpg"
+            },
+            {
+              "name": "价值观及其导向作用",
+              "printed": 73,
+              "file": "078.jpg"
+            },
+            {
+              "name": "培育和践行社会主义核心价值观",
+              "printed": 74,
+              "file": "079.jpg"
+            }
+          ]
+        },
+        {
+          "id": "B4U6S2",
+          "name": "价值判断与价值选择",
+          "printed": [
+            75,
+            78
+          ],
+          "files": [
+            "080.jpg",
+            "083.jpg"
+          ],
+          "topics": [
+            {
+              "name": "自觉遵循社会发展的客观规律",
+              "printed": 75,
+              "file": "080.jpg"
+            },
+            {
+              "name": "自觉站在最广大人民的立场上",
+              "printed": 77,
+              "file": "082.jpg"
+            }
+          ]
+        },
+        {
+          "id": "B4U6S3",
+          "name": "价值的创造和实现",
+          "printed": [
+            79,
+            84
+          ],
+          "files": [
+            "084.jpg",
+            "089.jpg"
+          ],
+          "topics": [
+            {
+              "name": "弘扬劳动精神实现人生价值",
+              "printed": 79,
+              "file": "084.jpg"
+            },
+            {
+              "name": "在个人与社会的统一中创造和实现价值",
+              "printed": 81,
+              "file": "086.jpg"
+            },
+            {
+              "name": "在砥砺自我中创造和实现价值",
+              "printed": 82,
+              "file": "087.jpg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "B4U7",
+      "name": "第七课 继承发展中华优秀传统文化",
+      "printed": [
+        90,
+        102
+      ],
+      "files": [
+        "095.jpg",
+        "107.jpg"
+      ],
+      "sections": [
+        {
+          "id": "B4U7S1",
+          "name": "文化的内涵与功能",
+          "printed": [
+            90,
+            93
+          ],
+          "files": [
+            "095.jpg",
+            "098.jpg"
+          ],
+          "topics": [
+            {
+              "name": "什么是文化",
+              "printed": 90,
+              "file": "095.jpg"
+            },
+            {
+              "name": "文化的功能",
+              "printed": 92,
+              "file": "097.jpg"
+            }
+          ]
+        },
+        {
+          "id": "B4U7S2",
+          "name": "正确认识中华传统文化",
+          "printed": [
+            94,
+            98
+          ],
+          "files": [
+            "099.jpg",
+            "103.jpg"
+          ],
+          "topics": [
+            {
+              "name": "中华优秀传统文化的主要内容及特点",
+              "printed": 94,
+              "file": "099.jpg"
+            },
+            {
+              "name": "中华优秀传统文化的当代价值",
+              "printed": 97,
+              "file": "102.jpg"
+            }
+          ]
+        },
+        {
+          "id": "B4U7S3",
+          "name": "弘扬中华优秀传统文化与民族精神",
+          "printed": [
+            99,
+            102
+          ],
+          "files": [
+            "104.jpg",
+            "107.jpg"
+          ],
+          "topics": [
+            {
+              "name": "创造性转化与创新性发展",
+              "printed": 99,
+              "file": "104.jpg"
+            },
+            {
+              "name": "弘扬中华民族精神",
+              "printed": 100,
+              "file": "105.jpg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "B4U8",
+      "name": "第八课 学习借鉴外来文化的有益成果",
+      "printed": [
+        103,
+        110
+      ],
+      "files": [
+        "108.jpg",
+        "115.jpg"
+      ],
+      "sections": [
+        {
+          "id": "B4U8S1",
+          "name": "文化的民族性与多样性",
+          "printed": [
+            103,
+            105
+          ],
+          "files": [
+            "108.jpg",
+            "110.jpg"
+          ],
+          "topics": [
+            {
+              "name": "文化具有民族性",
+              "printed": 103,
+              "file": "108.jpg"
+            },
+            {
+              "name": "文化具有多样性",
+              "printed": 105,
+              "file": "110.jpg"
+            }
+          ]
+        },
+        {
+          "id": "B4U8S2",
+          "name": "文化交流与文化交融",
+          "printed": [
+            106,
+            107
+          ],
+          "files": [
+            "111.jpg",
+            "112.jpg"
+          ],
+          "topics": [
+            {
+              "name": "文化交流与文化发展",
+              "printed": 106,
+              "file": "111.jpg"
+            },
+            {
+              "name": "文化交融与文化发展",
+              "printed": 107,
+              "file": "112.jpg"
+            }
+          ]
+        },
+        {
+          "id": "B4U8S3",
+          "name": "正确对待外来文化",
+          "printed": [
+            108,
+            110
+          ],
+          "files": [
+            "113.jpg",
+            "115.jpg"
+          ],
+          "topics": [
+            {
+              "name": "面向世界 博采众长",
+              "printed": 108,
+              "file": "113.jpg"
+            },
+            {
+              "name": "立足国情 交流互鉴",
+              "printed": 109,
+              "file": "114.jpg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "B4U9",
+      "name": "第九课 发展中国特色社会主义文化",
+      "printed": [
+        111,
+        122
+      ],
+      "files": [
+        "116.jpg",
+        "127.jpg"
+      ],
+      "sections": [
+        {
+          "id": "B4U9S1",
+          "name": "文化发展的必然选择",
+          "printed": [
+            111,
+            113
+          ],
+          "files": [
+            "116.jpg",
+            "118.jpg"
+          ],
+          "topics": [
+            {
+              "name": "革命文化与社会主义先进文化",
+              "printed": 111,
+              "file": "116.jpg"
+            },
+            {
+              "name": "中国特色社会主义文化发展道路的历史必然性",
+              "printed": 113,
+              "file": "118.jpg"
+            }
+          ]
+        },
+        {
+          "id": "B4U9S2",
+          "name": "文化发展的基本路径",
+          "printed": [
+            114,
+            117
+          ],
+          "files": [
+            "119.jpg",
+            "122.jpg"
+          ],
+          "topics": [
+            {
+              "name": "坚定理想信念 坚持以人民为中心",
+              "printed": 114,
+              "file": "119.jpg"
+            },
+            {
+              "name": "立足时代之基回答时代问题",
+              "printed": 116,
+              "file": "121.jpg"
+            },
+            {
+              "name": "融通不同资源实现综合创新",
+              "printed": 117,
+              "file": "122.jpg"
+            }
+          ]
+        },
+        {
+          "id": "B4U9S3",
+          "name": "文化强国与文化自信",
+          "printed": [
+            118,
+            122
+          ],
+          "files": [
+            "123.jpg",
+            "127.jpg"
+          ],
+          "topics": [
+            {
+              "name": "建设文化强国",
+              "printed": 118,
+              "file": "123.jpg"
+            },
+            {
+              "name": "坚定文化自信",
+              "printed": 120,
+              "file": "125.jpg"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "inquiries": [
+    {
+      "id": "B4I1",
+      "name": "综合探究 坚持唯物辩证法 反对形而上学",
+      "printed": [
+        44,
+        46
+      ],
+      "files": [
+        "049.jpg",
+        "051.jpg"
+      ]
+    },
+    {
+      "id": "B4I2",
+      "name": "综合探究 坚持历史唯物主义 反对历史虚无主义",
+      "printed": [
+        85,
+        88
+      ],
+      "files": [
+        "090.jpg",
+        "093.jpg"
+      ]
+    },
+    {
+      "id": "B4I3",
+      "name": "综合探究 坚持以马克思主义为指导 发展中国特色社会主义文化",
+      "printed": [
+        123,
+        126
+      ],
+      "files": [
+        "128.jpg",
+        "131.jpg"
+      ]
+    }
+  ],
+  "back_matter": [
+    {
+      "file": "132.jpg",
+      "role": "后记"
+    },
+    {
+      "file": "133.jpg",
+      "role": "图片致谢"
+    },
+    {
+      "file": "134.jpg",
+      "role": "封底"
+    }
+  ]
+}

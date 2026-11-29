@@ -1,0 +1,1187 @@
+{
+  "exam": "E2026G3-01",
+  "class": "高三年级思想政治A04",
+  "students": {
+    "涂芳旎": [
+      {
+        "issued": "2026-11-20",
+        "file": "涂芳旎_主观题专项.docx",
+        "status": "replaced",
+        "reason": "第1题主考不是市场局限性；党的领导和全过程人民民主各出现两次；第4题表格由串列文字还原；没有评分细则。",
+        "questions": [
+          {
+            "paper_id": "SJ334824",
+            "no": "17",
+            "year": "2026",
+            "region": "广东",
+            "locator": "内卷式竞争"
+          },
+          {
+            "paper_id": "SJ334112",
+            "no": "18",
+            "year": "2024",
+            "region": "江西",
+            "locator": "粮食安全立法"
+          },
+          {
+            "paper_id": "SJ334108",
+            "no": "18",
+            "year": "2024",
+            "region": "湖北",
+            "locator": "全过程人民民主"
+          },
+          {
+            "paper_id": "SJ334830",
+            "no": "18",
+            "year": "2026",
+            "region": "陕晋青宁",
+            "locator": "原拆原建"
+          }
+        ]
+      },
+      {
+        "issued": "2026-11-20",
+        "file": "涂芳旎_主观题专项.docx",
+        "status": "replaced",
+        "reason": "已并入涂芳旎_专项练习.docx。三题分别对准市场与政府、党的领导、短评体。",
+        "questions": [
+          {
+            "paper_id": "SJ322073",
+            "no": "17(2)",
+            "year": "2021",
+            "region": "广东",
+            "locator": "管理办法"
+          },
+          {
+            "paper_id": "SJ334831",
+            "no": "17(1)",
+            "year": "2026",
+            "region": "云南",
+            "locator": "滇中引水"
+          },
+          {
+            "paper_id": "SJ334106",
+            "no": "25",
+            "year": "2024",
+            "region": "海南",
+            "locator": "民生实事票决"
+          }
+        ]
+      },
+      {
+        "issued": "2026-11-20",
+        "file": "涂芳旎_选择题专项.docx",
+        "status": "replaced",
+        "reason": "已并入涂芳旎_专项练习.docx。六题取主观题里要做的判断。",
+        "questions": [
+          {
+            "paper_id": "SJ323933",
+            "no": "4",
+            "year": "2023",
+            "region": "湖北",
+            "locator": "限塑令"
+          },
+          {
+            "paper_id": "SJ322071",
+            "no": "15",
+            "year": "2021",
+            "region": "浙江6月",
+            "locator": "垄断罚单"
+          },
+          {
+            "paper_id": "SJ334831",
+            "no": "3",
+            "year": "2026",
+            "region": "云南",
+            "locator": "低空飞行"
+          },
+          {
+            "paper_id": "SJ334091",
+            "no": "6",
+            "year": "2023",
+            "region": "广东",
+            "locator": "机构改革"
+          },
+          {
+            "paper_id": "SJ334131",
+            "no": "5",
+            "year": "2025",
+            "region": "全国",
+            "locator": "议政代表会"
+          },
+          {
+            "paper_id": "SJ334111",
+            "no": "6",
+            "year": "2024",
+            "region": "江苏",
+            "locator": "立法全过程"
+          }
+        ]
+      },
+      {
+        "issued": "2026-11-20",
+        "file": "涂芳旎_专项练习.docx",
+        "status": "current",
+        "reason": "选择题和主观题合为一套。选择题考的是主观题里要做的判断。",
+        "questions": [
+          {
+            "paper_id": "SJ323933",
+            "no": "4",
+            "year": "2023",
+            "region": "湖北",
+            "locator": "限塑令"
+          },
+          {
+            "paper_id": "SJ322071",
+            "no": "15",
+            "year": "2021",
+            "region": "浙江6月",
+            "locator": "垄断罚单"
+          },
+          {
+            "paper_id": "SJ334831",
+            "no": "3",
+            "year": "2026",
+            "region": "云南",
+            "locator": "低空飞行"
+          },
+          {
+            "paper_id": "SJ334091",
+            "no": "6",
+            "year": "2023",
+            "region": "广东",
+            "locator": "机构改革"
+          },
+          {
+            "paper_id": "SJ334131",
+            "no": "5",
+            "year": "2025",
+            "region": "全国",
+            "locator": "议政代表会"
+          },
+          {
+            "paper_id": "SJ334111",
+            "no": "6",
+            "year": "2024",
+            "region": "江苏",
+            "locator": "立法全过程"
+          },
+          {
+            "paper_id": "SJ322073",
+            "no": "17(2)",
+            "year": "2021",
+            "region": "广东",
+            "locator": "管理办法"
+          },
+          {
+            "paper_id": "SJ334831",
+            "no": "17(1)",
+            "year": "2026",
+            "region": "云南",
+            "locator": "滇中引水"
+          },
+          {
+            "paper_id": "SJ334106",
+            "no": "25",
+            "year": "2024",
+            "region": "海南",
+            "locator": "民生实事票决"
+          }
+        ]
+      }
+    ],
+    "许文娅": [
+      {
+        "issued": "2026-11-20",
+        "file": "许文娅_专项练习.docx",
+        "status": "current",
+        "reason": "对准基层治理现代化、党的领导地位与领导方式、市场调节的局限性、政府经济职能与宏观调控、村委会/居委会的性质。教师页写明暂缺题的点：市场调节的局限性、村委会/居委会的性质。",
+        "questions": [
+          {
+            "paper_id": "SJ323925",
+            "no": "8",
+            "year": "2023",
+            "region": "全国甲",
+            "locator": "基层治理微服务"
+          },
+          {
+            "paper_id": "SJ334135",
+            "no": "7",
+            "year": "2025",
+            "region": "云南",
+            "locator": "阿妈议事"
+          },
+          {
+            "paper_id": "SJ334109",
+            "no": "17(2)",
+            "year": "2024",
+            "region": "湖南",
+            "locator": "和美湘村"
+          },
+          {
+            "paper_id": "SJ334091",
+            "no": "6",
+            "year": "2023",
+            "region": "广东",
+            "locator": "机构改革"
+          },
+          {
+            "paper_id": "SJ334117",
+            "no": "3",
+            "year": "2024",
+            "region": "浙江1月",
+            "locator": "制度优势"
+          },
+          {
+            "paper_id": "SJ334831",
+            "no": "17(1)",
+            "year": "2026",
+            "region": "云南",
+            "locator": "滇中引水"
+          },
+          {
+            "paper_id": "SJ323933",
+            "no": "4",
+            "year": "2023",
+            "region": "湖北",
+            "locator": "限塑令"
+          },
+          {
+            "paper_id": "SJ323921",
+            "no": "2",
+            "year": "2023",
+            "region": "浙江1月",
+            "locator": "市场调节的局限性"
+          },
+          {
+            "paper_id": "SJ334117",
+            "no": "5",
+            "year": "2024",
+            "region": "浙江1月",
+            "locator": "平台垄断治理"
+          },
+          {
+            "paper_id": "SJ334108",
+            "no": "2",
+            "year": "2024",
+            "region": "湖北",
+            "locator": "买得起修不起"
+          },
+          {
+            "paper_id": "SJ323782",
+            "no": "17(1)",
+            "year": "2022",
+            "region": "广东",
+            "locator": "基建投资由政府主导"
+          },
+          {
+            "paper_id": "SJ323772",
+            "no": "3",
+            "year": "2022",
+            "region": "浙江6月",
+            "locator": "街道办事处"
+          },
+          {
+            "paper_id": "SJ334831",
+            "no": "5",
+            "year": "2026",
+            "region": "云南",
+            "locator": "一肩挑"
+          }
+        ]
+      }
+    ],
+    "官亦涵": [
+      {
+        "issued": "2026-11-20",
+        "file": "官亦涵_专项练习.docx",
+        "status": "current",
+        "reason": "对准集体经济、党的领导地位与领导方式、居民收入来源、市场调节的局限性、政府经济职能与宏观调控、全过程人民民主。教师页写明暂缺题的点：集体经济、居民收入来源、市场调节的局限性。",
+        "questions": [
+          {
+            "paper_id": "SJ334091",
+            "no": "6",
+            "year": "2023",
+            "region": "广东",
+            "locator": "机构改革"
+          },
+          {
+            "paper_id": "SJ334117",
+            "no": "3",
+            "year": "2024",
+            "region": "浙江1月",
+            "locator": "制度优势"
+          },
+          {
+            "paper_id": "SJ334831",
+            "no": "17(1)",
+            "year": "2026",
+            "region": "云南",
+            "locator": "滇中引水"
+          },
+          {
+            "paper_id": "SJ334115",
+            "no": "6",
+            "year": "2024",
+            "region": "天津",
+            "locator": "种粮补贴"
+          },
+          {
+            "paper_id": "SJ323933",
+            "no": "4",
+            "year": "2023",
+            "region": "湖北",
+            "locator": "限塑令"
+          },
+          {
+            "paper_id": "SJ323921",
+            "no": "2",
+            "year": "2023",
+            "region": "浙江1月",
+            "locator": "市场调节的局限性"
+          },
+          {
+            "paper_id": "SJ334117",
+            "no": "5",
+            "year": "2024",
+            "region": "浙江1月",
+            "locator": "平台垄断治理"
+          },
+          {
+            "paper_id": "SJ334108",
+            "no": "2",
+            "year": "2024",
+            "region": "湖北",
+            "locator": "买得起修不起"
+          },
+          {
+            "paper_id": "SJ323782",
+            "no": "17(1)",
+            "year": "2022",
+            "region": "广东",
+            "locator": "基建投资由政府主导"
+          },
+          {
+            "paper_id": "SJ334131",
+            "no": "5",
+            "year": "2025",
+            "region": "全国",
+            "locator": "议政代表会"
+          },
+          {
+            "paper_id": "SJ334111",
+            "no": "6",
+            "year": "2024",
+            "region": "江苏",
+            "locator": "立法全过程"
+          },
+          {
+            "paper_id": "SJ334106",
+            "no": "25",
+            "year": "2024",
+            "region": "海南",
+            "locator": "民生实事票决"
+          }
+        ]
+      }
+    ],
+    "邓婉怡": [
+      {
+        "issued": "2026-11-20",
+        "file": "邓婉怡_专项练习.docx",
+        "status": "current",
+        "reason": "对准党的领导地位与领导方式、全过程人民民主、基层治理现代化、市场调节的局限性、政府经济职能与宏观调控。教师页写明暂缺题的点：市场调节的局限性。",
+        "questions": [
+          {
+            "paper_id": "SJ334091",
+            "no": "6",
+            "year": "2023",
+            "region": "广东",
+            "locator": "机构改革"
+          },
+          {
+            "paper_id": "SJ334117",
+            "no": "3",
+            "year": "2024",
+            "region": "浙江1月",
+            "locator": "制度优势"
+          },
+          {
+            "paper_id": "SJ334831",
+            "no": "17(1)",
+            "year": "2026",
+            "region": "云南",
+            "locator": "滇中引水"
+          },
+          {
+            "paper_id": "SJ334131",
+            "no": "5",
+            "year": "2025",
+            "region": "全国",
+            "locator": "议政代表会"
+          },
+          {
+            "paper_id": "SJ334111",
+            "no": "6",
+            "year": "2024",
+            "region": "江苏",
+            "locator": "立法全过程"
+          },
+          {
+            "paper_id": "SJ334106",
+            "no": "25",
+            "year": "2024",
+            "region": "海南",
+            "locator": "民生实事票决"
+          },
+          {
+            "paper_id": "SJ323925",
+            "no": "8",
+            "year": "2023",
+            "region": "全国甲",
+            "locator": "基层治理微服务"
+          },
+          {
+            "paper_id": "SJ334135",
+            "no": "7",
+            "year": "2025",
+            "region": "云南",
+            "locator": "阿妈议事"
+          },
+          {
+            "paper_id": "SJ334109",
+            "no": "17(2)",
+            "year": "2024",
+            "region": "湖南",
+            "locator": "和美湘村"
+          },
+          {
+            "paper_id": "SJ323933",
+            "no": "4",
+            "year": "2023",
+            "region": "湖北",
+            "locator": "限塑令"
+          },
+          {
+            "paper_id": "SJ323921",
+            "no": "2",
+            "year": "2023",
+            "region": "浙江1月",
+            "locator": "市场调节的局限性"
+          },
+          {
+            "paper_id": "SJ334117",
+            "no": "5",
+            "year": "2024",
+            "region": "浙江1月",
+            "locator": "平台垄断治理"
+          },
+          {
+            "paper_id": "SJ334108",
+            "no": "2",
+            "year": "2024",
+            "region": "湖北",
+            "locator": "买得起修不起"
+          },
+          {
+            "paper_id": "SJ323782",
+            "no": "17(1)",
+            "year": "2022",
+            "region": "广东",
+            "locator": "基建投资由政府主导"
+          }
+        ]
+      }
+    ],
+    "郭若冰": [
+      {
+        "issued": "2026-11-20",
+        "file": "郭若冰_专项练习.docx",
+        "status": "current",
+        "reason": "对准全面从严治党、党的领导地位与领导方式、基层治理现代化、市场调节的局限性、政府经济职能与宏观调控。教师页写明暂缺题的点：市场调节的局限性。",
+        "questions": [
+          {
+            "paper_id": "SJ334124",
+            "no": "4",
+            "year": "2025",
+            "region": "河北",
+            "locator": "中央八项规定"
+          },
+          {
+            "paper_id": "SJ334109",
+            "no": "5",
+            "year": "2024",
+            "region": "湖南",
+            "locator": "学纪知纪"
+          },
+          {
+            "paper_id": "SJ334090",
+            "no": "18(1)",
+            "year": "2023",
+            "region": "福建",
+            "locator": "作风建设"
+          },
+          {
+            "paper_id": "SJ334091",
+            "no": "6",
+            "year": "2023",
+            "region": "广东",
+            "locator": "机构改革"
+          },
+          {
+            "paper_id": "SJ334117",
+            "no": "3",
+            "year": "2024",
+            "region": "浙江1月",
+            "locator": "制度优势"
+          },
+          {
+            "paper_id": "SJ334831",
+            "no": "17(1)",
+            "year": "2026",
+            "region": "云南",
+            "locator": "滇中引水"
+          },
+          {
+            "paper_id": "SJ323925",
+            "no": "8",
+            "year": "2023",
+            "region": "全国甲",
+            "locator": "基层治理微服务"
+          },
+          {
+            "paper_id": "SJ334135",
+            "no": "7",
+            "year": "2025",
+            "region": "云南",
+            "locator": "阿妈议事"
+          },
+          {
+            "paper_id": "SJ334109",
+            "no": "17(2)",
+            "year": "2024",
+            "region": "湖南",
+            "locator": "和美湘村"
+          },
+          {
+            "paper_id": "SJ323933",
+            "no": "4",
+            "year": "2023",
+            "region": "湖北",
+            "locator": "限塑令"
+          },
+          {
+            "paper_id": "SJ323921",
+            "no": "2",
+            "year": "2023",
+            "region": "浙江1月",
+            "locator": "市场调节的局限性"
+          },
+          {
+            "paper_id": "SJ334117",
+            "no": "5",
+            "year": "2024",
+            "region": "浙江1月",
+            "locator": "平台垄断治理"
+          },
+          {
+            "paper_id": "SJ334108",
+            "no": "2",
+            "year": "2024",
+            "region": "湖北",
+            "locator": "买得起修不起"
+          },
+          {
+            "paper_id": "SJ323782",
+            "no": "17(1)",
+            "year": "2022",
+            "region": "广东",
+            "locator": "基建投资由政府主导"
+          }
+        ]
+      }
+    ],
+    "严萌": [
+      {
+        "issued": "2026-11-20",
+        "file": "严萌_专项练习.docx",
+        "status": "current",
+        "reason": "对准市场调节的局限性、政府经济职能与宏观调控、集体经济、党的领导地位与领导方式、居民收入来源、全过程人民民主。教师页写明暂缺题的点：市场调节的局限性、集体经济、居民收入来源。",
+        "questions": [
+          {
+            "paper_id": "SJ323933",
+            "no": "4",
+            "year": "2023",
+            "region": "湖北",
+            "locator": "限塑令"
+          },
+          {
+            "paper_id": "SJ323921",
+            "no": "2",
+            "year": "2023",
+            "region": "浙江1月",
+            "locator": "市场调节的局限性"
+          },
+          {
+            "paper_id": "SJ334117",
+            "no": "5",
+            "year": "2024",
+            "region": "浙江1月",
+            "locator": "平台垄断治理"
+          },
+          {
+            "paper_id": "SJ334108",
+            "no": "2",
+            "year": "2024",
+            "region": "湖北",
+            "locator": "买得起修不起"
+          },
+          {
+            "paper_id": "SJ323782",
+            "no": "17(1)",
+            "year": "2022",
+            "region": "广东",
+            "locator": "基建投资由政府主导"
+          },
+          {
+            "paper_id": "SJ334091",
+            "no": "6",
+            "year": "2023",
+            "region": "广东",
+            "locator": "机构改革"
+          },
+          {
+            "paper_id": "SJ334117",
+            "no": "3",
+            "year": "2024",
+            "region": "浙江1月",
+            "locator": "制度优势"
+          },
+          {
+            "paper_id": "SJ334831",
+            "no": "17(1)",
+            "year": "2026",
+            "region": "云南",
+            "locator": "滇中引水"
+          },
+          {
+            "paper_id": "SJ334115",
+            "no": "6",
+            "year": "2024",
+            "region": "天津",
+            "locator": "种粮补贴"
+          },
+          {
+            "paper_id": "SJ334131",
+            "no": "5",
+            "year": "2025",
+            "region": "全国",
+            "locator": "议政代表会"
+          },
+          {
+            "paper_id": "SJ334111",
+            "no": "6",
+            "year": "2024",
+            "region": "江苏",
+            "locator": "立法全过程"
+          },
+          {
+            "paper_id": "SJ334106",
+            "no": "25",
+            "year": "2024",
+            "region": "海南",
+            "locator": "民生实事票决"
+          }
+        ]
+      }
+    ],
+    "邓嘉雯": [
+      {
+        "issued": "2026-11-20",
+        "file": "邓嘉雯_专项练习.docx",
+        "status": "current",
+        "reason": "对准科学立法、集体经济、党的领导地位与领导方式、居民收入来源、市场调节的局限性、政府经济职能与宏观调控、全过程人民民主。教师页写明暂缺题的点：集体经济、居民收入来源、市场调节的局限性。",
+        "questions": [
+          {
+            "paper_id": "SJ334831",
+            "no": "7",
+            "year": "2026",
+            "region": "云南",
+            "locator": "小切口"
+          },
+          {
+            "paper_id": "SJ334097",
+            "no": "15",
+            "year": "2023",
+            "region": "浙江6月",
+            "locator": "中小微条例"
+          },
+          {
+            "paper_id": "SJ334094",
+            "no": "18",
+            "year": "2023",
+            "region": "江苏",
+            "locator": "备案审查地方立法"
+          },
+          {
+            "paper_id": "SJ334091",
+            "no": "6",
+            "year": "2023",
+            "region": "广东",
+            "locator": "机构改革"
+          },
+          {
+            "paper_id": "SJ334117",
+            "no": "3",
+            "year": "2024",
+            "region": "浙江1月",
+            "locator": "制度优势"
+          },
+          {
+            "paper_id": "SJ334831",
+            "no": "17(1)",
+            "year": "2026",
+            "region": "云南",
+            "locator": "滇中引水"
+          },
+          {
+            "paper_id": "SJ334115",
+            "no": "6",
+            "year": "2024",
+            "region": "天津",
+            "locator": "种粮补贴"
+          },
+          {
+            "paper_id": "SJ323933",
+            "no": "4",
+            "year": "2023",
+            "region": "湖北",
+            "locator": "限塑令"
+          },
+          {
+            "paper_id": "SJ323921",
+            "no": "2",
+            "year": "2023",
+            "region": "浙江1月",
+            "locator": "市场调节的局限性"
+          },
+          {
+            "paper_id": "SJ334117",
+            "no": "5",
+            "year": "2024",
+            "region": "浙江1月",
+            "locator": "平台垄断治理"
+          },
+          {
+            "paper_id": "SJ334108",
+            "no": "2",
+            "year": "2024",
+            "region": "湖北",
+            "locator": "买得起修不起"
+          },
+          {
+            "paper_id": "SJ323782",
+            "no": "17(1)",
+            "year": "2022",
+            "region": "广东",
+            "locator": "基建投资由政府主导"
+          },
+          {
+            "paper_id": "SJ334131",
+            "no": "5",
+            "year": "2025",
+            "region": "全国",
+            "locator": "议政代表会"
+          },
+          {
+            "paper_id": "SJ334111",
+            "no": "6",
+            "year": "2024",
+            "region": "江苏",
+            "locator": "立法全过程"
+          },
+          {
+            "paper_id": "SJ334106",
+            "no": "25",
+            "year": "2024",
+            "region": "海南",
+            "locator": "民生实事票决"
+          }
+        ]
+      }
+    ],
+    "吴紫萱": [
+      {
+        "issued": "2026-11-20",
+        "file": "吴紫萱_专项练习.docx",
+        "status": "current",
+        "reason": "对准市场调节的局限性、政府经济职能与宏观调控、党的领导地位与领导方式、基层治理现代化、全过程人民民主、村委会/居委会的性质。教师页写明暂缺题的点：市场调节的局限性、村委会/居委会的性质。",
+        "questions": [
+          {
+            "paper_id": "SJ323933",
+            "no": "4",
+            "year": "2023",
+            "region": "湖北",
+            "locator": "限塑令"
+          },
+          {
+            "paper_id": "SJ323921",
+            "no": "2",
+            "year": "2023",
+            "region": "浙江1月",
+            "locator": "市场调节的局限性"
+          },
+          {
+            "paper_id": "SJ334117",
+            "no": "5",
+            "year": "2024",
+            "region": "浙江1月",
+            "locator": "平台垄断治理"
+          },
+          {
+            "paper_id": "SJ334108",
+            "no": "2",
+            "year": "2024",
+            "region": "湖北",
+            "locator": "买得起修不起"
+          },
+          {
+            "paper_id": "SJ323782",
+            "no": "17(1)",
+            "year": "2022",
+            "region": "广东",
+            "locator": "基建投资由政府主导"
+          },
+          {
+            "paper_id": "SJ334091",
+            "no": "6",
+            "year": "2023",
+            "region": "广东",
+            "locator": "机构改革"
+          },
+          {
+            "paper_id": "SJ334117",
+            "no": "3",
+            "year": "2024",
+            "region": "浙江1月",
+            "locator": "制度优势"
+          },
+          {
+            "paper_id": "SJ334831",
+            "no": "17(1)",
+            "year": "2026",
+            "region": "云南",
+            "locator": "滇中引水"
+          },
+          {
+            "paper_id": "SJ323925",
+            "no": "8",
+            "year": "2023",
+            "region": "全国甲",
+            "locator": "基层治理微服务"
+          },
+          {
+            "paper_id": "SJ334135",
+            "no": "7",
+            "year": "2025",
+            "region": "云南",
+            "locator": "阿妈议事"
+          },
+          {
+            "paper_id": "SJ334109",
+            "no": "17(2)",
+            "year": "2024",
+            "region": "湖南",
+            "locator": "和美湘村"
+          },
+          {
+            "paper_id": "SJ334131",
+            "no": "5",
+            "year": "2025",
+            "region": "全国",
+            "locator": "议政代表会"
+          },
+          {
+            "paper_id": "SJ334111",
+            "no": "6",
+            "year": "2024",
+            "region": "江苏",
+            "locator": "立法全过程"
+          },
+          {
+            "paper_id": "SJ334106",
+            "no": "25",
+            "year": "2024",
+            "region": "海南",
+            "locator": "民生实事票决"
+          },
+          {
+            "paper_id": "SJ323772",
+            "no": "3",
+            "year": "2022",
+            "region": "浙江6月",
+            "locator": "街道办事处"
+          },
+          {
+            "paper_id": "SJ334831",
+            "no": "5",
+            "year": "2026",
+            "region": "云南",
+            "locator": "一肩挑"
+          }
+        ]
+      }
+    ],
+    "冯彦斌": [
+      {
+        "issued": "2026-11-20",
+        "file": "冯彦斌_专项练习.docx",
+        "status": "current",
+        "reason": "对准“十四个坚持”基本方略、公有制主体地位与国有经济主导作用、国有企业改革与国有经济布局优化、党的领导地位与领导方式、全过程人民民主、市场调节的局限性、政府经济职能与宏观调控。教师页写明暂缺题的点：“十四个坚持”基本方略、国有企业改革与国有经济布局优化、市场调节的局限性。",
+        "questions": [
+          {
+            "paper_id": "SJ334117",
+            "no": "26(3)",
+            "year": "2024",
+            "region": "浙江1月",
+            "locator": "基本方略两项"
+          },
+          {
+            "paper_id": "SJ334129",
+            "no": "3",
+            "year": "2025",
+            "region": "江苏",
+            "locator": "国有资本增持"
+          },
+          {
+            "paper_id": "SJ334825",
+            "no": "4",
+            "year": "2026",
+            "region": "河北",
+            "locator": "再生资源"
+          },
+          {
+            "paper_id": "SJ323921",
+            "no": "30(2)",
+            "year": "2023",
+            "region": "浙江1月",
+            "locator": "两个毫不动摇"
+          },
+          {
+            "paper_id": "SJ323786",
+            "no": "4",
+            "year": "2022",
+            "region": "辽宁",
+            "locator": "钢铁企业重组"
+          },
+          {
+            "paper_id": "SJ334827",
+            "no": "4",
+            "year": "2026",
+            "region": "黑吉辽蒙",
+            "locator": "央企专业化整合"
+          },
+          {
+            "paper_id": "SJ334091",
+            "no": "6",
+            "year": "2023",
+            "region": "广东",
+            "locator": "机构改革"
+          },
+          {
+            "paper_id": "SJ334117",
+            "no": "3",
+            "year": "2024",
+            "region": "浙江1月",
+            "locator": "制度优势"
+          },
+          {
+            "paper_id": "SJ334831",
+            "no": "17(1)",
+            "year": "2026",
+            "region": "云南",
+            "locator": "滇中引水"
+          },
+          {
+            "paper_id": "SJ334131",
+            "no": "5",
+            "year": "2025",
+            "region": "全国",
+            "locator": "议政代表会"
+          },
+          {
+            "paper_id": "SJ334111",
+            "no": "6",
+            "year": "2024",
+            "region": "江苏",
+            "locator": "立法全过程"
+          },
+          {
+            "paper_id": "SJ334106",
+            "no": "25",
+            "year": "2024",
+            "region": "海南",
+            "locator": "民生实事票决"
+          },
+          {
+            "paper_id": "SJ323933",
+            "no": "4",
+            "year": "2023",
+            "region": "湖北",
+            "locator": "限塑令"
+          },
+          {
+            "paper_id": "SJ323921",
+            "no": "2",
+            "year": "2023",
+            "region": "浙江1月",
+            "locator": "市场调节的局限性"
+          },
+          {
+            "paper_id": "SJ334117",
+            "no": "5",
+            "year": "2024",
+            "region": "浙江1月",
+            "locator": "平台垄断治理"
+          },
+          {
+            "paper_id": "SJ334108",
+            "no": "2",
+            "year": "2024",
+            "region": "湖北",
+            "locator": "买得起修不起"
+          },
+          {
+            "paper_id": "SJ323782",
+            "no": "17(1)",
+            "year": "2022",
+            "region": "广东",
+            "locator": "基建投资由政府主导"
+          }
+        ]
+      }
+    ],
+    "徐鑫玥": [
+      {
+        "issued": "2026-11-20",
+        "file": "徐鑫玥_专项练习.docx",
+        "status": "current",
+        "reason": "对准村委会/居委会的性质、党的领导地位与领导方式、基层治理现代化、全过程人民民主、市场调节的局限性、政府经济职能与宏观调控。教师页写明暂缺题的点：村委会/居委会的性质、市场调节的局限性。",
+        "questions": [
+          {
+            "paper_id": "SJ323772",
+            "no": "3",
+            "year": "2022",
+            "region": "浙江6月",
+            "locator": "街道办事处"
+          },
+          {
+            "paper_id": "SJ334831",
+            "no": "5",
+            "year": "2026",
+            "region": "云南",
+            "locator": "一肩挑"
+          },
+          {
+            "paper_id": "SJ334091",
+            "no": "6",
+            "year": "2023",
+            "region": "广东",
+            "locator": "机构改革"
+          },
+          {
+            "paper_id": "SJ334117",
+            "no": "3",
+            "year": "2024",
+            "region": "浙江1月",
+            "locator": "制度优势"
+          },
+          {
+            "paper_id": "SJ334831",
+            "no": "17(1)",
+            "year": "2026",
+            "region": "云南",
+            "locator": "滇中引水"
+          },
+          {
+            "paper_id": "SJ323925",
+            "no": "8",
+            "year": "2023",
+            "region": "全国甲",
+            "locator": "基层治理微服务"
+          },
+          {
+            "paper_id": "SJ334135",
+            "no": "7",
+            "year": "2025",
+            "region": "云南",
+            "locator": "阿妈议事"
+          },
+          {
+            "paper_id": "SJ334109",
+            "no": "17(2)",
+            "year": "2024",
+            "region": "湖南",
+            "locator": "和美湘村"
+          },
+          {
+            "paper_id": "SJ334131",
+            "no": "5",
+            "year": "2025",
+            "region": "全国",
+            "locator": "议政代表会"
+          },
+          {
+            "paper_id": "SJ334111",
+            "no": "6",
+            "year": "2024",
+            "region": "江苏",
+            "locator": "立法全过程"
+          },
+          {
+            "paper_id": "SJ334106",
+            "no": "25",
+            "year": "2024",
+            "region": "海南",
+            "locator": "民生实事票决"
+          },
+          {
+            "paper_id": "SJ323933",
+            "no": "4",
+            "year": "2023",
+            "region": "湖北",
+            "locator": "限塑令"
+          },
+          {
+            "paper_id": "SJ323921",
+            "no": "2",
+            "year": "2023",
+            "region": "浙江1月",
+            "locator": "市场调节的局限性"
+          },
+          {
+            "paper_id": "SJ334117",
+            "no": "5",
+            "year": "2024",
+            "region": "浙江1月",
+            "locator": "平台垄断治理"
+          },
+          {
+            "paper_id": "SJ334108",
+            "no": "2",
+            "year": "2024",
+            "region": "湖北",
+            "locator": "买得起修不起"
+          },
+          {
+            "paper_id": "SJ323782",
+            "no": "17(1)",
+            "year": "2022",
+            "region": "广东",
+            "locator": "基建投资由政府主导"
+          }
+        ]
+      }
+    ]
+  }
+}

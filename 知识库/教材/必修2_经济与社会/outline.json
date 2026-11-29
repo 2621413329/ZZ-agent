@@ -1,0 +1,152 @@
+{
+  "book_id": "B2",
+  "page_offset": 5,
+  "front_matter": [
+    { "file": "001.jpg", "role": "封面" },
+    { "file": "002.jpg", "role": "扉页" },
+    { "file": "003.jpg", "role": "版权页" },
+    { "file": "004.jpg", "role": "目录" },
+    { "file": "005.jpg", "role": "空白" }
+  ],
+  "parts": [
+    {
+      "name": "第一单元 生产资料所有制与经济体制",
+      "printed": 1,
+      "file": "006.jpg"
+    },
+    {
+      "name": "第二单元 经济发展与社会进步",
+      "printed": 31,
+      "file": "036.jpg"
+    }
+  ],
+  "units": [
+    {
+      "id": "B2U1",
+      "name": "第一课 我国的生产资料所有制",
+      "printed": [2, 13],
+      "files": ["007.jpg", "018.jpg"],
+      "sections": [
+        {
+          "id": "B2U1S1",
+          "name": "公有制为主体 多种所有制经济共同发展",
+          "printed": [2, 7],
+          "files": ["007.jpg", "012.jpg"],
+          "topics": [
+            { "name": "公有制主体地位及其体现", "printed": 2, "file": "007.jpg" },
+            { "name": "多种所有制经济共同发展", "printed": 6, "file": "011.jpg" }
+          ]
+        },
+        {
+          "id": "B2U1S2",
+          "name": "坚持“两个毫不动摇”",
+          "printed": [8, 13],
+          "files": ["013.jpg", "018.jpg"],
+          "topics": [
+            { "name": "毫不动摇巩固和发展公有制经济", "printed": 8, "file": "013.jpg" },
+            { "name": "毫不动摇鼓励、支持、引导非公有制经济发展", "printed": 11, "file": "016.jpg" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "B2U2",
+      "name": "第二课 我国的社会主义市场经济体制",
+      "printed": [14, 25],
+      "files": ["019.jpg", "030.jpg"],
+      "sections": [
+        {
+          "id": "B2U2S1",
+          "name": "充分发挥市场在资源配置中的决定性作用",
+          "printed": [14, 20],
+          "files": ["019.jpg", "025.jpg"],
+          "topics": [
+            { "name": "市场调节", "printed": 14, "file": "019.jpg" },
+            { "name": "市场体系", "printed": 16, "file": "021.jpg" },
+            { "name": "市场缺陷", "printed": 19, "file": "024.jpg" }
+          ]
+        },
+        {
+          "id": "B2U2S2",
+          "name": "更好发挥政府作用",
+          "printed": [21, 25],
+          "files": ["026.jpg", "030.jpg"],
+          "topics": [
+            { "name": "社会主义市场经济体制的基本特征", "printed": 21, "file": "026.jpg" },
+            { "name": "我国政府的经济职能", "printed": 23, "file": "028.jpg" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "B2U3",
+      "name": "第三课 我国的经济发展",
+      "printed": [32, 43],
+      "files": ["037.jpg", "048.jpg"],
+      "sections": [
+        {
+          "id": "B2U3S1",
+          "name": "贯彻新发展理念",
+          "printed": [32, 37],
+          "files": ["037.jpg", "042.jpg"],
+          "topics": [
+            { "name": "坚持以人民为中心的发展思想", "printed": 32, "file": "037.jpg" },
+            { "name": "坚持创新、协调、绿色、开放、共享发展", "printed": 34, "file": "039.jpg" }
+          ]
+        },
+        {
+          "id": "B2U3S2",
+          "name": "推动高质量发展",
+          "printed": [38, 43],
+          "files": ["043.jpg", "048.jpg"],
+          "topics": [
+            { "name": "全面建设社会主义现代化国家的首要任务", "printed": 38, "file": "043.jpg" },
+            { "name": "构建新发展格局", "printed": 40, "file": "045.jpg" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "B2U4",
+      "name": "第四课 我国的个人收入分配与社会保障",
+      "printed": [44, 55],
+      "files": ["049.jpg", "060.jpg"],
+      "sections": [
+        {
+          "id": "B2U4S1",
+          "name": "我国的个人收入分配",
+          "printed": [44, 48],
+          "files": ["049.jpg", "053.jpg"],
+          "topics": [
+            { "name": "按劳分配为主体 多种分配方式并存", "printed": 44, "file": "049.jpg" },
+            { "name": "完善个人收入分配", "printed": 47, "file": "052.jpg" }
+          ]
+        },
+        {
+          "id": "B2U4S2",
+          "name": "我国的社会保障",
+          "printed": [49, 55],
+          "files": ["054.jpg", "060.jpg"],
+          "topics": [
+            { "name": "多种多样的社会保障", "printed": 49, "file": "054.jpg" },
+            { "name": "完善社会保障体系", "printed": 53, "file": "058.jpg" }
+          ]
+        }
+      ]
+    }
+  ],
+  "inquiries": [
+    {
+      "id": "B2I1",
+      "name": "综合探究 构建高水平社会主义市场经济体制",
+      "printed": [26, 30],
+      "files": ["031.jpg", "035.jpg"]
+    },
+    {
+      "id": "B2I2",
+      "name": "综合探究 践行社会责任 促进社会进步",
+      "printed": [56, 64],
+      "files": ["061.jpg", "069.jpg"]
+    }
+  ]
+}

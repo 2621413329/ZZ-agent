@@ -1,0 +1,20 @@
+{
+  "saved_at": "2026-11-20T19:08:08+08:00",
+  "folder_name": "A04班-吴佳芮",
+  "class_name": "A04班",
+  "teacher_name": "吴佳芮",
+  "output_dir": "C:\\Users\\123456\\Desktop\\错题诊断\\12-错题诊断\\诊断\\A04班-吴佳芮",
+  "kb": "C:\\Users\\123456\\Desktop\\错题诊断\\12-错题诊断\\知识库",
+  "materials": {
+    "questions": "高2024级政治学科第一次阶段性考试.docx",
+    "answers": "高2024级第一次阶段性考试答案.pdf",
+    "scores": "学生答题明细_[行政班][教学班]高三上期第一次阶段性考试10.9-10.10_高三年级思想政治A04班-吴佳芮.xlsx"
+  },
+  "status": "saved",
+  "expect": [
+    "试题集合.docx",
+    "姓名_专项练习.docx",
+    "出卷记录.json",
+    "生成完成.json"
+  ]
+}
