@@ -20,6 +20,7 @@ import json
 import os
 import glob
 import re
+import math
 import random
 from collections import Counter, defaultdict
 
@@ -307,17 +308,23 @@ def set_font(run, name="宋体", size=10.5, bold=False, color=None):
         run.font.color.rgb = color
 
 
-def add_para(doc, text="", size=10.5, bold=False, align=None, space_after=4, name="宋体", color=None):
+def add_para(doc, text="", size=10.5, bold=False, align=None, space_after=4, name="宋体", color=None,
+             space_before=0, line=None):
     p = doc.add_paragraph()
     if align is not None:
         p.alignment = align
     p.paragraph_format.space_after = Pt(space_after)
+    p.paragraph_format.space_before = Pt(space_before)
+    if line is not None:
+        p.paragraph_format.line_spacing = line
     r = p.add_run(text)
     set_font(r, name=name, size=size, bold=bold, color=color)
     return p
 
 
 CIRCS = "①②③④⑤⑥⑦⑧⑨⑩"
+
+ANSWER_LINE_H = 22.0  # 答题横线行高
 
 
 def format_stem(stem):
@@ -359,6 +366,16 @@ def pt_names(pids):
 
 def _new_doc():
     doc = Document()
+    # 模板默认是 1.15 倍行距 + 段后 10pt，会在每行每段间撑出大片空白；改回单倍、段后 0
+    try:
+        dd = doc.styles.element.find(qn("w:docDefaults"))
+        sp = dd.find(qn("w:pPrDefault")).find(qn("w:pPr")).find(qn("w:spacing"))
+        sp.set(qn("w:after"), "0")
+        sp.set(qn("w:before"), "0")
+        sp.set(qn("w:line"), "240")
+        sp.set(qn("w:lineRule"), "auto")
+    except Exception:
+        pass
     for sec in doc.sections:
         sec.top_margin = Cm(1.8)
         sec.bottom_margin = Cm(1.8)
@@ -370,38 +387,41 @@ def _new_doc():
 def _render_header(doc, paper):
     s = paper["student"]
     add_para(doc, "高三政治个性化补弱练习卷", size=15, bold=True,
-             align=WD_ALIGN_PARAGRAPH.CENTER, space_after=2, name="黑体")
+             align=WD_ALIGN_PARAGRAPH.CENTER, space_after=1, name="黑体", line=Pt(18))
     add_para(doc, f"姓名：{s['name']}　　班级：{s['class_name']}", size=10.5,
-             align=WD_ALIGN_PARAGRAPH.CENTER, space_after=2)
+             align=WD_ALIGN_PARAGRAPH.CENTER, space_after=1, line=Pt(13))
     add_para(doc, "（本卷针对你反复失分的薄弱考点组题，共 10 道选择 + 1 道主观题）",
-             size=9, align=WD_ALIGN_PARAGRAPH.CENTER, space_after=8, color=RGBColor(0x88, 0x88, 0x88))
+             size=9, align=WD_ALIGN_PARAGRAPH.CENTER, space_after=4,
+             color=RGBColor(0x88, 0x88, 0x88), line=Pt(11))
 
 
 def _render_questions(doc, paper, with_source=True, answer_space=0):
     """题目部分。with_source 控制是否印【来源】；answer_space>0 时主观题后留空行供书写。"""
-    add_para(doc, "一、选择题（下列各题只有一个选项最符合题意）", size=12, bold=True, space_after=6, name="黑体")
+    add_para(doc, "一、选择题（下列各题只有一个选项最符合题意）", size=12, bold=True, space_after=3, name="黑体", line=Pt(16))
     for i, q in enumerate(paper["objective"], 1):
         src = source_label(q)
-        add_para(doc, f"{i}. {format_stem(q['stem'])}", size=10.5, space_after=2)
+        add_para(doc, f"{i}. {format_stem(q['stem'])}", size=10.5, space_after=0, line=Pt(12))
         opts = q.get("options", {})
         opt_line = "　".join(f"{k}. {v}" for k, v in opts.items() if k in ("A", "B", "C", "D"))
-        add_para(doc, f"　　{opt_line}", size=10.5, space_after=1)
+        add_para(doc, f"　　{opt_line}", size=10.5, space_after=0, line=Pt(12))
         if with_source and src:
-            add_para(doc, f"　【来源】{src}", size=8.5, space_after=6,
-                     color=RGBColor(0x88, 0x88, 0x88))
+            add_para(doc, f"　【来源】{src}", size=8.5, space_after=3,
+                     color=RGBColor(0x88, 0x88, 0x88), line=Pt(11))
 
-    add_para(doc, "二、非选择题", size=12, bold=True, space_after=6, name="黑体")
+    add_para(doc, "二、非选择题", size=12, bold=True, space_after=3, name="黑体", line=Pt(16))
     if paper["subjective"]:
         sub = paper["subjective"]
-        add_para(doc, f"11. {format_stem(sub['stem'])}", size=10.5, space_after=6)
+        add_para(doc, f"11. {format_stem(sub['stem'])}", size=10.5, space_after=2, line=Pt(12))
         ssrc = source_label(sub)
         if with_source and ssrc:
-            add_para(doc, f"　【来源】{ssrc}", size=8.5, space_after=6,
-                     color=RGBColor(0x88, 0x88, 0x88))
+            add_para(doc, f"　【来源】{ssrc}", size=8.5, space_after=3,
+                     color=RGBColor(0x88, 0x88, 0x88), line=Pt(11))
         # 学生版：留书写空间（带横线的答题区）
         for _ in range(answer_space):
             p = doc.add_paragraph()
-            p.paragraph_format.space_after = Pt(10)
+            p.paragraph_format.space_before = Pt(0)
+            p.paragraph_format.space_after = Pt(0)
+            p.paragraph_format.line_spacing = Pt(ANSWER_LINE_H)   # 固定行高，横线等距、不被撑开
             pPr = p._p.get_or_add_pPr()
             pBdr = OxmlElement("w:pBdr")
             bottom = OxmlElement("w:bottom")
@@ -421,51 +441,62 @@ def render_paper_docx(paper, path):
     _render_header(doc, paper)
     _render_questions(doc, paper)
 
-    # ===== 参考答案（另起一页） =====
-    doc.add_page_break()
-    add_para(doc, "参考答案与解析", size=14, bold=True,
-             align=WD_ALIGN_PARAGRAPH.CENTER, space_after=8, name="黑体")
+    # ===== 参考答案（另起一页，用段落属性而不是插入分页符，避免多出一整页空白）=====
+    p_title = add_para(doc, "参考答案与解析", size=14, bold=True,
+                       align=WD_ALIGN_PARAGRAPH.CENTER, space_after=4, name="黑体", line=Pt(17),
+                       space_before=14)
+    # 用上边框当分隔线，不插分页符：题目溢出几行也不会白白多出一整页
+    _pPr = p_title._p.get_or_add_pPr()
+    _bdr = OxmlElement("w:pBdr")
+    _top = OxmlElement("w:top")
+    _top.set(qn("w:val"), "single")
+    _top.set(qn("w:sz"), "6")
+    _top.set(qn("w:space"), "6")
+    _top.set(qn("w:color"), "999999")
+    _bdr.append(_top)
+    _pPr.append(_bdr)
+    p_title.paragraph_format.keep_with_next = True
     add_para(doc, f"姓名：{paper['student']['name']}", size=10.5,
-             align=WD_ALIGN_PARAGRAPH.CENTER, space_after=10)
+             align=WD_ALIGN_PARAGRAPH.CENTER, space_after=6, line=Pt(13))
 
-    add_para(doc, "一、选择题", size=12, bold=True, space_after=4, name="黑体")
+    add_para(doc, "一、选择题", size=12, bold=True, space_after=3, name="黑体", line=Pt(16))
     for i, q in enumerate(paper["objective"], 1):
         rec = paper["answers"].get(q["id"])
         pt = "、".join(pt_names(q.get("point_ids", [])))
         # 首行：题号 + 原卷答案原文的第一行
-        lines = rec["text"].split("\n") if rec else []
+        lines = [ln for ln in (rec["text"].split("\n") if rec else []) if ln.strip()]
         head = lines[0] if lines else f"【答案】{q.get('answer', '')}"
-        add_para(doc, f"{i}. {head}", size=10.5, bold=True, space_after=1)
+        add_para(doc, f"{i}. {head}", size=10.5, bold=True, space_after=0, line=Pt(12))
         # 其余行：原卷解析/详解原文，逐行照排
         for ln in lines[1:]:
-            add_para(doc, f"　　{ln}", size=9.5, space_after=1)
+            add_para(doc, f"　　{ln}", size=9.5, space_after=0, line=Pt(11))
         # 出处与考点
         tail = f"　（考点：{pt}"
         if rec and rec.get("origin"):
             tail += f"｜原卷：{os.path.basename(rec['origin'])}"
         tail += "）"
-        add_para(doc, tail, size=8.5, space_after=6, color=RGBColor(0x88, 0x88, 0x88))
+        add_para(doc, tail, size=8.5, space_after=4, color=RGBColor(0x88, 0x88, 0x88), line=Pt(10))
 
-    add_para(doc, "二、非选择题", size=12, bold=True, space_after=4, name="黑体")
+    add_para(doc, "二、非选择题", size=12, bold=True, space_after=3, name="黑体", line=Pt(16))
     if paper["subjective"]:
         sub = paper["subjective"]
         rec = paper["answers"].get(sub["id"])
-        lines = rec["text"].split("\n") if rec else []
+        lines = [ln for ln in (rec["text"].split("\n") if rec else []) if ln.strip()]
         head = lines[0] if lines else ""
-        add_para(doc, f"11. {head}", size=10.5, bold=True, space_after=1)
+        add_para(doc, f"11. {head}", size=10.5, bold=True, space_after=0, line=Pt(12))
         for ln in lines[1:]:
-            add_para(doc, f"　　{ln}", size=9.5, space_after=1)
+            add_para(doc, f"　　{ln}", size=9.5, space_after=0, line=Pt(11))
         pt = "、".join(pt_names(sub.get("point_ids", [])))
         tail = f"　（考点：{pt}"
         if rec and rec.get("origin"):
             tail += f"｜原卷：{os.path.basename(rec['origin'])}"
         tail += "）"
-        add_para(doc, tail, size=8.5, space_after=6, color=RGBColor(0x88, 0x88, 0x88))
+        add_para(doc, tail, size=8.5, space_after=4, color=RGBColor(0x88, 0x88, 0x88), line=Pt(10))
 
     doc.save(path)
 
 
-def render_student_docx(paper, path, answer_lines=12):
+def render_student_docx(paper, path, answer_lines=16):
     """学生版：纯试题、无答案，主观题后留横线答题区，直接打印给学做。"""
     doc = _new_doc()
     _render_header(doc, paper)
