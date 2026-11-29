@@ -6,12 +6,14 @@
 数据来源：
   - 薄弱考点：数据/学生画像/classes/<班>/<姓名>/profile.json 的 points（跨考累积层）
   - 题目：知识库/question_bank.json（模考 443 题 + 诊断 21 题）
+  - 答案：知识库/答案原文/answers.json（原卷答案原文，由 extract_original_answers.py 抽取）
 
 口径：
   - 只出必修 1-4（B1/B2/B3/B4），排除选择性必修（X1/X2/X3）
   - 薄弱考点优先级：反复未过关(history 中 ≥2 次 level<2) > 单次未过关(current.level<2) > 班级共性薄弱兜底
   - 选择题只取 answer ∈ {A,B,C,D} 的题（排除扫描件无答案题和多选题）
-  - 主观题取有 scoring_points 的题，参考答案 = 采分点清单
+  - 主观题排除开放题（短评/短文/发言提纲/解说词等）；评析类属常规题，保留
+  - 答案一律印原卷原文，不改写、不压缩；原卷无答案的题不进卷
   - 不印分值（老师要求"不要分值"）
 """
 import json
@@ -24,6 +26,7 @@ from collections import Counter, defaultdict
 BASE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 STORE = os.path.join(BASE, "数据", "学生画像")
 BANK = os.path.join(BASE, "知识库", "question_bank.json")
+BANK_ANSWERS = os.path.join(BASE, "知识库", "答案原文", "answers.json")
 KT = os.path.join(BASE, "知识库", "knowledge_tree.json")
 OUT_DIR = os.path.join(BASE, "组卷", "试卷")
 BXS = ("B1", "B2", "B3", "B4")  # 只出必修
@@ -63,6 +66,16 @@ def load_bank():
     return d["questions"]
 
 
+def load_bank_answers():
+    """原卷答案原文缓存：{题目id: {no, text, origin, mode}}。缺文件时返回空（届时会全体缺答案）。"""
+    if not os.path.exists(BANK_ANSWERS):
+        raise SystemExit(
+            f"缺少答案原文缓存：{BANK_ANSWERS}\n"
+            f"请先运行：python 组卷/extract_original_answers.py"
+        )
+    return json.load(open(BANK_ANSWERS, encoding="utf-8"))
+
+
 def is_bx(q):
     """题目是否涉及必修 1-4（任一考点属于 B1-B4）"""
     return any(p and p[:2] in BXS for p in q.get("point_ids", []))
@@ -95,14 +108,19 @@ def is_open_sub(q):
     return bool(OPEN_SUB_PAT.search(stem))
 
 
-def build_bank_index(bank):
-    """构建考点 -> 题目的索引，区分客观/主观。只留可用的必修题。"""
+def build_bank_index(bank, answers):
+    """构建考点 -> 题目的索引，区分客观/主观。只留可用的必修题。
+
+    只有「原卷有答案原文」的题才进索引——答案必须印原卷原文，不自己补写。
+    """
     obj_by_point = defaultdict(list)   # point_id -> [单选择题]
     sub_by_point = defaultdict(list)   # point_id -> [主观题]
 
     for q in bank:
         if not is_bx(q):
             continue
+        if q["id"] not in answers:
+            continue  # 原卷无答案（扫描件/无答案卷），不进卷
         qtype = q.get("type", "")
         if qtype == "单选":
             if q.get("answer") in ("A", "B", "C", "D"):
@@ -232,8 +250,8 @@ def pick_subjective(sub_by_point, weak_pids, used_ids=None):
     return None
 
 
-def build_paper(student, weak, obj_by_point, sub_by_point, fallback_weak):
-    """为一个学生组装一份卷。返回 {student, weak_points, objective[], subjective, notes}。"""
+def build_paper(student, weak, obj_by_point, sub_by_point, fallback_weak, answers):
+    """为一个学生组装一份卷。返回 {student, weak_points, objective[], subjective, answers, notes}。"""
     notes = []
     weak_pids = [w["pid"] for w in weak]
 
@@ -258,11 +276,15 @@ def build_paper(student, weak, obj_by_point, sub_by_point, fallback_weak):
         if not has_obj and not has_sub:
             notes.append(f"考点「{w['name']}」题库暂无可用题，未覆盖")
 
+    # 只带上本卷题目的原卷答案原文
+    used_answers = {q["id"]: answers[q["id"]] for q in obj + ([sub] if sub else []) if q["id"] in answers}
+
     return {
         "student": student,
         "weak": weak,
         "objective": obj,
         "subjective": sub,
+        "answers": used_answers,
         "notes": notes,
     }
 
@@ -351,33 +373,45 @@ def render_paper_docx(paper, path):
 
     add_para(doc, "一、选择题", size=12, bold=True, space_after=4, name="黑体")
     for i, q in enumerate(paper["objective"], 1):
-        ans = q.get("answer", "")
-        line = f"{i}. {ans}"
-        add_para(doc, line, size=10.5, bold=True, space_after=1)
-        # 考点 + 解析
+        rec = paper["answers"].get(q["id"])
         pt = "、".join(pt_names(q.get("point_ids", [])))
-        trap = q.get("trap", "")
-        if trap:
-            add_para(doc, f"　考点：{pt}", size=9, space_after=0, color=RGBColor(0x66, 0x66, 0x66))
-            add_para(doc, f"　解析：{trap}", size=9, space_after=4, color=RGBColor(0x66, 0x66, 0x66))
-        else:
-            add_para(doc, f"　考点：{pt}", size=9, space_after=4, color=RGBColor(0x66, 0x66, 0x66))
+        # 首行：题号 + 原卷答案原文的第一行
+        lines = rec["text"].split("\n") if rec else []
+        head = lines[0] if lines else f"【答案】{q.get('answer', '')}"
+        add_para(doc, f"{i}. {head}", size=10.5, bold=True, space_after=1)
+        # 其余行：原卷解析/详解原文，逐行照排
+        for ln in lines[1:]:
+            add_para(doc, f"　　{ln}", size=9.5, space_after=1)
+        # 出处与考点
+        tail = f"　（考点：{pt}"
+        if rec and rec.get("origin"):
+            tail += f"｜原卷：{os.path.basename(rec['origin'])}"
+        tail += "）"
+        add_para(doc, tail, size=8.5, space_after=6, color=RGBColor(0x88, 0x88, 0x88))
 
     add_para(doc, "二、非选择题", size=12, bold=True, space_after=4, name="黑体")
     if paper["subjective"]:
         sub = paper["subjective"]
-        add_para(doc, "11. 参考答案（采分点）：", size=10.5, bold=True, space_after=2)
-        for sp in sub.get("scoring_points", []):
-            add_para(doc, f"　· {sp.get('point', '')}", size=10.5, space_after=2)
+        rec = paper["answers"].get(sub["id"])
+        lines = rec["text"].split("\n") if rec else []
+        head = lines[0] if lines else ""
+        add_para(doc, f"11. {head}", size=10.5, bold=True, space_after=1)
+        for ln in lines[1:]:
+            add_para(doc, f"　　{ln}", size=9.5, space_after=1)
         pt = "、".join(pt_names(sub.get("point_ids", [])))
-        add_para(doc, f"　考点：{pt}", size=9, space_after=2, color=RGBColor(0x66, 0x66, 0x66))
+        tail = f"　（考点：{pt}"
+        if rec and rec.get("origin"):
+            tail += f"｜原卷：{os.path.basename(rec['origin'])}"
+        tail += "）"
+        add_para(doc, tail, size=8.5, space_after=6, color=RGBColor(0x88, 0x88, 0x88))
 
     doc.save(path)
 
 
 def main():
     bank = load_bank()
-    obj_by_point, sub_by_point = build_bank_index(bank)
+    answers = load_bank_answers()
+    obj_by_point, sub_by_point = build_bank_index(bank, answers)
     students = load_students()
 
     os.makedirs(OUT_DIR, exist_ok=True)
@@ -391,7 +425,7 @@ def main():
     for stu in students:
         weak = weak_points_bx(stu)
         fb = class_fallback.get(stu["class_tag"], [])
-        paper = build_paper(stu, weak, obj_by_point, sub_by_point, fb)
+        paper = build_paper(stu, weak, obj_by_point, sub_by_point, fb, answers)
         # 文件名
         fname = f"{stu['class_tag']}_{stu['name']}_补弱练习.docx"
         fpath = os.path.join(OUT_DIR, fname)
