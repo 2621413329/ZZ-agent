@@ -1,0 +1,75 @@
+{
+  "project": "/Users/jiaruiwu/Desktop/高中政治｜备课资料/🌟06 2026-2027｜高三总复习/12-错题诊断/数据/诊断/一段B07",
+  "work_dir": "/Users/jiaruiwu/Desktop/高中政治｜备课资料/🌟06 2026-2027｜高三总复习/12-错题诊断/数据/诊断/_工程_一段B07",
+  "intake_dir": "/Users/jiaruiwu/Desktop/高中政治｜备课资料/🌟06 2026-2027｜高三总复习/12-错题诊断/数据/诊断/一段B07",
+  "file_count": 3,
+  "files": [
+    {
+      "name": "B07学生小题明细表.xlsx",
+      "ext": ".xlsx",
+      "size_kb": 9.1,
+      "kind": "scores",
+      "ok": true,
+      "sheet_count": 1,
+      "sheets": [
+        {
+          "name": "思想政治",
+          "rows": 1,
+          "cols": 1,
+          "preview": [
+            [
+              "[教学班]高三上期第一次阶段性考试10."
+            ],
+            [
+              "准考证号"
+            ],
+            [
+              "45738559"
+            ],
+            [
+              "45736381"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "第一次阶段性考试答案.pdf",
+      "ext": ".pdf",
+      "size_kb": 564.8,
+      "kind": "answers",
+      "ok": true,
+      "pages": 4,
+      "chars": 5537,
+      "text_extractable": true,
+      "head": "华阳中学&香山中学 2026-2027 学年度上期第一次阶段性考试 高三政治试题解析 1.【答案】A 【详解】①：资本原始积累的核心是通过暴力将劳动者与生产资料分离，产生了大量失去生产资料、只能靠出卖劳 动力维持生存的自由劳动者，正确。②："
+    },
+    {
+      "name": "第一次阶段性考试试题.pdf",
+      "ext": ".pdf",
+      "size_kb": 793.6,
+      "kind": "questions",
+      "ok": true,
+      "pages": 8,
+      "chars": 6698,
+      "text_extractable": true,
+      "head": "试卷第 1页，共 8 页 华阳中学&香山中学 2026- 2027 学年度上期第一次阶段性考试 高三试题 命题人：陈思璇 周美玲 审题人：吴扬 说明：1、全卷总分共 100 分，完成时间 75 分钟； 2、本卷分 I 卷选择题和 II 卷非"
+    }
+  ],
+  "by_kind": {
+    "questions": [
+      "第一次阶段性考试试题.pdf"
+    ],
+    "answers": [
+      "第一次阶段性考试答案.pdf"
+    ],
+    "scores": [
+      "B07学生小题明细表.xlsx"
+    ],
+    "unknown": []
+  },
+  "blocking": [],
+  "warnings": [
+    "B07学生小题明细表.xlsx：最大学表仅 1 行，确认是否为空表"
+  ]
+}

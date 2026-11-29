@@ -1,0 +1,521 @@
+{
+  "meta": {
+    "exam_id": "E2026G3-02",
+    "name": "高三上期第二次阶段性考试（蓉城联考）·思想政治",
+    "date": "2026-11-11",
+    "total_score": 100,
+    "duration_min": 75,
+    "objective_score": 48,
+    "subjective_score": 52,
+    "scope_books": [
+      "B1",
+      "B2",
+      "B3",
+      "B4"
+    ],
+    "scope_note": "本卷为蓉城联考综合卷，覆盖必修1-4。原卷仅有参考答案（扫描件，经OCR），题干由答案反推，个别题考点判定置信度较低，已在分析中标注待核。",
+    "source_files": {
+      "questions": "（缺试题原件，由参考答案反推）",
+      "answers": "蓉城联考答案.pdf（扫描件，OCR提取）",
+      "detail": "政治—小分.xlsx"
+    },
+    "answer_key": {
+      "1": "B",
+      "2": "C",
+      "3": "D",
+      "4": "A",
+      "5": "D",
+      "6": "A",
+      "7": "A",
+      "8": "B",
+      "9": "C",
+      "10": "D",
+      "11": "B",
+      "12": "D",
+      "13": "A",
+      "14": "B",
+      "15": "C",
+      "16": "B"
+    }
+  },
+  "questions": [
+    {
+      "no": 1,
+      "type": "单选",
+      "score": 3,
+      "answer": "B",
+      "module_declared": null,
+      "points": [
+        "B4U7S3P2"
+      ],
+      "ability": "理解",
+      "stem_gist": "伟大长征精神的内涵与时代价值（民族精神）",
+      "trap": "②长征精神不是马克思主义中国化飞跃的标志；③习思想才是建设现代化国家的根本遵循",
+      "error_types": [
+        {
+          "code": "C_CONCEPT",
+          "note": "民族精神与理论成果（指导思想）混同"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "type": "单选",
+      "score": 3,
+      "answer": "C",
+      "module_declared": null,
+      "points": [
+        "B1U2S1P7"
+      ],
+      "ability": "识记",
+      "stem_gist": "新中国成立的历史意义（从封建专制向人民民主的飞跃）",
+      "trap": "①1956年三大改造完成才进入社会主义社会；③十月革命才是社会主义从理论到实践的跨越",
+      "error_types": [
+        {
+          "code": "C_SCOPE",
+          "note": "历史时间节点错位（新中国成立vs社会主义制度确立）"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "type": "单选",
+      "score": 3,
+      "answer": "D",
+      "module_declared": null,
+      "points": [
+        "B3U2S1P3"
+      ],
+      "ability": "理解",
+      "stem_gist": "党员干部树立践行正确政绩观、为民造福、真抓实干",
+      "trap": "①政绩观应实事求是，非标新立异；③材料未体现传承红色基因",
+      "error_types": [
+        {
+          "code": "C_MATERIAL",
+          "note": "选项脱离材料（红色基因未涉及）"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "type": "单选",
+      "score": 3,
+      "answer": "A",
+      "module_declared": null,
+      "points": [
+        "B2U3S1P4",
+        "B2U3S1P6"
+      ],
+      "ability": "理解",
+      "stem_gist": "天府粮仓：科技装备支撑与农业绿色可持续发展",
+      "trap": "③我国尚未基本实现农业现代化；④材料未体现城乡融合",
+      "error_types": [
+        {
+          "code": "C_SCOPE",
+          "note": "\"已实现\"与\"尚未实现\"混淆；材料未体现项误选"
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "type": "单选",
+      "score": 3,
+      "answer": "D",
+      "module_declared": null,
+      "points": [
+        "B2U1S2P1",
+        "B2U3S2P2"
+      ],
+      "ability": "理解",
+      "stem_gist": "央企加大战略性新兴产业投资、专业化整合，培育新质生产力、优化国有经济布局",
+      "trap": "①目的不是单纯扩大规模逐利；③未体现各类资本融合、公有制实现形式创新",
+      "error_types": [
+        {
+          "code": "C_MATERIAL",
+          "note": "把国企重组等同于混合所有制/公有制实现形式创新"
+        }
+      ]
+    },
+    {
+      "no": 6,
+      "type": "单选",
+      "score": 3,
+      "answer": "A",
+      "module_declared": null,
+      "points": [
+        "B2U2S1P6"
+      ],
+      "ability": "理解",
+      "stem_gist": "数据要素市场化改革，推动数据要素流动、释放数据要素价值",
+      "trap": "②不能直接降低企业制度性成本；④管住一级公共数据是为供给安全，非完善基本公共服务",
+      "error_types": [
+        {
+          "code": "C_CHAIN",
+          "note": "政策到结果的传导断链"
+        }
+      ]
+    },
+    {
+      "no": 7,
+      "type": "单选",
+      "score": 3,
+      "answer": "A",
+      "module_declared": null,
+      "points": [
+        "B2U3S2P7"
+      ],
+      "ability": "理解",
+      "stem_gist": "AI与产业深度融合赋能产业焕新",
+      "trap": "③大数据杀熟是不正当市场行为；④社区医院用AI是民生事业非产业焕新",
+      "error_types": [
+        {
+          "code": "C_TARGET",
+          "note": "政策/现象对象错配（民生vs产业）"
+        }
+      ]
+    },
+    {
+      "no": 8,
+      "type": "单选",
+      "score": 3,
+      "answer": "B",
+      "module_declared": null,
+      "points": [
+        "B2U2S2P1",
+        "B2U2S2P4"
+      ],
+      "ability": "分析",
+      "stem_gist": "降准降息释放流动性降低融资成本、保障性住房再贷款，货币政策的传导",
+      "trap": "②贷款贴息不推高房价；③再贷款是货币政策非财政支出",
+      "error_types": [
+        {
+          "code": "C_CONCEPT",
+          "note": "货币政策与财政政策工具混淆"
+        }
+      ]
+    },
+    {
+      "no": 9,
+      "type": "单选",
+      "score": 3,
+      "answer": "C",
+      "module_declared": null,
+      "points": [
+        "B2U4S2P3",
+        "B2U4S2P1"
+      ],
+      "ability": "理解",
+      "stem_gist": "长护险属社会保险、差异化支付体现权责对等，多元护理模式丰富保障渠道",
+      "trap": "①长护险是社会保险非社会救助；④护理补贴不属于工资性收入",
+      "error_types": [
+        {
+          "code": "C_CONCEPT",
+          "note": "社会保险与社会救助混淆；收入类型误判"
+        }
+      ]
+    },
+    {
+      "no": 10,
+      "type": "单选",
+      "score": 3,
+      "answer": "D",
+      "module_declared": null,
+      "points": [
+        "B2U4S1P6",
+        "B3U6S3P2"
+      ],
+      "ability": "理解",
+      "stem_gist": "把组织建在产业链上、\"保底+分红\"机制，保障村民增收共享发展成果",
+      "trap": "①材料重点非基层自治方向引领；②未体现民主决策",
+      "error_types": [
+        {
+          "code": "C_MATERIAL",
+          "note": "选项脱离材料（民主决策未体现）"
+        }
+      ]
+    },
+    {
+      "no": 11,
+      "type": "单选",
+      "score": 3,
+      "answer": "B",
+      "module_declared": null,
+      "points": [
+        "B3U3S2P1",
+        "B3U3S1P4"
+      ],
+      "ability": "理解",
+      "stem_gist": "党的自我革命破解大党独有难题，以自我革命引领社会革命",
+      "trap": "②党建以政治建设为统领非纪律建设；③党建着力点是调动全党积极性创造性",
+      "error_types": [
+        {
+          "code": "C_CONCEPT",
+          "note": "党的建设统领/着力点记忆错"
+        }
+      ]
+    },
+    {
+      "no": 12,
+      "type": "单选",
+      "score": 3,
+      "answer": "D",
+      "module_declared": null,
+      "points": [
+        "B3U9S1P1",
+        "B3U4S1P1"
+      ],
+      "ability": "理解",
+      "stem_gist": "基层立法联系点搭建议民意通立法机关的桥梁，全过程人民民主生动实践",
+      "trap": "①公民权利由宪法法律规定不能\"拓宽\"；②基层立法联系点不是专门协商机构（人民政协才是）",
+      "error_types": [
+        {
+          "code": "C_SUBJECT",
+          "note": "基层立法联系点与人民政协职能主体错位"
+        }
+      ]
+    },
+    {
+      "no": 13,
+      "type": "单选",
+      "score": 3,
+      "answer": "A",
+      "module_declared": null,
+      "points": [
+        "B3U5S1P4"
+      ],
+      "ability": "理解",
+      "stem_gist": "人大代表实地调研收集民生诉求提建议，密切联系群众、依法履职",
+      "trap": "③未涉及质询权；④提案权须经法定程序提交议案",
+      "error_types": [
+        {
+          "code": "C_CONCEPT",
+          "note": "人大代表各项职权（提案权/质询权）区分"
+        }
+      ]
+    },
+    {
+      "no": 14,
+      "type": "单选",
+      "score": 3,
+      "answer": "B",
+      "module_declared": null,
+      "points": [
+        "B3U6S1P5",
+        "B3U6S1P4"
+      ],
+      "ability": "理解",
+      "stem_gist": "全国政协调研汇集意见形成提案、履行参政议政职能、协商民主优势",
+      "trap": "②政协无决策权；③参政权是民主党派的权利非政协职权",
+      "error_types": [
+        {
+          "code": "C_SUBJECT",
+          "note": "政协与民主党派、决策权与参政议政权错位"
+        }
+      ]
+    },
+    {
+      "no": 15,
+      "type": "单选",
+      "score": 3,
+      "answer": "C",
+      "module_declared": null,
+      "points": [
+        "B3U8S2P2"
+      ],
+      "ability": "理解",
+      "stem_gist": "\"川渝通办\"打破区域壁垒、优化政府治理方式、提升政务服务效能",
+      "trap": "①未涉及自由裁量权；④侧重跨区域协同非政务公开",
+      "error_types": [
+        {
+          "code": "C_MATERIAL",
+          "note": "选项脱离材料（自由裁量权/政务公开未体现）"
+        }
+      ]
+    },
+    {
+      "no": 16,
+      "type": "单选",
+      "score": 3,
+      "answer": "B",
+      "module_declared": null,
+      "points": [
+        "B3U9S3P1",
+        "B3U5S2P1"
+      ],
+      "ability": "理解",
+      "stem_gist": "检察院制发检察建议、法律监督机关独立行使检察权、督促政府依法履职",
+      "trap": "②行政机关对人大负责不对检察机关负责；③检察院是司法机关非立法机关",
+      "error_types": [
+        {
+          "code": "C_SUBJECT",
+          "note": "检察机关与立法机关、监督对象错位"
+        }
+      ]
+    },
+    {
+      "no": 17,
+      "type": "主观",
+      "score": 10,
+      "answer": null,
+      "module_declared": "政治与法治",
+      "points": [
+        "B3U3S1P1",
+        "B3U3S2P1",
+        "B3U8S2P3"
+      ],
+      "ability": "综合运用",
+      "stem_gist": "党的监督对推动生态文明建设决策部署落地见效的作用",
+      "scoring_points": [
+        {
+          "point": "坚持党的政治领导、维护党中央权威，为绿色转型决策执行提供根本保证",
+          "score": 4
+        },
+        {
+          "point": "发挥党内监督专责机关作用，压实生态保护责任，形成监督闭环",
+          "score": 3
+        },
+        {
+          "point": "聚焦生态环境执法关键环节靶向监督，督促依法履职、推动决策落地",
+          "score": 3
+        }
+      ]
+    },
+    {
+      "no": 18,
+      "type": "主观",
+      "score": 10,
+      "answer": null,
+      "module_declared": "经济与社会",
+      "points": [
+        "B2U2S2P1",
+        "B2U3S1P6"
+      ],
+      "ability": "综合运用",
+      "stem_gist": "如何健全生态产品价值实现机制、推动生态优势转化为经济优势",
+      "scoring_points": [
+        {
+          "point": "完善生态产品价值核算机制，明确生态资源价值，为开发交易变现提供依据",
+          "score": 3
+        },
+        {
+          "point": "创新绿色信贷产品，运用市场机制推动山林资源流转，拓宽价值实现渠道",
+          "score": 3
+        },
+        {
+          "point": "扩大林下经济规模，发展绿色经济新业态，延伸生态产业链",
+          "score": 4
+        }
+      ]
+    },
+    {
+      "no": 19,
+      "type": "主观",
+      "score": 10,
+      "answer": null,
+      "module_declared": "政治与法治",
+      "points": [
+        "B3U3S1P1",
+        "B3U5S1P4",
+        "B3U4S1P1"
+      ],
+      "ability": "综合运用",
+      "stem_gist": "城口县\"事点办\"闭环机制如何体现全过程人民民主",
+      "scoring_points": [
+        {
+          "point": "发挥党总揽全局、协调各方的领导核心作用，为全过程人民民主提供根本保证",
+          "score": 2
+        },
+        {
+          "point": "发挥人大街道工委和人大代表作用，拓宽民意表达渠道，坚持民主协商、民主决策",
+          "score": 3
+        },
+        {
+          "point": "完善决策落实机制、明确责任主体，推动民主决策结果落地见效、回应群众诉求",
+          "score": 3
+        },
+        {
+          "point": "发挥人大代表民主监督作用，形成\"收集—办理—反馈\"民主闭环，保障人民当家作主",
+          "score": 2
+        }
+      ]
+    },
+    {
+      "no": 20,
+      "type": "主观",
+      "score": 10,
+      "answer": null,
+      "module_declared": "政治与法治",
+      "points": [
+        "B3U8S2P2",
+        "B3U8S2P3"
+      ],
+      "ability": "综合运用",
+      "stem_gist": "成都市\"一码检查\"改革对建设法治政府的意义",
+      "scoring_points": [
+        {
+          "point": "规范行政执法流程，执法全程留痕、可追溯、可监督，建设公开公正的法治政府",
+          "score": 3
+        },
+        {
+          "point": "打造智能高效政府，减少对企业正常经营的干扰，优化法治化营商环境",
+          "score": 4
+        },
+        {
+          "point": "落实\"首违不罚\"，彰显执法温度，建设人民满意的法治政府",
+          "score": 3
+        }
+      ]
+    },
+    {
+      "no": 21,
+      "type": "主观",
+      "score": 6,
+      "answer": null,
+      "module_declared": "经济与社会",
+      "points": [
+        "B2U2S2P1",
+        "B2U2S1P4",
+        "B2U3S2P7"
+      ],
+      "ability": "综合运用",
+      "stem_gist": "分析成都工业机器人产业快速发展的原因",
+      "scoring_points": [
+        {
+          "point": "政府出台行动方案、政策引导，用地资金人才支持",
+          "score": 2
+        },
+        {
+          "point": "制造业体系完备、产业链配套齐全，产学研协同攻关",
+          "score": 2
+        },
+        {
+          "point": "应用场景广泛、市场需求旺盛，拉动产业发展",
+          "score": 2
+        }
+      ]
+    },
+    {
+      "no": 22,
+      "type": "主观",
+      "score": 6,
+      "answer": null,
+      "module_declared": "经济与社会",
+      "points": [
+        "B2U2S2P5",
+        "B2U3S2P2"
+      ],
+      "ability": "综合运用",
+      "stem_gist": "以研究性学习成员身份向市政府建言制造业\"智改数转\"",
+      "scoring_points": [
+        {
+          "point": "政府财政补贴、专项基金、完善人才引育、健全数据安全和劳动者权益保障制度",
+          "score": 3
+        },
+        {
+          "point": "有效市场与有为政府协同发力，加快形成新质生产力、推动高质量发展",
+          "score": 3
+        }
+      ]
+    }
+  ]
+}

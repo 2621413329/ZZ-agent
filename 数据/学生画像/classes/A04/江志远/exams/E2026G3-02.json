@@ -1,0 +1,881 @@
+{
+  "exam_id": "E2026G3-02",
+  "exam_name": "高三上期第二次阶段性考试（蓉城联考）·思想政治",
+  "date": "2026-11-11",
+  "total": 60,
+  "objective_score": 39,
+  "subjective": {
+    "17": 6,
+    "18": 1,
+    "19": 2,
+    "20": 5,
+    "21": 3,
+    "22": 4
+  },
+  "points": [
+    {
+      "point_id": "B2U2S1P6",
+      "point_name": "统一开放、竞争有序的市场体系",
+      "book": "必修2 经济与社会",
+      "unit": "第二课 我国的社会主义市场经济体制",
+      "section": "第一框 充分发挥市场在资源配置中的决定性作用",
+      "rate": 0.0,
+      "level": 0,
+      "level_label": "未掌握",
+      "questions": [
+        6
+      ],
+      "evidence_count": 1,
+      "evidence_type": "客观题",
+      "keywords": [
+        "统一开放",
+        "竞争有序",
+        "全国统一大市场",
+        "高标准市场体系",
+        "市场准入",
+        "社会信用",
+        "市场退出"
+      ],
+      "error_types": []
+    },
+    {
+      "point_id": "B3U6S1P5",
+      "point_name": "人民政协的主题与职能",
+      "book": "必修3 政治与法治",
+      "unit": "第六课 我国的基本政治制度",
+      "section": "第一框 中国共产党领导的多党合作和政治协商制度",
+      "rate": 0.0,
+      "level": 0,
+      "level_label": "未掌握",
+      "questions": [
+        14
+      ],
+      "evidence_count": 1,
+      "evidence_type": "客观题",
+      "keywords": [
+        "团结和民主",
+        "政治协商",
+        "民主监督",
+        "参政议政",
+        "决策之前和决策实施之中"
+      ],
+      "error_types": []
+    },
+    {
+      "point_id": "B3U6S1P4",
+      "point_name": "人民政协的性质",
+      "book": "必修3 政治与法治",
+      "unit": "第六课 我国的基本政治制度",
+      "section": "第一框 中国共产党领导的多党合作和政治协商制度",
+      "rate": 0.0,
+      "level": 0,
+      "level_label": "未掌握",
+      "questions": [
+        14
+      ],
+      "evidence_count": 1,
+      "evidence_type": "客观题",
+      "keywords": [
+        "人民政协",
+        "爱国统一战线",
+        "专门协商机构",
+        "两会",
+        "界别"
+      ],
+      "error_types": []
+    },
+    {
+      "point_id": "B2U3S2P7",
+      "point_name": "实体经济与现代化产业体系",
+      "book": "必修2 经济与社会",
+      "unit": "第三课 我国的经济发展",
+      "section": "第二框 推动高质量发展",
+      "rate": 0.25,
+      "level": 0,
+      "level_label": "未掌握",
+      "questions": [
+        7,
+        21
+      ],
+      "evidence_count": 2,
+      "evidence_type": "客观+主观",
+      "keywords": [
+        "实体经济",
+        "着力点",
+        "先进制造业",
+        "现代化产业体系",
+        "制造强国"
+      ],
+      "error_types": []
+    },
+    {
+      "point_id": "B3U3S1P1",
+      "point_name": "党的领导地位与领导方式（科学执政、民主执政、依法执政）",
+      "book": "必修3 政治与法治",
+      "unit": "第三课 坚持和加强党的全面领导",
+      "section": "第一框 坚持党的领导",
+      "rate": 0.4,
+      "level": 0,
+      "level_label": "未掌握",
+      "questions": [
+        17,
+        19
+      ],
+      "evidence_count": 2,
+      "evidence_type": "主观题",
+      "keywords": [
+        "党的领导",
+        "科学执政",
+        "总揽全局",
+        "协调各方",
+        "根本保证"
+      ],
+      "error_types": [
+        "主体错位：把党的领导等同于国家机关职能",
+        "执政方式混淆"
+      ]
+    },
+    {
+      "point_id": "B2U2S1P4",
+      "point_name": "价格、供求、竞争机制",
+      "book": "必修2 经济与社会",
+      "unit": "第二课 我国的社会主义市场经济体制",
+      "section": "第一框 充分发挥市场在资源配置中的决定性作用",
+      "rate": 0.5,
+      "level": 1,
+      "level_label": "薄弱",
+      "questions": [
+        21
+      ],
+      "evidence_count": 1,
+      "evidence_type": "主观题",
+      "keywords": [
+        "看不见的手",
+        "价格",
+        "供求",
+        "竞争",
+        "一般规律",
+        "优胜劣汰"
+      ],
+      "error_types": []
+    },
+    {
+      "point_id": "B2U2S2P1",
+      "point_name": "政府经济职能与宏观调控（市场监管、公共服务、财政政策）",
+      "book": "必修2 经济与社会",
+      "unit": "第二课 我国的社会主义市场经济体制",
+      "section": "第二框 更好发挥政府作用",
+      "rate": 0.533,
+      "level": 1,
+      "level_label": "薄弱",
+      "questions": [
+        8,
+        18,
+        21
+      ],
+      "evidence_count": 3,
+      "evidence_type": "客观+主观",
+      "keywords": [
+        "经济职能",
+        "发展规划",
+        "产业政策",
+        "区域政策",
+        "市场监管",
+        "公共服务",
+        "宏观调控",
+        "准入标准"
+      ],
+      "error_types": [
+        "传导断链：政策→结果的中间环节缺失",
+        "手段与目标错配"
+      ]
+    },
+    {
+      "point_id": "B2U3S1P6",
+      "point_name": "绿色发展",
+      "book": "必修2 经济与社会",
+      "unit": "第三课 我国的经济发展",
+      "section": "第一框 贯彻新发展理念",
+      "rate": 0.55,
+      "level": 1,
+      "level_label": "薄弱",
+      "questions": [
+        4,
+        18
+      ],
+      "evidence_count": 2,
+      "evidence_type": "客观+主观",
+      "keywords": [
+        "人与自然是生命共同体",
+        "绿水青山就是金山银山",
+        "节约优先",
+        "保护优先",
+        "自然恢复为主",
+        "可持续发展"
+      ],
+      "error_types": []
+    },
+    {
+      "point_id": "B3U8S2P3",
+      "point_name": "建设法治政府",
+      "book": "必修3 政治与法治",
+      "unit": "第八课 法治中国建设",
+      "section": "第二框 法治政府",
+      "rate": 0.55,
+      "level": 1,
+      "level_label": "薄弱",
+      "questions": [
+        17,
+        20
+      ],
+      "evidence_count": 2,
+      "evidence_type": "主观题",
+      "keywords": [
+        "法治轨道",
+        "法治思维",
+        "严格规范公正文明执法",
+        "善政"
+      ],
+      "error_types": []
+    },
+    {
+      "point_id": "B3U4S1P1",
+      "point_name": "全过程人民民主",
+      "book": "必修3 政治与法治",
+      "unit": "第四课 人民民主专政的社会主义国家",
+      "section": "第一框 人民民主专政的本质：人民当家作主",
+      "rate": 0.6,
+      "level": 1,
+      "level_label": "薄弱",
+      "questions": [
+        12,
+        19
+      ],
+      "evidence_count": 2,
+      "evidence_type": "客观+主观",
+      "keywords": [
+        "全过程人民民主",
+        "人民当家作主",
+        "协商民主",
+        "民主实践"
+      ],
+      "error_types": [
+        "概念空泛：只贴标签不作分析"
+      ]
+    },
+    {
+      "point_id": "B3U5S1P4",
+      "point_name": "人大代表的产生与职责",
+      "book": "必修3 政治与法治",
+      "unit": "第五课 我国的根本政治制度",
+      "section": "第一框 人民代表大会：我国的国家权力机关",
+      "rate": 0.6,
+      "level": 1,
+      "level_label": "薄弱",
+      "questions": [
+        13,
+        19
+      ],
+      "evidence_count": 2,
+      "evidence_type": "客观+主观",
+      "keywords": [
+        "直接选举",
+        "间接选举",
+        "提案权",
+        "质询权",
+        "桥梁"
+      ],
+      "error_types": []
+    },
+    {
+      "point_id": "B2U2S2P5",
+      "point_name": "有效市场和有为政府",
+      "book": "必修2 经济与社会",
+      "unit": "第二课 我国的社会主义市场经济体制",
+      "section": "第二框 更好发挥政府作用",
+      "rate": 0.667,
+      "level": 1,
+      "level_label": "薄弱",
+      "questions": [
+        22
+      ],
+      "evidence_count": 1,
+      "evidence_type": "主观题",
+      "keywords": [
+        "高水平社会主义市场经济体制",
+        "有效市场",
+        "有为政府",
+        "经营主体活力"
+      ],
+      "error_types": []
+    },
+    {
+      "point_id": "B3U8S2P2",
+      "point_name": "公开公正、智能高效、廉洁诚信、人民满意",
+      "book": "必修3 政治与法治",
+      "unit": "第八课 法治中国建设",
+      "section": "第二框 法治政府",
+      "rate": 0.75,
+      "level": 1,
+      "level_label": "薄弱",
+      "questions": [
+        15,
+        20
+      ],
+      "evidence_count": 2,
+      "evidence_type": "客观+主观",
+      "keywords": [
+        "公开公正",
+        "智能高效",
+        "廉洁诚信",
+        "人民满意",
+        "政务公开"
+      ],
+      "error_types": []
+    },
+    {
+      "point_id": "B3U3S2P1",
+      "point_name": "全面从严治党（作风建设、小事小节、抓早抓小）",
+      "book": "必修3 政治与法治",
+      "unit": "第三课 坚持和加强党的全面领导",
+      "section": "第二框 巩固党的长期执政地位",
+      "rate": 0.8,
+      "level": 2,
+      "level_label": "掌握",
+      "questions": [
+        11,
+        17
+      ],
+      "evidence_count": 2,
+      "evidence_type": "客观+主观",
+      "keywords": [
+        "全面从严治党",
+        "作风建设",
+        "中央八项规定",
+        "抓早抓小",
+        "关键少数"
+      ],
+      "error_types": [
+        "指向偏移：把作风要求答成监督体系",
+        "层级混淆：整体推进当具体小节"
+      ]
+    },
+    {
+      "point_id": "B2U3S2P2",
+      "point_name": "新质生产力",
+      "book": "必修2 经济与社会",
+      "unit": "第三课 我国的经济发展",
+      "section": "第二框 推动高质量发展",
+      "rate": 0.833,
+      "level": 2,
+      "level_label": "掌握",
+      "questions": [
+        5,
+        22
+      ],
+      "evidence_count": 2,
+      "evidence_type": "客观+主观",
+      "keywords": [
+        "新质生产力",
+        "高科技",
+        "高效能",
+        "高质量",
+        "全要素生产率",
+        "质优",
+        "先进生产力"
+      ],
+      "error_types": []
+    },
+    {
+      "point_id": "B4U7S3P2",
+      "point_name": "中华民族精神的内涵",
+      "book": "必修4 哲学与文化",
+      "unit": "第七课 继承发展中华优秀传统文化",
+      "section": "第三框 弘扬中华优秀传统文化与民族精神",
+      "rate": 1.0,
+      "level": 2,
+      "level_label": "掌握",
+      "questions": [
+        1
+      ],
+      "evidence_count": 1,
+      "evidence_type": "客观题",
+      "keywords": [
+        "爱国主义",
+        "团结统一",
+        "爱好和平",
+        "勤劳勇敢",
+        "自强不息",
+        "伟大创造精神",
+        "伟大奋斗精神",
+        "伟大团结精神",
+        "伟大梦想精神"
+      ],
+      "error_types": []
+    },
+    {
+      "point_id": "B1U2S1P7",
+      "point_name": "中华人民共和国成立的历史意义",
+      "book": "必修1 中国特色社会主义",
+      "unit": "第二课 只有社会主义才能救中国",
+      "section": "第一框 新民主主义革命的胜利",
+      "rate": 1.0,
+      "level": 2,
+      "level_label": "掌握",
+      "questions": [
+        2
+      ],
+      "evidence_count": 1,
+      "evidence_type": "客观题",
+      "keywords": [
+        "中华人民共和国",
+        "半殖民地半封建社会",
+        "人民民主",
+        "不平等条约",
+        "伟大飞跃",
+        "过渡前提",
+        "东方战线"
+      ],
+      "error_types": [
+        "把新中国成立等同于确立社会主义制度"
+      ]
+    },
+    {
+      "point_id": "B3U2S1P3",
+      "point_name": "根本立场、根本宗旨与三个务必",
+      "book": "必修3 政治与法治",
+      "unit": "第二课 中国共产党的先进性",
+      "section": "第一框 始终坚持以人民为中心",
+      "rate": 1.0,
+      "level": 2,
+      "level_label": "掌握",
+      "questions": [
+        3
+      ],
+      "evidence_count": 1,
+      "evidence_type": "客观题",
+      "keywords": [
+        "根本立场",
+        "根本宗旨",
+        "没有任何自己特殊的利益",
+        "三个务必",
+        "权为民所用"
+      ],
+      "error_types": []
+    },
+    {
+      "point_id": "B2U3S1P4",
+      "point_name": "创新发展",
+      "book": "必修2 经济与社会",
+      "unit": "第三课 我国的经济发展",
+      "section": "第一框 贯彻新发展理念",
+      "rate": 1.0,
+      "level": 2,
+      "level_label": "掌握",
+      "questions": [
+        4
+      ],
+      "evidence_count": 1,
+      "evidence_type": "客观题",
+      "keywords": [
+        "第一动力",
+        "核心地位",
+        "教育",
+        "科技是第一生产力",
+        "人才是第一资源",
+        "创新是第一动力"
+      ],
+      "error_types": []
+    },
+    {
+      "point_id": "B2U1S2P1",
+      "point_name": "国有企业改革与国有经济布局优化（重组、混合所有制辨析）",
+      "book": "必修2 经济与社会",
+      "unit": "第一课 我国的生产资料所有制",
+      "section": "第二框 坚持“两个毫不动摇”",
+      "rate": 1.0,
+      "level": 2,
+      "level_label": "掌握",
+      "questions": [
+        5
+      ],
+      "evidence_count": 1,
+      "evidence_type": "客观题",
+      "keywords": [
+        "布局优化",
+        "结构调整",
+        "战略性重组",
+        "专业化整合",
+        "国资国企改革",
+        "做强做优做大",
+        "核心功能",
+        "核心竞争力",
+        "混合所有制"
+      ],
+      "error_types": [
+        "性质误判：国企间重组≠混合所有制",
+        "偷换概念：内部整合说成所有制完善"
+      ]
+    },
+    {
+      "point_id": "B2U2S2P4",
+      "point_name": "宏观调控的目标、任务与手段",
+      "book": "必修2 经济与社会",
+      "unit": "第二课 我国的社会主义市场经济体制",
+      "section": "第二框 更好发挥政府作用",
+      "rate": 1.0,
+      "level": 2,
+      "level_label": "掌握",
+      "questions": [
+        8
+      ],
+      "evidence_count": 1,
+      "evidence_type": "客观题",
+      "keywords": [
+        "经济总量",
+        "经济增长",
+        "增加就业",
+        "稳定物价",
+        "国际收支平衡",
+        "总量平衡",
+        "财政政策",
+        "货币政策",
+        "公开市场业务",
+        "存款准备金"
+      ],
+      "error_types": []
+    },
+    {
+      "point_id": "B2U4S2P3",
+      "point_name": "社会保障体系的构成",
+      "book": "必修2 经济与社会",
+      "unit": "第四课 我国的个人收入分配与社会保障",
+      "section": "第二框 我国的社会保障",
+      "rate": 1.0,
+      "level": 2,
+      "level_label": "掌握",
+      "questions": [
+        9
+      ],
+      "evidence_count": 1,
+      "evidence_type": "客观题",
+      "keywords": [
+        "社会保险",
+        "社会救助",
+        "社会福利",
+        "社会优抚",
+        "社会保障体系"
+      ],
+      "error_types": []
+    },
+    {
+      "point_id": "B2U4S2P1",
+      "point_name": "社会保障体系（社会保险的核心地位与多层次）",
+      "book": "必修2 经济与社会",
+      "unit": "第四课 我国的个人收入分配与社会保障",
+      "section": "第二框 我国的社会保障",
+      "rate": 1.0,
+      "level": 2,
+      "level_label": "掌握",
+      "questions": [
+        9
+      ],
+      "evidence_count": 1,
+      "evidence_type": "客观题",
+      "keywords": [
+        "社会保险",
+        "核心",
+        "三方筹资",
+        "基本养老保险",
+        "基本医疗保险",
+        "工伤保险",
+        "失业保险",
+        "生育保险",
+        "企业年金",
+        "多层次",
+        "补充养老保险"
+      ],
+      "error_types": [
+        "地位混淆：补充保险当最主要形式",
+        "目的偷换：保值增值说成制度宗旨"
+      ]
+    },
+    {
+      "point_id": "B2U4S1P6",
+      "point_name": "生产要素按贡献参与分配",
+      "book": "必修2 经济与社会",
+      "unit": "第四课 我国的个人收入分配与社会保障",
+      "section": "第一框 我国的个人收入分配",
+      "rate": 1.0,
+      "level": 2,
+      "level_label": "掌握",
+      "questions": [
+        10
+      ],
+      "evidence_count": 1,
+      "evidence_type": "客观题",
+      "keywords": [
+        "按要素分配",
+        "劳动",
+        "资本",
+        "土地",
+        "知识",
+        "技术",
+        "管理",
+        "数据"
+      ],
+      "error_types": []
+    },
+    {
+      "point_id": "B3U6S3P2",
+      "point_name": "基层治理现代化（自治、法治、德治相结合）",
+      "book": "必修3 政治与法治",
+      "unit": "第六课 我国的基本政治制度",
+      "section": "第三框 基层群众自治制度",
+      "rate": 1.0,
+      "level": 2,
+      "level_label": "掌握",
+      "questions": [
+        10
+      ],
+      "evidence_count": 1,
+      "evidence_type": "客观题",
+      "keywords": [
+        "共建共治共享",
+        "自治法治德治",
+        "治理效能",
+        "基层治理"
+      ],
+      "error_types": [
+        "层次单一：只答自治不答法治德治"
+      ]
+    },
+    {
+      "point_id": "B3U3S1P4",
+      "point_name": "解决大党独有难题",
+      "book": "必修3 政治与法治",
+      "unit": "第三课 坚持和加强党的全面领导",
+      "section": "第一框 坚持党的领导",
+      "rate": 1.0,
+      "level": 2,
+      "level_label": "掌握",
+      "questions": [
+        11
+      ],
+      "evidence_count": 1,
+      "evidence_type": "客观题",
+      "keywords": [
+        "大党独有难题",
+        "高素质干部队伍",
+        "正风肃纪",
+        "反腐败"
+      ],
+      "error_types": []
+    },
+    {
+      "point_id": "B3U9S1P1",
+      "point_name": "科学立法（立法权限、立法质量、地方立法）",
+      "book": "必修3 政治与法治",
+      "unit": "第九课 全面推进依法治国的基本要求",
+      "section": "第一框 科学立法",
+      "rate": 1.0,
+      "level": 2,
+      "level_label": "掌握",
+      "questions": [
+        12
+      ],
+      "evidence_count": 1,
+      "evidence_type": "客观题",
+      "keywords": [
+        "科学立法",
+        "立法权",
+        "地方性法规",
+        "立法质量",
+        "可操作性"
+      ],
+      "error_types": [
+        "命题真伪：\"下移立法权\"是伪命题",
+        "偷换：细化国家法律≠地方立法定位"
+      ]
+    },
+    {
+      "point_id": "B3U9S3P1",
+      "point_name": "公正司法的内涵",
+      "book": "必修3 政治与法治",
+      "unit": "第九课 全面推进依法治国的基本要求",
+      "section": "第三框 公正司法",
+      "rate": 1.0,
+      "level": 2,
+      "level_label": "掌握",
+      "questions": [
+        16
+      ],
+      "evidence_count": 1,
+      "evidence_type": "客观题",
+      "keywords": [
+        "公正司法",
+        "最后一道防线",
+        "程序公正",
+        "结果公正"
+      ],
+      "error_types": []
+    },
+    {
+      "point_id": "B3U5S2P1",
+      "point_name": "民主集中制原则（人大与其他国家机关的关系）",
+      "book": "必修3 政治与法治",
+      "unit": "第五课 我国的根本政治制度",
+      "section": "第二框 人民代表大会制度：我国的根本政治制度",
+      "rate": 1.0,
+      "level": 2,
+      "level_label": "掌握",
+      "questions": [
+        16
+      ],
+      "evidence_count": 1,
+      "evidence_type": "客观题",
+      "keywords": [
+        "民主集中制",
+        "对人大负责",
+        "受人大监督",
+        "国家权力机关"
+      ],
+      "error_types": [
+        "主体错位：把党的领导力量说成人大",
+        "原则与职权混淆"
+      ]
+    }
+  ],
+  "wrong_list": [
+    {
+      "no": 6,
+      "type": "单选",
+      "score": 3,
+      "answer": "A",
+      "student_answer": "C",
+      "got": null,
+      "rate": 0.0,
+      "points": [
+        "B2U2S1P6"
+      ],
+      "trap": "②不能直接降低企业制度性成本；④管住一级公共数据是为供给安全，非完善基本公共服务"
+    },
+    {
+      "no": 7,
+      "type": "单选",
+      "score": 3,
+      "answer": "A",
+      "student_answer": "C",
+      "got": null,
+      "rate": 0.0,
+      "points": [
+        "B2U3S2P7"
+      ],
+      "trap": "③大数据杀熟是不正当市场行为；④社区医院用AI是民生事业非产业焕新"
+    },
+    {
+      "no": 14,
+      "type": "单选",
+      "score": 3,
+      "answer": "B",
+      "student_answer": "D",
+      "got": null,
+      "rate": 0.0,
+      "points": [
+        "B3U6S1P5",
+        "B3U6S1P4"
+      ],
+      "trap": "②政协无决策权；③参政权是民主党派的权利非政协职权"
+    },
+    {
+      "no": 17,
+      "type": "主观",
+      "score": 10,
+      "answer": null,
+      "student_answer": null,
+      "got": 6,
+      "rate": 0.6,
+      "points": [
+        "B3U3S1P1",
+        "B3U3S2P1",
+        "B3U8S2P3"
+      ],
+      "trap": ""
+    },
+    {
+      "no": 18,
+      "type": "主观",
+      "score": 10,
+      "answer": null,
+      "student_answer": null,
+      "got": 1,
+      "rate": 0.1,
+      "points": [
+        "B2U2S2P1",
+        "B2U3S1P6"
+      ],
+      "trap": ""
+    },
+    {
+      "no": 19,
+      "type": "主观",
+      "score": 10,
+      "answer": null,
+      "student_answer": null,
+      "got": 2,
+      "rate": 0.2,
+      "points": [
+        "B3U3S1P1",
+        "B3U5S1P4",
+        "B3U4S1P1"
+      ],
+      "trap": ""
+    },
+    {
+      "no": 20,
+      "type": "主观",
+      "score": 10,
+      "answer": null,
+      "student_answer": null,
+      "got": 5,
+      "rate": 0.5,
+      "points": [
+        "B3U8S2P2",
+        "B3U8S2P3"
+      ],
+      "trap": ""
+    },
+    {
+      "no": 21,
+      "type": "主观",
+      "score": 6,
+      "answer": null,
+      "student_answer": null,
+      "got": 3,
+      "rate": 0.5,
+      "points": [
+        "B2U2S2P1",
+        "B2U2S1P4",
+        "B2U3S2P7"
+      ],
+      "trap": ""
+    },
+    {
+      "no": 22,
+      "type": "主观",
+      "score": 6,
+      "answer": null,
+      "student_answer": null,
+      "got": 4,
+      "rate": 0.667,
+      "points": [
+        "B2U2S2P5",
+        "B2U3S2P2"
+      ],
+      "trap": ""
+    }
+  ],
+  "data_quality_notes": [
+    "A04教学班名单39人，实考39人"
+  ]
+}

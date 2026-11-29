@@ -6,87 +6,89 @@
     "algo_version": "v1-avg"
   },
   "exams": [
-    "E2026G3-01"
+    "E2026G3-00",
+    "E2026G3-01",
+    "E2026G3-02"
   ],
-  "class_avg": 66.67,
+  "class_avg": 67.56,
   "students": [
     {
-      "name": "涂芳旎",
-      "student_id": "S-A04-014",
-      "total": 86,
+      "name": "邓嘉雯",
+      "student_id": "S-A04-016",
+      "total": 87,
       "rank": 1
     },
     {
-      "name": "许文娅",
-      "student_id": "S-A04-010",
-      "total": 78,
+      "name": "王蔚莼",
+      "student_id": "S-A04-028",
+      "total": 80,
       "rank": 2
-    },
-    {
-      "name": "官亦涵",
-      "student_id": "S-A04-012",
-      "total": 78,
-      "rank": 2
-    },
-    {
-      "name": "邓婉怡",
-      "student_id": "S-A04-023",
-      "total": 78,
-      "rank": 2
-    },
-    {
-      "name": "郭若冰",
-      "student_id": "S-A04-007",
-      "total": 77,
-      "rank": 5
     },
     {
       "name": "严萌",
       "student_id": "S-A04-022",
-      "total": 77,
-      "rank": 5
+      "total": 79,
+      "rank": 3
     },
     {
-      "name": "邓嘉雯",
-      "student_id": "S-A04-016",
-      "total": 76,
-      "rank": 7
+      "name": "冯彦斌",
+      "student_id": "S-A04-011",
+      "total": 75,
+      "rank": 4
+    },
+    {
+      "name": "徐鑫玥",
+      "student_id": "S-A04-017",
+      "total": 75,
+      "rank": 4
+    },
+    {
+      "name": "苏梓睿",
+      "student_id": "S-A04-024",
+      "total": 75,
+      "rank": 4
     },
     {
       "name": "吴紫萱",
       "student_id": "S-A04-009",
       "total": 74,
-      "rank": 8
-    },
-    {
-      "name": "冯彦斌",
-      "student_id": "S-A04-011",
-      "total": 74,
-      "rank": 8
-    },
-    {
-      "name": "徐鑫玥",
-      "student_id": "S-A04-017",
-      "total": 74,
-      "rank": 8
+      "rank": 7
     },
     {
       "name": "杨雅琳",
       "student_id": "S-A04-029",
       "total": 74,
-      "rank": 8
+      "rank": 7
     },
     {
-      "name": "黄诗杰",
-      "student_id": "S-A04-033",
-      "total": 74,
-      "rank": 8
-    },
-    {
-      "name": "田雨鑫",
-      "student_id": "S-A04-004",
+      "name": "张来新",
+      "student_id": "S-A04-036",
       "total": 73,
-      "rank": 13
+      "rank": 9
+    },
+    {
+      "name": "许文娅",
+      "student_id": "S-A04-010",
+      "total": 72,
+      "rank": 10
+    },
+    {
+      "name": "涂芳旎",
+      "student_id": "S-A04-014",
+      "total": 72,
+      "rank": 10
+    },
+    {
+      "name": "陈菁雯",
+      "student_id": "S-A04-026",
+      "total": 72,
+      "rank": 10
+    },
+    {
+      "name": "王茜",
+      "student_id": "S-A04-039",
+      "total": 72,
+      "rank": 10
     },
     {
       "name": "周嘉雨",
@@ -95,157 +97,241 @@
       "rank": 14
     },
     {
-      "name": "周辛玥",
-      "student_id": "S-A04-013",
-      "total": 70,
-      "rank": 15
-    },
-    {
-      "name": "王蔚莼",
-      "student_id": "S-A04-028",
-      "total": 70,
-      "rank": 15
-    },
-    {
-      "name": "游馥瑞",
-      "student_id": "S-A04-031",
-      "total": 70,
-      "rank": 15
-    },
-    {
-      "name": "王茜",
-      "student_id": "S-A04-039",
-      "total": 70,
-      "rank": 15
-    },
-    {
-      "name": "陈忆萌",
-      "student_id": "S-A04-020",
-      "total": 68,
-      "rank": 19
-    },
-    {
-      "name": "韩嘉豪",
-      "student_id": "S-A04-027",
-      "total": 68,
-      "rank": 19
-    },
-    {
       "name": "王秋榆",
       "student_id": "S-A04-005",
-      "total": 66,
-      "rank": 21
-    },
-    {
-      "name": "曾凯旗",
-      "student_id": "S-A04-002",
-      "total": 65,
-      "rank": 22
-    },
-    {
-      "name": "文芷熙",
-      "student_id": "S-A04-006",
-      "total": 64,
-      "rank": 23
-    },
-    {
-      "name": "周榆滨",
-      "student_id": "S-A04-025",
-      "total": 64,
-      "rank": 23
-    },
-    {
-      "name": "江志远",
-      "student_id": "S-A04-030",
-      "total": 64,
-      "rank": 23
-    },
-    {
-      "name": "苏绍琨",
-      "student_id": "S-A04-035",
-      "total": 64,
-      "rank": 23
-    },
-    {
-      "name": "余孟茜",
-      "student_id": "S-A04-038",
-      "total": 63,
-      "rank": 27
-    },
-    {
-      "name": "陈康萍",
-      "student_id": "S-A04-019",
-      "total": 62,
-      "rank": 28
-    },
-    {
-      "name": "陈菁雯",
-      "student_id": "S-A04-026",
-      "total": 60,
-      "rank": 29
-    },
-    {
-      "name": "张来新",
-      "student_id": "S-A04-036",
-      "total": 60,
-      "rank": 29
-    },
-    {
-      "name": "余程熠",
-      "student_id": "S-A04-021",
-      "total": 59,
-      "rank": 31
-    },
-    {
-      "name": "李邦婧宜",
-      "student_id": "S-A04-034",
-      "total": 59,
-      "rank": 31
-    },
-    {
-      "name": "张雨佳",
-      "student_id": "S-A04-037",
-      "total": 58,
-      "rank": 33
-    },
-    {
-      "name": "彭幸",
-      "student_id": "S-A04-003",
-      "total": 56,
-      "rank": 34
-    },
-    {
-      "name": "赖俊鹏",
-      "student_id": "S-A04-008",
-      "total": 56,
-      "rank": 34
-    },
-    {
-      "name": "苏梓睿",
-      "student_id": "S-A04-024",
-      "total": 56,
-      "rank": 34
+      "total": 70,
+      "rank": 15
     },
     {
       "name": "陈飞宇",
       "student_id": "S-A04-018",
-      "total": 53,
-      "rank": 37
+      "total": 70,
+      "rank": 15
     },
     {
-      "name": "罗昊瑞",
-      "student_id": "S-A04-001",
-      "total": 46,
-      "rank": 38
+      "name": "官亦涵",
+      "student_id": "S-A04-012",
+      "total": 69,
+      "rank": 17
+    },
+    {
+      "name": "陈康萍",
+      "student_id": "S-A04-019",
+      "total": 69,
+      "rank": 17
+    },
+    {
+      "name": "文芷熙",
+      "student_id": "S-A04-006",
+      "total": 68,
+      "rank": 19
+    },
+    {
+      "name": "邓婉怡",
+      "student_id": "S-A04-023",
+      "total": 68,
+      "rank": 19
     },
     {
       "name": "张康杰",
       "student_id": "S-A04-032",
-      "total": 45,
+      "total": 68,
+      "rank": 19
+    },
+    {
+      "name": "游馥瑞",
+      "student_id": "S-A04-031",
+      "total": 67,
+      "rank": 22
+    },
+    {
+      "name": "黄诗杰",
+      "student_id": "S-A04-033",
+      "total": 67,
+      "rank": 22
+    },
+    {
+      "name": "余程熠",
+      "student_id": "S-A04-021",
+      "total": 66,
+      "rank": 24
+    },
+    {
+      "name": "苏绍琨",
+      "student_id": "S-A04-035",
+      "total": 66,
+      "rank": 24
+    },
+    {
+      "name": "韩嘉豪",
+      "student_id": "S-A04-027",
+      "total": 65,
+      "rank": 26
+    },
+    {
+      "name": "张雨佳",
+      "student_id": "S-A04-037",
+      "total": 64,
+      "rank": 27
+    },
+    {
+      "name": "陈忆萌",
+      "student_id": "S-A04-020",
+      "total": 63,
+      "rank": 28
+    },
+    {
+      "name": "周榆滨",
+      "student_id": "S-A04-025",
+      "total": 63,
+      "rank": 28
+    },
+    {
+      "name": "田雨鑫",
+      "student_id": "S-A04-004",
+      "total": 62,
+      "rank": 30
+    },
+    {
+      "name": "郭若冰",
+      "student_id": "S-A04-007",
+      "total": 62,
+      "rank": 30
+    },
+    {
+      "name": "周辛玥",
+      "student_id": "S-A04-013",
+      "total": 62,
+      "rank": 30
+    },
+    {
+      "name": "赖俊鹏",
+      "student_id": "S-A04-008",
+      "total": 61,
+      "rank": 33
+    },
+    {
+      "name": "江志远",
+      "student_id": "S-A04-030",
+      "total": 60,
+      "rank": 34
+    },
+    {
+      "name": "彭幸",
+      "student_id": "S-A04-003",
+      "total": 59,
+      "rank": 35
+    },
+    {
+      "name": "李邦婧宜",
+      "student_id": "S-A04-034",
+      "total": 56,
+      "rank": 36
+    },
+    {
+      "name": "余孟茜",
+      "student_id": "S-A04-038",
+      "total": 56,
+      "rank": 36
+    },
+    {
+      "name": "曾凯旗",
+      "student_id": "S-A04-002",
+      "total": 52,
+      "rank": 38
+    },
+    {
+      "name": "罗昊瑞",
+      "student_id": "S-A04-001",
+      "total": 51,
       "rank": 39
     }
   ],
   "points": [
+    {
+      "point_id": "X3U5S2P1",
+      "point_name": "性质判断的结构与种类",
+      "book": "选择性必修3 逻辑与思维",
+      "unit": "第五课 正确运用判断",
+      "section": "第二框 正确运用简单判断",
+      "tested": 39,
+      "level_count": {
+        "0": 35,
+        "1": 0,
+        "2": 4
+      },
+      "avg_rate": 0.103
+    },
+    {
+      "point_id": "X3U5S3P4",
+      "point_name": "充分、必要和充要条件",
+      "book": "选择性必修3 逻辑与思维",
+      "unit": "第五课 正确运用判断",
+      "section": "第三框 正确运用复合判断",
+      "tested": 39,
+      "level_count": {
+        "0": 35,
+        "1": 0,
+        "2": 4
+      },
+      "avg_rate": 0.103
+    },
+    {
+      "point_id": "X3U7S1P2",
+      "point_name": "枚举、科学归纳与求因果五法",
+      "book": "选择性必修3 逻辑与思维",
+      "unit": "第七课 学会归纳与类比推理",
+      "section": "第一框 归纳推理及其方法",
+      "tested": 39,
+      "level_count": {
+        "0": 23,
+        "1": 0,
+        "2": 16
+      },
+      "avg_rate": 0.41
+    },
+    {
+      "point_id": "X3U4S1P2",
+      "point_name": "概念的外延关系",
+      "book": "选择性必修3 逻辑与思维",
+      "unit": "第四课 准确把握概念",
+      "section": "第一框 概念的概述",
+      "tested": 39,
+      "level_count": {
+        "0": 8,
+        "1": 27,
+        "2": 4
+      },
+      "avg_rate": 0.449
+    },
+    {
+      "point_id": "B3U3S1P1",
+      "point_name": "党的领导地位与领导方式（科学执政、民主执政、依法执政）",
+      "book": "必修3 政治与法治",
+      "unit": "第三课 坚持和加强党的全面领导",
+      "section": "第一框 坚持党的领导",
+      "tested": 39,
+      "level_count": {
+        "0": 12,
+        "1": 27,
+        "2": 0
+      },
+      "avg_rate": 0.525
+    },
+    {
+      "point_id": "B2U2S2P5",
+      "point_name": "有效市场和有为政府",
+      "book": "必修2 经济与社会",
+      "unit": "第二课 我国的社会主义市场经济体制",
+      "section": "第二框 更好发挥政府作用",
+      "tested": 39,
+      "level_count": {
+        "0": 10,
+        "1": 26,
+        "2": 3
+      },
+      "avg_rate": 0.534
+    },
     {
       "point_id": "B2U2S1P1",
       "point_name": "市场调节的局限性（自发性、盲目性、滞后性）",
@@ -261,6 +347,34 @@
       "avg_rate": 0.535
     },
     {
+      "point_id": "B2U4S1P6",
+      "point_name": "生产要素按贡献参与分配",
+      "book": "必修2 经济与社会",
+      "unit": "第四课 我国的个人收入分配与社会保障",
+      "section": "第一框 我国的个人收入分配",
+      "tested": 39,
+      "level_count": {
+        "0": 18,
+        "1": 0,
+        "2": 21
+      },
+      "avg_rate": 0.538
+    },
+    {
+      "point_id": "B3U8S2P3",
+      "point_name": "建设法治政府",
+      "book": "必修3 政治与法治",
+      "unit": "第八课 法治中国建设",
+      "section": "第二框 法治政府",
+      "tested": 39,
+      "level_count": {
+        "0": 9,
+        "1": 28,
+        "2": 2
+      },
+      "avg_rate": 0.553
+    },
+    {
       "point_id": "B2U2S2P1",
       "point_name": "政府经济职能与宏观调控（市场监管、公共服务、财政政策）",
       "book": "必修2 经济与社会",
@@ -268,25 +382,11 @@
       "section": "第二框 更好发挥政府作用",
       "tested": 39,
       "level_count": {
-        "0": 16,
-        "1": 22,
-        "2": 1
-      },
-      "avg_rate": 0.535
-    },
-    {
-      "point_id": "B3U3S1P1",
-      "point_name": "党的领导地位与领导方式（科学执政、民主执政、依法执政）",
-      "book": "必修3 政治与法治",
-      "unit": "第三课 坚持和加强党的全面领导",
-      "section": "第一框 坚持党的领导",
-      "tested": 39,
-      "level_count": {
-        "0": 7,
-        "1": 32,
+        "0": 11,
+        "1": 28,
         "2": 0
       },
-      "avg_rate": 0.536
+      "avg_rate": 0.558
     },
     {
       "point_id": "B3U6S3P2",
@@ -296,11 +396,123 @@
       "section": "第三框 基层群众自治制度",
       "tested": 39,
       "level_count": {
-        "0": 4,
-        "1": 30,
-        "2": 5
+        "0": 18,
+        "1": 14,
+        "2": 7
       },
-      "avg_rate": 0.605
+      "avg_rate": 0.572
+    },
+    {
+      "point_id": "X2U1S2P2",
+      "point_name": "姓名权与肖像权",
+      "book": "选择性必修2 法律与生活",
+      "unit": "第一课 在生活中学民法用民法",
+      "section": "第二框 积极维护人身权利",
+      "tested": 39,
+      "level_count": {
+        "0": 4,
+        "1": 33,
+        "2": 2
+      },
+      "avg_rate": 0.585
+    },
+    {
+      "point_id": "X2U2S2P1",
+      "point_name": "著作权的内容与保护期",
+      "book": "选择性必修2 法律与生活",
+      "unit": "第二课 依法有效保护财产权",
+      "section": "第二框 尊重知识产权",
+      "tested": 39,
+      "level_count": {
+        "0": 4,
+        "1": 33,
+        "2": 2
+      },
+      "avg_rate": 0.585
+    },
+    {
+      "point_id": "X2U1S2P3",
+      "point_name": "名誉、荣誉与英烈条款",
+      "book": "选择性必修2 法律与生活",
+      "unit": "第一课 在生活中学民法用民法",
+      "section": "第二框 积极维护人身权利",
+      "tested": 39,
+      "level_count": {
+        "0": 4,
+        "1": 33,
+        "2": 2
+      },
+      "avg_rate": 0.585
+    },
+    {
+      "point_id": "B2U2S1P4",
+      "point_name": "价格、供求、竞争机制",
+      "book": "必修2 经济与社会",
+      "unit": "第二课 我国的社会主义市场经济体制",
+      "section": "第一框 充分发挥市场在资源配置中的决定性作用",
+      "tested": 39,
+      "level_count": {
+        "0": 6,
+        "1": 24,
+        "2": 9
+      },
+      "avg_rate": 0.585
+    },
+    {
+      "point_id": "B3U6S1P5",
+      "point_name": "人民政协的主题与职能",
+      "book": "必修3 政治与法治",
+      "unit": "第六课 我国的基本政治制度",
+      "section": "第一框 中国共产党领导的多党合作和政治协商制度",
+      "tested": 39,
+      "level_count": {
+        "0": 16,
+        "1": 0,
+        "2": 23
+      },
+      "avg_rate": 0.59
+    },
+    {
+      "point_id": "B3U6S1P4",
+      "point_name": "人民政协的性质",
+      "book": "必修3 政治与法治",
+      "unit": "第六课 我国的基本政治制度",
+      "section": "第一框 中国共产党领导的多党合作和政治协商制度",
+      "tested": 39,
+      "level_count": {
+        "0": 16,
+        "1": 0,
+        "2": 23
+      },
+      "avg_rate": 0.59
+    },
+    {
+      "point_id": "B2U3S2P7",
+      "point_name": "实体经济与现代化产业体系",
+      "book": "必修2 经济与社会",
+      "unit": "第三课 我国的经济发展",
+      "section": "第二框 推动高质量发展",
+      "tested": 39,
+      "level_count": {
+        "0": 14,
+        "1": 13,
+        "2": 12
+      },
+      "avg_rate": 0.613
+    },
+    {
+      "point_id": "X3U6S3P1",
+      "point_name": "联言推理的合成与分解",
+      "book": "选择性必修3 逻辑与思维",
+      "unit": "第六课 掌握演绎推理方法",
+      "section": "第三框 复合判断的演绎推理方法",
+      "tested": 39,
+      "level_count": {
+        "0": 15,
+        "1": 0,
+        "2": 24
+      },
+      "avg_rate": 0.615
     },
     {
       "point_id": "B1U4S3P1",
@@ -317,20 +529,6 @@
       "avg_rate": 0.615
     },
     {
-      "point_id": "B3U4S1P1",
-      "point_name": "全过程人民民主",
-      "book": "必修3 政治与法治",
-      "unit": "第四课 人民民主专政的社会主义国家",
-      "section": "第一框 人民民主专政的本质：人民当家作主",
-      "tested": 39,
-      "level_count": {
-        "0": 4,
-        "1": 29,
-        "2": 6
-      },
-      "avg_rate": 0.623
-    },
-    {
       "point_id": "B3U6S3P1",
       "point_name": "村委会/居委会的性质（基层群众性自治组织，非基层政权）",
       "book": "必修3 政治与法治",
@@ -345,6 +543,34 @@
       "avg_rate": 0.648
     },
     {
+      "point_id": "X2U4S1P2",
+      "point_name": "过错责任",
+      "book": "选择性必修2 法律与生活",
+      "unit": "第四课 侵权责任与权利界限",
+      "section": "第一框 权利保障 于法有据",
+      "tested": 39,
+      "level_count": {
+        "0": 2,
+        "1": 30,
+        "2": 7
+      },
+      "avg_rate": 0.667
+    },
+    {
+      "point_id": "X2U4S1P3",
+      "point_name": "过错推定、无过错责任与劝阻吸烟",
+      "book": "选择性必修2 法律与生活",
+      "unit": "第四课 侵权责任与权利界限",
+      "section": "第一框 权利保障 于法有据",
+      "tested": 39,
+      "level_count": {
+        "0": 13,
+        "1": 2,
+        "2": 24
+      },
+      "avg_rate": 0.667
+    },
+    {
       "point_id": "B2U1S1P1",
       "point_name": "集体经济（性质、作用、发展集体经济）",
       "book": "必修2 经济与社会",
@@ -357,6 +583,188 @@
         "2": 21
       },
       "avg_rate": 0.667
+    },
+    {
+      "point_id": "B3U3S1P4",
+      "point_name": "解决大党独有难题",
+      "book": "必修3 政治与法治",
+      "unit": "第三课 坚持和加强党的全面领导",
+      "section": "第一框 坚持党的领导",
+      "tested": 39,
+      "level_count": {
+        "0": 13,
+        "1": 0,
+        "2": 26
+      },
+      "avg_rate": 0.667
+    },
+    {
+      "point_id": "B3U4S1P1",
+      "point_name": "全过程人民民主",
+      "book": "必修3 政治与法治",
+      "unit": "第四课 人民民主专政的社会主义国家",
+      "section": "第一框 人民民主专政的本质：人民当家作主",
+      "tested": 39,
+      "level_count": {
+        "0": 1,
+        "1": 36,
+        "2": 2
+      },
+      "avg_rate": 0.675
+    },
+    {
+      "point_id": "X3U9S1P1",
+      "point_name": "质、量与量变、质变",
+      "book": "选择性必修3 逻辑与思维",
+      "unit": "第九课 理解质量互变",
+      "section": "第一框 认识质量互变规律",
+      "tested": 39,
+      "level_count": {
+        "0": 5,
+        "1": 19,
+        "2": 15
+      },
+      "avg_rate": 0.687
+    },
+    {
+      "point_id": "X3U9S2P2",
+      "point_name": "过犹不及与促成质变",
+      "book": "选择性必修3 逻辑与思维",
+      "unit": "第九课 理解质量互变",
+      "section": "第二框 把握适度原则",
+      "tested": 39,
+      "level_count": {
+        "0": 5,
+        "1": 19,
+        "2": 15
+      },
+      "avg_rate": 0.687
+    },
+    {
+      "point_id": "X2U10S2P1",
+      "point_name": "不告不理、管辖与答辩",
+      "book": "选择性必修2 法律与生活",
+      "unit": "第十课 诉讼实现公平正义",
+      "section": "第二框 严格遵守诉讼程序",
+      "tested": 39,
+      "level_count": {
+        "0": 0,
+        "1": 28,
+        "2": 11
+      },
+      "avg_rate": 0.692
+    },
+    {
+      "point_id": "X2U10S3P1",
+      "point_name": "诉讼证据与法律事实",
+      "book": "选择性必修2 法律与生活",
+      "unit": "第十课 诉讼实现公平正义",
+      "section": "第三框 依法收集运用证据",
+      "tested": 39,
+      "level_count": {
+        "0": 0,
+        "1": 28,
+        "2": 11
+      },
+      "avg_rate": 0.692
+    },
+    {
+      "point_id": "B2U2S2P4",
+      "point_name": "宏观调控的目标、任务与手段",
+      "book": "必修2 经济与社会",
+      "unit": "第二课 我国的社会主义市场经济体制",
+      "section": "第二框 更好发挥政府作用",
+      "tested": 39,
+      "level_count": {
+        "0": 12,
+        "1": 0,
+        "2": 27
+      },
+      "avg_rate": 0.692
+    },
+    {
+      "point_id": "X3U13S1P2",
+      "point_name": "探索性、预测性与不确定性",
+      "book": "选择性必修3 逻辑与思维",
+      "unit": "第十三课 创新思维要力求超前",
+      "section": "第一框 超前思维的含义与特征",
+      "tested": 39,
+      "level_count": {
+        "0": 7,
+        "1": 15,
+        "2": 17
+      },
+      "avg_rate": 0.701
+    },
+    {
+      "point_id": "X3U13S2P1",
+      "point_name": "矛盾分析、推理想象与调查研究",
+      "book": "选择性必修3 逻辑与思维",
+      "unit": "第十三课 创新思维要力求超前",
+      "section": "第二框 超前思维的方法与意义",
+      "tested": 39,
+      "level_count": {
+        "0": 7,
+        "1": 15,
+        "2": 17
+      },
+      "avg_rate": 0.701
+    },
+    {
+      "point_id": "B3U5S1P4",
+      "point_name": "人大代表的产生与职责",
+      "book": "必修3 政治与法治",
+      "unit": "第五课 我国的根本政治制度",
+      "section": "第一框 人民代表大会：我国的国家权力机关",
+      "tested": 39,
+      "level_count": {
+        "0": 2,
+        "1": 26,
+        "2": 11
+      },
+      "avg_rate": 0.701
+    },
+    {
+      "point_id": "B2U3S1P6",
+      "point_name": "绿色发展",
+      "book": "必修2 经济与社会",
+      "unit": "第三课 我国的经济发展",
+      "section": "第一框 贯彻新发展理念",
+      "tested": 39,
+      "level_count": {
+        "0": 2,
+        "1": 27,
+        "2": 10
+      },
+      "avg_rate": 0.706
+    },
+    {
+      "point_id": "X2U1S1P3",
+      "point_name": "民事法律关系的客体与内容",
+      "book": "选择性必修2 法律与生活",
+      "unit": "第一课 在生活中学民法用民法",
+      "section": "第一框 认真对待民事权利与义务",
+      "tested": 39,
+      "level_count": {
+        "0": 11,
+        "1": 0,
+        "2": 28
+      },
+      "avg_rate": 0.718
+    },
+    {
+      "point_id": "X3U6S2P2",
+      "point_name": "三段论的项和规则",
+      "book": "选择性必修3 逻辑与思维",
+      "unit": "第六课 掌握演绎推理方法",
+      "section": "第二框 简单判断的演绎推理方法",
+      "tested": 39,
+      "level_count": {
+        "0": 9,
+        "1": 6,
+        "2": 24
+      },
+      "avg_rate": 0.718
     },
     {
       "point_id": "B2U4S1P1",
@@ -387,6 +795,20 @@
       "avg_rate": 0.735
     },
     {
+      "point_id": "B2U3S2P2",
+      "point_name": "新质生产力",
+      "book": "必修2 经济与社会",
+      "unit": "第三课 我国的经济发展",
+      "section": "第二框 推动高质量发展",
+      "tested": 39,
+      "level_count": {
+        "0": 2,
+        "1": 15,
+        "2": 22
+      },
+      "avg_rate": 0.741
+    },
+    {
       "point_id": "B1U4S1P4",
       "point_name": "党在社会主义初级阶段的基本路线（内容与生命线）",
       "book": "必修1 中国特色社会主义",
@@ -401,18 +823,102 @@
       "avg_rate": 0.744
     },
     {
-      "point_id": "B3U9S1P1",
-      "point_name": "科学立法（立法权限、立法质量、地方立法）",
+      "point_id": "B3U8S2P2",
+      "point_name": "公开公正、智能高效、廉洁诚信、人民满意",
       "book": "必修3 政治与法治",
-      "unit": "第九课 全面推进依法治国的基本要求",
-      "section": "第一框 科学立法",
+      "unit": "第八课 法治中国建设",
+      "section": "第二框 法治政府",
+      "tested": 39,
+      "level_count": {
+        "0": 0,
+        "1": 23,
+        "2": 16
+      },
+      "avg_rate": 0.765
+    },
+    {
+      "point_id": "X3U6S3P2",
+      "point_name": "选言推理要分相容和不相容",
+      "book": "选择性必修3 逻辑与思维",
+      "unit": "第六课 掌握演绎推理方法",
+      "section": "第三框 复合判断的演绎推理方法",
       "tested": 39,
       "level_count": {
         "0": 3,
-        "1": 8,
-        "2": 28
+        "1": 12,
+        "2": 24
       },
-      "avg_rate": 0.773
+      "avg_rate": 0.769
+    },
+    {
+      "point_id": "B3U3S2P1",
+      "point_name": "全面从严治党（作风建设、小事小节、抓早抓小）",
+      "book": "必修3 政治与法治",
+      "unit": "第三课 坚持和加强党的全面领导",
+      "section": "第二框 巩固党的长期执政地位",
+      "tested": 39,
+      "level_count": {
+        "0": 2,
+        "1": 12,
+        "2": 25
+      },
+      "avg_rate": 0.785
+    },
+    {
+      "point_id": "X2U8S1P3",
+      "point_name": "禁止不正当竞争",
+      "book": "选择性必修2 法律与生活",
+      "unit": "第八课 自主创业与诚信经营",
+      "section": "第一框 自主创业 公平竞争",
+      "tested": 39,
+      "level_count": {
+        "0": 0,
+        "1": 15,
+        "2": 24
+      },
+      "avg_rate": 0.792
+    },
+    {
+      "point_id": "X2U5S1P1",
+      "point_name": "父母抚养、教育和保护未成年子女",
+      "book": "选择性必修2 法律与生活",
+      "unit": "第五课 在和睦家庭中成长",
+      "section": "第一框 家和万事兴",
+      "tested": 39,
+      "level_count": {
+        "0": 3,
+        "1": 3,
+        "2": 33
+      },
+      "avg_rate": 0.795
+    },
+    {
+      "point_id": "X3U4S1P1",
+      "point_name": "内涵与外延",
+      "book": "选择性必修3 逻辑与思维",
+      "unit": "第四课 准确把握概念",
+      "section": "第一框 概念的概述",
+      "tested": 39,
+      "level_count": {
+        "0": 8,
+        "1": 0,
+        "2": 31
+      },
+      "avg_rate": 0.795
+    },
+    {
+      "point_id": "X3U5S3P1",
+      "point_name": "联言、选言和假言",
+      "book": "选择性必修3 逻辑与思维",
+      "unit": "第五课 正确运用判断",
+      "section": "第三框 正确运用复合判断",
+      "tested": 39,
+      "level_count": {
+        "0": 2,
+        "1": 10,
+        "2": 27
+      },
+      "avg_rate": 0.821
     },
     {
       "point_id": "B2U4S1P2",
@@ -443,32 +949,18 @@
       "avg_rate": 0.821
     },
     {
-      "point_id": "B3U5S2P1",
-      "point_name": "民主集中制原则（人大与其他国家机关的关系）",
-      "book": "必修3 政治与法治",
-      "unit": "第五课 我国的根本政治制度",
-      "section": "第二框 人民代表大会制度：我国的根本政治制度",
+      "point_id": "X2U8S2P1",
+      "point_name": "消费者的权利与维权途径",
+      "book": "选择性必修2 法律与生活",
+      "unit": "第八课 自主创业与诚信经营",
+      "section": "第二框 诚信经营 依法纳税",
       "tested": 39,
       "level_count": {
-        "0": 6,
-        "1": 0,
-        "2": 33
+        "0": 0,
+        "1": 13,
+        "2": 26
       },
-      "avg_rate": 0.846
-    },
-    {
-      "point_id": "B2U1S2P1",
-      "point_name": "国有企业改革与国有经济布局优化（重组、混合所有制辨析）",
-      "book": "必修2 经济与社会",
-      "unit": "第一课 我国的生产资料所有制",
-      "section": "第二框 坚持“两个毫不动摇”",
-      "tested": 39,
-      "level_count": {
-        "0": 1,
-        "1": 9,
-        "2": 29
-      },
-      "avg_rate": 0.859
+      "avg_rate": 0.833
     },
     {
       "point_id": "B1U1S1P1",
@@ -483,6 +975,76 @@
         "2": 34
       },
       "avg_rate": 0.872
+    },
+    {
+      "point_id": "B3U5S2P1",
+      "point_name": "民主集中制原则（人大与其他国家机关的关系）",
+      "book": "必修3 政治与法治",
+      "unit": "第五课 我国的根本政治制度",
+      "section": "第二框 人民代表大会制度：我国的根本政治制度",
+      "tested": 39,
+      "level_count": {
+        "0": 2,
+        "1": 6,
+        "2": 31
+      },
+      "avg_rate": 0.872
+    },
+    {
+      "point_id": "B1U2S1P7",
+      "point_name": "中华人民共和国成立的历史意义",
+      "book": "必修1 中国特色社会主义",
+      "unit": "第二课 只有社会主义才能救中国",
+      "section": "第一框 新民主主义革命的胜利",
+      "tested": 39,
+      "level_count": {
+        "0": 5,
+        "1": 0,
+        "2": 34
+      },
+      "avg_rate": 0.872
+    },
+    {
+      "point_id": "B3U9S1P1",
+      "point_name": "科学立法（立法权限、立法质量、地方立法）",
+      "book": "必修3 政治与法治",
+      "unit": "第九课 全面推进依法治国的基本要求",
+      "section": "第一框 科学立法",
+      "tested": 39,
+      "level_count": {
+        "0": 0,
+        "1": 3,
+        "2": 36
+      },
+      "avg_rate": 0.887
+    },
+    {
+      "point_id": "X2U9S1P1",
+      "point_name": "调解的种类",
+      "book": "选择性必修2 法律与生活",
+      "unit": "第九课 纠纷的多元解决方式",
+      "section": "第一框 认识调解与仲裁",
+      "tested": 39,
+      "level_count": {
+        "0": 4,
+        "1": 0,
+        "2": 35
+      },
+      "avg_rate": 0.897
+    },
+    {
+      "point_id": "X2U9S1P2",
+      "point_name": "人民调解与枫桥经验",
+      "book": "选择性必修2 法律与生活",
+      "unit": "第九课 纠纷的多元解决方式",
+      "section": "第一框 认识调解与仲裁",
+      "tested": 39,
+      "level_count": {
+        "0": 4,
+        "1": 0,
+        "2": 35
+      },
+      "avg_rate": 0.897
     },
     {
       "point_id": "B1U3S1P1",
@@ -541,8 +1103,148 @@
       "avg_rate": 0.897
     },
     {
+      "point_id": "B3U2S1P3",
+      "point_name": "根本立场、根本宗旨与三个务必",
+      "book": "必修3 政治与法治",
+      "unit": "第二课 中国共产党的先进性",
+      "section": "第一框 始终坚持以人民为中心",
+      "tested": 39,
+      "level_count": {
+        "0": 4,
+        "1": 0,
+        "2": 35
+      },
+      "avg_rate": 0.897
+    },
+    {
+      "point_id": "B3U9S3P1",
+      "point_name": "公正司法的内涵",
+      "book": "必修3 政治与法治",
+      "unit": "第九课 全面推进依法治国的基本要求",
+      "section": "第三框 公正司法",
+      "tested": 39,
+      "level_count": {
+        "0": 4,
+        "1": 0,
+        "2": 35
+      },
+      "avg_rate": 0.897
+    },
+    {
+      "point_id": "B2U1S2P1",
+      "point_name": "国有企业改革与国有经济布局优化（重组、混合所有制辨析）",
+      "book": "必修2 经济与社会",
+      "unit": "第一课 我国的生产资料所有制",
+      "section": "第二框 坚持“两个毫不动摇”",
+      "tested": 39,
+      "level_count": {
+        "0": 1,
+        "1": 10,
+        "2": 28
+      },
+      "avg_rate": 0.904
+    },
+    {
+      "point_id": "X3U7S1P1",
+      "point_name": "完全归纳与不完全归纳",
+      "book": "选择性必修3 逻辑与思维",
+      "unit": "第七课 学会归纳与类比推理",
+      "section": "第一框 归纳推理及其方法",
+      "tested": 39,
+      "level_count": {
+        "0": 3,
+        "1": 0,
+        "2": 36
+      },
+      "avg_rate": 0.923
+    },
+    {
+      "point_id": "X2U2S1P4",
+      "point_name": "用益物权与担保物权",
+      "book": "选择性必修2 法律与生活",
+      "unit": "第二课 依法有效保护财产权",
+      "section": "第一框 保障各类物权",
+      "tested": 39,
+      "level_count": {
+        "0": 2,
+        "1": 0,
+        "2": 37
+      },
+      "avg_rate": 0.949
+    },
+    {
+      "point_id": "X3U1S1P2",
+      "point_name": "间接性、概括性和能动性",
+      "book": "选择性必修3 逻辑与思维",
+      "unit": "第一课 走进思维世界",
+      "section": "第一框 思维的含义与特征",
+      "tested": 39,
+      "level_count": {
+        "0": 2,
+        "1": 0,
+        "2": 37
+      },
+      "avg_rate": 0.949
+    },
+    {
+      "point_id": "X3U1S2P1",
+      "point_name": "抽象思维与形象思维",
+      "book": "选择性必修3 逻辑与思维",
+      "unit": "第一课 走进思维世界",
+      "section": "第二框 思维形态及其特征",
+      "tested": 39,
+      "level_count": {
+        "0": 2,
+        "1": 0,
+        "2": 37
+      },
+      "avg_rate": 0.949
+    },
+    {
       "point_id": "B2U4S2P1",
       "point_name": "社会保障体系（社会保险的核心地位与多层次）",
+      "book": "必修2 经济与社会",
+      "unit": "第四课 我国的个人收入分配与社会保障",
+      "section": "第二框 我国的社会保障",
+      "tested": 39,
+      "level_count": {
+        "0": 0,
+        "1": 4,
+        "2": 35
+      },
+      "avg_rate": 0.949
+    },
+    {
+      "point_id": "B2U3S1P4",
+      "point_name": "创新发展",
+      "book": "必修2 经济与社会",
+      "unit": "第三课 我国的经济发展",
+      "section": "第一框 贯彻新发展理念",
+      "tested": 39,
+      "level_count": {
+        "0": 2,
+        "1": 0,
+        "2": 37
+      },
+      "avg_rate": 0.949
+    },
+    {
+      "point_id": "B2U2S1P6",
+      "point_name": "统一开放、竞争有序的市场体系",
+      "book": "必修2 经济与社会",
+      "unit": "第二课 我国的社会主义市场经济体制",
+      "section": "第一框 充分发挥市场在资源配置中的决定性作用",
+      "tested": 39,
+      "level_count": {
+        "0": 2,
+        "1": 0,
+        "2": 37
+      },
+      "avg_rate": 0.949
+    },
+    {
+      "point_id": "B2U4S2P3",
+      "point_name": "社会保障体系的构成",
       "book": "必修2 经济与社会",
       "unit": "第四课 我国的个人收入分配与社会保障",
       "section": "第二框 我国的社会保障",
@@ -555,18 +1257,102 @@
       "avg_rate": 0.949
     },
     {
-      "point_id": "B3U3S2P1",
-      "point_name": "全面从严治党（作风建设、小事小节、抓早抓小）",
-      "book": "必修3 政治与法治",
-      "unit": "第三课 坚持和加强党的全面领导",
-      "section": "第二框 巩固党的长期执政地位",
+      "point_id": "X2U4S2P3",
+      "point_name": "相邻关系的处理规则",
+      "book": "选择性必修2 法律与生活",
+      "unit": "第四课 侵权责任与权利界限",
+      "section": "第二框 权利行使 注意界限",
       "tested": 39,
       "level_count": {
-        "0": 2,
+        "0": 1,
         "1": 0,
-        "2": 37
+        "2": 38
       },
-      "avg_rate": 0.949
+      "avg_rate": 0.974
+    },
+    {
+      "point_id": "X2U1S2P4",
+      "point_name": "隐私权与个人信息",
+      "book": "选择性必修2 法律与生活",
+      "unit": "第一课 在生活中学民法用民法",
+      "section": "第二框 积极维护人身权利",
+      "tested": 39,
+      "level_count": {
+        "0": 1,
+        "1": 0,
+        "2": 38
+      },
+      "avg_rate": 0.974
+    },
+    {
+      "point_id": "X2U3S1P1",
+      "point_name": "合同与格式条款",
+      "book": "选择性必修2 法律与生活",
+      "unit": "第三课 订约履约 诚信为本",
+      "section": "第一框 订立合同学问大",
+      "tested": 39,
+      "level_count": {
+        "0": 1,
+        "1": 0,
+        "2": 38
+      },
+      "avg_rate": 0.974
+    },
+    {
+      "point_id": "X2U3S1P2",
+      "point_name": "要约、要约邀请与承诺",
+      "book": "选择性必修2 法律与生活",
+      "unit": "第三课 订约履约 诚信为本",
+      "section": "第一框 订立合同学问大",
+      "tested": 39,
+      "level_count": {
+        "0": 1,
+        "1": 0,
+        "2": 38
+      },
+      "avg_rate": 0.974
+    },
+    {
+      "point_id": "X2U7S1P1",
+      "point_name": "劳动法保护劳动者",
+      "book": "选择性必修2 法律与生活",
+      "unit": "第七课 做个明白的劳动者",
+      "section": "第一框 立足职场有法宝",
+      "tested": 39,
+      "level_count": {
+        "0": 0,
+        "1": 0,
+        "2": 39
+      },
+      "avg_rate": 1.0
+    },
+    {
+      "point_id": "X2U7S2P4",
+      "point_name": "劳动争议先仲裁后诉讼",
+      "book": "选择性必修2 法律与生活",
+      "unit": "第七课 做个明白的劳动者",
+      "section": "第二框 心中有数上职场",
+      "tested": 39,
+      "level_count": {
+        "0": 0,
+        "1": 0,
+        "2": 39
+      },
+      "avg_rate": 1.0
+    },
+    {
+      "point_id": "B4U7S3P2",
+      "point_name": "中华民族精神的内涵",
+      "book": "必修4 哲学与文化",
+      "unit": "第七课 继承发展中华优秀传统文化",
+      "section": "第三框 弘扬中华优秀传统文化与民族精神",
+      "tested": 39,
+      "level_count": {
+        "0": 0,
+        "1": 0,
+        "2": 39
+      },
+      "avg_rate": 1.0
     }
   ]
 }

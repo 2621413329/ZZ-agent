@@ -1,0 +1,942 @@
+{
+  "exam_id": "E2026G3-00",
+  "exam_name": "2024级高二下学期定时练习（零诊）·思想政治",
+  "date": "2026-07-06",
+  "total": 80,
+  "objective_score": 45,
+  "subjective": {
+    "17": 6,
+    "18": 7,
+    "19": 7,
+    "20": 3,
+    "21": 6,
+    "22": 6
+  },
+  "points": [
+    {
+      "point_id": "X3U7S1P2",
+      "point_name": "枚举、科学归纳与求因果五法",
+      "book": "选择性必修3 逻辑与思维",
+      "unit": "第七课 学会归纳与类比推理",
+      "section": "第一框 归纳推理及其方法",
+      "rate": 0.0,
+      "level": 0,
+      "level_label": "未掌握",
+      "questions": [
+        13
+      ],
+      "evidence_count": 1,
+      "evidence_type": "客观题",
+      "keywords": [
+        "简单枚举归纳推理",
+        "科学归纳推理",
+        "求同法",
+        "求异法",
+        "共变法",
+        "剩余法"
+      ],
+      "error_types": []
+    },
+    {
+      "point_id": "X3U13S1P2",
+      "point_name": "探索性、预测性与不确定性",
+      "book": "选择性必修3 逻辑与思维",
+      "unit": "第十三课 创新思维要力求超前",
+      "section": "第一框 超前思维的含义与特征",
+      "rate": 0.5,
+      "level": 1,
+      "level_label": "薄弱",
+      "questions": [
+        20
+      ],
+      "evidence_count": 1,
+      "evidence_type": "主观题",
+      "keywords": [
+        "探索性",
+        "预测性",
+        "不确定性",
+        "事先得知"
+      ],
+      "error_types": []
+    },
+    {
+      "point_id": "X3U13S2P1",
+      "point_name": "矛盾分析、推理想象与调查研究",
+      "book": "选择性必修3 逻辑与思维",
+      "unit": "第十三课 创新思维要力求超前",
+      "section": "第二框 超前思维的方法与意义",
+      "rate": 0.5,
+      "level": 1,
+      "level_label": "薄弱",
+      "questions": [
+        20
+      ],
+      "evidence_count": 1,
+      "evidence_type": "主观题",
+      "keywords": [
+        "矛盾分析方法",
+        "推理",
+        "想象",
+        "调查研究",
+        "没有调查就没有发言权"
+      ],
+      "error_types": []
+    },
+    {
+      "point_id": "X2U4S1P2",
+      "point_name": "过错责任",
+      "book": "选择性必修2 法律与生活",
+      "unit": "第四课 侵权责任与权利界限",
+      "section": "第一框 权利保障 于法有据",
+      "rate": 0.6,
+      "level": 1,
+      "level_label": "薄弱",
+      "questions": [
+        17
+      ],
+      "evidence_count": 1,
+      "evidence_type": "主观题",
+      "keywords": [
+        "过错责任",
+        "故意",
+        "过失",
+        "因果关系"
+      ],
+      "error_types": []
+    },
+    {
+      "point_id": "X2U1S2P2",
+      "point_name": "姓名权与肖像权",
+      "book": "选择性必修2 法律与生活",
+      "unit": "第一课 在生活中学民法用民法",
+      "section": "第二框 积极维护人身权利",
+      "rate": 0.6,
+      "level": 1,
+      "level_label": "薄弱",
+      "questions": [
+        21
+      ],
+      "evidence_count": 1,
+      "evidence_type": "主观题",
+      "keywords": [
+        "姓名权",
+        "笔名",
+        "艺名",
+        "肖像权",
+        "丑化",
+        "伪造"
+      ],
+      "error_types": []
+    },
+    {
+      "point_id": "X2U2S2P1",
+      "point_name": "著作权的内容与保护期",
+      "book": "选择性必修2 法律与生活",
+      "unit": "第二课 依法有效保护财产权",
+      "section": "第二框 尊重知识产权",
+      "rate": 0.6,
+      "level": 1,
+      "level_label": "薄弱",
+      "questions": [
+        21
+      ],
+      "evidence_count": 1,
+      "evidence_type": "主观题",
+      "keywords": [
+        "著作权",
+        "著作人身权",
+        "著作财产权",
+        "保护期",
+        "公共领域",
+        "署名权"
+      ],
+      "error_types": []
+    },
+    {
+      "point_id": "X2U1S2P3",
+      "point_name": "名誉、荣誉与英烈条款",
+      "book": "选择性必修2 法律与生活",
+      "unit": "第一课 在生活中学民法用民法",
+      "section": "第二框 积极维护人身权利",
+      "rate": 0.6,
+      "level": 1,
+      "level_label": "薄弱",
+      "questions": [
+        21
+      ],
+      "evidence_count": 1,
+      "evidence_type": "主观题",
+      "keywords": [
+        "名誉权",
+        "荣誉权",
+        "英烈条款",
+        "英雄烈士"
+      ],
+      "error_types": []
+    },
+    {
+      "point_id": "X2U10S2P1",
+      "point_name": "不告不理、管辖与答辩",
+      "book": "选择性必修2 法律与生活",
+      "unit": "第十课 诉讼实现公平正义",
+      "section": "第二框 严格遵守诉讼程序",
+      "rate": 0.7,
+      "level": 1,
+      "level_label": "薄弱",
+      "questions": [
+        18
+      ],
+      "evidence_count": 1,
+      "evidence_type": "主观题",
+      "keywords": [
+        "不告不理",
+        "级别管辖",
+        "地域管辖",
+        "立案登记制",
+        "答辩"
+      ],
+      "error_types": []
+    },
+    {
+      "point_id": "X2U10S3P1",
+      "point_name": "诉讼证据与法律事实",
+      "book": "选择性必修2 法律与生活",
+      "unit": "第十课 诉讼实现公平正义",
+      "section": "第三框 依法收集运用证据",
+      "rate": 0.7,
+      "level": 1,
+      "level_label": "薄弱",
+      "questions": [
+        18
+      ],
+      "evidence_count": 1,
+      "evidence_type": "主观题",
+      "keywords": [
+        "诉讼证据",
+        "法律事实",
+        "生活事实"
+      ],
+      "error_types": []
+    },
+    {
+      "point_id": "X3U9S1P1",
+      "point_name": "质、量与量变、质变",
+      "book": "选择性必修3 逻辑与思维",
+      "unit": "第九课 理解质量互变",
+      "section": "第一框 认识质量互变规律",
+      "rate": 0.7,
+      "level": 1,
+      "level_label": "薄弱",
+      "questions": [
+        19
+      ],
+      "evidence_count": 1,
+      "evidence_type": "主观题",
+      "keywords": [
+        "质",
+        "量",
+        "量变",
+        "质变"
+      ],
+      "error_types": []
+    },
+    {
+      "point_id": "X3U9S2P2",
+      "point_name": "过犹不及与促成质变",
+      "book": "选择性必修3 逻辑与思维",
+      "unit": "第九课 理解质量互变",
+      "section": "第二框 把握适度原则",
+      "rate": 0.7,
+      "level": 1,
+      "level_label": "薄弱",
+      "questions": [
+        19
+      ],
+      "evidence_count": 1,
+      "evidence_type": "主观题",
+      "keywords": [
+        "适度",
+        "过犹不及",
+        "分寸",
+        "折中主义",
+        "促成质变"
+      ],
+      "error_types": []
+    },
+    {
+      "point_id": "X2U5S1P1",
+      "point_name": "父母抚养、教育和保护未成年子女",
+      "book": "选择性必修2 法律与生活",
+      "unit": "第五课 在和睦家庭中成长",
+      "section": "第一框 家和万事兴",
+      "rate": 0.8,
+      "level": 2,
+      "level_label": "掌握",
+      "questions": [
+        5,
+        17
+      ],
+      "evidence_count": 2,
+      "evidence_type": "客观+主观",
+      "keywords": [
+        "抚养",
+        "教育",
+        "保护",
+        "义务教育",
+        "监护",
+        "合理惩戒"
+      ],
+      "error_types": []
+    },
+    {
+      "point_id": "X2U8S1P3",
+      "point_name": "禁止不正当竞争",
+      "book": "选择性必修2 法律与生活",
+      "unit": "第八课 自主创业与诚信经营",
+      "section": "第一框 自主创业 公平竞争",
+      "rate": 0.8,
+      "level": 2,
+      "level_label": "掌握",
+      "questions": [
+        6,
+        21
+      ],
+      "evidence_count": 2,
+      "evidence_type": "客观+主观",
+      "keywords": [
+        "混淆",
+        "虚假宣传",
+        "商业诋毁",
+        "商业贿赂",
+        "有奖销售"
+      ],
+      "error_types": []
+    },
+    {
+      "point_id": "X2U4S1P3",
+      "point_name": "过错推定、无过错责任与劝阻吸烟",
+      "book": "选择性必修2 法律与生活",
+      "unit": "第四课 侵权责任与权利界限",
+      "section": "第一框 权利保障 于法有据",
+      "rate": 0.8,
+      "level": 2,
+      "level_label": "掌握",
+      "questions": [
+        9,
+        17
+      ],
+      "evidence_count": 2,
+      "evidence_type": "客观+主观",
+      "keywords": [
+        "过错推定",
+        "无过错责任",
+        "饲养动物",
+        "产品责任",
+        "环境污染",
+        "劝阻吸烟"
+      ],
+      "error_types": []
+    },
+    {
+      "point_id": "X2U1S1P3",
+      "point_name": "民事法律关系的客体与内容",
+      "book": "选择性必修2 法律与生活",
+      "unit": "第一课 在生活中学民法用民法",
+      "section": "第一框 认真对待民事权利与义务",
+      "rate": 1.0,
+      "level": 2,
+      "level_label": "掌握",
+      "questions": [
+        1
+      ],
+      "evidence_count": 1,
+      "evidence_type": "客观题",
+      "keywords": [
+        "客体",
+        "民事权利",
+        "民事义务",
+        "法治与德治",
+        "社会主义核心价值观"
+      ],
+      "error_types": []
+    },
+    {
+      "point_id": "X2U2S1P4",
+      "point_name": "用益物权与担保物权",
+      "book": "选择性必修2 法律与生活",
+      "unit": "第二课 依法有效保护财产权",
+      "section": "第一框 保障各类物权",
+      "rate": 1.0,
+      "level": 2,
+      "level_label": "掌握",
+      "questions": [
+        2
+      ],
+      "evidence_count": 1,
+      "evidence_type": "客观题",
+      "keywords": [
+        "用益物权",
+        "担保物权",
+        "抵押权",
+        "质权",
+        "三权分置",
+        "一户一宅",
+        "建设用地使用权"
+      ],
+      "error_types": []
+    },
+    {
+      "point_id": "X2U4S2P3",
+      "point_name": "相邻关系的处理规则",
+      "book": "选择性必修2 法律与生活",
+      "unit": "第四课 侵权责任与权利界限",
+      "section": "第二框 权利行使 注意界限",
+      "rate": 1.0,
+      "level": 2,
+      "level_label": "掌握",
+      "questions": [
+        3
+      ],
+      "evidence_count": 1,
+      "evidence_type": "客观题",
+      "keywords": [
+        "相邻关系",
+        "有利生产",
+        "方便生活",
+        "公平合理",
+        "当地习惯",
+        "采光"
+      ],
+      "error_types": []
+    },
+    {
+      "point_id": "X2U1S2P4",
+      "point_name": "隐私权与个人信息",
+      "book": "选择性必修2 法律与生活",
+      "unit": "第一课 在生活中学民法用民法",
+      "section": "第二框 积极维护人身权利",
+      "rate": 1.0,
+      "level": 2,
+      "level_label": "掌握",
+      "questions": [
+        3
+      ],
+      "evidence_count": 1,
+      "evidence_type": "客观题",
+      "keywords": [
+        "隐私权",
+        "私人生活安宁",
+        "个人信息",
+        "合法",
+        "正当",
+        "必要",
+        "诚信"
+      ],
+      "error_types": []
+    },
+    {
+      "point_id": "X2U3S1P1",
+      "point_name": "合同与格式条款",
+      "book": "选择性必修2 法律与生活",
+      "unit": "第三课 订约履约 诚信为本",
+      "section": "第一框 订立合同学问大",
+      "rate": 1.0,
+      "level": 2,
+      "level_label": "掌握",
+      "questions": [
+        4
+      ],
+      "evidence_count": 1,
+      "evidence_type": "客观题",
+      "keywords": [
+        "合同",
+        "意思表示",
+        "格式条款",
+        "公平原则"
+      ],
+      "error_types": []
+    },
+    {
+      "point_id": "X2U3S1P2",
+      "point_name": "要约、要约邀请与承诺",
+      "book": "选择性必修2 法律与生活",
+      "unit": "第三课 订约履约 诚信为本",
+      "section": "第一框 订立合同学问大",
+      "rate": 1.0,
+      "level": 2,
+      "level_label": "掌握",
+      "questions": [
+        4
+      ],
+      "evidence_count": 1,
+      "evidence_type": "客观题",
+      "keywords": [
+        "要约",
+        "要约邀请",
+        "承诺",
+        "实质性变更"
+      ],
+      "error_types": []
+    },
+    {
+      "point_id": "X2U8S2P1",
+      "point_name": "消费者的权利与维权途径",
+      "book": "选择性必修2 法律与生活",
+      "unit": "第八课 自主创业与诚信经营",
+      "section": "第二框 诚信经营 依法纳税",
+      "rate": 1.0,
+      "level": 2,
+      "level_label": "掌握",
+      "questions": [
+        6,
+        9
+      ],
+      "evidence_count": 2,
+      "evidence_type": "客观题",
+      "keywords": [
+        "安全消费权",
+        "知情权",
+        "自主选择权",
+        "召回",
+        "消费者协会",
+        "明码标价"
+      ],
+      "error_types": []
+    },
+    {
+      "point_id": "X2U9S1P1",
+      "point_name": "调解的种类",
+      "book": "选择性必修2 法律与生活",
+      "unit": "第九课 纠纷的多元解决方式",
+      "section": "第一框 认识调解与仲裁",
+      "rate": 1.0,
+      "level": 2,
+      "level_label": "掌握",
+      "questions": [
+        7
+      ],
+      "evidence_count": 1,
+      "evidence_type": "客观题",
+      "keywords": [
+        "和解",
+        "调解",
+        "人民调解",
+        "诉讼调解",
+        "调解书"
+      ],
+      "error_types": []
+    },
+    {
+      "point_id": "X2U9S1P2",
+      "point_name": "人民调解与枫桥经验",
+      "book": "选择性必修2 法律与生活",
+      "unit": "第九课 纠纷的多元解决方式",
+      "section": "第一框 认识调解与仲裁",
+      "rate": 1.0,
+      "level": 2,
+      "level_label": "掌握",
+      "questions": [
+        7
+      ],
+      "evidence_count": 1,
+      "evidence_type": "客观题",
+      "keywords": [
+        "人民调解委员会",
+        "东方经验",
+        "司法确认",
+        "三十日",
+        "枫桥经验"
+      ],
+      "error_types": []
+    },
+    {
+      "point_id": "X2U7S1P1",
+      "point_name": "劳动法保护劳动者",
+      "book": "选择性必修2 法律与生活",
+      "unit": "第七课 做个明白的劳动者",
+      "section": "第一框 立足职场有法宝",
+      "rate": 1.0,
+      "level": 2,
+      "level_label": "掌握",
+      "questions": [
+        8
+      ],
+      "evidence_count": 1,
+      "evidence_type": "客观题",
+      "keywords": [
+        "劳动者合法权益",
+        "平等就业",
+        "未成年工",
+        "未满十六周岁"
+      ],
+      "error_types": []
+    },
+    {
+      "point_id": "X2U7S2P4",
+      "point_name": "劳动争议先仲裁后诉讼",
+      "book": "选择性必修2 法律与生活",
+      "unit": "第七课 做个明白的劳动者",
+      "section": "第二框 心中有数上职场",
+      "rate": 1.0,
+      "level": 2,
+      "level_label": "掌握",
+      "questions": [
+        8
+      ],
+      "evidence_count": 1,
+      "evidence_type": "客观题",
+      "keywords": [
+        "协商",
+        "调解",
+        "劳动争议仲裁",
+        "仲裁时效",
+        "一年"
+      ],
+      "error_types": []
+    },
+    {
+      "point_id": "X3U1S1P2",
+      "point_name": "间接性、概括性和能动性",
+      "book": "选择性必修3 逻辑与思维",
+      "unit": "第一课 走进思维世界",
+      "section": "第一框 思维的含义与特征",
+      "rate": 1.0,
+      "level": 2,
+      "level_label": "掌握",
+      "questions": [
+        10
+      ],
+      "evidence_count": 1,
+      "evidence_type": "客观题",
+      "keywords": [
+        "间接性",
+        "概括性",
+        "能动性",
+        "加工工厂"
+      ],
+      "error_types": []
+    },
+    {
+      "point_id": "X3U1S2P1",
+      "point_name": "抽象思维与形象思维",
+      "book": "选择性必修3 逻辑与思维",
+      "unit": "第一课 走进思维世界",
+      "section": "第二框 思维形态及其特征",
+      "rate": 1.0,
+      "level": 2,
+      "level_label": "掌握",
+      "questions": [
+        10
+      ],
+      "evidence_count": 1,
+      "evidence_type": "客观题",
+      "keywords": [
+        "抽象思维",
+        "形象思维",
+        "发散思维",
+        "聚合思维",
+        "辩证思维",
+        "形而上学思维"
+      ],
+      "error_types": []
+    },
+    {
+      "point_id": "X3U5S3P1",
+      "point_name": "联言、选言和假言",
+      "book": "选择性必修3 逻辑与思维",
+      "unit": "第五课 正确运用判断",
+      "section": "第三框 正确运用复合判断",
+      "rate": 1.0,
+      "level": 2,
+      "level_label": "掌握",
+      "questions": [
+        11,
+        22
+      ],
+      "evidence_count": 2,
+      "evidence_type": "客观+主观",
+      "keywords": [
+        "复合判断",
+        "联言判断",
+        "选言判断",
+        "假言判断"
+      ],
+      "error_types": []
+    },
+    {
+      "point_id": "X3U6S3P2",
+      "point_name": "选言推理要分相容和不相容",
+      "book": "选择性必修3 逻辑与思维",
+      "unit": "第六课 掌握演绎推理方法",
+      "section": "第三框 复合判断的演绎推理方法",
+      "rate": 1.0,
+      "level": 2,
+      "level_label": "掌握",
+      "questions": [
+        11,
+        14
+      ],
+      "evidence_count": 2,
+      "evidence_type": "客观题",
+      "keywords": [
+        "选言推理",
+        "相容选言判断",
+        "选言支"
+      ],
+      "error_types": []
+    },
+    {
+      "point_id": "X3U4S1P1",
+      "point_name": "内涵与外延",
+      "book": "选择性必修3 逻辑与思维",
+      "unit": "第四课 准确把握概念",
+      "section": "第一框 概念的概述",
+      "rate": 1.0,
+      "level": 2,
+      "level_label": "掌握",
+      "questions": [
+        12
+      ],
+      "evidence_count": 1,
+      "evidence_type": "客观题",
+      "keywords": [
+        "内涵",
+        "外延",
+        "本质属性"
+      ],
+      "error_types": []
+    },
+    {
+      "point_id": "X3U4S1P2",
+      "point_name": "概念的外延关系",
+      "book": "选择性必修3 逻辑与思维",
+      "unit": "第四课 准确把握概念",
+      "section": "第一框 概念的概述",
+      "rate": 1.0,
+      "level": 2,
+      "level_label": "掌握",
+      "questions": [
+        12,
+        16
+      ],
+      "evidence_count": 2,
+      "evidence_type": "客观题",
+      "keywords": [
+        "相容关系",
+        "全同关系",
+        "种属关系",
+        "交叉关系",
+        "矛盾关系",
+        "反对关系"
+      ],
+      "error_types": []
+    },
+    {
+      "point_id": "X3U6S3P1",
+      "point_name": "联言推理的合成与分解",
+      "book": "选择性必修3 逻辑与思维",
+      "unit": "第六课 掌握演绎推理方法",
+      "section": "第三框 复合判断的演绎推理方法",
+      "rate": 1.0,
+      "level": 2,
+      "level_label": "掌握",
+      "questions": [
+        14
+      ],
+      "evidence_count": 1,
+      "evidence_type": "客观题",
+      "keywords": [
+        "联言推理",
+        "联言支",
+        "合成",
+        "分解"
+      ],
+      "error_types": []
+    },
+    {
+      "point_id": "X3U7S1P1",
+      "point_name": "完全归纳与不完全归纳",
+      "book": "选择性必修3 逻辑与思维",
+      "unit": "第七课 学会归纳与类比推理",
+      "section": "第一框 归纳推理及其方法",
+      "rate": 1.0,
+      "level": 2,
+      "level_label": "掌握",
+      "questions": [
+        15
+      ],
+      "evidence_count": 1,
+      "evidence_type": "客观题",
+      "keywords": [
+        "完全归纳推理",
+        "不完全归纳推理",
+        "保真关系",
+        "轻率概括"
+      ],
+      "error_types": []
+    },
+    {
+      "point_id": "X3U5S2P1",
+      "point_name": "性质判断的结构与种类",
+      "book": "选择性必修3 逻辑与思维",
+      "unit": "第五课 正确运用判断",
+      "section": "第二框 正确运用简单判断",
+      "rate": 1.0,
+      "level": 2,
+      "level_label": "掌握",
+      "questions": [
+        16
+      ],
+      "evidence_count": 1,
+      "evidence_type": "客观题",
+      "keywords": [
+        "量项",
+        "主项",
+        "联项",
+        "谓项",
+        "全称判断",
+        "特称判断",
+        "单称判断"
+      ],
+      "error_types": []
+    },
+    {
+      "point_id": "X3U5S3P4",
+      "point_name": "充分、必要和充要条件",
+      "book": "选择性必修3 逻辑与思维",
+      "unit": "第五课 正确运用判断",
+      "section": "第三框 正确运用复合判断",
+      "rate": 1.0,
+      "level": 2,
+      "level_label": "掌握",
+      "questions": [
+        16
+      ],
+      "evidence_count": 1,
+      "evidence_type": "客观题",
+      "keywords": [
+        "前件",
+        "后件",
+        "充分条件",
+        "必要条件",
+        "充分必要条件"
+      ],
+      "error_types": []
+    },
+    {
+      "point_id": "X3U6S2P2",
+      "point_name": "三段论的项和规则",
+      "book": "选择性必修3 逻辑与思维",
+      "unit": "第六课 掌握演绎推理方法",
+      "section": "第二框 简单判断的演绎推理方法",
+      "rate": 1.0,
+      "level": 2,
+      "level_label": "掌握",
+      "questions": [
+        22
+      ],
+      "evidence_count": 1,
+      "evidence_type": "主观题",
+      "keywords": [
+        "大项",
+        "小项",
+        "中项",
+        "四概念",
+        "中项不周延",
+        "大项不当扩大"
+      ],
+      "error_types": []
+    }
+  ],
+  "wrong_list": [
+    {
+      "no": 13,
+      "type": "单选",
+      "score": 3,
+      "answer": "A",
+      "student_answer": "C",
+      "got": null,
+      "rate": 0.0,
+      "points": [
+        "X3U7S1P2"
+      ],
+      "trap": "求异法须只有一个条件不同（本题条件差异多样，实为求同法）"
+    },
+    {
+      "no": 17,
+      "type": "主观",
+      "score": 10,
+      "answer": null,
+      "student_answer": null,
+      "got": 6,
+      "rate": 0.6,
+      "points": [
+        "X2U4S1P2",
+        "X2U4S1P3",
+        "X2U5S1P1"
+      ],
+      "trap": ""
+    },
+    {
+      "no": 18,
+      "type": "主观",
+      "score": 10,
+      "answer": null,
+      "student_answer": null,
+      "got": 7,
+      "rate": 0.7,
+      "points": [
+        "X2U10S2P1",
+        "X2U10S3P1"
+      ],
+      "trap": ""
+    },
+    {
+      "no": 19,
+      "type": "主观",
+      "score": 10,
+      "answer": null,
+      "student_answer": null,
+      "got": 7,
+      "rate": 0.7,
+      "points": [
+        "X3U9S1P1",
+        "X3U9S2P2"
+      ],
+      "trap": ""
+    },
+    {
+      "no": 20,
+      "type": "主观",
+      "score": 6,
+      "answer": null,
+      "student_answer": null,
+      "got": 3,
+      "rate": 0.5,
+      "points": [
+        "X3U13S1P2",
+        "X3U13S2P1"
+      ],
+      "trap": ""
+    },
+    {
+      "no": 21,
+      "type": "主观",
+      "score": 10,
+      "answer": null,
+      "student_answer": null,
+      "got": 6,
+      "rate": 0.6,
+      "points": [
+        "X2U1S2P2",
+        "X2U2S2P1",
+        "X2U1S2P3",
+        "X2U8S1P3"
+      ],
+      "trap": ""
+    }
+  ],
+  "data_quality_notes": [
+    "零诊小分表为全校293人混排（行政班编号），已按教学班名单对账筛出本班学生"
+  ]
+}

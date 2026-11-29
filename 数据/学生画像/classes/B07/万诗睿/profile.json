@@ -1,0 +1,2407 @@
+{
+  "meta": {
+    "student_id": "S-B07-017",
+    "name": "万诗睿",
+    "class_tag": "B07",
+    "class_name": "高2024级思想政治B07班",
+    "algo_version": "v1-avg",
+    "algo_rule": "current=历次实测得分率算术平均",
+    "updated_at": "2026-11-29",
+    "level_legend": {
+      "2": "掌握",
+      "1": "薄弱",
+      "0": "未掌握"
+    }
+  },
+  "exam_history": [
+    "E2026G3-00",
+    "E2026G3-01",
+    "E2026G3-02"
+  ],
+  "exam_summaries": {
+    "E2026G3-00": {
+      "total": 74,
+      "objective": 39,
+      "subjective": 35,
+      "class_avg": 59.95,
+      "rank": 12,
+      "absent": false
+    },
+    "E2026G3-01": {
+      "total": 57.0,
+      "objective": 30.0,
+      "subjective": 27.0,
+      "class_avg": 59.95,
+      "rank": 12,
+      "absent": false
+    },
+    "E2026G3-02": {
+      "total": 64,
+      "objective": 39,
+      "subjective": 25,
+      "class_avg": 59.95,
+      "rank": 12,
+      "absent": false
+    }
+  },
+  "points": {
+    "X3U7S1P2": {
+      "point_id": "X3U7S1P2",
+      "point_name": "枚举、科学归纳与求因果五法",
+      "book": "选择性必修3 逻辑与思维",
+      "unit": "第七课 学会归纳与类比推理",
+      "section": "第一框 归纳推理及其方法",
+      "history": [
+        {
+          "exam_id": "E2026G3-00",
+          "rate": 0.0,
+          "level": 0,
+          "level_label": "未掌握",
+          "evidence_type": "客观题",
+          "error_types": [],
+          "questions": [
+            13
+          ]
+        }
+      ],
+      "current": {
+        "avg_rate": 0.0,
+        "level": 0,
+        "level_label": "未掌握",
+        "tested_count": 1,
+        "trend": "new"
+      }
+    },
+    "X3U7S1P1": {
+      "point_id": "X3U7S1P1",
+      "point_name": "完全归纳与不完全归纳",
+      "book": "选择性必修3 逻辑与思维",
+      "unit": "第七课 学会归纳与类比推理",
+      "section": "第一框 归纳推理及其方法",
+      "history": [
+        {
+          "exam_id": "E2026G3-00",
+          "rate": 0.0,
+          "level": 0,
+          "level_label": "未掌握",
+          "evidence_type": "客观题",
+          "error_types": [],
+          "questions": [
+            15
+          ]
+        }
+      ],
+      "current": {
+        "avg_rate": 0.0,
+        "level": 0,
+        "level_label": "未掌握",
+        "tested_count": 1,
+        "trend": "new"
+      }
+    },
+    "X2U1S2P2": {
+      "point_id": "X2U1S2P2",
+      "point_name": "姓名权与肖像权",
+      "book": "选择性必修2 法律与生活",
+      "unit": "第一课 在生活中学民法用民法",
+      "section": "第二框 积极维护人身权利",
+      "history": [
+        {
+          "exam_id": "E2026G3-00",
+          "rate": 0.3,
+          "level": 0,
+          "level_label": "未掌握",
+          "evidence_type": "主观题",
+          "error_types": [],
+          "questions": [
+            21
+          ]
+        }
+      ],
+      "current": {
+        "avg_rate": 0.3,
+        "level": 0,
+        "level_label": "未掌握",
+        "tested_count": 1,
+        "trend": "new"
+      }
+    },
+    "X2U2S2P1": {
+      "point_id": "X2U2S2P1",
+      "point_name": "著作权的内容与保护期",
+      "book": "选择性必修2 法律与生活",
+      "unit": "第二课 依法有效保护财产权",
+      "section": "第二框 尊重知识产权",
+      "history": [
+        {
+          "exam_id": "E2026G3-00",
+          "rate": 0.3,
+          "level": 0,
+          "level_label": "未掌握",
+          "evidence_type": "主观题",
+          "error_types": [],
+          "questions": [
+            21
+          ]
+        }
+      ],
+      "current": {
+        "avg_rate": 0.3,
+        "level": 0,
+        "level_label": "未掌握",
+        "tested_count": 1,
+        "trend": "new"
+      }
+    },
+    "X2U1S2P3": {
+      "point_id": "X2U1S2P3",
+      "point_name": "名誉、荣誉与英烈条款",
+      "book": "选择性必修2 法律与生活",
+      "unit": "第一课 在生活中学民法用民法",
+      "section": "第二框 积极维护人身权利",
+      "history": [
+        {
+          "exam_id": "E2026G3-00",
+          "rate": 0.3,
+          "level": 0,
+          "level_label": "未掌握",
+          "evidence_type": "主观题",
+          "error_types": [],
+          "questions": [
+            21
+          ]
+        }
+      ],
+      "current": {
+        "avg_rate": 0.3,
+        "level": 0,
+        "level_label": "未掌握",
+        "tested_count": 1,
+        "trend": "new"
+      }
+    },
+    "X2U5S1P1": {
+      "point_id": "X2U5S1P1",
+      "point_name": "父母抚养、教育和保护未成年子女",
+      "book": "选择性必修2 法律与生活",
+      "unit": "第五课 在和睦家庭中成长",
+      "section": "第一框 家和万事兴",
+      "history": [
+        {
+          "exam_id": "E2026G3-00",
+          "rate": 0.35,
+          "level": 0,
+          "level_label": "未掌握",
+          "evidence_type": "客观+主观",
+          "error_types": [],
+          "questions": [
+            5,
+            17
+          ]
+        }
+      ],
+      "current": {
+        "avg_rate": 0.35,
+        "level": 0,
+        "level_label": "未掌握",
+        "tested_count": 1,
+        "trend": "new"
+      }
+    },
+    "X2U8S1P3": {
+      "point_id": "X2U8S1P3",
+      "point_name": "禁止不正当竞争",
+      "book": "选择性必修2 法律与生活",
+      "unit": "第八课 自主创业与诚信经营",
+      "section": "第一框 自主创业 公平竞争",
+      "history": [
+        {
+          "exam_id": "E2026G3-00",
+          "rate": 0.65,
+          "level": 1,
+          "level_label": "薄弱",
+          "evidence_type": "客观+主观",
+          "error_types": [],
+          "questions": [
+            6,
+            21
+          ]
+        }
+      ],
+      "current": {
+        "avg_rate": 0.65,
+        "level": 1,
+        "level_label": "薄弱",
+        "tested_count": 1,
+        "trend": "new"
+      }
+    },
+    "X3U6S2P2": {
+      "point_id": "X3U6S2P2",
+      "point_name": "三段论的项和规则",
+      "book": "选择性必修3 逻辑与思维",
+      "unit": "第六课 掌握演绎推理方法",
+      "section": "第二框 简单判断的演绎推理方法",
+      "history": [
+        {
+          "exam_id": "E2026G3-00",
+          "rate": 0.667,
+          "level": 1,
+          "level_label": "薄弱",
+          "evidence_type": "主观题",
+          "error_types": [],
+          "questions": [
+            22
+          ]
+        }
+      ],
+      "current": {
+        "avg_rate": 0.667,
+        "level": 1,
+        "level_label": "薄弱",
+        "tested_count": 1,
+        "trend": "new"
+      }
+    },
+    "X2U4S1P2": {
+      "point_id": "X2U4S1P2",
+      "point_name": "过错责任",
+      "book": "选择性必修2 法律与生活",
+      "unit": "第四课 侵权责任与权利界限",
+      "section": "第一框 权利保障 于法有据",
+      "history": [
+        {
+          "exam_id": "E2026G3-00",
+          "rate": 0.7,
+          "level": 1,
+          "level_label": "薄弱",
+          "evidence_type": "主观题",
+          "error_types": [],
+          "questions": [
+            17
+          ]
+        }
+      ],
+      "current": {
+        "avg_rate": 0.7,
+        "level": 1,
+        "level_label": "薄弱",
+        "tested_count": 1,
+        "trend": "new"
+      }
+    },
+    "X2U10S2P1": {
+      "point_id": "X2U10S2P1",
+      "point_name": "不告不理、管辖与答辩",
+      "book": "选择性必修2 法律与生活",
+      "unit": "第十课 诉讼实现公平正义",
+      "section": "第二框 严格遵守诉讼程序",
+      "history": [
+        {
+          "exam_id": "E2026G3-00",
+          "rate": 0.7,
+          "level": 1,
+          "level_label": "薄弱",
+          "evidence_type": "主观题",
+          "error_types": [],
+          "questions": [
+            18
+          ]
+        }
+      ],
+      "current": {
+        "avg_rate": 0.7,
+        "level": 1,
+        "level_label": "薄弱",
+        "tested_count": 1,
+        "trend": "new"
+      }
+    },
+    "X2U10S3P1": {
+      "point_id": "X2U10S3P1",
+      "point_name": "诉讼证据与法律事实",
+      "book": "选择性必修2 法律与生活",
+      "unit": "第十课 诉讼实现公平正义",
+      "section": "第三框 依法收集运用证据",
+      "history": [
+        {
+          "exam_id": "E2026G3-00",
+          "rate": 0.7,
+          "level": 1,
+          "level_label": "薄弱",
+          "evidence_type": "主观题",
+          "error_types": [],
+          "questions": [
+            18
+          ]
+        }
+      ],
+      "current": {
+        "avg_rate": 0.7,
+        "level": 1,
+        "level_label": "薄弱",
+        "tested_count": 1,
+        "trend": "new"
+      }
+    },
+    "X3U9S1P1": {
+      "point_id": "X3U9S1P1",
+      "point_name": "质、量与量变、质变",
+      "book": "选择性必修3 逻辑与思维",
+      "unit": "第九课 理解质量互变",
+      "section": "第一框 认识质量互变规律",
+      "history": [
+        {
+          "exam_id": "E2026G3-00",
+          "rate": 0.8,
+          "level": 2,
+          "level_label": "掌握",
+          "evidence_type": "主观题",
+          "error_types": [],
+          "questions": [
+            19
+          ]
+        }
+      ],
+      "current": {
+        "avg_rate": 0.8,
+        "level": 2,
+        "level_label": "掌握",
+        "tested_count": 1,
+        "trend": "new"
+      }
+    },
+    "X3U9S2P2": {
+      "point_id": "X3U9S2P2",
+      "point_name": "过犹不及与促成质变",
+      "book": "选择性必修3 逻辑与思维",
+      "unit": "第九课 理解质量互变",
+      "section": "第二框 把握适度原则",
+      "history": [
+        {
+          "exam_id": "E2026G3-00",
+          "rate": 0.8,
+          "level": 2,
+          "level_label": "掌握",
+          "evidence_type": "主观题",
+          "error_types": [],
+          "questions": [
+            19
+          ]
+        }
+      ],
+      "current": {
+        "avg_rate": 0.8,
+        "level": 2,
+        "level_label": "掌握",
+        "tested_count": 1,
+        "trend": "new"
+      }
+    },
+    "X3U5S3P1": {
+      "point_id": "X3U5S3P1",
+      "point_name": "联言、选言和假言",
+      "book": "选择性必修3 逻辑与思维",
+      "unit": "第五课 正确运用判断",
+      "section": "第三框 正确运用复合判断",
+      "history": [
+        {
+          "exam_id": "E2026G3-00",
+          "rate": 0.833,
+          "level": 2,
+          "level_label": "掌握",
+          "evidence_type": "客观+主观",
+          "error_types": [],
+          "questions": [
+            11,
+            22
+          ]
+        }
+      ],
+      "current": {
+        "avg_rate": 0.833,
+        "level": 2,
+        "level_label": "掌握",
+        "tested_count": 1,
+        "trend": "new"
+      }
+    },
+    "X2U4S1P3": {
+      "point_id": "X2U4S1P3",
+      "point_name": "过错推定、无过错责任与劝阻吸烟",
+      "book": "选择性必修2 法律与生活",
+      "unit": "第四课 侵权责任与权利界限",
+      "section": "第一框 权利保障 于法有据",
+      "history": [
+        {
+          "exam_id": "E2026G3-00",
+          "rate": 0.85,
+          "level": 2,
+          "level_label": "掌握",
+          "evidence_type": "客观+主观",
+          "error_types": [],
+          "questions": [
+            9,
+            17
+          ]
+        }
+      ],
+      "current": {
+        "avg_rate": 0.85,
+        "level": 2,
+        "level_label": "掌握",
+        "tested_count": 1,
+        "trend": "new"
+      }
+    },
+    "X2U1S1P3": {
+      "point_id": "X2U1S1P3",
+      "point_name": "民事法律关系的客体与内容",
+      "book": "选择性必修2 法律与生活",
+      "unit": "第一课 在生活中学民法用民法",
+      "section": "第一框 认真对待民事权利与义务",
+      "history": [
+        {
+          "exam_id": "E2026G3-00",
+          "rate": 1.0,
+          "level": 2,
+          "level_label": "掌握",
+          "evidence_type": "客观题",
+          "error_types": [],
+          "questions": [
+            1
+          ]
+        }
+      ],
+      "current": {
+        "avg_rate": 1.0,
+        "level": 2,
+        "level_label": "掌握",
+        "tested_count": 1,
+        "trend": "new"
+      }
+    },
+    "X2U2S1P4": {
+      "point_id": "X2U2S1P4",
+      "point_name": "用益物权与担保物权",
+      "book": "选择性必修2 法律与生活",
+      "unit": "第二课 依法有效保护财产权",
+      "section": "第一框 保障各类物权",
+      "history": [
+        {
+          "exam_id": "E2026G3-00",
+          "rate": 1.0,
+          "level": 2,
+          "level_label": "掌握",
+          "evidence_type": "客观题",
+          "error_types": [],
+          "questions": [
+            2
+          ]
+        }
+      ],
+      "current": {
+        "avg_rate": 1.0,
+        "level": 2,
+        "level_label": "掌握",
+        "tested_count": 1,
+        "trend": "new"
+      }
+    },
+    "X2U4S2P3": {
+      "point_id": "X2U4S2P3",
+      "point_name": "相邻关系的处理规则",
+      "book": "选择性必修2 法律与生活",
+      "unit": "第四课 侵权责任与权利界限",
+      "section": "第二框 权利行使 注意界限",
+      "history": [
+        {
+          "exam_id": "E2026G3-00",
+          "rate": 1.0,
+          "level": 2,
+          "level_label": "掌握",
+          "evidence_type": "客观题",
+          "error_types": [],
+          "questions": [
+            3
+          ]
+        }
+      ],
+      "current": {
+        "avg_rate": 1.0,
+        "level": 2,
+        "level_label": "掌握",
+        "tested_count": 1,
+        "trend": "new"
+      }
+    },
+    "X2U1S2P4": {
+      "point_id": "X2U1S2P4",
+      "point_name": "隐私权与个人信息",
+      "book": "选择性必修2 法律与生活",
+      "unit": "第一课 在生活中学民法用民法",
+      "section": "第二框 积极维护人身权利",
+      "history": [
+        {
+          "exam_id": "E2026G3-00",
+          "rate": 1.0,
+          "level": 2,
+          "level_label": "掌握",
+          "evidence_type": "客观题",
+          "error_types": [],
+          "questions": [
+            3
+          ]
+        }
+      ],
+      "current": {
+        "avg_rate": 1.0,
+        "level": 2,
+        "level_label": "掌握",
+        "tested_count": 1,
+        "trend": "new"
+      }
+    },
+    "X2U3S1P1": {
+      "point_id": "X2U3S1P1",
+      "point_name": "合同与格式条款",
+      "book": "选择性必修2 法律与生活",
+      "unit": "第三课 订约履约 诚信为本",
+      "section": "第一框 订立合同学问大",
+      "history": [
+        {
+          "exam_id": "E2026G3-00",
+          "rate": 1.0,
+          "level": 2,
+          "level_label": "掌握",
+          "evidence_type": "客观题",
+          "error_types": [],
+          "questions": [
+            4
+          ]
+        }
+      ],
+      "current": {
+        "avg_rate": 1.0,
+        "level": 2,
+        "level_label": "掌握",
+        "tested_count": 1,
+        "trend": "new"
+      }
+    },
+    "X2U3S1P2": {
+      "point_id": "X2U3S1P2",
+      "point_name": "要约、要约邀请与承诺",
+      "book": "选择性必修2 法律与生活",
+      "unit": "第三课 订约履约 诚信为本",
+      "section": "第一框 订立合同学问大",
+      "history": [
+        {
+          "exam_id": "E2026G3-00",
+          "rate": 1.0,
+          "level": 2,
+          "level_label": "掌握",
+          "evidence_type": "客观题",
+          "error_types": [],
+          "questions": [
+            4
+          ]
+        }
+      ],
+      "current": {
+        "avg_rate": 1.0,
+        "level": 2,
+        "level_label": "掌握",
+        "tested_count": 1,
+        "trend": "new"
+      }
+    },
+    "X2U8S2P1": {
+      "point_id": "X2U8S2P1",
+      "point_name": "消费者的权利与维权途径",
+      "book": "选择性必修2 法律与生活",
+      "unit": "第八课 自主创业与诚信经营",
+      "section": "第二框 诚信经营 依法纳税",
+      "history": [
+        {
+          "exam_id": "E2026G3-00",
+          "rate": 1.0,
+          "level": 2,
+          "level_label": "掌握",
+          "evidence_type": "客观题",
+          "error_types": [],
+          "questions": [
+            6,
+            9
+          ]
+        }
+      ],
+      "current": {
+        "avg_rate": 1.0,
+        "level": 2,
+        "level_label": "掌握",
+        "tested_count": 1,
+        "trend": "new"
+      }
+    },
+    "X2U9S1P1": {
+      "point_id": "X2U9S1P1",
+      "point_name": "调解的种类",
+      "book": "选择性必修2 法律与生活",
+      "unit": "第九课 纠纷的多元解决方式",
+      "section": "第一框 认识调解与仲裁",
+      "history": [
+        {
+          "exam_id": "E2026G3-00",
+          "rate": 1.0,
+          "level": 2,
+          "level_label": "掌握",
+          "evidence_type": "客观题",
+          "error_types": [],
+          "questions": [
+            7
+          ]
+        }
+      ],
+      "current": {
+        "avg_rate": 1.0,
+        "level": 2,
+        "level_label": "掌握",
+        "tested_count": 1,
+        "trend": "new"
+      }
+    },
+    "X2U9S1P2": {
+      "point_id": "X2U9S1P2",
+      "point_name": "人民调解与枫桥经验",
+      "book": "选择性必修2 法律与生活",
+      "unit": "第九课 纠纷的多元解决方式",
+      "section": "第一框 认识调解与仲裁",
+      "history": [
+        {
+          "exam_id": "E2026G3-00",
+          "rate": 1.0,
+          "level": 2,
+          "level_label": "掌握",
+          "evidence_type": "客观题",
+          "error_types": [],
+          "questions": [
+            7
+          ]
+        }
+      ],
+      "current": {
+        "avg_rate": 1.0,
+        "level": 2,
+        "level_label": "掌握",
+        "tested_count": 1,
+        "trend": "new"
+      }
+    },
+    "X2U7S1P1": {
+      "point_id": "X2U7S1P1",
+      "point_name": "劳动法保护劳动者",
+      "book": "选择性必修2 法律与生活",
+      "unit": "第七课 做个明白的劳动者",
+      "section": "第一框 立足职场有法宝",
+      "history": [
+        {
+          "exam_id": "E2026G3-00",
+          "rate": 1.0,
+          "level": 2,
+          "level_label": "掌握",
+          "evidence_type": "客观题",
+          "error_types": [],
+          "questions": [
+            8
+          ]
+        }
+      ],
+      "current": {
+        "avg_rate": 1.0,
+        "level": 2,
+        "level_label": "掌握",
+        "tested_count": 1,
+        "trend": "new"
+      }
+    },
+    "X2U7S2P4": {
+      "point_id": "X2U7S2P4",
+      "point_name": "劳动争议先仲裁后诉讼",
+      "book": "选择性必修2 法律与生活",
+      "unit": "第七课 做个明白的劳动者",
+      "section": "第二框 心中有数上职场",
+      "history": [
+        {
+          "exam_id": "E2026G3-00",
+          "rate": 1.0,
+          "level": 2,
+          "level_label": "掌握",
+          "evidence_type": "客观题",
+          "error_types": [],
+          "questions": [
+            8
+          ]
+        }
+      ],
+      "current": {
+        "avg_rate": 1.0,
+        "level": 2,
+        "level_label": "掌握",
+        "tested_count": 1,
+        "trend": "new"
+      }
+    },
+    "X3U1S1P2": {
+      "point_id": "X3U1S1P2",
+      "point_name": "间接性、概括性和能动性",
+      "book": "选择性必修3 逻辑与思维",
+      "unit": "第一课 走进思维世界",
+      "section": "第一框 思维的含义与特征",
+      "history": [
+        {
+          "exam_id": "E2026G3-00",
+          "rate": 1.0,
+          "level": 2,
+          "level_label": "掌握",
+          "evidence_type": "客观题",
+          "error_types": [],
+          "questions": [
+            10
+          ]
+        }
+      ],
+      "current": {
+        "avg_rate": 1.0,
+        "level": 2,
+        "level_label": "掌握",
+        "tested_count": 1,
+        "trend": "new"
+      }
+    },
+    "X3U1S2P1": {
+      "point_id": "X3U1S2P1",
+      "point_name": "抽象思维与形象思维",
+      "book": "选择性必修3 逻辑与思维",
+      "unit": "第一课 走进思维世界",
+      "section": "第二框 思维形态及其特征",
+      "history": [
+        {
+          "exam_id": "E2026G3-00",
+          "rate": 1.0,
+          "level": 2,
+          "level_label": "掌握",
+          "evidence_type": "客观题",
+          "error_types": [],
+          "questions": [
+            10
+          ]
+        }
+      ],
+      "current": {
+        "avg_rate": 1.0,
+        "level": 2,
+        "level_label": "掌握",
+        "tested_count": 1,
+        "trend": "new"
+      }
+    },
+    "X3U6S3P2": {
+      "point_id": "X3U6S3P2",
+      "point_name": "选言推理要分相容和不相容",
+      "book": "选择性必修3 逻辑与思维",
+      "unit": "第六课 掌握演绎推理方法",
+      "section": "第三框 复合判断的演绎推理方法",
+      "history": [
+        {
+          "exam_id": "E2026G3-00",
+          "rate": 1.0,
+          "level": 2,
+          "level_label": "掌握",
+          "evidence_type": "客观题",
+          "error_types": [],
+          "questions": [
+            11,
+            14
+          ]
+        }
+      ],
+      "current": {
+        "avg_rate": 1.0,
+        "level": 2,
+        "level_label": "掌握",
+        "tested_count": 1,
+        "trend": "new"
+      }
+    },
+    "X3U4S1P1": {
+      "point_id": "X3U4S1P1",
+      "point_name": "内涵与外延",
+      "book": "选择性必修3 逻辑与思维",
+      "unit": "第四课 准确把握概念",
+      "section": "第一框 概念的概述",
+      "history": [
+        {
+          "exam_id": "E2026G3-00",
+          "rate": 1.0,
+          "level": 2,
+          "level_label": "掌握",
+          "evidence_type": "客观题",
+          "error_types": [],
+          "questions": [
+            12
+          ]
+        }
+      ],
+      "current": {
+        "avg_rate": 1.0,
+        "level": 2,
+        "level_label": "掌握",
+        "tested_count": 1,
+        "trend": "new"
+      }
+    },
+    "X3U4S1P2": {
+      "point_id": "X3U4S1P2",
+      "point_name": "概念的外延关系",
+      "book": "选择性必修3 逻辑与思维",
+      "unit": "第四课 准确把握概念",
+      "section": "第一框 概念的概述",
+      "history": [
+        {
+          "exam_id": "E2026G3-00",
+          "rate": 1.0,
+          "level": 2,
+          "level_label": "掌握",
+          "evidence_type": "客观题",
+          "error_types": [],
+          "questions": [
+            12,
+            16
+          ]
+        }
+      ],
+      "current": {
+        "avg_rate": 1.0,
+        "level": 2,
+        "level_label": "掌握",
+        "tested_count": 1,
+        "trend": "new"
+      }
+    },
+    "X3U6S3P1": {
+      "point_id": "X3U6S3P1",
+      "point_name": "联言推理的合成与分解",
+      "book": "选择性必修3 逻辑与思维",
+      "unit": "第六课 掌握演绎推理方法",
+      "section": "第三框 复合判断的演绎推理方法",
+      "history": [
+        {
+          "exam_id": "E2026G3-00",
+          "rate": 1.0,
+          "level": 2,
+          "level_label": "掌握",
+          "evidence_type": "客观题",
+          "error_types": [],
+          "questions": [
+            14
+          ]
+        }
+      ],
+      "current": {
+        "avg_rate": 1.0,
+        "level": 2,
+        "level_label": "掌握",
+        "tested_count": 1,
+        "trend": "new"
+      }
+    },
+    "X3U5S2P1": {
+      "point_id": "X3U5S2P1",
+      "point_name": "性质判断的结构与种类",
+      "book": "选择性必修3 逻辑与思维",
+      "unit": "第五课 正确运用判断",
+      "section": "第二框 正确运用简单判断",
+      "history": [
+        {
+          "exam_id": "E2026G3-00",
+          "rate": 1.0,
+          "level": 2,
+          "level_label": "掌握",
+          "evidence_type": "客观题",
+          "error_types": [],
+          "questions": [
+            16
+          ]
+        }
+      ],
+      "current": {
+        "avg_rate": 1.0,
+        "level": 2,
+        "level_label": "掌握",
+        "tested_count": 1,
+        "trend": "new"
+      }
+    },
+    "X3U5S3P4": {
+      "point_id": "X3U5S3P4",
+      "point_name": "充分、必要和充要条件",
+      "book": "选择性必修3 逻辑与思维",
+      "unit": "第五课 正确运用判断",
+      "section": "第三框 正确运用复合判断",
+      "history": [
+        {
+          "exam_id": "E2026G3-00",
+          "rate": 1.0,
+          "level": 2,
+          "level_label": "掌握",
+          "evidence_type": "客观题",
+          "error_types": [],
+          "questions": [
+            16
+          ]
+        }
+      ],
+      "current": {
+        "avg_rate": 1.0,
+        "level": 2,
+        "level_label": "掌握",
+        "tested_count": 1,
+        "trend": "new"
+      }
+    },
+    "X3U13S1P2": {
+      "point_id": "X3U13S1P2",
+      "point_name": "探索性、预测性与不确定性",
+      "book": "选择性必修3 逻辑与思维",
+      "unit": "第十三课 创新思维要力求超前",
+      "section": "第一框 超前思维的含义与特征",
+      "history": [
+        {
+          "exam_id": "E2026G3-00",
+          "rate": 1.0,
+          "level": 2,
+          "level_label": "掌握",
+          "evidence_type": "主观题",
+          "error_types": [],
+          "questions": [
+            20
+          ]
+        }
+      ],
+      "current": {
+        "avg_rate": 1.0,
+        "level": 2,
+        "level_label": "掌握",
+        "tested_count": 1,
+        "trend": "new"
+      }
+    },
+    "X3U13S2P1": {
+      "point_id": "X3U13S2P1",
+      "point_name": "矛盾分析、推理想象与调查研究",
+      "book": "选择性必修3 逻辑与思维",
+      "unit": "第十三课 创新思维要力求超前",
+      "section": "第二框 超前思维的方法与意义",
+      "history": [
+        {
+          "exam_id": "E2026G3-00",
+          "rate": 1.0,
+          "level": 2,
+          "level_label": "掌握",
+          "evidence_type": "主观题",
+          "error_types": [],
+          "questions": [
+            20
+          ]
+        }
+      ],
+      "current": {
+        "avg_rate": 1.0,
+        "level": 2,
+        "level_label": "掌握",
+        "tested_count": 1,
+        "trend": "new"
+      }
+    },
+    "B1U4S1P4": {
+      "point_id": "B1U4S1P4",
+      "point_name": "党在社会主义初级阶段的基本路线（内容与生命线）",
+      "book": "必修1 中国特色社会主义",
+      "unit": "第四课 只有坚持和发展中国特色社会主义才能实现中华民族伟大复兴",
+      "section": "第一框 中国特色社会主义进入新时代",
+      "history": [
+        {
+          "exam_id": "E2026G3-01",
+          "rate": 0.0,
+          "level": 0,
+          "level_label": "未掌握",
+          "evidence_type": "客观题",
+          "error_types": [
+            "因果倒置：把握国情是制定路线的前提",
+            "时间范围错：基本路线不涵盖革命时期",
+            "奋斗目标漏掉美丽，或仍写成现代化国家"
+          ],
+          "questions": [
+            3
+          ]
+        }
+      ],
+      "current": {
+        "avg_rate": 0.0,
+        "level": 0,
+        "level_label": "未掌握",
+        "tested_count": 1,
+        "trend": "new"
+      }
+    },
+    "B1U4S3P1": {
+      "point_id": "B1U4S3P1",
+      "point_name": "“十四个坚持”基本方略（与名篇经典的对应）",
+      "book": "必修1 中国特色社会主义",
+      "unit": "第四课 只有坚持和发展中国特色社会主义才能实现中华民族伟大复兴",
+      "section": "第三框 习近平新时代中国特色社会主义思想",
+      "history": [
+        {
+          "exam_id": "E2026G3-01",
+          "rate": 0.0,
+          "level": 0,
+          "level_label": "未掌握",
+          "evidence_type": "客观题",
+          "error_types": [
+            "对应错误：用典内涵与方略不匹配",
+            "望文生义：按字面猜",
+            "用典内涵与方略不匹配",
+            "与十个明确、基本路线相混淆"
+          ],
+          "questions": [
+            4
+          ]
+        }
+      ],
+      "current": {
+        "avg_rate": 0.0,
+        "level": 0,
+        "level_label": "未掌握",
+        "tested_count": 1,
+        "trend": "new"
+      }
+    },
+    "B2U4S1P2": {
+      "point_id": "B2U4S1P2",
+      "point_name": "初次分配与再分配（手段与环节的对应）",
+      "book": "必修2 经济与社会",
+      "unit": "第四课 我国的个人收入分配与社会保障",
+      "section": "第一框 我国的个人收入分配",
+      "history": [
+        {
+          "exam_id": "E2026G3-01",
+          "rate": 0.0,
+          "level": 0,
+          "level_label": "未掌握",
+          "evidence_type": "客观题",
+          "error_types": [
+            "环节错配：用再分配手段解决初次分配问题",
+            "要素归属错"
+          ],
+          "questions": [
+            11
+          ]
+        }
+      ],
+      "current": {
+        "avg_rate": 0.0,
+        "level": 0,
+        "level_label": "未掌握",
+        "tested_count": 1,
+        "trend": "new"
+      }
+    },
+    "B3U5S2P1": {
+      "point_id": "B3U5S2P1",
+      "point_name": "民主集中制原则（人大与其他国家机关的关系）",
+      "book": "必修3 政治与法治",
+      "unit": "第五课 我国的根本政治制度",
+      "section": "第二框 人民代表大会制度：我国的根本政治制度",
+      "history": [
+        {
+          "exam_id": "E2026G3-01",
+          "rate": 0.0,
+          "level": 0,
+          "level_label": "未掌握",
+          "evidence_type": "客观题",
+          "error_types": [
+            "主体错位：把党的领导力量说成人大",
+            "原则与职权混淆"
+          ],
+          "questions": [
+            13
+          ]
+        },
+        {
+          "exam_id": "E2026G3-02",
+          "rate": 1.0,
+          "level": 2,
+          "level_label": "掌握",
+          "evidence_type": "客观题",
+          "error_types": [
+            "主体错位：把党的领导力量说成人大",
+            "原则与职权混淆"
+          ],
+          "questions": [
+            16
+          ]
+        }
+      ],
+      "current": {
+        "avg_rate": 0.5,
+        "level": 1,
+        "level_label": "薄弱",
+        "tested_count": 2,
+        "trend": "up"
+      }
+    },
+    "B3U5S1P1": {
+      "point_id": "B3U5S1P1",
+      "point_name": "全国人大的职权（立法权、决定权、任免权、监督权）与人大代表的权利（表决权等）",
+      "book": "必修3 政治与法治",
+      "unit": "第五课 我国的根本政治制度",
+      "section": "第一框 人民代表大会：我国的国家权力机关",
+      "history": [
+        {
+          "exam_id": "E2026G3-01",
+          "rate": 0.3,
+          "level": 0,
+          "level_label": "未掌握",
+          "evidence_type": "客观+主观",
+          "error_types": [
+            "主体混淆：人大职权与人大代表权利混同",
+            "职权错配"
+          ],
+          "questions": [
+            13,
+            20
+          ]
+        }
+      ],
+      "current": {
+        "avg_rate": 0.3,
+        "level": 0,
+        "level_label": "未掌握",
+        "tested_count": 1,
+        "trend": "new"
+      }
+    },
+    "B3U9S1P1": {
+      "point_id": "B3U9S1P1",
+      "point_name": "科学立法（立法权限、立法质量、地方立法）",
+      "book": "必修3 政治与法治",
+      "unit": "第九课 全面推进依法治国的基本要求",
+      "section": "第一框 科学立法",
+      "history": [
+        {
+          "exam_id": "E2026G3-01",
+          "rate": 0.3,
+          "level": 0,
+          "level_label": "未掌握",
+          "evidence_type": "客观+主观",
+          "error_types": [
+            "命题真伪：\"下移立法权\"是伪命题",
+            "偷换：细化国家法律≠地方立法定位"
+          ],
+          "questions": [
+            15,
+            20
+          ]
+        },
+        {
+          "exam_id": "E2026G3-02",
+          "rate": 1.0,
+          "level": 2,
+          "level_label": "掌握",
+          "evidence_type": "客观题",
+          "error_types": [
+            "命题真伪：\"下移立法权\"是伪命题",
+            "偷换：细化国家法律≠地方立法定位"
+          ],
+          "questions": [
+            12
+          ]
+        }
+      ],
+      "current": {
+        "avg_rate": 0.65,
+        "level": 1,
+        "level_label": "薄弱",
+        "tested_count": 2,
+        "trend": "up"
+      }
+    },
+    "B2U2S1P1": {
+      "point_id": "B2U2S1P1",
+      "point_name": "市场调节的局限性（自发性、盲目性、滞后性）",
+      "book": "必修2 经济与社会",
+      "unit": "第二课 我国的社会主义市场经济体制",
+      "section": "第一框 充分发挥市场在资源配置中的决定性作用",
+      "history": [
+        {
+          "exam_id": "E2026G3-01",
+          "rate": 0.367,
+          "level": 0,
+          "level_label": "未掌握",
+          "evidence_type": "客观+主观",
+          "error_types": [
+            "概念混淆：自发性的表现答成盲目性",
+            "传导断链：中间环节不成立"
+          ],
+          "questions": [
+            7,
+            17,
+            18
+          ]
+        }
+      ],
+      "current": {
+        "avg_rate": 0.367,
+        "level": 0,
+        "level_label": "未掌握",
+        "tested_count": 1,
+        "trend": "new"
+      }
+    },
+    "B2U2S2P1": {
+      "point_id": "B2U2S2P1",
+      "point_name": "政府经济职能与宏观调控（市场监管、公共服务、财政政策）",
+      "book": "必修2 经济与社会",
+      "unit": "第二课 我国的社会主义市场经济体制",
+      "section": "第二框 更好发挥政府作用",
+      "history": [
+        {
+          "exam_id": "E2026G3-01",
+          "rate": 0.367,
+          "level": 0,
+          "level_label": "未掌握",
+          "evidence_type": "客观+主观",
+          "error_types": [
+            "传导断链：政策→结果的中间环节缺失",
+            "手段与目标错配"
+          ],
+          "questions": [
+            7,
+            17,
+            18
+          ]
+        },
+        {
+          "exam_id": "E2026G3-02",
+          "rate": 0.689,
+          "level": 1,
+          "level_label": "薄弱",
+          "evidence_type": "客观+主观",
+          "error_types": [
+            "传导断链：政策→结果的中间环节缺失",
+            "手段与目标错配"
+          ],
+          "questions": [
+            8,
+            18,
+            21
+          ]
+        }
+      ],
+      "current": {
+        "avg_rate": 0.528,
+        "level": 1,
+        "level_label": "薄弱",
+        "tested_count": 2,
+        "trend": "up"
+      }
+    },
+    "B3U6S3P2": {
+      "point_id": "B3U6S3P2",
+      "point_name": "基层治理现代化（自治、法治、德治相结合）",
+      "book": "必修3 政治与法治",
+      "unit": "第六课 我国的基本政治制度",
+      "section": "第三框 基层群众自治制度",
+      "history": [
+        {
+          "exam_id": "E2026G3-01",
+          "rate": 0.417,
+          "level": 0,
+          "level_label": "未掌握",
+          "evidence_type": "主观题",
+          "error_types": [
+            "层次单一：只答自治不答法治德治"
+          ],
+          "questions": [
+            19
+          ]
+        },
+        {
+          "exam_id": "E2026G3-02",
+          "rate": 0.0,
+          "level": 0,
+          "level_label": "未掌握",
+          "evidence_type": "客观题",
+          "error_types": [
+            "层次单一：只答自治不答法治德治"
+          ],
+          "questions": [
+            10
+          ]
+        }
+      ],
+      "current": {
+        "avg_rate": 0.208,
+        "level": 0,
+        "level_label": "未掌握",
+        "tested_count": 2,
+        "trend": "down"
+      }
+    },
+    "B3U3S1P1": {
+      "point_id": "B3U3S1P1",
+      "point_name": "党的领导地位与领导方式（科学执政、民主执政、依法执政）",
+      "book": "必修3 政治与法治",
+      "unit": "第三课 坚持和加强党的全面领导",
+      "section": "第一框 坚持党的领导",
+      "history": [
+        {
+          "exam_id": "E2026G3-01",
+          "rate": 0.55,
+          "level": 1,
+          "level_label": "薄弱",
+          "evidence_type": "主观题",
+          "error_types": [
+            "主体错位：把党的领导等同于国家机关职能",
+            "执政方式混淆"
+          ],
+          "questions": [
+            20,
+            21
+          ]
+        },
+        {
+          "exam_id": "E2026G3-02",
+          "rate": 0.55,
+          "level": 1,
+          "level_label": "薄弱",
+          "evidence_type": "主观题",
+          "error_types": [
+            "主体错位：把党的领导等同于国家机关职能",
+            "执政方式混淆"
+          ],
+          "questions": [
+            17,
+            19
+          ]
+        }
+      ],
+      "current": {
+        "avg_rate": 0.55,
+        "level": 1,
+        "level_label": "薄弱",
+        "tested_count": 2,
+        "trend": "flat"
+      }
+    },
+    "B3U4S1P1": {
+      "point_id": "B3U4S1P1",
+      "point_name": "全过程人民民主",
+      "book": "必修3 政治与法治",
+      "unit": "第四课 人民民主专政的社会主义国家",
+      "section": "第一框 人民民主专政的本质：人民当家作主",
+      "history": [
+        {
+          "exam_id": "E2026G3-01",
+          "rate": 0.6,
+          "level": 1,
+          "level_label": "薄弱",
+          "evidence_type": "主观题",
+          "error_types": [
+            "概念空泛：只贴标签不作分析"
+          ],
+          "questions": [
+            20
+          ]
+        },
+        {
+          "exam_id": "E2026G3-02",
+          "rate": 0.6,
+          "level": 1,
+          "level_label": "薄弱",
+          "evidence_type": "客观+主观",
+          "error_types": [
+            "概念空泛：只贴标签不作分析"
+          ],
+          "questions": [
+            12,
+            19
+          ]
+        }
+      ],
+      "current": {
+        "avg_rate": 0.6,
+        "level": 1,
+        "level_label": "薄弱",
+        "tested_count": 2,
+        "trend": "flat"
+      }
+    },
+    "B2U4S1P1": {
+      "point_id": "B2U4S1P1",
+      "point_name": "居民收入来源（劳动性、财产性、经营性、转移性）",
+      "book": "必修2 经济与社会",
+      "unit": "第四课 我国的个人收入分配与社会保障",
+      "section": "第一框 我国的个人收入分配",
+      "history": [
+        {
+          "exam_id": "E2026G3-01",
+          "rate": 0.667,
+          "level": 1,
+          "level_label": "薄弱",
+          "evidence_type": "客观题",
+          "error_types": [
+            "性质误判：分红/流转收入当转移性收入",
+            "数据误读"
+          ],
+          "questions": [
+            6,
+            10,
+            11
+          ]
+        }
+      ],
+      "current": {
+        "avg_rate": 0.667,
+        "level": 1,
+        "level_label": "薄弱",
+        "tested_count": 1,
+        "trend": "new"
+      }
+    },
+    "B3U6S3P1": {
+      "point_id": "B3U6S3P1",
+      "point_name": "村委会/居委会的性质（基层群众性自治组织，非基层政权）",
+      "book": "必修3 政治与法治",
+      "unit": "第六课 我国的基本政治制度",
+      "section": "第三框 基层群众自治制度",
+      "history": [
+        {
+          "exam_id": "E2026G3-01",
+          "rate": 0.708,
+          "level": 1,
+          "level_label": "薄弱",
+          "evidence_type": "客观+主观",
+          "error_types": [
+            "性质误判：自治组织说成基层政权",
+            "作用夸大：说成\"创新\"制度"
+          ],
+          "questions": [
+            14,
+            19
+          ]
+        }
+      ],
+      "current": {
+        "avg_rate": 0.708,
+        "level": 1,
+        "level_label": "薄弱",
+        "tested_count": 1,
+        "trend": "new"
+      }
+    },
+    "B1U1S1P1": {
+      "point_id": "B1U1S1P1",
+      "point_name": "资本主义生产关系的建立（资本原始积累的两个基本条件）",
+      "book": "必修1 中国特色社会主义",
+      "unit": "第一课 社会主义从空想到科学、从理论到实践的发展",
+      "section": "第一框 原始社会的解体和阶级社会的演进",
+      "history": [
+        {
+          "exam_id": "E2026G3-01",
+          "rate": 1.0,
+          "level": 2,
+          "level_label": "掌握",
+          "evidence_type": "客观题",
+          "error_types": [
+            "概念混淆：把原始积累误作勤俭或自然演化",
+            "因果误判：否认其历史必然性",
+            "把建立过程看成田园诗般的过程",
+            "认为两个基本条件是和平形成的"
+          ],
+          "questions": [
+            1
+          ]
+        }
+      ],
+      "current": {
+        "avg_rate": 1.0,
+        "level": 2,
+        "level_label": "掌握",
+        "tested_count": 1,
+        "trend": "new"
+      }
+    },
+    "B1U3S1P1": {
+      "point_id": "B1U3S1P1",
+      "point_name": "十八大以来改革的顶层设计与系统性整体性重构",
+      "book": "必修1 中国特色社会主义",
+      "unit": "第三课 只有中国特色社会主义才能发展中国",
+      "section": "第一框 伟大的改革开放",
+      "history": [
+        {
+          "exam_id": "E2026G3-01",
+          "rate": 1.0,
+          "level": 2,
+          "level_label": "掌握",
+          "evidence_type": "客观题",
+          "error_types": [
+            "主体错位：把国家顶层设计说成基层自发",
+            "程度失实：夸大已经实现的程度"
+          ],
+          "questions": [
+            2
+          ]
+        }
+      ],
+      "current": {
+        "avg_rate": 1.0,
+        "level": 2,
+        "level_label": "掌握",
+        "tested_count": 1,
+        "trend": "new"
+      }
+    },
+    "B2U1S1P2": {
+      "point_id": "B2U1S1P2",
+      "point_name": "公有制主体地位与国有经济主导作用",
+      "book": "必修2 经济与社会",
+      "unit": "第一课 我国的生产资料所有制",
+      "section": "第一框 公有制为主体 多种所有制经济共同发展",
+      "history": [
+        {
+          "exam_id": "E2026G3-01",
+          "rate": 1.0,
+          "level": 2,
+          "level_label": "掌握",
+          "evidence_type": "客观题",
+          "error_types": [
+            "概念混用：主体地位 vs 主导作用",
+            "夸大单事件作用"
+          ],
+          "questions": [
+            5
+          ]
+        }
+      ],
+      "current": {
+        "avg_rate": 1.0,
+        "level": 2,
+        "level_label": "掌握",
+        "tested_count": 1,
+        "trend": "new"
+      }
+    },
+    "B2U1S2P1": {
+      "point_id": "B2U1S2P1",
+      "point_name": "国有企业改革与国有经济布局优化（重组、混合所有制辨析）",
+      "book": "必修2 经济与社会",
+      "unit": "第一课 我国的生产资料所有制",
+      "section": "第二框 坚持“两个毫不动摇”",
+      "history": [
+        {
+          "exam_id": "E2026G3-01",
+          "rate": 1.0,
+          "level": 2,
+          "level_label": "掌握",
+          "evidence_type": "客观题",
+          "error_types": [
+            "性质误判：国企间重组≠混合所有制",
+            "偷换概念：内部整合说成所有制完善"
+          ],
+          "questions": [
+            5,
+            9
+          ]
+        },
+        {
+          "exam_id": "E2026G3-02",
+          "rate": 1.0,
+          "level": 2,
+          "level_label": "掌握",
+          "evidence_type": "客观题",
+          "error_types": [
+            "性质误判：国企间重组≠混合所有制",
+            "偷换概念：内部整合说成所有制完善"
+          ],
+          "questions": [
+            5
+          ]
+        }
+      ],
+      "current": {
+        "avg_rate": 1.0,
+        "level": 2,
+        "level_label": "掌握",
+        "tested_count": 2,
+        "trend": "flat"
+      }
+    },
+    "B2U1S1P1": {
+      "point_id": "B2U1S1P1",
+      "point_name": "集体经济（性质、作用、发展集体经济）",
+      "book": "必修2 经济与社会",
+      "unit": "第一课 我国的生产资料所有制",
+      "section": "第一框 公有制为主体 多种所有制经济共同发展",
+      "history": [
+        {
+          "exam_id": "E2026G3-01",
+          "rate": 1.0,
+          "level": 2,
+          "level_label": "掌握",
+          "evidence_type": "客观题",
+          "error_types": [
+            "政策对象错配：把“鼓励支持引导”用于集体经济",
+            "分配性质误判：分红当转移性收入"
+          ],
+          "questions": [
+            6,
+            10
+          ]
+        }
+      ],
+      "current": {
+        "avg_rate": 1.0,
+        "level": 2,
+        "level_label": "掌握",
+        "tested_count": 1,
+        "trend": "new"
+      }
+    },
+    "B2U4S2P1": {
+      "point_id": "B2U4S2P1",
+      "point_name": "社会保障体系（社会保险的核心地位与多层次）",
+      "book": "必修2 经济与社会",
+      "unit": "第四课 我国的个人收入分配与社会保障",
+      "section": "第二框 我国的社会保障",
+      "history": [
+        {
+          "exam_id": "E2026G3-01",
+          "rate": 1.0,
+          "level": 2,
+          "level_label": "掌握",
+          "evidence_type": "客观题",
+          "error_types": [
+            "地位混淆：补充保险当最主要形式",
+            "目的偷换：保值增值说成制度宗旨"
+          ],
+          "questions": [
+            8
+          ]
+        },
+        {
+          "exam_id": "E2026G3-02",
+          "rate": 1.0,
+          "level": 2,
+          "level_label": "掌握",
+          "evidence_type": "客观题",
+          "error_types": [
+            "地位混淆：补充保险当最主要形式",
+            "目的偷换：保值增值说成制度宗旨"
+          ],
+          "questions": [
+            9
+          ]
+        }
+      ],
+      "current": {
+        "avg_rate": 1.0,
+        "level": 2,
+        "level_label": "掌握",
+        "tested_count": 2,
+        "trend": "flat"
+      }
+    },
+    "B2U1S1P3": {
+      "point_id": "B2U1S1P3",
+      "point_name": "非公有制经济的地位与政策",
+      "book": "必修2 经济与社会",
+      "unit": "第一课 我国的生产资料所有制",
+      "section": "第一框 公有制为主体 多种所有制经济共同发展",
+      "history": [
+        {
+          "exam_id": "E2026G3-01",
+          "rate": 1.0,
+          "level": 2,
+          "level_label": "掌握",
+          "evidence_type": "客观题",
+          "error_types": [
+            "政策对象错配"
+          ],
+          "questions": [
+            9
+          ]
+        }
+      ],
+      "current": {
+        "avg_rate": 1.0,
+        "level": 2,
+        "level_label": "掌握",
+        "tested_count": 1,
+        "trend": "new"
+      }
+    },
+    "B3U3S2P1": {
+      "point_id": "B3U3S2P1",
+      "point_name": "全面从严治党（作风建设、小事小节、抓早抓小）",
+      "book": "必修3 政治与法治",
+      "unit": "第三课 坚持和加强党的全面领导",
+      "section": "第二框 巩固党的长期执政地位",
+      "history": [
+        {
+          "exam_id": "E2026G3-01",
+          "rate": 1.0,
+          "level": 2,
+          "level_label": "掌握",
+          "evidence_type": "客观题",
+          "error_types": [
+            "指向偏移：把作风要求答成监督体系",
+            "层级混淆：整体推进当具体小节"
+          ],
+          "questions": [
+            12
+          ]
+        },
+        {
+          "exam_id": "E2026G3-02",
+          "rate": 0.45,
+          "level": 0,
+          "level_label": "未掌握",
+          "evidence_type": "客观+主观",
+          "error_types": [
+            "指向偏移：把作风要求答成监督体系",
+            "层级混淆：整体推进当具体小节"
+          ],
+          "questions": [
+            11,
+            17
+          ]
+        }
+      ],
+      "current": {
+        "avg_rate": 0.725,
+        "level": 1,
+        "level_label": "薄弱",
+        "tested_count": 2,
+        "trend": "down"
+      }
+    },
+    "B3U8S3P1": {
+      "point_id": "B3U8S3P1",
+      "point_name": "法治社会建设（法治宣传教育、公共法律服务体系）",
+      "book": "必修3 政治与法治",
+      "unit": "第八课 法治中国建设",
+      "section": "第三框 法治社会",
+      "history": [
+        {
+          "exam_id": "E2026G3-01",
+          "rate": 1.0,
+          "level": 2,
+          "level_label": "掌握",
+          "evidence_type": "客观题",
+          "error_types": [
+            "形式与内容混淆：普法形式创新当内容创新"
+          ],
+          "questions": [
+            16
+          ]
+        }
+      ],
+      "current": {
+        "avg_rate": 1.0,
+        "level": 2,
+        "level_label": "掌握",
+        "tested_count": 1,
+        "trend": "new"
+      }
+    },
+    "B3U9S4P1": {
+      "point_id": "B3U9S4P1",
+      "point_name": "全民守法（增强法治意识、营造法治环境）",
+      "book": "必修3 政治与法治",
+      "unit": "第九课 全面推进依法治国的基本要求",
+      "section": "第四框 全民守法",
+      "history": [
+        {
+          "exam_id": "E2026G3-01",
+          "rate": 1.0,
+          "level": 2,
+          "level_label": "掌握",
+          "evidence_type": "客观题",
+          "error_types": [
+            "主体转换误判：对象当主体"
+          ],
+          "questions": [
+            16
+          ]
+        }
+      ],
+      "current": {
+        "avg_rate": 1.0,
+        "level": 2,
+        "level_label": "掌握",
+        "tested_count": 1,
+        "trend": "new"
+      }
+    },
+    "B2U4S1P6": {
+      "point_id": "B2U4S1P6",
+      "point_name": "生产要素按贡献参与分配",
+      "book": "必修2 经济与社会",
+      "unit": "第四课 我国的个人收入分配与社会保障",
+      "section": "第一框 我国的个人收入分配",
+      "history": [
+        {
+          "exam_id": "E2026G3-02",
+          "rate": 0.0,
+          "level": 0,
+          "level_label": "未掌握",
+          "evidence_type": "客观题",
+          "error_types": [],
+          "questions": [
+            10
+          ]
+        }
+      ],
+      "current": {
+        "avg_rate": 0.0,
+        "level": 0,
+        "level_label": "未掌握",
+        "tested_count": 1,
+        "trend": "new"
+      }
+    },
+    "B3U3S1P4": {
+      "point_id": "B3U3S1P4",
+      "point_name": "解决大党独有难题",
+      "book": "必修3 政治与法治",
+      "unit": "第三课 坚持和加强党的全面领导",
+      "section": "第一框 坚持党的领导",
+      "history": [
+        {
+          "exam_id": "E2026G3-02",
+          "rate": 0.0,
+          "level": 0,
+          "level_label": "未掌握",
+          "evidence_type": "客观题",
+          "error_types": [],
+          "questions": [
+            11
+          ]
+        }
+      ],
+      "current": {
+        "avg_rate": 0.0,
+        "level": 0,
+        "level_label": "未掌握",
+        "tested_count": 1,
+        "trend": "new"
+      }
+    },
+    "B3U6S1P5": {
+      "point_id": "B3U6S1P5",
+      "point_name": "人民政协的主题与职能",
+      "book": "必修3 政治与法治",
+      "unit": "第六课 我国的基本政治制度",
+      "section": "第一框 中国共产党领导的多党合作和政治协商制度",
+      "history": [
+        {
+          "exam_id": "E2026G3-02",
+          "rate": 0.0,
+          "level": 0,
+          "level_label": "未掌握",
+          "evidence_type": "客观题",
+          "error_types": [],
+          "questions": [
+            14
+          ]
+        }
+      ],
+      "current": {
+        "avg_rate": 0.0,
+        "level": 0,
+        "level_label": "未掌握",
+        "tested_count": 1,
+        "trend": "new"
+      }
+    },
+    "B3U6S1P4": {
+      "point_id": "B3U6S1P4",
+      "point_name": "人民政协的性质",
+      "book": "必修3 政治与法治",
+      "unit": "第六课 我国的基本政治制度",
+      "section": "第一框 中国共产党领导的多党合作和政治协商制度",
+      "history": [
+        {
+          "exam_id": "E2026G3-02",
+          "rate": 0.0,
+          "level": 0,
+          "level_label": "未掌握",
+          "evidence_type": "客观题",
+          "error_types": [],
+          "questions": [
+            14
+          ]
+        }
+      ],
+      "current": {
+        "avg_rate": 0.0,
+        "level": 0,
+        "level_label": "未掌握",
+        "tested_count": 1,
+        "trend": "new"
+      }
+    },
+    "B3U8S2P3": {
+      "point_id": "B3U8S2P3",
+      "point_name": "建设法治政府",
+      "book": "必修3 政治与法治",
+      "unit": "第八课 法治中国建设",
+      "section": "第二框 法治政府",
+      "history": [
+        {
+          "exam_id": "E2026G3-02",
+          "rate": 0.55,
+          "level": 1,
+          "level_label": "薄弱",
+          "evidence_type": "主观题",
+          "error_types": [],
+          "questions": [
+            17,
+            20
+          ]
+        }
+      ],
+      "current": {
+        "avg_rate": 0.55,
+        "level": 1,
+        "level_label": "薄弱",
+        "tested_count": 1,
+        "trend": "new"
+      }
+    },
+    "B3U5S1P4": {
+      "point_id": "B3U5S1P4",
+      "point_name": "人大代表的产生与职责",
+      "book": "必修3 政治与法治",
+      "unit": "第五课 我国的根本政治制度",
+      "section": "第一框 人民代表大会：我国的国家权力机关",
+      "history": [
+        {
+          "exam_id": "E2026G3-02",
+          "rate": 0.6,
+          "level": 1,
+          "level_label": "薄弱",
+          "evidence_type": "客观+主观",
+          "error_types": [],
+          "questions": [
+            13,
+            19
+          ]
+        }
+      ],
+      "current": {
+        "avg_rate": 0.6,
+        "level": 1,
+        "level_label": "薄弱",
+        "tested_count": 1,
+        "trend": "new"
+      }
+    },
+    "B3U8S2P2": {
+      "point_id": "B3U8S2P2",
+      "point_name": "公开公正、智能高效、廉洁诚信、人民满意",
+      "book": "必修3 政治与法治",
+      "unit": "第八课 法治中国建设",
+      "section": "第二框 法治政府",
+      "history": [
+        {
+          "exam_id": "E2026G3-02",
+          "rate": 0.6,
+          "level": 1,
+          "level_label": "薄弱",
+          "evidence_type": "客观+主观",
+          "error_types": [],
+          "questions": [
+            15,
+            20
+          ]
+        }
+      ],
+      "current": {
+        "avg_rate": 0.6,
+        "level": 1,
+        "level_label": "薄弱",
+        "tested_count": 1,
+        "trend": "new"
+      }
+    },
+    "B2U2S1P4": {
+      "point_id": "B2U2S1P4",
+      "point_name": "价格、供求、竞争机制",
+      "book": "必修2 经济与社会",
+      "unit": "第二课 我国的社会主义市场经济体制",
+      "section": "第一框 充分发挥市场在资源配置中的决定性作用",
+      "history": [
+        {
+          "exam_id": "E2026G3-02",
+          "rate": 0.667,
+          "level": 1,
+          "level_label": "薄弱",
+          "evidence_type": "主观题",
+          "error_types": [],
+          "questions": [
+            21
+          ]
+        }
+      ],
+      "current": {
+        "avg_rate": 0.667,
+        "level": 1,
+        "level_label": "薄弱",
+        "tested_count": 1,
+        "trend": "new"
+      }
+    },
+    "B2U2S2P5": {
+      "point_id": "B2U2S2P5",
+      "point_name": "有效市场和有为政府",
+      "book": "必修2 经济与社会",
+      "unit": "第二课 我国的社会主义市场经济体制",
+      "section": "第二框 更好发挥政府作用",
+      "history": [
+        {
+          "exam_id": "E2026G3-02",
+          "rate": 0.667,
+          "level": 1,
+          "level_label": "薄弱",
+          "evidence_type": "主观题",
+          "error_types": [],
+          "questions": [
+            22
+          ]
+        }
+      ],
+      "current": {
+        "avg_rate": 0.667,
+        "level": 1,
+        "level_label": "薄弱",
+        "tested_count": 1,
+        "trend": "new"
+      }
+    },
+    "B2U3S1P6": {
+      "point_id": "B2U3S1P6",
+      "point_name": "绿色发展",
+      "book": "必修2 经济与社会",
+      "unit": "第三课 我国的经济发展",
+      "section": "第一框 贯彻新发展理念",
+      "history": [
+        {
+          "exam_id": "E2026G3-02",
+          "rate": 0.7,
+          "level": 1,
+          "level_label": "薄弱",
+          "evidence_type": "客观+主观",
+          "error_types": [],
+          "questions": [
+            4,
+            18
+          ]
+        }
+      ],
+      "current": {
+        "avg_rate": 0.7,
+        "level": 1,
+        "level_label": "薄弱",
+        "tested_count": 1,
+        "trend": "new"
+      }
+    },
+    "B2U3S2P2": {
+      "point_id": "B2U3S2P2",
+      "point_name": "新质生产力",
+      "book": "必修2 经济与社会",
+      "unit": "第三课 我国的经济发展",
+      "section": "第二框 推动高质量发展",
+      "history": [
+        {
+          "exam_id": "E2026G3-02",
+          "rate": 0.833,
+          "level": 2,
+          "level_label": "掌握",
+          "evidence_type": "客观+主观",
+          "error_types": [],
+          "questions": [
+            5,
+            22
+          ]
+        }
+      ],
+      "current": {
+        "avg_rate": 0.833,
+        "level": 2,
+        "level_label": "掌握",
+        "tested_count": 1,
+        "trend": "new"
+      }
+    },
+    "B2U3S2P7": {
+      "point_id": "B2U3S2P7",
+      "point_name": "实体经济与现代化产业体系",
+      "book": "必修2 经济与社会",
+      "unit": "第三课 我国的经济发展",
+      "section": "第二框 推动高质量发展",
+      "history": [
+        {
+          "exam_id": "E2026G3-02",
+          "rate": 0.833,
+          "level": 2,
+          "level_label": "掌握",
+          "evidence_type": "客观+主观",
+          "error_types": [],
+          "questions": [
+            7,
+            21
+          ]
+        }
+      ],
+      "current": {
+        "avg_rate": 0.833,
+        "level": 2,
+        "level_label": "掌握",
+        "tested_count": 1,
+        "trend": "new"
+      }
+    },
+    "B4U7S3P2": {
+      "point_id": "B4U7S3P2",
+      "point_name": "中华民族精神的内涵",
+      "book": "必修4 哲学与文化",
+      "unit": "第七课 继承发展中华优秀传统文化",
+      "section": "第三框 弘扬中华优秀传统文化与民族精神",
+      "history": [
+        {
+          "exam_id": "E2026G3-02",
+          "rate": 1.0,
+          "level": 2,
+          "level_label": "掌握",
+          "evidence_type": "客观题",
+          "error_types": [],
+          "questions": [
+            1
+          ]
+        }
+      ],
+      "current": {
+        "avg_rate": 1.0,
+        "level": 2,
+        "level_label": "掌握",
+        "tested_count": 1,
+        "trend": "new"
+      }
+    },
+    "B1U2S1P7": {
+      "point_id": "B1U2S1P7",
+      "point_name": "中华人民共和国成立的历史意义",
+      "book": "必修1 中国特色社会主义",
+      "unit": "第二课 只有社会主义才能救中国",
+      "section": "第一框 新民主主义革命的胜利",
+      "history": [
+        {
+          "exam_id": "E2026G3-02",
+          "rate": 1.0,
+          "level": 2,
+          "level_label": "掌握",
+          "evidence_type": "客观题",
+          "error_types": [
+            "把新中国成立等同于确立社会主义制度"
+          ],
+          "questions": [
+            2
+          ]
+        }
+      ],
+      "current": {
+        "avg_rate": 1.0,
+        "level": 2,
+        "level_label": "掌握",
+        "tested_count": 1,
+        "trend": "new"
+      }
+    },
+    "B3U2S1P3": {
+      "point_id": "B3U2S1P3",
+      "point_name": "根本立场、根本宗旨与三个务必",
+      "book": "必修3 政治与法治",
+      "unit": "第二课 中国共产党的先进性",
+      "section": "第一框 始终坚持以人民为中心",
+      "history": [
+        {
+          "exam_id": "E2026G3-02",
+          "rate": 1.0,
+          "level": 2,
+          "level_label": "掌握",
+          "evidence_type": "客观题",
+          "error_types": [],
+          "questions": [
+            3
+          ]
+        }
+      ],
+      "current": {
+        "avg_rate": 1.0,
+        "level": 2,
+        "level_label": "掌握",
+        "tested_count": 1,
+        "trend": "new"
+      }
+    },
+    "B2U3S1P4": {
+      "point_id": "B2U3S1P4",
+      "point_name": "创新发展",
+      "book": "必修2 经济与社会",
+      "unit": "第三课 我国的经济发展",
+      "section": "第一框 贯彻新发展理念",
+      "history": [
+        {
+          "exam_id": "E2026G3-02",
+          "rate": 1.0,
+          "level": 2,
+          "level_label": "掌握",
+          "evidence_type": "客观题",
+          "error_types": [],
+          "questions": [
+            4
+          ]
+        }
+      ],
+      "current": {
+        "avg_rate": 1.0,
+        "level": 2,
+        "level_label": "掌握",
+        "tested_count": 1,
+        "trend": "new"
+      }
+    },
+    "B2U2S1P6": {
+      "point_id": "B2U2S1P6",
+      "point_name": "统一开放、竞争有序的市场体系",
+      "book": "必修2 经济与社会",
+      "unit": "第二课 我国的社会主义市场经济体制",
+      "section": "第一框 充分发挥市场在资源配置中的决定性作用",
+      "history": [
+        {
+          "exam_id": "E2026G3-02",
+          "rate": 1.0,
+          "level": 2,
+          "level_label": "掌握",
+          "evidence_type": "客观题",
+          "error_types": [],
+          "questions": [
+            6
+          ]
+        }
+      ],
+      "current": {
+        "avg_rate": 1.0,
+        "level": 2,
+        "level_label": "掌握",
+        "tested_count": 1,
+        "trend": "new"
+      }
+    },
+    "B2U2S2P4": {
+      "point_id": "B2U2S2P4",
+      "point_name": "宏观调控的目标、任务与手段",
+      "book": "必修2 经济与社会",
+      "unit": "第二课 我国的社会主义市场经济体制",
+      "section": "第二框 更好发挥政府作用",
+      "history": [
+        {
+          "exam_id": "E2026G3-02",
+          "rate": 1.0,
+          "level": 2,
+          "level_label": "掌握",
+          "evidence_type": "客观题",
+          "error_types": [],
+          "questions": [
+            8
+          ]
+        }
+      ],
+      "current": {
+        "avg_rate": 1.0,
+        "level": 2,
+        "level_label": "掌握",
+        "tested_count": 1,
+        "trend": "new"
+      }
+    },
+    "B2U4S2P3": {
+      "point_id": "B2U4S2P3",
+      "point_name": "社会保障体系的构成",
+      "book": "必修2 经济与社会",
+      "unit": "第四课 我国的个人收入分配与社会保障",
+      "section": "第二框 我国的社会保障",
+      "history": [
+        {
+          "exam_id": "E2026G3-02",
+          "rate": 1.0,
+          "level": 2,
+          "level_label": "掌握",
+          "evidence_type": "客观题",
+          "error_types": [],
+          "questions": [
+            9
+          ]
+        }
+      ],
+      "current": {
+        "avg_rate": 1.0,
+        "level": 2,
+        "level_label": "掌握",
+        "tested_count": 1,
+        "trend": "new"
+      }
+    },
+    "B3U9S3P1": {
+      "point_id": "B3U9S3P1",
+      "point_name": "公正司法的内涵",
+      "book": "必修3 政治与法治",
+      "unit": "第九课 全面推进依法治国的基本要求",
+      "section": "第三框 公正司法",
+      "history": [
+        {
+          "exam_id": "E2026G3-02",
+          "rate": 1.0,
+          "level": 2,
+          "level_label": "掌握",
+          "evidence_type": "客观题",
+          "error_types": [],
+          "questions": [
+            16
+          ]
+        }
+      ],
+      "current": {
+        "avg_rate": 1.0,
+        "level": 2,
+        "level_label": "掌握",
+        "tested_count": 1,
+        "trend": "new"
+      }
+    }
+  }
+}

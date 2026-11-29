@@ -1,0 +1,403 @@
+{
+  "meta": {
+    "exam_id": "E2026G3-01",
+    "name": "华阳中学&香山中学 2026-2027 学年度上期第一次阶段性考试·高三政治",
+    "date": "2026-10-09",
+    "total_score": 100,
+    "duration_min": 75,
+    "objective_score": 48,
+    "subjective_score": 52,
+    "scope_books": [
+      "B1",
+      "B2",
+      "B3"
+    ],
+    "scope_note": "本卷未涉及必修4与选修模块。",
+    "source_files": {
+      "questions": "第一次阶段性考试试题.pdf",
+      "answers": "第一次阶段性考试答案.pdf",
+      "detail": "B07学生小题明细表.xlsx"
+    },
+    "answer_key": {
+      "1": "A",
+      "2": "B",
+      "3": "B",
+      "4": "A",
+      "5": "C",
+      "6": "C",
+      "7": "D",
+      "8": "D",
+      "9": "C",
+      "10": "B",
+      "11": "B",
+      "12": "B",
+      "13": "C",
+      "14": "B",
+      "15": "C",
+      "16": "D"
+    }
+  },
+  "questions": [
+    {
+      "no": 1,
+      "type": "单选",
+      "score": 3,
+      "answer": "A",
+      "module_declared": null,
+      "points": [
+        "B1U1S1P1"
+      ],
+      "ability": "理解",
+      "stem_gist": "资本原始积累：暴力分离劳动者与生产资料，形成自由劳动者与货币资本集中",
+      "trap": "③否认历史必然性；④美化原始积累"
+    },
+    {
+      "no": 2,
+      "type": "单选",
+      "score": 3,
+      "answer": "B",
+      "module_declared": null,
+      "points": [
+        "B1U3S1P1"
+      ],
+      "ability": "理解",
+      "stem_gist": "成渝双城经济圈改革时间轴，考查改革开放的系统性整体性与制度创新",
+      "trap": "②把国家顶层设计说成基层自发实践；④夸大已实现程度"
+    },
+    {
+      "no": 3,
+      "type": "单选",
+      "score": 3,
+      "answer": "B",
+      "module_declared": null,
+      "points": [
+        "B1U4S1P4"
+      ],
+      "ability": "理解",
+      "stem_gist": "党在社会主义初级阶段基本路线的丰富完善及其原因",
+      "trap": "②因果倒置（把握国情是制定路线的前提）；④时间范围错（基本路线不涵盖革命时期）"
+    },
+    {
+      "no": 4,
+      "type": "单选",
+      "score": 3,
+      "answer": "A",
+      "module_declared": null,
+      "points": [
+        "B1U4S3P1"
+      ],
+      "ability": "识记",
+      "stem_gist": "名篇经典与\"十四个坚持\"基本方略的对应",
+      "trap": "②王阳明立志说对应\"全面从严治党\"（实为理想信念）；④《周易》观乎人文对应\"全面深化改革\"（实为文化建设）"
+    },
+    {
+      "no": 5,
+      "type": "单选",
+      "score": 3,
+      "answer": "C",
+      "module_declared": null,
+      "points": [
+        "B2U1S1P2",
+        "B2U1S2P1"
+      ],
+      "ability": "理解",
+      "stem_gist": "地方国企之间重组，形成全产业链格局的意义",
+      "trap": "①国企间合并≠混合所有制改革；③单个重组事件≠完善生产资料所有制"
+    },
+    {
+      "no": 6,
+      "type": "单选",
+      "score": 3,
+      "answer": "C",
+      "module_declared": null,
+      "points": [
+        "B2U1S1P1",
+        "B2U4S1P1"
+      ],
+      "ability": "理解",
+      "stem_gist": "农村产权流转交易盘活集体资产、增加农民财产性收入",
+      "trap": "①\"鼓励支持引导\"是针对于非公有制经济；③流转的是使用权非所有权，宅基地归集体"
+    },
+    {
+      "no": 7,
+      "type": "单选",
+      "score": 3,
+      "answer": "D",
+      "module_declared": null,
+      "points": [
+        "B2U2S1P1",
+        "B2U2S2P1"
+      ],
+      "ability": "分析",
+      "stem_gist": "支持AI产业发展的政策传导路径辨析",
+      "trap": "①\"减少自发性\"不等于\"减少盲目性\"；③生产效率提高不必然增加利润"
+    },
+    {
+      "no": 8,
+      "type": "单选",
+      "score": 3,
+      "answer": "D",
+      "module_declared": null,
+      "points": [
+        "B2U4S2P1"
+      ],
+      "ability": "理解",
+      "stem_gist": "个人养老金制度的性质与作用（补充养老保险、第三支柱）",
+      "trap": "①制度宗旨是保障养老非保值增值；③个人养老金不是社会保障最主要形式（社会保险才是）"
+    },
+    {
+      "no": 9,
+      "type": "单选",
+      "score": 3,
+      "answer": "C",
+      "module_declared": null,
+      "points": [
+        "B2U1S1P3",
+        "B2U1S2P1"
+      ],
+      "ability": "分析",
+      "stem_gist": "国企技术转让与民企融入国企供应链的传导",
+      "trap": "①突破核心技术→优化布局（无直接因果）；④民企参与建设→完善基本经济制度（夸大）"
+    },
+    {
+      "no": 10,
+      "type": "单选",
+      "score": 3,
+      "answer": "B",
+      "module_declared": null,
+      "points": [
+        "B2U1S1P1",
+        "B2U4S1P1"
+      ],
+      "ability": "理解",
+      "stem_gist": "村两委引导成立合作社、与龙头企业合作的分配机制",
+      "trap": "②分红属按要素分配，不是转移性收入；③\"城乡同步发展\"表述错误（应为协调融合）"
+    },
+    {
+      "no": 11,
+      "type": "单选",
+      "score": 3,
+      "answer": "B",
+      "module_declared": null,
+      "points": [
+        "B2U4S1P1",
+        "B2U4S1P2"
+      ],
+      "ability": "分析",
+      "stem_gist": "居民收入来源结构与增收方向",
+      "trap": "①用再分配手段（税收）解决初次分配问题（涨工资），环节错配；④虽对但与材料重点不符"
+    },
+    {
+      "no": 12,
+      "type": "单选",
+      "score": 3,
+      "answer": "B",
+      "module_declared": null,
+      "points": [
+        "B3U3S2P1"
+      ],
+      "ability": "理解",
+      "stem_gist": "\"小事小节\"与\"堤溃蚁孔\"警示，对应党的作风建设",
+      "trap": "②\"关键少数\"是抓主要矛盾，不指向小事小节；④指向监督体系，不指向小节"
+    },
+    {
+      "no": 13,
+      "type": "单选",
+      "score": 3,
+      "answer": "C",
+      "module_declared": null,
+      "points": [
+        "B3U5S1P1",
+        "B3U5S2P1"
+      ],
+      "ability": "理解",
+      "stem_gist": "全国人大审查规划纲要、审议法律草案、听取工作报告",
+      "trap": "①审查批准规划是最高决定权，非表决权（表决权属人大代表）；④人大不是领导力量（党才是）"
+    },
+    {
+      "no": 14,
+      "type": "单选",
+      "score": 3,
+      "answer": "B",
+      "module_declared": null,
+      "points": [
+        "B3U6S3P1"
+      ],
+      "ability": "理解",
+      "stem_gist": "新修订村委会组织法强化村民权益保障与审计监督",
+      "trap": "②村委会是基层群众性自治组织，非基层政权；③是对自治制度的完善，非\"创新\""
+    },
+    {
+      "no": 15,
+      "type": "单选",
+      "score": 3,
+      "answer": "C",
+      "module_declared": null,
+      "points": [
+        "B3U9S1P1"
+      ],
+      "ability": "理解",
+      "stem_gist": "\"小快灵\"立法：周期短、内容精、可操作性强",
+      "trap": "①\"下移立法权\"是伪命题（地方人大本有立法权）；④材料未体现立法协商"
+    },
+    {
+      "no": 16,
+      "type": "单选",
+      "score": 3,
+      "answer": "D",
+      "module_declared": null,
+      "points": [
+        "B3U8S3P1",
+        "B3U9S4P1"
+      ],
+      "ability": "理解",
+      "stem_gist": "市委网信办线上线下开展精准普法，服务新就业形态劳动者",
+      "trap": "①是普法形式创新，不是普法内容创新；②普法对象未转变为普法主体"
+    },
+    {
+      "no": 17,
+      "type": "主观",
+      "score": 10,
+      "answer": null,
+      "module_declared": "经济与社会",
+      "points": [
+        "B2U2S2P1",
+        "B2U2S1P1"
+      ],
+      "ability": "综合运用",
+      "stem_gist": "以\"沙盒监管\"为例，分析其优化创新生态的内在逻辑",
+      "scoring_points": [
+        {
+          "point": "强化市场基础制度规则统一，实行统一的市场准入制度",
+          "score": 4
+        },
+        {
+          "point": "有效的政府治理，降低制度性交易成本",
+          "score": 3
+        },
+        {
+          "point": "激发市场主体活力，营造容错纠错的监管环境",
+          "score": 3
+        }
+      ]
+    },
+    {
+      "no": 18,
+      "type": "主观",
+      "score": 10,
+      "answer": null,
+      "module_declared": "经济与社会",
+      "points": [
+        "B2U2S2P1",
+        "B2U2S1P1"
+      ],
+      "ability": "综合运用",
+      "stem_gist": "如何治理AI数据投毒黑色产业链、规范数字经济发展",
+      "scoring_points": [
+        {
+          "point": "政府履行经济职能，科学宏观调控，严格市场监管，维护市场秩序",
+          "score": 4
+        },
+        {
+          "point": "健全现代市场体系，强化市场基础制度规则统一，健全社会信用制度",
+          "score": 3
+        },
+        {
+          "point": "企业守法诚信经营，承担社会责任，规范数据采集全流程",
+          "score": 3
+        }
+      ]
+    },
+    {
+      "no": 19,
+      "type": "主观",
+      "score": 12,
+      "answer": null,
+      "module_declared": "政治与法治",
+      "points": [
+        "B3U6S3P1",
+        "B3U6S3P2"
+      ],
+      "ability": "综合运用",
+      "stem_gist": "村委会组织法修订对推动基层治理现代化的意义",
+      "scoring_points": [
+        {
+          "point": "坚持和加强党的全面领导，提供根本政治保证",
+          "score": 3
+        },
+        {
+          "point": "完善基层群众自治制度，推进基层治理法治化规范化",
+          "score": 3
+        },
+        {
+          "point": "推动自治、法治、德治相结合，提升治理效能",
+          "score": 3
+        },
+        {
+          "point": "优化基层治理结构，构建共建共治共享格局",
+          "score": 3
+        }
+      ]
+    },
+    {
+      "no": 20,
+      "type": "主观",
+      "score": 10,
+      "answer": null,
+      "module_declared": "政治与法治",
+      "points": [
+        "B3U3S1P1",
+        "B3U5S1P1",
+        "B3U9S1P1",
+        "B3U4S1P1"
+      ],
+      "ability": "综合运用",
+      "stem_gist": "我国推进人工智能立法过程中如何发挥政治制度优势",
+      "scoring_points": [
+        {
+          "point": "坚持党的领导，党中央提出立法战略，提供根本政治保证",
+          "score": 3
+        },
+        {
+          "point": "坚持人民代表大会制度，全国人大常委会纳入立法规划",
+          "score": 3
+        },
+        {
+          "point": "坚持全过程人民民主，汇聚民智，增强立法科学性和民主性",
+          "score": 4
+        }
+      ]
+    },
+    {
+      "no": 21,
+      "type": "主观",
+      "score": 10,
+      "answer": null,
+      "module_declared": "政治与法治",
+      "points": [
+        "B3U3S1P1"
+      ],
+      "ability": "综合运用",
+      "stem_gist": "以\"党中央领航定向，航天路破浪前行\"为主题撰写短评（250字）",
+      "scoring_points": [
+        {
+          "point": "党高瞻远瞩做出战略决策，奠定航天发展基础",
+          "score": 3
+        },
+        {
+          "point": "党坚持科学执政，精准规划、遵循规律",
+          "score": 3
+        },
+        {
+          "point": "党凝聚各方力量，汇聚磅礴伟力",
+          "score": 2
+        },
+        {
+          "point": "短评格式与语言（围绕主题、逻辑清晰、术语规范）",
+          "score": 2
+        }
+      ],
+      "note": "本题为开放性写作，采分点为参考框架，实际评分以评分细则为准"
+    }
+  ]
+}

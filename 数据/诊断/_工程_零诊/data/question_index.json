@@ -1,0 +1,530 @@
+{
+  "meta": {
+    "exam_id": "E2026G3-00",
+    "name": "2024级高二下学期定时练习（零诊）·思想政治",
+    "date": "2026-07-06",
+    "total_score": 100,
+    "duration_min": 75,
+    "objective_score": 48,
+    "subjective_score": 52,
+    "scope_books": [
+      "X2",
+      "X3"
+    ],
+    "scope_note": "本卷考查选择性必修2《法律与生活》与选择性必修3《逻辑与思维》两个模块，未涉及必修模块。",
+    "source_files": {
+      "questions": "零诊考试试题.pdf",
+      "answers": "零诊考试答案.pdf",
+      "detail": "零诊小分.xlsx"
+    },
+    "answer_key": {
+      "1": "D",
+      "2": "B",
+      "3": "A",
+      "4": "B",
+      "5": "B",
+      "6": "D",
+      "7": "C",
+      "8": "C",
+      "9": "D",
+      "10": "B",
+      "11": "D",
+      "12": "D",
+      "13": "A",
+      "14": "C",
+      "15": "D",
+      "16": "D"
+    }
+  },
+  "questions": [
+    {
+      "no": 1,
+      "type": "单选",
+      "score": 3,
+      "answer": "D",
+      "module_declared": null,
+      "points": [
+        "X2U1S1P3"
+      ],
+      "ability": "理解",
+      "stem_gist": "判断哪些属于民法调整的法律关系（平等主体间的人身/财产关系）",
+      "trap": "①周末陪打球是情谊行为不受民法调整；②社保补缴属行政/劳动法范畴",
+      "error_types": [
+        {
+          "code": "C_CONCEPT",
+          "note": "把情谊行为、行政关系误当民事法律关系"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "type": "单选",
+      "score": 3,
+      "answer": "B",
+      "module_declared": null,
+      "points": [
+        "X2U2S1P4"
+      ],
+      "ability": "理解",
+      "stem_gist": "活体牦牛抵押（担保物权）与土地置换流转，辨析抵押、担保物权、土地所有权",
+      "trap": "②银行享有担保物权但不占有使用抵押物；③置换的是承包经营权/使用权，不是土地所有权",
+      "error_types": [
+        {
+          "code": "C_CONCEPT",
+          "note": "担保物权与用益物权混淆；土地所有权与使用权混淆"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "type": "单选",
+      "score": 3,
+      "answer": "A",
+      "module_declared": null,
+      "points": [
+        "X2U4S2P3",
+        "X2U1S2P4"
+      ],
+      "ability": "理解",
+      "stem_gist": "智能可视猫眼超出相邻关系界限、侵犯隐私权",
+      "trap": "③猫眼侵权非过错推定（应为一般过错）；④相邻关系按法律规定/习惯，非\"必须\"",
+      "error_types": [
+        {
+          "code": "C_CONCEPT",
+          "note": "过错推定与一般过错责任混淆；相邻关系处理规则绝对化"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "type": "单选",
+      "score": 3,
+      "answer": "B",
+      "module_declared": null,
+      "points": [
+        "X2U3S1P1",
+        "X2U3S1P2"
+      ],
+      "ability": "理解",
+      "stem_gist": "网购合同的要约、承诺与格式条款免责声明效力",
+      "trap": "②付款下单合同已成立；③延迟发货不属合理免责（格式条款无效情形）",
+      "error_types": [
+        {
+          "code": "C_CONCEPT",
+          "note": "要约与承诺成立节点判断错；格式条款免责条款效力误判"
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "type": "单选",
+      "score": 3,
+      "answer": "B",
+      "module_declared": null,
+      "points": [
+        "X2U5S1P1"
+      ],
+      "ability": "理解",
+      "stem_gist": "意定监护的效力（丧失/部分丧失民事行为能力时履行监护职责）",
+      "trap": "A意定监护不产生法定赡养义务；C\"即时代理一切\"错误；D遗嘱扶养协议才有生养死葬获遗产权",
+      "error_types": [
+        {
+          "code": "C_CONCEPT",
+          "note": "意定监护与赡养义务、遗嘱扶养协议混淆"
+        }
+      ]
+    },
+    {
+      "no": 6,
+      "type": "单选",
+      "score": 3,
+      "answer": "D",
+      "module_declared": null,
+      "points": [
+        "X2U8S2P1",
+        "X2U8S1P3"
+      ],
+      "ability": "理解",
+      "stem_gist": "电商用数学减号文字游戏误导消费者，虚假宣传、侵犯知情权、诚信经营",
+      "trap": "①消费者无过错；③混淆行为针对他人商誉，本案是虚假宣传",
+      "error_types": [
+        {
+          "code": "C_CONCEPT",
+          "note": "虚假宣传与混淆行为（不正当竞争类型）混淆"
+        }
+      ]
+    },
+    {
+      "no": 7,
+      "type": "单选",
+      "score": 3,
+      "answer": "C",
+      "module_declared": null,
+      "points": [
+        "X2U9S1P1",
+        "X2U9S1P2"
+      ],
+      "ability": "理解",
+      "stem_gist": "人民调解的性质（第一道防线、非诉讼前置、调解协议效力）",
+      "trap": "①调解不是诉讼前置；③调解协议经司法确认才具强制力",
+      "error_types": [
+        {
+          "code": "C_CONCEPT",
+          "note": "调解协议效力（须司法确认）判断错；调解定位误判"
+        }
+      ]
+    },
+    {
+      "no": 8,
+      "type": "单选",
+      "score": 3,
+      "answer": "C",
+      "module_declared": null,
+      "points": [
+        "X2U7S1P1",
+        "X2U7S2P4"
+      ],
+      "ability": "理解",
+      "stem_gist": "外卖骑手与公司事实劳动关系、工伤，劳动争议仲裁前置",
+      "trap": "①签\"合作协议\"但实为劳动关系；④劳动争议非固定四步顺序",
+      "error_types": [
+        {
+          "code": "C_CONCEPT",
+          "note": "劳动关系与劳务/合作关系混淆；劳动争议解决程序顺序错"
+        }
+      ]
+    },
+    {
+      "no": 9,
+      "type": "单选",
+      "score": 3,
+      "answer": "D",
+      "module_declared": null,
+      "points": [
+        "X2U8S2P1",
+        "X2U4S1P3"
+      ],
+      "ability": "理解",
+      "stem_gist": "产品缺陷责任、消费者维权、无过错责任与举证",
+      "trap": "①向销售者（非厂家）求违约/侵权责任；②不出具检测报告不影响维权（可诉）",
+      "error_types": [
+        {
+          "code": "C_SUBJECT",
+          "note": "责任主体（销售者vs生产者）错位"
+        }
+      ]
+    },
+    {
+      "no": 10,
+      "type": "单选",
+      "score": 3,
+      "answer": "B",
+      "module_declared": null,
+      "points": [
+        "X3U1S1P2",
+        "X3U1S2P1"
+      ],
+      "ability": "理解",
+      "stem_gist": "研究过程体现抽象思维、概括性（透过数据看本质）",
+      "trap": "②形象思维不\"全面揭示本质\"；③\"精准预测\"夸大思维间接性",
+      "error_types": [
+        {
+          "code": "C_CONCEPT",
+          "note": "抽象思维与形象思维功能混淆；思维特征绝对化"
+        }
+      ]
+    },
+    {
+      "no": 11,
+      "type": "单选",
+      "score": 3,
+      "answer": "D",
+      "module_declared": null,
+      "points": [
+        "X3U5S3P1",
+        "X3U6S3P2"
+      ],
+      "ability": "分析",
+      "stem_gist": "四个预测只有一个为真，推必然结论（选言/假言真假值推理）",
+      "trap": "需逐项代入，\"王或李\"为真时与甲/乙矛盾，推出张能通过",
+      "error_types": [
+        {
+          "code": "C_CHAIN",
+          "note": "真假值推理链条断裂，代入验证不完整"
+        }
+      ]
+    },
+    {
+      "no": 12,
+      "type": "单选",
+      "score": 3,
+      "answer": "D",
+      "module_declared": null,
+      "points": [
+        "X3U4S1P1",
+        "X3U4S1P2"
+      ],
+      "ability": "理解",
+      "stem_gist": "核能/清洁能源/可控核聚变/托卡马克装置的概念外延关系",
+      "trap": "A划分标准不一；B托卡马克只是可控核聚变装置的一种（真包含）；C概念内涵不随政策变化",
+      "error_types": [
+        {
+          "code": "C_CONCEPT",
+          "note": "概念外延关系（全同/种属/交叉）判断错；概念内涵稳定性误判"
+        }
+      ]
+    },
+    {
+      "no": 13,
+      "type": "单选",
+      "score": 3,
+      "answer": "A",
+      "module_declared": null,
+      "points": [
+        "X3U7S1P2"
+      ],
+      "ability": "理解",
+      "stem_gist": "三支试管阴离子不同、共同含氢离子，求同法（探求因果联系）",
+      "trap": "求异法须只有一个条件不同（本题条件差异多样，实为求同法）",
+      "error_types": [
+        {
+          "code": "C_CONCEPT",
+          "note": "求同法与求异法适用条件混淆"
+        }
+      ]
+    },
+    {
+      "no": 14,
+      "type": "单选",
+      "score": 3,
+      "answer": "C",
+      "module_declared": null,
+      "points": [
+        "X3U6S3P1",
+        "X3U6S3P2"
+      ],
+      "ability": "分析",
+      "stem_gist": "四个复合判断都为真，推必然结论（联言/选言/假言推理）",
+      "trap": "需逐步推理，得出③④必然为真",
+      "error_types": [
+        {
+          "code": "C_CHAIN",
+          "note": "复合判断联合推理链条不完整"
+        }
+      ]
+    },
+    {
+      "no": 15,
+      "type": "单选",
+      "score": 3,
+      "answer": "D",
+      "module_declared": null,
+      "points": [
+        "X3U7S1P1"
+      ],
+      "ability": "理解",
+      "stem_gist": "婴儿/幼儿实验得出结论，不完全归纳/或然推理的可靠性",
+      "trap": "①非完全归纳（未逐一考察）；③非类比推理（是归纳）",
+      "error_types": [
+        {
+          "code": "C_CONCEPT",
+          "note": "归纳与类比混淆；完全/不完全归纳判断错"
+        }
+      ]
+    },
+    {
+      "no": 16,
+      "type": "单选",
+      "score": 3,
+      "answer": "D",
+      "module_declared": null,
+      "points": [
+        "X3U4S1P2",
+        "X3U5S2P1",
+        "X3U5S3P4"
+      ],
+      "ability": "分析",
+      "stem_gist": "法律知识表述与逻辑分析对应正确的数量（矛盾关系/周延/必要条件/证据）",
+      "trap": "①他物权与所有权是反对关系非矛盾；②\"共同财产\"不周延；④打印文本作电子数据非物证（判断\"该判断为假\"本身为真）",
+      "error_types": [
+        {
+          "code": "C_CONCEPT",
+          "note": "矛盾关系与反对关系混淆；周延性判断错；证据种类误判"
+        }
+      ]
+    },
+    {
+      "no": 17,
+      "type": "主观",
+      "score": 10,
+      "answer": null,
+      "module_declared": "法律与生活",
+      "points": [
+        "X2U4S1P2",
+        "X2U4S1P3",
+        "X2U5S1P1"
+      ],
+      "ability": "综合运用",
+      "stem_gist": "14岁小轩骑车搭载13岁小岑受伤，分析法院判决（过错责任、无过错监护人责任、公司免责）的合理性",
+      "scoring_points": [
+        {
+          "point": "行为人因过错侵害他人民事权益造成损害的，应当承担侵权责任",
+          "score": 2
+        },
+        {
+          "point": "小轩未满16周岁违法骑车承担主要责任；小岑自愿参与有过错承担次要责任",
+          "score": 2
+        },
+        {
+          "point": "两人均为限制民事行为能力人，监护人承担无过错侵权责任",
+          "score": 2
+        },
+        {
+          "point": "共享电单车公司已履行提示义务，不承担赔偿责任",
+          "score": 2
+        },
+        {
+          "point": "判决警示未成年人守法、监护人履职、社会加强安全教育",
+          "score": 2
+        }
+      ]
+    },
+    {
+      "no": 18,
+      "type": "主观",
+      "score": 10,
+      "answer": null,
+      "module_declared": "法律与生活",
+      "points": [
+        "X2U10S2P1",
+        "X2U10S3P1"
+      ],
+      "ability": "综合运用",
+      "stem_gist": "劳务报酬纠纷，H公司拒不到庭是否影响开庭（缺席审判）及法院是否支持诉求（证据链）",
+      "scoring_points": [
+        {
+          "point": "不会影响；H公司无正当理由拒不到庭，法院可依法缺席审理",
+          "score": 3
+        },
+        {
+          "point": "法院支持康某诉求；劳务合同合法有效，康某已按约提供劳务",
+          "score": 4
+        },
+        {
+          "point": "劳务合同、还款协议书等证据形成完整证据链，证实拖欠劳务报酬事实",
+          "score": 3
+        }
+      ]
+    },
+    {
+      "no": 19,
+      "type": "主观",
+      "score": 10,
+      "answer": null,
+      "module_declared": "逻辑与思维",
+      "points": [
+        "X3U9S1P1",
+        "X3U9S2P2"
+      ],
+      "ability": "综合运用",
+      "stem_gist": "用质量互变规律分析\"稳中求进、以进促稳\"的发展智慧",
+      "scoring_points": [
+        {
+          "point": "量变是质变的必要前提，质变是量变的必然结果，坚持适度原则、促成质变",
+          "score": 4
+        },
+        {
+          "point": "\"稳\"体现适度原则保持连续性；\"进\"是阶段性质变、提质增效",
+          "score": 4
+        },
+        {
+          "point": "稳中求进、以进促稳，在质与量动态平衡中推动高质量发展",
+          "score": 2
+        }
+      ]
+    },
+    {
+      "no": 20,
+      "type": "主观",
+      "score": 6,
+      "answer": null,
+      "module_declared": "逻辑与思维",
+      "points": [
+        "X3U13S1P2",
+        "X3U13S2P1"
+      ],
+      "ability": "综合运用",
+      "stem_gist": "用超前思维为成都建设数字文创产业集聚地提出两条具体建议",
+      "scoring_points": [
+        {
+          "point": "立足成都实际科学预判、前瞻布局新赛道（探索性、预测性）",
+          "score": 3
+        },
+        {
+          "point": "注重调查研究、运用矛盾分析法提建议（超前思维方法）",
+          "score": 3
+        }
+      ]
+    },
+    {
+      "no": 21,
+      "type": "主观",
+      "score": 10,
+      "answer": null,
+      "module_declared": "法律与生活",
+      "points": [
+        "X2U1S2P2",
+        "X2U2S2P1",
+        "X2U1S2P3",
+        "X2U8S1P3"
+      ],
+      "ability": "综合运用",
+      "stem_gist": "AI换脸克隆主播带货构成多重侵权（肖像权/著作权/名誉权/不正当竞争）",
+      "scoring_points": [
+        {
+          "point": "AI伪造他人形象用于商业推广，侵害肖像权",
+          "score": 2
+        },
+        {
+          "point": "未经许可截取改编央视视频用于商业用途，侵害著作权",
+          "score": 2
+        },
+        {
+          "point": "篡改新闻形象带来负面评价，侵害名誉权",
+          "score": 3
+        },
+        {
+          "point": "虚假宣传构成不正当竞争，损害消费者合法权益",
+          "score": 3
+        }
+      ]
+    },
+    {
+      "no": 22,
+      "type": "主观",
+      "score": 6,
+      "answer": null,
+      "module_declared": "逻辑与思维",
+      "points": [
+        "X3U5S3P1",
+        "X3U6S2P2"
+      ],
+      "ability": "综合运用",
+      "stem_gist": "复合判断类型、假言判断充分/必要条件转换、补全三段论省略前提",
+      "scoring_points": [
+        {
+          "point": "甲选言判断、乙联言判断",
+          "score": 2
+        },
+        {
+          "point": "假言判断充分/必要条件转换",
+          "score": 2
+        },
+        {
+          "point": "补全三段论省略的大前提",
+          "score": 2
+        }
+      ]
+    }
+  ]
+}

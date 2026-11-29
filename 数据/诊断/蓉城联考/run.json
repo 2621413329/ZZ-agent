@@ -1,0 +1,20 @@
+{
+  "exam": {
+    "id": "E2026G3-02",
+    "name": "高三上期第二次阶段性考试（蓉城联考）",
+    "date": "2026-11-11",
+    "total_score": 100,
+    "duration_min": 75,
+    "objective_score": 0,
+    "subjective_score": 0,
+    "scope_books": [],
+    "scope_note": ""
+  },
+  "class": {
+    "name": "高2024级思想政治A04班",
+    "tag": "A04",
+    "teacher": "吴佳芮"
+  },
+  "work_dir": "../_工程_蓉城联考",
+  "kb": "../../../知识库"
+}
