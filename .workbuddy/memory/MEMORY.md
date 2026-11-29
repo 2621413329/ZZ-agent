@@ -25,9 +25,11 @@
 
 ## 引擎与知识库位置
 
-- 脚本：`~/.workbuddy/skills/exam-knowledge-profiling/scripts/`
+- 脚本：`~/.workbuddy/skills/exam-knowledge-profiling/scripts/`（**运行入口**）
+- **版本库镜像**：`skills/exam-knowledge-profiling/`（2026-11-30 起纳入 git，与 grade-subjective / paper-point-link / targeted-practice 同一层）。改完本地 skill 要 `rsync -a --exclude=__pycache__ --exclude=.DS_Store` 同步过来再提交，否则两份不一致。
 - 知识库：本目录 `知识库/`（`knowledge_tree.json` 唯一主版本 + `question_bank.json`）
 - 解释器用：`~/.workbuddy/binaries/python/envs/default/bin/python`（装了 pypdf、openpyxl）
+- git 远端 `origin` 已配（github.com/2621413329/ZZ-agent），但 **main 无上游、从未 push**；`.git` 已 858MB。
 
 ## 学生画像层（2026-11-27 起，跨考试累积）
 
