@@ -4,12 +4,18 @@
 # 打包冗余
 知识库.zip
 
-# 工程/缓存目录
-.workbuddy/
+# 工程/缓存目录（.codebuddy 空壳不传；.workbuddy 仅保留 memory 工作记忆）
 .codebuddy/
+.workbuddy/
+!.workbuddy/
+!.workbuddy/memory/
 
-# 编译缓存与二进制
+# 编译缓存
 __pycache__/
 *.pyc
+
+# 二进制：默认排除，但 7zip（paper-point-link skill 解压运行依赖）例外放行
 *.exe
 *.dll
+!skills/paper-point-link/vendor/7zip/7z.exe
+!skills/paper-point-link/vendor/7zip/7z.dll
