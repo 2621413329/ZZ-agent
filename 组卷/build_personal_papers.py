@@ -17,6 +17,7 @@
 import json
 import os
 import glob
+import re
 import random
 from collections import Counter, defaultdict
 
@@ -26,6 +27,17 @@ BANK = os.path.join(BASE, "知识库", "question_bank.json")
 KT = os.path.join(BASE, "知识库", "knowledge_tree.json")
 OUT_DIR = os.path.join(BASE, "组卷", "试卷")
 BXS = ("B1", "B2", "B3", "B4")  # 只出必修
+
+# 诊断考试 id -> 可读名称（本校历次阶段考）
+EXAM_NAMES = {
+    "E2026G3-01": "本校高三上期第一次阶段性考试",
+    "E2026G3-02": "本校高三上期第二次阶段性考试（蓉城联考）",
+}
+
+# 开放类主观题设问关键词：这类题答案主观、无统一采分点，不适合做补弱练习
+OPEN_SUB_PAT = re.compile(
+    r"(短评|短文|发言提纲|提纲|发言稿|演讲稿|解说词|倡议书|建议书|写一篇|撰写一篇|拟定|拟一份|小论文|论述文|开放性试题)"
+)
 
 
 def load_pid2name():
@@ -56,6 +68,33 @@ def is_bx(q):
     return any(p and p[:2] in BXS for p in q.get("point_ids", []))
 
 
+def source_label(q):
+    """把题目 source 字段转成可读来源标注，用于印在题干前。
+
+    - 诊断题：source 形如 "E2026G3-01"，映射到 EXAM_NAMES。
+    - 模考题：source 形如 "MK2503｜2025｜四川绵阳市第一中学…政治试卷"，取第三段卷名。
+    取不到时回退到原始 source。
+    """
+    src = q.get("source", "").strip()
+    if not src:
+        return ""
+    if "｜" in src:
+        parts = src.split("｜")
+        if len(parts) >= 3 and parts[2].strip():
+            return parts[2].strip()
+        return src
+    # 诊断题 id
+    if src in EXAM_NAMES:
+        return EXAM_NAMES[src]
+    return src
+
+
+def is_open_sub(q):
+    """判断主观题是否为开放/提纲类（短评、短文、发言提纲、解说词等），这类题排除。"""
+    stem = q.get("stem", "") or ""
+    return bool(OPEN_SUB_PAT.search(stem))
+
+
 def build_bank_index(bank):
     """构建考点 -> 题目的索引，区分客观/主观。只留可用的必修题。"""
     obj_by_point = defaultdict(list)   # point_id -> [单选择题]
@@ -70,7 +109,7 @@ def build_bank_index(bank):
                 for p in q.get("point_ids", []):
                     obj_by_point[p].append(q)
         elif qtype == "主观" or q.get("scoring_points"):
-            if q.get("scoring_points"):
+            if q.get("scoring_points") and not is_open_sub(q):
                 for p in q.get("point_ids", []):
                     sub_by_point[p].append(q)
     return obj_by_point, sub_by_point
@@ -283,16 +322,24 @@ def render_paper_docx(paper, path):
     # 一、选择题
     add_para(doc, "一、选择题（下列各题只有一个选项最符合题意）", size=12, bold=True, space_after=6, name="黑体")
     for i, q in enumerate(paper["objective"], 1):
+        src = source_label(q)
         add_para(doc, f"{i}. {q['stem']}", size=10.5, space_after=2)
         opts = q.get("options", {})
         opt_line = "　".join(f"{k}. {v}" for k, v in opts.items() if k in ("A", "B", "C", "D"))
-        add_para(doc, f"　　{opt_line}", size=10.5, space_after=6)
+        add_para(doc, f"　　{opt_line}", size=10.5, space_after=1)
+        if src:
+            add_para(doc, f"　【来源】{src}", size=8.5, space_after=6,
+                     color=RGBColor(0x88, 0x88, 0x88))
 
     # 二、主观题
     add_para(doc, "二、非选择题", size=12, bold=True, space_after=6, name="黑体")
     if paper["subjective"]:
         sub = paper["subjective"]
         add_para(doc, f"11. {sub['stem']}", size=10.5, space_after=6)
+        ssrc = source_label(sub)
+        if ssrc:
+            add_para(doc, f"　【来源】{ssrc}", size=8.5, space_after=6,
+                     color=RGBColor(0x88, 0x88, 0x88))
     else:
         add_para(doc, "（暂无适配主观题）", size=10.5, space_after=6)
 
