@@ -357,6 +357,119 @@ def format_stem(stem):
     return head + "\n" + "\n".join(lines)
 
 
+# ===== 主观题题干断行 =====
+# 题库抽取时把原卷的段落结构全压平了（92 道主观题无一含换行），材料、小问、
+# 设问挤成一整段。这里按「原卷本来就有分行」的位置还原，不做任何改写。
+SENT_END = "。！？；」』】…）).!?"
+_QUOTE_END = "”’\"'"          # 引号：只有前面也是句末时才算收尾（「…方式。”」），
+                              # 否则「分析“沙盒监管”」这种句中引号会被误当断点
+
+_MATERIAL_RE = re.compile(r"材料[一二三四五六七八九十](?![一二三四五六七八九十])")
+_SUBQ_RE = re.compile(r"[（(]\s*[1-9]\s*[)）]")
+_FENCE_RE = re.compile(r"【[^】]{1,12}】")
+# 引导语五种变体：完成下列要求/完成下列问题/回答问题/回答下列问题/按要求作答（可带分值括号）
+_LEAD_RE = re.compile(
+    r"阅读材料[，,]?\s*"
+    r"(?:完成下列要求|完成下列问题|完成要求|回答问题|回答下列问题|按要求作答|根据要求作答)"
+    r"[。.：:]?\s*(?:[（(][^）)]{1,10}[）)])?"
+)
+_SCORE_RE = re.compile(r"[（(]\s*(?:共\s*)?\d{1,2}\s*分\s*[）)]")
+# 设问起头（无分值标注或分值紧贴句尾的题靠这个定位设问）
+_ASK_RE = re.compile(
+    r"结合材料|结合上述材料|综合所学|综合运用|运用所学|"
+    r"运用(?:《|“|相关)|假如你是|请你|请围绕|请运用|"
+    r"有观点认为|有人认为|有人主张"
+)
+
+
+def _prev_sig(s, i):
+    """i 之前最近的非空白字符（换行视同空白）；返回 (字符, 下标)，无则 ('', -1)。"""
+    j = i - 1
+    while j >= 0 and s[j] in " \t\xa0　\n":
+        j -= 1
+    return (s[j], j) if j >= 0 else ("", -1)
+
+
+def _is_sent_end(s, i):
+    """下标 i 处是否句末（可在此后断行）。引号需前面也是句末才算收尾。"""
+    if i < 0 or i >= len(s):
+        return False
+    c = s[i]
+    if c in SENT_END:
+        return True
+    if c in _QUOTE_END:
+        _, j = _prev_sig(s, i)
+        return j >= 0 and s[j] in "。！？；.!?"
+    return False
+
+
+def format_sub_stem(stem):
+    """主观题题干断行：材料一/二、小问（1）（2）、【提示】、引导语、末段设问各自另起一行。
+
+    只在原卷本来分段处断，判断依据是「锚点前一个非空白字符是句末标点」，
+    这样「结合材料一」「根据材料二」这类句中引用不会被误断。
+    """
+    if not stem:
+        return stem
+    s = format_stem(stem)          # 先还原 ①②③ 论断的分行
+    cuts = set()
+
+    # 1) 材料一/二/三、【新闻背景】、【案情】、（1）（2）小问 —— 前面是句末才断
+    for rx in (_MATERIAL_RE, _FENCE_RE, _SUBQ_RE):
+        for m in rx.finditer(s):
+            ch, j = _prev_sig(s, m.start())
+            if ch == "" or _is_sent_end(s, j):
+                cuts.add(m.start())
+
+    # 2) 「阅读材料，完成下列要求。（N分）」之后另起一行
+    m = _LEAD_RE.search(s)
+    if m and m.end() < len(s) and s[m.end():].strip():
+        cuts.add(m.end())
+
+    # 3) 末段设问独立成行：从最后一个分值括号向前，找第一个「间距 >8 字」的句末标点
+    #    （跳过紧贴分值的设问句尾，避免把「（10分）」单独拆到下一行）
+    last = None
+    for m in _SCORE_RE.finditer(s):
+        last = m
+    if last:
+        for idx in reversed([i for i in range(last.start()) if _is_sent_end(s, i)]):
+            if 8 < last.start() - idx <= 80:
+                cuts.add(idx + 1)
+                break
+
+    # 4) 无分值标注的题：设问以「结合材料」「有观点认为」起头时，从这里断
+    subq_ends = [m.end() for m in _SUBQ_RE.finditer(s)]
+    for m in _ASK_RE.finditer(s):
+        ch, j = _prev_sig(s, m.start())
+        if ch == "" or _is_sent_end(s, j):
+            # 「（1）结合材料…」：小问号已被第 1 步断到行首，这里不再重复断，
+            # 否则「（1）」会孤零零占一行
+            if any(0 <= m.start() - e <= 3 and not s[e:m.start()].strip() for e in subq_ends):
+                continue
+            cuts.add(m.start())
+
+    out = s
+    for i in sorted(cuts, reverse=True):
+        if 0 < i < len(out) and out[i - 1] != "\n":
+            out = out[:i] + "\n" + out[i:]
+
+    lines = [ln.strip(" \t\xa0　") for ln in out.split("\n")]
+    lines = [ln for ln in lines if ln]
+
+    # 5) 兜底：最后一行仍很长（设问没有任何标记、与材料黏在一起），在倒数第二个
+    #    句号后断开；断出的后半段须含设问用语，避免把材料正文切成两半
+    if lines and len(lines[-1]) > 180:
+        tail = lines[-1]
+        ends = [i for i, c in enumerate(tail) if c in "。？！"]
+        if len(ends) >= 2:
+            cut = ends[-2] + 1
+            ask_tail = tail[cut:]
+            if len(ask_tail) <= 160 and re.search(
+                    r"运用|结合|分析|说明|阐述|评析|指出|谈谈|概括|如何|为什么|意义|理由|措施", ask_tail):
+                lines = lines[:-1] + [tail[:cut], ask_tail.strip(" \t\xa0　")]
+    return "\n".join(lines)
+
+
 def pt_names(pids):
     """考点 id 列表 -> 中文名列表。"""
     global PID2NAME
@@ -412,7 +525,7 @@ def _render_questions(doc, paper, with_source=True, answer_space=0):
     add_para(doc, "二、非选择题", size=12, bold=True, space_after=3, name="黑体", line=Pt(16))
     if paper["subjective"]:
         sub = paper["subjective"]
-        add_para(doc, f"11. {format_stem(sub['stem'])}", size=10.5, space_after=2, line=Pt(12))
+        add_para(doc, f"11. {format_sub_stem(sub['stem'])}", size=10.5, space_after=2, line=Pt(12))
         ssrc = source_label(sub)
         if with_source and ssrc:
             add_para(doc, f"　【来源】{ssrc}", size=8.5, space_after=3,

@@ -1,6 +1,10 @@
 # macOS
 .DS_Store
 
+# Office/WPS 打开文档时生成的临时锁文件
+.~*
+~$*
+
 # 打包冗余
 知识库.zip
 
