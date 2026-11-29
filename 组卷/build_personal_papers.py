@@ -29,8 +29,9 @@ STORE = os.path.join(BASE, "数据", "学生画像")
 BANK = os.path.join(BASE, "知识库", "question_bank.json")
 BANK_ANSWERS = os.path.join(BASE, "知识库", "答案原文", "answers.json")
 KT = os.path.join(BASE, "知识库", "knowledge_tree.json")
-OUT_DIR = os.path.join(BASE, "组卷", "试卷")        # 详解版（教师用）
-STU_DIR = os.path.join(BASE, "组卷", "学生卷")       # 学生版（纯试题，打印下发）
+ANS_DIR = os.path.join(BASE, "组卷", "答案")          # 答案卷（纯参考答案，教师批改用）
+STU_DIR = os.path.join(BASE, "组卷", "学生卷")        # 学生卷（纯试题，打印下发）
+META_DIR = os.path.join(BASE, "组卷")                 # 汇总表放根目录，不混进两类卷里
 BXS = ("B1", "B2", "B3", "B4")  # 只出必修
 
 # 诊断考试 id -> 可读名称（本校历次阶段考）
@@ -435,29 +436,17 @@ def _render_questions(doc, paper, with_source=True, answer_space=0):
         add_para(doc, "（暂无适配主观题）", size=10.5, space_after=6)
 
 
-def render_paper_docx(paper, path):
-    """详解版：题 + 原卷答案原文（另起一页）。"""
+def render_answer_docx(paper, path):
+    """答案卷：只印原卷答案原文，不含题目（题目在学生卷里，两份是对应的一套）。"""
     doc = _new_doc()
-    _render_header(doc, paper)
-    _render_questions(doc, paper)
-
-    # ===== 参考答案（另起一页，用段落属性而不是插入分页符，避免多出一整页空白）=====
-    p_title = add_para(doc, "参考答案与解析", size=14, bold=True,
-                       align=WD_ALIGN_PARAGRAPH.CENTER, space_after=4, name="黑体", line=Pt(17),
-                       space_before=14)
-    # 用上边框当分隔线，不插分页符：题目溢出几行也不会白白多出一整页
-    _pPr = p_title._p.get_or_add_pPr()
-    _bdr = OxmlElement("w:pBdr")
-    _top = OxmlElement("w:top")
-    _top.set(qn("w:val"), "single")
-    _top.set(qn("w:sz"), "6")
-    _top.set(qn("w:space"), "6")
-    _top.set(qn("w:color"), "999999")
-    _bdr.append(_top)
-    _pPr.append(_bdr)
-    p_title.paragraph_format.keep_with_next = True
-    add_para(doc, f"姓名：{paper['student']['name']}", size=10.5,
-             align=WD_ALIGN_PARAGRAPH.CENTER, space_after=6, line=Pt(13))
+    s = paper["student"]
+    add_para(doc, "高三政治个性化补弱练习·参考答案与解析", size=14, bold=True,
+             align=WD_ALIGN_PARAGRAPH.CENTER, space_after=2, name="黑体", line=Pt(18))
+    add_para(doc, f"{s['class_name']}　{s['name']}", size=10.5,
+             align=WD_ALIGN_PARAGRAPH.CENTER, space_after=1, line=Pt(13))
+    add_para(doc, f"（对应学生卷：{s['class_tag']}_{s['name']}_补弱练习.docx）", size=8.5,
+             align=WD_ALIGN_PARAGRAPH.CENTER, space_after=8,
+             color=RGBColor(0x88, 0x88, 0x88), line=Pt(11))
 
     add_para(doc, "一、选择题", size=12, bold=True, space_after=3, name="黑体", line=Pt(16))
     for i, q in enumerate(paper["objective"], 1):
@@ -510,7 +499,7 @@ def main():
     obj_by_point, sub_by_point = build_bank_index(bank, answers)
     students = load_students()
 
-    os.makedirs(OUT_DIR, exist_ok=True)
+    os.makedirs(ANS_DIR, exist_ok=True)
     os.makedirs(STU_DIR, exist_ok=True)
 
     # 班级共性薄弱（兜底）
@@ -523,10 +512,10 @@ def main():
         weak = weak_points_bx(stu)
         fb = class_fallback.get(stu["class_tag"], [])
         paper = build_paper(stu, weak, obj_by_point, sub_by_point, fb, answers)
-        # 文件名
-        fname = f"{stu['class_tag']}_{stu['name']}_补弱练习.docx"
-        render_paper_docx(paper, os.path.join(OUT_DIR, fname))
-        render_student_docx(paper, os.path.join(STU_DIR, fname))
+        # 文件名：两卷同名，分目录存放，靠后缀一眼能分清
+        stem = f"{stu['class_tag']}_{stu['name']}_补弱练习"
+        render_student_docx(paper, os.path.join(STU_DIR, f"{stem}.docx"))
+        render_answer_docx(paper, os.path.join(ANS_DIR, f"{stem}_答案.docx"))
         summary.append({
             "class": stu["class_tag"],
             "name": stu["name"],
@@ -537,7 +526,7 @@ def main():
         })
 
     # 写汇总
-    json.dump(summary, open(os.path.join(OUT_DIR, "_组卷汇总.json"), "w", encoding="utf-8"),
+    json.dump(summary, open(os.path.join(META_DIR, "_组卷汇总.json"), "w", encoding="utf-8"),
               ensure_ascii=False, indent=2)
     print(f"共生成 {len(summary)} 份试卷")
     # 统计异常
