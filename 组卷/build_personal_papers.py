@@ -317,6 +317,38 @@ def add_para(doc, text="", size=10.5, bold=False, align=None, space_after=4, nam
     return p
 
 
+CIRCS = "①②③④⑤⑥⑦⑧⑨⑩"
+
+
+def format_stem(stem):
+    """组合选择题的①②③④各自另起一行（题库里抽取时被空格连成一排，读起来糊）。
+
+    规则：从题干中第一个圈号开始，每个圈号前断行；若上一段只有圈号或空白
+    （如「①②」连写的组合项），则不断，避免把一个选项拆成两行。
+    """
+    if not stem:
+        return stem
+    first = next((i for i, ch in enumerate(stem) if ch in CIRCS), None)
+    if first is None:
+        return stem
+    head = stem[:first].rstrip(" \t　")
+    lines, buf = [], ""
+    for ch in stem[first:]:
+        if ch in CIRCS:
+            prev = buf.rstrip(" \t　")
+            # 上一段有实质内容（不是纯圈号/纯空白）才断行
+            if prev and any(c not in CIRCS for c in prev):
+                lines.append(prev)
+                buf = ch
+            else:
+                buf = prev + ch
+        else:
+            buf += ch
+    if buf.strip():
+        lines.append(buf.rstrip(" \t　"))
+    return head + "\n" + "\n".join(lines)
+
+
 def pt_names(pids):
     """考点 id 列表 -> 中文名列表。"""
     global PID2NAME
@@ -350,7 +382,7 @@ def _render_questions(doc, paper, with_source=True, answer_space=0):
     add_para(doc, "一、选择题（下列各题只有一个选项最符合题意）", size=12, bold=True, space_after=6, name="黑体")
     for i, q in enumerate(paper["objective"], 1):
         src = source_label(q)
-        add_para(doc, f"{i}. {q['stem']}", size=10.5, space_after=2)
+        add_para(doc, f"{i}. {format_stem(q['stem'])}", size=10.5, space_after=2)
         opts = q.get("options", {})
         opt_line = "　".join(f"{k}. {v}" for k, v in opts.items() if k in ("A", "B", "C", "D"))
         add_para(doc, f"　　{opt_line}", size=10.5, space_after=1)
@@ -361,7 +393,7 @@ def _render_questions(doc, paper, with_source=True, answer_space=0):
     add_para(doc, "二、非选择题", size=12, bold=True, space_after=6, name="黑体")
     if paper["subjective"]:
         sub = paper["subjective"]
-        add_para(doc, f"11. {sub['stem']}", size=10.5, space_after=6)
+        add_para(doc, f"11. {format_stem(sub['stem'])}", size=10.5, space_after=6)
         ssrc = source_label(sub)
         if with_source and ssrc:
             add_para(doc, f"　【来源】{ssrc}", size=8.5, space_after=6,
