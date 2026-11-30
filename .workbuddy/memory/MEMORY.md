@@ -77,7 +77,7 @@
 
 - 学生卷 = **A4 纵向单栏普通 Word 文档**，上下边距 1.5cm、左右 2.0cm；不做 A3、不分栏、不拼版（那是文印室的事）。
 - 正文 11.5pt / 固定行距 18pt；大题标题 13pt；【来源】9.5pt；答题横线固定 27pt（约 9.5mm），目标 16 行。
-- **硬上限 4 页**（一张 A3 卷子只有 4 个 A4 版心）。超预算只回收答题横线、最少 8 行，字号行距题干一律不动。fallback 逻辑在 `组卷/build_personal_papers.py` 的 `_est_doc_height()` / `HEIGHT_BUDGET`。
+- **硬上限 4 页**（一张 A3 卷子只有 4 个 A4 版心）。超预算只回收答题横线、最少 8 行，字号行距题干一律不动。fallback 逻辑在 `组卷/build_personal_papers.py` 的 `_est_doc_height()` / `HEIGHT_BUDGET`。预算按 4×732pt **再乘 0.98**（老师实测第 4 页末尾溢出后压 2%）；严萌那份仍是 16 行满配。
 - 答案卷 A4 纵向，纯答案不含题干（2–3 页），不参与 4 页约束但也是 A4。
 - 规范与参数写在 skill `references/paper-building.md` 第八节，两份脚本（组卷级 + skill scripts）都要同步改。
 

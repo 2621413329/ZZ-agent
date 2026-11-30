@@ -350,7 +350,9 @@ MIN_ANSWER_LINES = 8    # 再挤也不能少于 8 行答题区
 # 估算用保守参数：正文净宽 17cm 再打 94 折；每页扣 25pt 给孤行控制/标点避头尾/边框余量
 _EST_WIDTH_PT = 482.0 * 0.94
 _EST_PAGE_H = 757.0 - 25.0   # A4 上下 1.5cm 后的净高，再扣 25pt 余量
-HEIGHT_BUDGET = MAX_PAGES * _EST_PAGE_H
+# 老师实测 A04 罗昊瑞那份第 4 页末尾溢出，2026-11-30 要求预算压 2%：
+# 宁可多收一两行答题横线，也不冒第 5 页（一张 A3 卷子就废了）。
+HEIGHT_BUDGET = MAX_PAGES * _EST_PAGE_H * 0.98
 
 
 def _est_doc_height(doc):
