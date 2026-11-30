@@ -26,10 +26,11 @@
 ## 引擎与知识库位置
 
 - 脚本：`~/.workbuddy/skills/exam-knowledge-profiling/scripts/`（**运行入口**）
-- **版本库镜像**：`skills/exam-knowledge-profiling/`（2026-11-30 起纳入 git，与 grade-subjective / paper-point-link / targeted-practice 同一层）。改完本地 skill 要 `rsync -a --exclude=__pycache__ --exclude=.DS_Store` 同步过来再提交，否则两份不一致。
+- **唯一真源 = 项目侧 `skills/exam-knowledge-profiling/`**（2026-11-30 起收拢）：`~/.workbuddy/skills/exam-knowledge-profiling` 已改为**软链接**指向项目侧实体目录，删掉了用户侧实体副本。skill 实体只存在于项目里，改 skill 直接改项目侧，无需再 rsync 同步两份；`~/.workbuddy` 侧只是链接、WorkBuddy 照常通过链接加载运行。
+- 与 grade-subjective / paper-point-link / targeted-practice 同一层（`skills/` 下）。
 - 知识库：本目录 `知识库/`（`knowledge_tree.json` 唯一主版本 + `question_bank.json`）
 - 解释器用：`~/.workbuddy/binaries/python/envs/default/bin/python`（装了 pypdf、openpyxl）
-- git 远端 `origin` 已配（github.com/2621413329/ZZ-agent），但 **main 无上游、从未 push**；`.git` 已 858MB。
+- git 远端 `origin` 已配（github.com/2621413329/ZZ-agent），**已 push**（私有仓库）。`.gitignore` 排除：`知识库.zip`、`.DS_Store`、`.codebuddy/`（空壳）、`__pycache__`、`.pyc`；`.exe/.dll` 默认排除但 7zip 例外放行；`.workbuddy/` 仅保留 `memory/`。skill 真源在项目侧（见下）。
 
 ## 学生画像层（2026-11-27 起，跨考试累积）
 
