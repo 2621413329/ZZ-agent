@@ -58,6 +58,31 @@ SRC_LINE = 13.0
 HEAD_FONT = 13.0        # 「一、选择题」这类大题标题
 HEAD_LINE = 20.0
 ANSWER_LINE_H = 27.0    # 答题横线行高
+MAX_PAGES = 4           # 硬约束：文印室一张 A3 卷子只有 4 个 A4 面
+MIN_ANSWER_LINES = 8    # 再挤也不能少于 8 行答题区
+
+# 估算用保守参数：正文净宽 17cm 再打 94 折；每页扣 25pt 给孤行控制/标点避头尾/边框余量
+_EST_WIDTH_PT = 482.0 * 0.94
+_EST_PAGE_H = 757.0 - 25.0   # A4 上下 1.5cm 后的净高，再扣 25pt 余量
+HEIGHT_BUDGET = MAX_PAGES * _EST_PAGE_H
+
+
+def _est_doc_height(doc):
+    """按当前段落的字号/固定行距/段后距，保守估出整篇高度（pt）。"""
+    total = 0.0
+    for p in doc.paragraphs:
+        sizes = [r.font.size.pt for r in p.runs if r.font.size]
+        size = max(sizes) if sizes else 10.5
+        ls = p.paragraph_format.line_spacing
+        line = (ls.pt if hasattr(ls, "pt") else size * 1.3) + 0.5
+        after = p.paragraph_format.space_after.pt if p.paragraph_format.space_after is not None else 0.0
+        lines = 0
+        for seg in p.text.split("\n"):
+            width = sum(size * 1.08 if ord(c) > 127 else size * 0.6 for c in seg)
+            lines += max(1, math.ceil(width / _EST_WIDTH_PT - 1e-6))
+        total += lines * line + after
+    return total
+
 
 # 路径在 main 里从参数赋值（模块级函数引用这些全局）
 STORE = None
@@ -517,8 +542,8 @@ def _new_doc():
         sec.orientation = WD_ORIENT.PORTRAIT
         sec.page_width = Cm(21.0)
         sec.page_height = Cm(29.7)
-        sec.top_margin = Cm(1.8)
-        sec.bottom_margin = Cm(1.8)
+        sec.top_margin = Cm(1.5)
+        sec.bottom_margin = Cm(1.5)
         sec.left_margin = Cm(2.0)
         sec.right_margin = Cm(2.0)
     return doc
@@ -597,6 +622,7 @@ def _render_questions(doc, paper, with_source=True, answer_space=0):
                          color=RGBColor(0x88, 0x88, 0x88), line=Pt(SRC_LINE))
             p.paragraph_format.keep_with_next = answer_space > 0
         n_lines = answer_space if answer_space else 0
+        answer_ps = []
         # 学生版：留书写空间（带横线的答题区）。整块 keep_with_next，
         # 排不下时整体挪到下一栏/下一面，不让答题区被切开。
         for k in range(n_lines):
@@ -615,8 +641,10 @@ def _render_questions(doc, paper, with_source=True, answer_space=0):
             bottom.set(qn("w:color"), "BFBFBF")
             pBdr.append(bottom)
             pPr.append(pBdr)
+            answer_ps.append(p)
     else:
         add_para(doc, "（暂无适配主观题）", size=BODY_FONT, space_after=6)
+    return answer_ps
 
 
 def render_answer_docx(paper, path):
@@ -670,7 +698,12 @@ def render_student_docx(paper, path, answer_lines=16):
     印成 A3 卷子是文印室的事，这里只保证学生写起来不挤。"""
     doc = _new_doc()
     _render_header(doc, paper)
-    _render_questions(doc, paper, with_source=True, answer_space=answer_lines)
+    answer_ps = _render_questions(doc, paper, with_source=True, answer_space=answer_lines)
+    # 硬约束：一张 A3 卷子只有 4 个 A4 面。超了就从答题横线末尾收回，
+    # 只减空白行、不动字号行距题干（那才是老师要的"不拥挤"）。
+    while answer_ps and _est_doc_height(doc) > HEIGHT_BUDGET and len(answer_ps) > MIN_ANSWER_LINES:
+        p = answer_ps.pop()
+        p._element.getparent().remove(p._element)
     s = paper["student"]
     _add_footer(doc.sections[0],
                 f"{s['class_name']}　{s['name']}　个性化补弱练习　·　第 ",
