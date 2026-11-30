@@ -273,7 +273,7 @@ def build():
         "meta": {
             "name": "高中政治知识点树",
             "version": "0.3",
-            "updated": "2026-11-16",
+            "updated": "2026-11-30",
             "generated": True,
             "generated_from": "教材/*/points.json",
             "do_not_edit": "本文件由 build_tree.py 生成。改考点只改各书 points.json，然后重跑本脚本。",

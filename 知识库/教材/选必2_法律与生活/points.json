@@ -2,7 +2,7 @@
   "book_id": "X2",
   "name": "选择性必修2 法律与生活",
   "status": "from_textbook",
-  "updated": "2026-11-16",
+  "updated": "2026-11-30",
   "source_rule": "本书考点只维护本文件。教材表述以同目录 pages/ 原图为准，text/ 只供检索。改完运行 知识库/build_tree.py。",
   "units": [
     {
@@ -918,10 +918,12 @@
               "source": {
                 "book": "X2",
                 "printed": [
-                  45
+                  45,
+                  46
                 ],
                 "files": [
-                  "050.jpg"
+                  "050.jpg",
+                  "051.jpg"
                 ]
               }
             },
@@ -1295,10 +1297,10 @@
               "source": {
                 "book": "X2",
                 "printed": [
-                  63
+                  64
                 ],
                 "files": [
-                  "068.jpg"
+                  "069.jpg"
                 ]
               }
             }
