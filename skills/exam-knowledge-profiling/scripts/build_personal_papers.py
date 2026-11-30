@@ -34,7 +34,7 @@ from pathlib import Path
 from docx import Document
 from docx.shared import Pt, RGBColor, Cm
 from docx.enum.text import WD_ALIGN_PARAGRAPH
-from docx.enum.section import WD_SECTION, WD_ORIENT
+from docx.enum.section import WD_ORIENT
 from docx.oxml.ns import qn
 from docx.oxml import OxmlElement
 
@@ -48,10 +48,9 @@ OPEN_SUB_PAT = re.compile(
 
 CIRCS = "①②③④⑤⑥⑦⑧⑨⑩"
 
-# ---- 版面参数（2026-11-30 改为 A3 横向双栏，行距放宽）----
-# 学生卷按「一张 A3 双面印、对折成 A4 册子」的常规卷子印法排版：
-# 标题栏单栏跨整幅，题目走两栏；正文 11.5pt / 固定行距 18pt（原 10.5pt / 12pt），
-# 答题横线 27pt（原 22pt，约 9.5mm 一行，够高中生写字）。
+# ---- 版面参数（2026-11-30 放宽行距；同日下午老师纠偏：不排 A3，就 A4 单栏）----
+# 印成 A3 卷子是文印室的活，脚本只保证学生写起来不挤：
+# 正文 11.5pt / 行距 18pt（原 10.5pt / 12pt），答题横线 27pt（约 9.5mm 一行）。
 BODY_FONT = 11.5        # 正文（题干、选项、主观题材料）字号
 BODY_LINE = 18.0        # 正文固定行距
 SRC_FONT = 9.5          # 【来源】小字
@@ -59,8 +58,6 @@ SRC_LINE = 13.0
 HEAD_FONT = 13.0        # 「一、选择题」这类大题标题
 HEAD_LINE = 20.0
 ANSWER_LINE_H = 27.0    # 答题横线行高
-COL_GAP_CM = 0.9        # 两栏间距
-COL_H_PT = 774.0        # A3 横向四边 1.2/1.5cm 后的每栏净高
 
 # 路径在 main 里从参数赋值（模块级函数引用这些全局）
 STORE = None
@@ -527,59 +524,6 @@ def _new_doc():
     return doc
 
 
-def _set_page_a3(sec):
-    """A3 横向：42 × 29.7cm，四边 1.5/1.2cm，打印机都吃得下。"""
-    sec.orientation = WD_ORIENT.LANDSCAPE
-    sec.page_width = Cm(42.0)
-    sec.page_height = Cm(29.7)
-    sec.top_margin = Cm(1.2)
-    sec.bottom_margin = Cm(1.2)
-    sec.left_margin = Cm(1.5)
-    sec.right_margin = Cm(1.5)
-    sec.header_distance = Cm(0.6)
-    sec.footer_distance = Cm(0.6)
-
-
-def _set_columns(sec, num=2, gap_cm=COL_GAP_CM):
-    """给某一节设分栏。w:cols 必须排在 w:docGrid 之前，否则 Word/WPS 报格式错误。"""
-    sectPr = sec._sectPr
-    cols = sectPr.find(qn("w:cols"))
-    if cols is None:
-        cols = OxmlElement("w:cols")
-        docGrid = sectPr.find(qn("w:docGrid"))
-        if docGrid is not None:
-            docGrid.addprevious(cols)
-        else:
-            sectPr.append(cols)
-    cols.set(qn("w:num"), str(num))
-    cols.set(qn("w:space"), str(int(round(gap_cm * 567))))   # 1cm = 567 twips
-    cols.set(qn("w:equalWidth"), "1")
-
-
-def _new_doc_a3():
-    """A3 横向两栏（学生卷用）。返回时只有单栏的标题节，题目节由 _start_question_section 接。"""
-    doc = Document()
-    _fix_doc_defaults(doc)
-    _set_page_a3(doc.sections[0])
-    return doc
-
-
-def _start_question_section(doc):
-    """标题之后接一节连续分节符，题目从这里起走两栏。"""
-    n_before = len(doc.paragraphs)
-    sec = doc.add_section(WD_SECTION.CONTINUOUS)
-    _set_page_a3(sec)          # add_section 会继承上一节属性，这里再钉一遍防遗漏
-    _set_columns(sec, 2)
-    # 承载分节符的是个空段，会白占一整行；压到 2pt，标题与正文之间不留空档
-    if len(doc.paragraphs) > n_before:
-        brk = doc.paragraphs[-1]
-        if not brk.text.strip():
-            brk.paragraph_format.space_before = Pt(0)
-            brk.paragraph_format.space_after = Pt(0)
-            brk.paragraph_format.line_spacing = Pt(2)
-    return sec
-
-
 def _add_footer(sec, text_before, text_after=""):
     """页脚：班级 姓名 + 第 X 页，78 份卷子摞一起时好认领、好排序。"""
     sec.footer.is_linked_to_previous = False
@@ -606,28 +550,6 @@ def _add_footer(sec, text_before, text_after=""):
     if text_after:
         r2 = p.add_run(text_after)
         set_font(r2, name="宋体", size=8.5, color=RGBColor(0x80, 0x80, 0x80))
-
-
-def _est_text_lines(text, font_size=BODY_FONT, width_pt=540.0):
-    """粗估一段文本在栏宽内的折行数（全角按 1em、半角按 0.5em 计）。"""
-    total = 0
-    for seg in text.split("\n"):
-        wsum = sum(font_size if ord(c) > 127 else font_size * 0.5 for c in seg)
-        total += max(1, math.ceil(wsum / width_pt - 1e-6))
-    return total
-
-
-def fit_answer_lines(stem_text, has_source=True, want=16, budget=COL_H_PT - 24):
-    """按题干长度定答题行数，保证「题干+答题区」完整落在一栏内。
-
-    材料长的主观题，题干自己就吃掉半栏，硬留 16 行会把答题区撕到下一栏；
-    这里退到最少 10 行，宁可少几行也不让横线被分栏切断。
-    """
-    used = _est_text_lines(stem_text) * BODY_LINE + 4
-    if has_source:
-        used += SRC_LINE + 6
-    fit = int((budget - used - 10) // ANSWER_LINE_H)
-    return max(10, min(want, fit))
 
 
 def _render_header(doc, paper):
@@ -674,7 +596,7 @@ def _render_questions(doc, paper, with_source=True, answer_space=0):
             p = add_para(doc, f"　【来源】{ssrc}", size=SRC_FONT, space_after=6,
                          color=RGBColor(0x88, 0x88, 0x88), line=Pt(SRC_LINE))
             p.paragraph_format.keep_with_next = answer_space > 0
-        n_lines = fit_answer_lines(stem_txt, has_src, want=answer_space) if answer_space else 0
+        n_lines = answer_space if answer_space else 0
         # 学生版：留书写空间（带横线的答题区）。整块 keep_with_next，
         # 排不下时整体挪到下一栏/下一面，不让答题区被切开。
         for k in range(n_lines):
@@ -744,10 +666,10 @@ def render_answer_docx(paper, path):
 
 
 def render_student_docx(paper, path, answer_lines=16):
-    """学生版：A3 横向双栏、纯试题，主观题后留横线答题区，一张纸双面印、对折即卷。"""
-    doc = _new_doc_a3()
-    _render_header(doc, paper)          # 标题栏：单栏跨整幅
-    _start_question_section(doc)        # 此后题目走两栏
+    """学生版：普通 A4 纵向文档、单栏、纯试题，主观题后留横线答题区。
+    印成 A3 卷子是文印室的事，这里只保证学生写起来不挤。"""
+    doc = _new_doc()
+    _render_header(doc, paper)
     _render_questions(doc, paper, with_source=True, answer_space=answer_lines)
     s = paper["student"]
     _add_footer(doc.sections[0],
