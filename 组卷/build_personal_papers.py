@@ -13,6 +13,7 @@
   - 薄弱考点优先级：反复未过关(history 中 ≥2 次 level<2) > 单次未过关(current.level<2) > 班级共性薄弱兜底
   - 选择题只取 answer ∈ {A,B,C,D} 的题（排除扫描件无答案题和多选题）
   - 主观题排除开放题（短评/短文/发言提纲/解说词等）；评析类属常规题，保留
+  - 排除单招班（体育单招等）试卷的题：难度低于高考班，老师明确要求不进学生卷
   - 答案一律印原卷原文，不改写、不压缩；原卷无答案的题不进卷
   - 不印分值（老师要求"不要分值"）
 """
@@ -44,6 +45,10 @@ EXAM_NAMES = {
 OPEN_SUB_PAT = re.compile(
     r"(短评|短文|发言提纲|提纲|发言稿|演讲稿|解说词|倡议书|建议书|写一篇|撰写一篇|拟定|拟一份|小论文|论述文|开放性试题)"
 )
+
+# 单招班（体育单招等）试卷难度低于高考班，老师要求不进学生卷。
+# 只按 source 卷名过滤，题库本身保留这些题供其他场景检索。
+EXCLUDED_SOURCE_PAT = re.compile(r"单招")
 
 
 def load_pid2name():
@@ -122,6 +127,8 @@ def build_bank_index(bank, answers):
     for q in bank:
         if not is_bx(q):
             continue
+        if EXCLUDED_SOURCE_PAT.search(q.get("source", "")):
+            continue  # 单招班卷（体育单招等）太简单，高考班不用
         if q["id"] not in answers:
             continue  # 原卷无答案（扫描件/无答案卷），不进卷
         qtype = q.get("type", "")

@@ -80,3 +80,8 @@
 - **硬上限 4 页**（一张 A3 卷子只有 4 个 A4 版心）。超预算只回收答题横线、最少 8 行，字号行距题干一律不动。fallback 逻辑在 `组卷/build_personal_papers.py` 的 `_est_doc_height()` / `HEIGHT_BUDGET`。
 - 答案卷 A4 纵向，纯答案不含题干（2–3 页），不参与 4 页约束但也是 A4。
 - 规范与参数写在 skill `references/paper-building.md` 第八节，两份脚本（组卷级 + skill scripts）都要同步改。
+
+## 组卷选题排除口径（2026-11-30 老师定）
+
+- 学生卷不得出现**单招班（体育单招等）试卷**的题——"太简单了，我们是高考班的同学"。在 `build_bank_index` 用 `EXCLUDED_SOURCE_PAT = re.compile("单招")` 按 source 卷名过滤；题库与答案原文缓存保留，不删。本例排除 MK2706 共 33 题。
+- 主观题排除开放题（短评/提纲等），但**评析题保留**（属常规题）。

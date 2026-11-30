@@ -14,6 +14,7 @@
   - 只出必修 1-4（B1/B2/B3/B4）
   - 薄弱考点优先级：反复未过关(≥2) > 单次未过关 > 班级共性兜底
   - 选择题只取 answer ∈ {A,B,C,D}；主观题排除开放题（短评/提纲等），评析题保留
+  - 排除单招班（体育单招等）试卷的题：难度低于高考班，老师明确要求不进学生卷
   - 答案一律印原卷原文，不改写、不压缩；原卷无答案的题不进卷
   - 不印分值；题干 ①②③④ 各自另起一行
 
@@ -181,6 +182,11 @@ def is_open_sub(q):
     return bool(OPEN_SUB_PAT.search(stem))
 
 
+# 单招班（体育单招等）试卷难度低于高考班，老师要求不进学生卷。
+# 只按 source 卷名过滤，题库本身保留这些题供其他场景检索。
+EXCLUDED_SOURCE_PAT = re.compile(r"单招")
+
+
 def build_bank_index(bank, answers):
     """构建考点 -> 题目的索引。只有「原卷有答案原文」的题才进索引。"""
     obj_by_point = defaultdict(list)
@@ -189,6 +195,8 @@ def build_bank_index(bank, answers):
     for q in bank:
         if not is_bx(q):
             continue
+        if EXCLUDED_SOURCE_PAT.search(q.get("source", "")):
+            continue  # 单招班卷（体育单招等）太简单，高考班不用
         if q["id"] not in answers:
             continue  # 原卷无答案，不进卷
         qtype = q.get("type", "")
