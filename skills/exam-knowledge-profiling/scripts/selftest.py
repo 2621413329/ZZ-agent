@@ -51,11 +51,15 @@ def main():
         "analyze_students.py", "generate_report.py", "export_markdown.py",
         "import_bank.py", "build_dashboard.py",
         "accumulate_student_profiles.py", "build_class_review.py",
-        "build_student_pages.py", "build_board.py",
+        "build_student_pages.py", "build_board.py", "push_semester.py",
         "extract_original_answers.py", "build_personal_papers.py",
+        "build_practice.py", "practice_record.py",
     ]
     missing = [f for f in expected if not (HERE / f).exists()]
     results.append(("脚本齐全", not missing, f"缺：{missing}" if missing else f"{len(expected)} 个"))
+
+    link_tool = HERE.parents[1] / "paper-point-link" / "scripts" / "tool.py"
+    results.append(("挂靠工具", link_tool.is_file(), str(link_tool)))
 
     # 2. 语法编译
     bad_syntax = []

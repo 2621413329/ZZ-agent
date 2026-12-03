@@ -1,0 +1,693 @@
+{
+  "paper_id": "MK2618",
+  "source_file": "原卷/2026/2026_新高考_MK2618.docx",
+  "title": "高三第一学期期中综合复习检测（2026.11）",
+  "year": "2026",
+  "region": "新高考",
+  "curriculum": "新教材",
+  "status": "reviewed",
+  "questions": [
+    {
+      "no": "1",
+      "locator": "贫富差距",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B1U1S1P12",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B1U1S1P8",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "2",
+      "locator": "窑洞之问",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B1U4S1P6",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B3U2S1P3",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "3",
+      "locator": "流动性陷阱",
+      "confidence": "mid",
+      "links": [
+        {
+          "point_id": "B2U2S2P4",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B2U4S2P1",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ],
+      "gap": "教材没有流动性陷阱考点，挂宏观调控和社会保障。"
+    },
+    {
+      "no": "4",
+      "locator": "单边制裁",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "X1U2S1P2",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "X1U5S1P3",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "5",
+      "locator": "中国式现代化",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B1U4S2P6",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "X1U5S2P1",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "6",
+      "locator": "新农人",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B2U3S2P8",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B2U1S1P1",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "7",
+      "locator": "议会制",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "X1U1S2P5",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "X1U1S1P7",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "8",
+      "locator": "社会救助法",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B2U4S2P4",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B3U7S2P1",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "9",
+      "locator": "数据产权",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B2U4S1P6",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B2U2S1P6",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "10",
+      "locator": "民族分裂",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "X1U2S1P2",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B3U4S2P3",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "11",
+      "locator": "亚太经合组织",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "X1U8S3P2",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "X1U4S1P1",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "12",
+      "locator": "依法治国",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B3U7S2P3",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B3U5S1P1",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "13",
+      "locator": "四大全球倡议",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "X1U5S1P3",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "X1U5S2P2",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "14",
+      "locator": "共和国成立",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B1U2S1P7",
+          "weight": 1,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "15",
+      "locator": "商标法",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B3U9S1P1",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "X2U2S2P3",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "16",
+      "locator": "地区性国际组织",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "X1U8S1P1",
+          "weight": 0.4,
+          "role": "主考"
+        },
+        {
+          "point_id": "X1U3S1P1",
+          "weight": 0.3,
+          "role": "兼考"
+        },
+        {
+          "point_id": "X1U4S2P2",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "17",
+      "locator": "海洋法公约",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "X1U7S2P2",
+          "weight": 0.4,
+          "role": "主考"
+        },
+        {
+          "point_id": "X1U2S1P2",
+          "weight": 0.3,
+          "role": "兼考"
+        },
+        {
+          "point_id": "X1U6S2P4",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "18",
+      "locator": "排长制",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B3U6S3P2",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B3U8S3P1",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "19",
+      "locator": "基本要求",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B3U9S1P1",
+          "weight": 0.4,
+          "role": "主考"
+        },
+        {
+          "point_id": "B3U9S2P1",
+          "weight": 0.2,
+          "role": "兼考"
+        },
+        {
+          "point_id": "B3U9S3P1",
+          "weight": 0.2,
+          "role": "兼考"
+        },
+        {
+          "point_id": "B3U9S4P1",
+          "weight": 0.2,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "20",
+      "locator": "中俄协作",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "X1U3S2P1",
+          "weight": 0.4,
+          "role": "主考"
+        },
+        {
+          "point_id": "X1U3S2P3",
+          "weight": 0.3,
+          "role": "兼考"
+        },
+        {
+          "point_id": "X1U5S1P3",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    }
+  ],
+  "points_fingerprint": "537551d1d9b7eeb09f297508b1508a34575ad41bcc241de1e7abcad837dd7f26",
+  "points": [
+    {
+      "point_id": "X1U5S1P3",
+      "name": "中国特色大国外交与习近平外交思想",
+      "weight": 1.5,
+      "questions": [
+        "4",
+        "13",
+        "20"
+      ]
+    },
+    {
+      "point_id": "X1U2S1P2",
+      "name": "独立权、管辖权、平等权、自卫权",
+      "weight": 1.3,
+      "questions": [
+        "4",
+        "10",
+        "17"
+      ]
+    },
+    {
+      "point_id": "B3U9S1P1",
+      "name": "科学立法（立法权限、立法质量、地方立法）",
+      "weight": 1.1,
+      "questions": [
+        "15",
+        "19"
+      ]
+    },
+    {
+      "point_id": "B1U2S1P7",
+      "name": "中华人民共和国成立的历史意义",
+      "weight": 1.0,
+      "questions": [
+        "14"
+      ]
+    },
+    {
+      "point_id": "B1U1S1P12",
+      "name": "资本主义社会基本矛盾的历史趋势",
+      "weight": 0.7,
+      "questions": [
+        "1"
+      ]
+    },
+    {
+      "point_id": "B2U3S2P8",
+      "name": "乡村全面振兴与区域协调发展",
+      "weight": 0.7,
+      "questions": [
+        "6"
+      ]
+    },
+    {
+      "point_id": "B3U6S3P2",
+      "name": "基层治理现代化（自治、法治、德治相结合）",
+      "weight": 0.7,
+      "questions": [
+        "18"
+      ]
+    },
+    {
+      "point_id": "X1U1S2P5",
+      "name": "议会制",
+      "weight": 0.7,
+      "questions": [
+        "7"
+      ]
+    },
+    {
+      "point_id": "B1U4S1P6",
+      "name": "三个一以贯之与社会革命自我革命",
+      "weight": 0.5,
+      "questions": [
+        "2"
+      ]
+    },
+    {
+      "point_id": "B1U4S2P6",
+      "name": "中国式现代化的特色与本质要求",
+      "weight": 0.5,
+      "questions": [
+        "5"
+      ]
+    },
+    {
+      "point_id": "B2U2S1P6",
+      "name": "统一开放、竞争有序的市场体系",
+      "weight": 0.5,
+      "questions": [
+        "9"
+      ]
+    },
+    {
+      "point_id": "B2U2S2P4",
+      "name": "宏观调控的目标、任务与手段",
+      "weight": 0.5,
+      "questions": [
+        "3"
+      ]
+    },
+    {
+      "point_id": "B2U4S1P6",
+      "name": "生产要素按贡献参与分配",
+      "weight": 0.5,
+      "questions": [
+        "9"
+      ]
+    },
+    {
+      "point_id": "B2U4S2P1",
+      "name": "社会保障体系（社会保险的核心地位与多层次）",
+      "weight": 0.5,
+      "questions": [
+        "3"
+      ]
+    },
+    {
+      "point_id": "B2U4S2P4",
+      "name": "社会救助",
+      "weight": 0.5,
+      "questions": [
+        "8"
+      ]
+    },
+    {
+      "point_id": "B3U2S1P3",
+      "name": "根本立场、根本宗旨与三个务必",
+      "weight": 0.5,
+      "questions": [
+        "2"
+      ]
+    },
+    {
+      "point_id": "B3U4S2P3",
+      "name": "总体国家安全观在本框探究中的用法",
+      "weight": 0.5,
+      "questions": [
+        "10"
+      ]
+    },
+    {
+      "point_id": "B3U5S1P1",
+      "name": "全国人大的职权（立法权、决定权、任免权、监督权）与人大代表的权利（表决权等）",
+      "weight": 0.5,
+      "questions": [
+        "12"
+      ]
+    },
+    {
+      "point_id": "B3U7S2P1",
+      "name": "全面推进依法治国的总目标",
+      "weight": 0.5,
+      "questions": [
+        "8"
+      ]
+    },
+    {
+      "point_id": "B3U7S2P3",
+      "name": "党的领导、人民主体地位、法律面前人人平等",
+      "weight": 0.5,
+      "questions": [
+        "12"
+      ]
+    },
+    {
+      "point_id": "X1U4S1P1",
+      "name": "和平与发展是时代主题",
+      "weight": 0.5,
+      "questions": [
+        "11"
+      ]
+    },
+    {
+      "point_id": "X1U5S2P1",
+      "name": "五个世界",
+      "weight": 0.5,
+      "questions": [
+        "5"
+      ]
+    },
+    {
+      "point_id": "X1U8S3P2",
+      "name": "亚太经合组织方式",
+      "weight": 0.5,
+      "questions": [
+        "11"
+      ]
+    },
+    {
+      "point_id": "X1U3S2P1",
+      "name": "国际关系的内容与基本形式",
+      "weight": 0.4,
+      "questions": [
+        "20"
+      ]
+    },
+    {
+      "point_id": "X1U7S2P2",
+      "name": "真正的多边主义",
+      "weight": 0.4,
+      "questions": [
+        "17"
+      ]
+    },
+    {
+      "point_id": "X1U8S1P1",
+      "name": "国际组织的三类划分",
+      "weight": 0.4,
+      "questions": [
+        "16"
+      ]
+    },
+    {
+      "point_id": "B1U1S1P8",
+      "name": "资本主义生产关系的萌芽与特点",
+      "weight": 0.3,
+      "questions": [
+        "1"
+      ]
+    },
+    {
+      "point_id": "B2U1S1P1",
+      "name": "集体经济（性质、作用、发展集体经济）",
+      "weight": 0.3,
+      "questions": [
+        "6"
+      ]
+    },
+    {
+      "point_id": "B3U8S3P1",
+      "name": "法治社会建设（法治宣传教育、公共法律服务体系）",
+      "weight": 0.3,
+      "questions": [
+        "18"
+      ]
+    },
+    {
+      "point_id": "X1U1S1P7",
+      "name": "国体决定政体",
+      "weight": 0.3,
+      "questions": [
+        "7"
+      ]
+    },
+    {
+      "point_id": "X1U3S1P1",
+      "name": "两极格局走向多极化",
+      "weight": 0.3,
+      "questions": [
+        "16"
+      ]
+    },
+    {
+      "point_id": "X1U3S2P3",
+      "name": "国家利益和国家实力起决定作用",
+      "weight": 0.3,
+      "questions": [
+        "20"
+      ]
+    },
+    {
+      "point_id": "X1U4S2P2",
+      "name": "传统安全与非传统安全",
+      "weight": 0.3,
+      "questions": [
+        "16"
+      ]
+    },
+    {
+      "point_id": "X1U5S2P2",
+      "name": "政治、安全、经济、文化、生态五条路径",
+      "weight": 0.3,
+      "questions": [
+        "13"
+      ]
+    },
+    {
+      "point_id": "X1U6S2P4",
+      "name": "完善全球治理",
+      "weight": 0.3,
+      "questions": [
+        "17"
+      ]
+    },
+    {
+      "point_id": "X2U2S2P3",
+      "name": "注册商标专用权",
+      "weight": 0.3,
+      "questions": [
+        "15"
+      ]
+    },
+    {
+      "point_id": "B3U9S2P1",
+      "name": "严格执法的内涵",
+      "weight": 0.2,
+      "questions": [
+        "19"
+      ]
+    },
+    {
+      "point_id": "B3U9S3P1",
+      "name": "公正司法的内涵",
+      "weight": 0.2,
+      "questions": [
+        "19"
+      ]
+    },
+    {
+      "point_id": "B3U9S4P1",
+      "name": "全民守法（增强法治意识、营造法治环境）",
+      "weight": 0.2,
+      "questions": [
+        "19"
+      ]
+    }
+  ],
+  "updated": "2026-11-30"
+}

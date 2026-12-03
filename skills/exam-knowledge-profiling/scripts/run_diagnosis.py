@@ -38,7 +38,8 @@ CLASS_STEPS = [
     ("pages", "学生学情画像页", "build_student_pages.py"),
 ]
 BOARD_STEP = ("board", "总入口看板（班级/考试选择）", "build_board.py")
-ALL_IDS = [s[0] for s in EXAM_STEPS] + [s[0] for s in CLASS_STEPS] + [BOARD_STEP[0]]
+PUSH_STEP = ("push", "推送到学期分析", "push_semester.py")
+ALL_IDS = [s[0] for s in EXAM_STEPS] + [s[0] for s in CLASS_STEPS] + [BOARD_STEP[0], PUSH_STEP[0]]
 
 
 def run(script, project, tag=None):
@@ -64,6 +65,18 @@ def check_prereq(step, dirs):
         d = json.loads(p.read_text(encoding="utf-8"))
         if not d.get("questions"):
             return False, "试卷索引里还没有题目（questions 为空）"
+        bare = [
+            str(q.get("no"))
+            for q in d["questions"]
+            if not (q.get("points") or q.get("point_ids"))
+        ]
+        if bare:
+            return False, (
+                "试卷索引有题未挂考点（points 为空）：题 "
+                + "、".join(bare[:20])
+                + ("…" if len(bare) > 20 else "")
+                + "。挂完再跑，见 references/mounting-rules.md"
+            )
     if step in ("profile", "report", "markdown", "dashboard", "accumulate", "review", "pages"):
         cands = [f for f in dirs.data.glob("students_*.json")
                  if not f.name.startswith("_") and "template" not in f.name.lower()]
@@ -104,6 +117,7 @@ def main():
     do_exam = [s for s in EXAM_STEPS if not start or ALL_IDS.index(s[0]) >= ALL_IDS.index(start)]
     do_class = [s for s in CLASS_STEPS if not start or ALL_IDS.index(s[0]) >= ALL_IDS.index(start)]
     do_board = not start or ALL_IDS.index(BOARD_STEP[0]) >= ALL_IDS.index(start)
+    do_push = not start or ALL_IDS.index(PUSH_STEP[0]) >= ALL_IDS.index(start)
 
     ok = 0
     for step, label, script in do_exam:
@@ -140,6 +154,14 @@ def main():
         print(f"\n── {BOARD_STEP[1]} " + "─" * max(0, 40 - len(BOARD_STEP[1])))
         if not run(BOARD_STEP[2], dirs.materials):
             print("\n⛔ 「总入口看板」失败（其余产物已生成）")
+            return 1
+        ok += 1
+
+    if do_push:
+        print(f"\n── {PUSH_STEP[1]} " + "─" * max(0, 40 - len(PUSH_STEP[1])))
+        if not run(PUSH_STEP[2], dirs.materials, only):
+            print("\n⛔ 「推送到学期分析」失败。本地画像和看板已经生成，修好后可只重推：")
+            print(f"   python \"{HERE / PUSH_STEP[2]}\" --project \"{dirs.materials}\"")
             return 1
         ok += 1
 

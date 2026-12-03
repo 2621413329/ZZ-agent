@@ -1,0 +1,4952 @@
+{
+  "summary": {
+    "points": 564,
+    "questions": 398,
+    "cold_points": 243,
+    "cold_main_points": 183,
+    "questions_missing_difficulty": 398,
+    "difficulty_values": {}
+  },
+  "degrade_policy": [
+    "主干且 bank_count=0：讲评可用考点卡+教材页，出练习时降级为同框/prereq/contrast 邻居题，或只给原页阅读任务。",
+    "exam_hot=true 但非主干：出题可优先，补弱仍以主干为准。",
+    "difficulty 空：检索与出卷暂不按难度过滤，后续入库时补。"
+  ],
+  "cold_main_points": [
+    {
+      "point_id": "B1U1S1P10",
+      "name": "资本主义经济危机的相对过剩",
+      "book_id": "B1",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        9
+      ]
+    },
+    {
+      "point_id": "B1U1S1P3",
+      "name": "私有制的产生与原始社会解体",
+      "book_id": "B1",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        3
+      ]
+    },
+    {
+      "point_id": "B1U1S1P9",
+      "name": "资产阶级革命与资本主义社会的开始",
+      "book_id": "B1",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        8
+      ]
+    },
+    {
+      "point_id": "B1U1S2P11",
+      "name": "社会主义生产关系的特点",
+      "book_id": "B1",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        18
+      ]
+    },
+    {
+      "point_id": "B1U1S2P8",
+      "name": "共产主义社会的理想目标",
+      "book_id": "B1",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        16
+      ]
+    },
+    {
+      "point_id": "B1U2S1P3",
+      "name": "资本主义道路在近代中国走不通",
+      "book_id": "B1",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        21,
+        22
+      ]
+    },
+    {
+      "point_id": "B1U2S1P6",
+      "name": "新民主主义革命的性质与“新”",
+      "book_id": "B1",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        24
+      ]
+    },
+    {
+      "point_id": "B1U2S2P1",
+      "name": "向社会主义过渡的历史必然性",
+      "book_id": "B1",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        25,
+        26
+      ]
+    },
+    {
+      "point_id": "B1U2S2P2",
+      "name": "过渡时期总路线与一化三改",
+      "book_id": "B1",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        26
+      ]
+    },
+    {
+      "point_id": "B1U2S2P3",
+      "name": "社会主义改造完成的标志",
+      "book_id": "B1",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        26
+      ]
+    },
+    {
+      "point_id": "B1U2S2P4",
+      "name": "社会主义制度确立的意义",
+      "book_id": "B1",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        27
+      ]
+    },
+    {
+      "point_id": "B1U2S2P6",
+      "name": "党的八大关于主要矛盾和主要任务",
+      "book_id": "B1",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        28
+      ]
+    },
+    {
+      "point_id": "B1U2S2P8",
+      "name": "毛泽东思想的历史地位",
+      "book_id": "B1",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        29
+      ]
+    },
+    {
+      "point_id": "B1U3S1P5",
+      "name": "南方谈话与十四大标志改革开放进入新阶段",
+      "book_id": "B1",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        32
+      ]
+    },
+    {
+      "point_id": "B1U3S1P6",
+      "name": "改革开放带来的三个伟大飞跃",
+      "book_id": "B1",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        34
+      ]
+    },
+    {
+      "point_id": "B1U3S2P10",
+      "name": "中国特色社会主义文化内涵及四者统一关系",
+      "book_id": "B1",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        40,
+        41
+      ]
+    },
+    {
+      "point_id": "B1U3S2P6",
+      "name": "改革开放以来取得一切成绩和进步的根本原因",
+      "book_id": "B1",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        38
+      ]
+    },
+    {
+      "point_id": "B1U4S1P1",
+      "name": "新时代的历史方位与五方面内涵",
+      "book_id": "B1",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        43
+      ]
+    },
+    {
+      "point_id": "B1U4S1P3",
+      "name": "社会主要矛盾转化与两个没有变",
+      "book_id": "B1",
+      "teaching_role": "主干",
+      "exam_hot": true,
+      "bank_count": 0,
+      "printed": [
+        44,
+        45
+      ]
+    },
+    {
+      "point_id": "B1U4S1P6",
+      "name": "三个一以贯之与社会革命自我革命",
+      "book_id": "B1",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        46,
+        47
+      ]
+    },
+    {
+      "point_id": "B1U4S1P7",
+      "name": "社会主义初级阶段的两层含义",
+      "book_id": "B1",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        45
+      ]
+    },
+    {
+      "point_id": "B1U4S2P1",
+      "name": "中国梦的本质",
+      "book_id": "B1",
+      "teaching_role": "主干",
+      "exam_hot": true,
+      "bank_count": 0,
+      "printed": [
+        48
+      ]
+    },
+    {
+      "point_id": "B1U4S2P3",
+      "name": "中国梦是每个人的梦并与世界梦相通",
+      "book_id": "B1",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        49
+      ]
+    },
+    {
+      "point_id": "B1U4S2P4",
+      "name": "初心使命与四个伟大的关系",
+      "book_id": "B1",
+      "teaching_role": "主干",
+      "exam_hot": true,
+      "bank_count": 0,
+      "printed": [
+        50,
+        52
+      ]
+    },
+    {
+      "point_id": "B1U4S2P8",
+      "name": "全面建设社会主义现代化国家的重大原则",
+      "book_id": "B1",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        53
+      ]
+    },
+    {
+      "point_id": "B1U4S3P5",
+      "name": "“十三个方面成就”及其意义",
+      "book_id": "B1",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        62,
+        63,
+        64
+      ]
+    },
+    {
+      "point_id": "B1U4S3P6",
+      "name": "三个组成部分构成科学理论体系",
+      "book_id": "B1",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        59,
+        64
+      ]
+    },
+    {
+      "point_id": "B1U4S3P8",
+      "name": "习思想是行动指南与根本遵循",
+      "book_id": "B1",
+      "teaching_role": "主干",
+      "exam_hot": true,
+      "bank_count": 0,
+      "printed": [
+        65
+      ]
+    },
+    {
+      "point_id": "B2U1S1P4",
+      "name": "物质资料生产与生产资料所有制的地位",
+      "book_id": "B2",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        3
+      ]
+    },
+    {
+      "point_id": "B2U1S1P5",
+      "name": "公有制为主体、多种所有制经济共同发展",
+      "book_id": "B2",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        3
+      ]
+    },
+    {
+      "point_id": "B2U1S1P8",
+      "name": "坚持以公有制为主体的原因",
+      "book_id": "B2",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        4
+      ]
+    },
+    {
+      "point_id": "B2U1S2P2",
+      "name": "公有制的多种实现形式与股份制",
+      "book_id": "B2",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        9,
+        10
+      ]
+    },
+    {
+      "point_id": "B2U2S1P7",
+      "name": "主要由市场决定价格",
+      "book_id": "B2",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        18,
+        19
+      ]
+    },
+    {
+      "point_id": "B2U2S2P2",
+      "name": "社会主义市场经济体制与党的领导",
+      "book_id": "B2",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        21
+      ]
+    },
+    {
+      "point_id": "B2U3S1P2",
+      "name": "以人民为中心是贯彻新发展理念的基本原则",
+      "book_id": "B2",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        34
+      ]
+    },
+    {
+      "point_id": "B2U3S1P9",
+      "name": "新发展理念是有机整体",
+      "book_id": "B2",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        38
+      ]
+    },
+    {
+      "point_id": "B2U3S2P11",
+      "name": "区域协调发展",
+      "book_id": "B2",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        41
+      ]
+    },
+    {
+      "point_id": "B2U3S2P6",
+      "name": "现代化经济体系",
+      "book_id": "B2",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        40
+      ]
+    },
+    {
+      "point_id": "B2U4S1P11",
+      "name": "共同富裕的含义",
+      "book_id": "B2",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        48
+      ]
+    },
+    {
+      "point_id": "B2U4S1P3",
+      "name": "生产资料所有制决定分配方式",
+      "book_id": "B2",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        44
+      ]
+    },
+    {
+      "point_id": "B2U4S1P5",
+      "name": "实行按劳分配的条件",
+      "book_id": "B2",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        45
+      ]
+    },
+    {
+      "point_id": "B2U4S2P11",
+      "name": "社会优抚",
+      "book_id": "B2",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        52
+      ]
+    },
+    {
+      "point_id": "B2U4S2P6",
+      "name": "商业保险与社会保险的区别",
+      "book_id": "B2",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        51
+      ]
+    },
+    {
+      "point_id": "B2U4S2P8",
+      "name": "社会保障水平与经济发展相适应",
+      "book_id": "B2",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        54
+      ]
+    },
+    {
+      "point_id": "B2U4S2P9",
+      "name": "社会保障权责清晰",
+      "book_id": "B2",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        55
+      ]
+    },
+    {
+      "point_id": "B3U1S1P1",
+      "name": "近代中国的基本国情与两大历史任务",
+      "book_id": "B3",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        3,
+        4
+      ]
+    },
+    {
+      "point_id": "B3U1S1P4",
+      "name": "没有共产党就没有新中国",
+      "book_id": "B3",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        7,
+        8
+      ]
+    },
+    {
+      "point_id": "B3U1S2P1",
+      "name": "建立新中国，中国人民站起来",
+      "book_id": "B3",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        9
+      ]
+    },
+    {
+      "point_id": "B3U1S2P3",
+      "name": "过渡时期总路线与社会主义制度的确立",
+      "book_id": "B3",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        10
+      ]
+    },
+    {
+      "point_id": "B3U1S2P5",
+      "name": "改革开放是决定当代中国命运的关键抉择",
+      "book_id": "B3",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        12
+      ]
+    },
+    {
+      "point_id": "B3U1S2P7",
+      "name": "中国特色社会主义进入新时代",
+      "book_id": "B3",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        13,
+        14
+      ]
+    },
+    {
+      "point_id": "B3U1S2P8",
+      "name": "四个伟大与党的领导是正确的选择",
+      "book_id": "B3",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        14
+      ]
+    },
+    {
+      "point_id": "B3U2S1P1",
+      "name": "伟大建党精神",
+      "book_id": "B3",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        15
+      ]
+    },
+    {
+      "point_id": "B3U2S1P2",
+      "name": "党的性质",
+      "book_id": "B3",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        16
+      ]
+    },
+    {
+      "point_id": "B3U2S2P1",
+      "name": "马克思主义是根本指导思想",
+      "book_id": "B3",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        20
+      ]
+    },
+    {
+      "point_id": "B3U2S2P3",
+      "name": "习近平新时代中国特色社会主义思想",
+      "book_id": "B3",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        21
+      ]
+    },
+    {
+      "point_id": "B3U3S1P2",
+      "name": "党的领导是全面的、系统的、整体的",
+      "book_id": "B3",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        25,
+        26
+      ]
+    },
+    {
+      "point_id": "B3U3S1P4",
+      "name": "解决大党独有难题",
+      "book_id": "B3",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        28
+      ]
+    },
+    {
+      "point_id": "B3U4S1P3",
+      "name": "阶级地位与爱国统一战线",
+      "book_id": "B3",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        37
+      ]
+    },
+    {
+      "point_id": "B3U4S1P4",
+      "name": "最管用的民主与不照搬别国模式",
+      "book_id": "B3",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        40,
+        41
+      ]
+    },
+    {
+      "point_id": "B3U4S2P1",
+      "name": "坚持民主与专政的统一",
+      "book_id": "B3",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        41,
+        42
+      ]
+    },
+    {
+      "point_id": "B3U5S1P5",
+      "name": "人大代表的权利",
+      "book_id": "B3",
+      "teaching_role": "主干",
+      "exam_hot": true,
+      "bank_count": 0,
+      "printed": [
+        48
+      ]
+    },
+    {
+      "point_id": "B3U5S2P2",
+      "name": "人民代表大会制度的含义",
+      "book_id": "B3",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        44,
+        49,
+        50,
+        51
+      ]
+    },
+    {
+      "point_id": "B3U5S2P5",
+      "name": "长期坚持和完善人民代表大会制度",
+      "book_id": "B3",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        53
+      ]
+    },
+    {
+      "point_id": "B3U6S1P3",
+      "name": "新型政党制度",
+      "book_id": "B3",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        56
+      ]
+    },
+    {
+      "point_id": "B3U6S2P1",
+      "name": "统一的多民族国家",
+      "book_id": "B3",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        59,
+        60
+      ]
+    },
+    {
+      "point_id": "B3U6S2P2",
+      "name": "行政区域类型与自治权不同于主权",
+      "book_id": "B3",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        60
+      ]
+    },
+    {
+      "point_id": "B3U6S2P6",
+      "name": "宗教信仰自由政策",
+      "book_id": "B3",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        63,
+        64
+      ]
+    },
+    {
+      "point_id": "B3U6S2P7",
+      "name": "依法管理宗教与独立自主自办",
+      "book_id": "B3",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        64,
+        65
+      ]
+    },
+    {
+      "point_id": "B3U7S1P1",
+      "name": "法律的产生与近代移植法治模式的失败",
+      "book_id": "B3",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        74,
+        75
+      ]
+    },
+    {
+      "point_id": "B3U7S1P4",
+      "name": "新中国法治建设的成就",
+      "book_id": "B3",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        77,
+        78
+      ]
+    },
+    {
+      "point_id": "B3U7S2P2",
+      "name": "全面依法治国是一场深刻革命",
+      "book_id": "B3",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        81
+      ]
+    },
+    {
+      "point_id": "B3U8S1P2",
+      "name": "尊重和保障公民权利、规范国家权力",
+      "book_id": "B3",
+      "teaching_role": "主干",
+      "exam_hot": true,
+      "bank_count": 0,
+      "printed": [
+        86
+      ]
+    },
+    {
+      "point_id": "B3U8S1P3",
+      "name": "建设法治国家",
+      "book_id": "B3",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        87,
+        88
+      ]
+    },
+    {
+      "point_id": "B3U8S2P1",
+      "name": "法治政府的内涵",
+      "book_id": "B3",
+      "teaching_role": "主干",
+      "exam_hot": true,
+      "bank_count": 0,
+      "printed": [
+        89,
+        90
+      ]
+    },
+    {
+      "point_id": "B3U8S3P2",
+      "name": "法治社会的内涵",
+      "book_id": "B3",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        93,
+        94
+      ]
+    },
+    {
+      "point_id": "B3U9S4P2",
+      "name": "全民守法的内涵",
+      "book_id": "B3",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        107,
+        108
+      ]
+    },
+    {
+      "point_id": "B4U1S1P2",
+      "name": "真正的哲学是时代精神的精华",
+      "book_id": "B4",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        3,
+        4
+      ]
+    },
+    {
+      "point_id": "B4U1S1P3",
+      "name": "哲学是系统化理论化的世界观",
+      "book_id": "B4",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        4,
+        5
+      ]
+    },
+    {
+      "point_id": "B4U1S1P4",
+      "name": "世界观与方法论的统一",
+      "book_id": "B4",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        6
+      ]
+    },
+    {
+      "point_id": "B4U1S1P5",
+      "name": "哲学与具体科学",
+      "book_id": "B4",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        6,
+        7
+      ]
+    },
+    {
+      "point_id": "B4U1S2P3",
+      "name": "唯物主义与唯心主义的根本分歧",
+      "book_id": "B4",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        9,
+        10
+      ]
+    },
+    {
+      "point_id": "B4U1S2P4",
+      "name": "唯物主义的三种基本形态",
+      "book_id": "B4",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        10
+      ]
+    },
+    {
+      "point_id": "B4U1S2P5",
+      "name": "主观唯心主义与客观唯心主义",
+      "book_id": "B4",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        10,
+        11
+      ]
+    },
+    {
+      "point_id": "B4U1S3P3",
+      "name": "马克思主义哲学的基本特征",
+      "book_id": "B4",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        13,
+        14
+      ]
+    },
+    {
+      "point_id": "B4U1S3P4",
+      "name": "马克思主义中国化时代化的理论成果",
+      "book_id": "B4",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        15,
+        16
+      ]
+    },
+    {
+      "point_id": "B4U2S1P1",
+      "name": "物质的含义与自然界的物质性",
+      "book_id": "B4",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        17,
+        18
+      ]
+    },
+    {
+      "point_id": "B4U2S1P2",
+      "name": "人类社会的物质性",
+      "book_id": "B4",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        18,
+        19
+      ]
+    },
+    {
+      "point_id": "B4U2S1P3",
+      "name": "意识的起源",
+      "book_id": "B4",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        19
+      ]
+    },
+    {
+      "point_id": "B4U2S1P4",
+      "name": "意识是人脑对物质世界的反映",
+      "book_id": "B4",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        20,
+        21
+      ]
+    },
+    {
+      "point_id": "B4U2S1P5",
+      "name": "世界的真正统一性在于物质性",
+      "book_id": "B4",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        21
+      ]
+    },
+    {
+      "point_id": "B4U2S2P1",
+      "name": "运动是物质的存在方式",
+      "book_id": "B4",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        21,
+        22
+      ]
+    },
+    {
+      "point_id": "B4U2S2P2",
+      "name": "规律是客观的、普遍的",
+      "book_id": "B4",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        22,
+        23
+      ]
+    },
+    {
+      "point_id": "B4U3S3P6",
+      "name": "两点论与重点论相统一",
+      "book_id": "B4",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        41,
+        42
+      ]
+    },
+    {
+      "point_id": "B4U3S3P8",
+      "name": "矛盾的主要方面和次要方面",
+      "book_id": "B4",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        40,
+        41
+      ]
+    },
+    {
+      "point_id": "B4U4S1P1",
+      "name": "感性认识与理性认识",
+      "book_id": "B4",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        48,
+        49
+      ]
+    },
+    {
+      "point_id": "B4U5S1P1",
+      "name": "社会生活在本质上是实践的",
+      "book_id": "B4",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        58,
+        59
+      ]
+    },
+    {
+      "point_id": "B4U5S1P2",
+      "name": "历史观的基本问题",
+      "book_id": "B4",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        60
+      ]
+    },
+    {
+      "point_id": "B4U5S2P2",
+      "name": "生产关系一定要适应生产力状况",
+      "book_id": "B4",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        63
+      ]
+    },
+    {
+      "point_id": "B4U5S3P2",
+      "name": "人民群众是社会财富和社会变革的决定力量",
+      "book_id": "B4",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        67,
+        68
+      ]
+    },
+    {
+      "point_id": "B4U5S3P3",
+      "name": "党的群众观点",
+      "book_id": "B4",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        68,
+        69
+      ]
+    },
+    {
+      "point_id": "B4U5S3P4",
+      "name": "党的群众路线",
+      "book_id": "B4",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        69,
+        70
+      ]
+    },
+    {
+      "point_id": "B4U7S1P4",
+      "name": "文化的载体与相对独立性",
+      "book_id": "B4",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        91,
+        92
+      ]
+    },
+    {
+      "point_id": "B4U8S1P1",
+      "name": "民族文化是民族的独特标识",
+      "book_id": "B4",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        103,
+        104
+      ]
+    },
+    {
+      "point_id": "B4U8S2P2",
+      "name": "文化交融是文化发展的必由之路",
+      "book_id": "B4",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        107
+      ]
+    },
+    {
+      "point_id": "B4U8S3P1",
+      "name": "反对文化复古主义和全盘西化论",
+      "book_id": "B4",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        108
+      ]
+    },
+    {
+      "point_id": "B4U8S3P3",
+      "name": "立足国情，交流互鉴",
+      "book_id": "B4",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        109,
+        110
+      ]
+    },
+    {
+      "point_id": "B4U9S2P1",
+      "name": "坚定理想信念，坚持自信自立",
+      "book_id": "B4",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        114,
+        115
+      ]
+    },
+    {
+      "point_id": "B4U9S3P1",
+      "name": "建设具有凝聚力和引领力的社会主义意识形态",
+      "book_id": "B4",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        118,
+        119
+      ]
+    },
+    {
+      "point_id": "X1U1S1P1",
+      "name": "国家是阶级矛盾不可调和的产物",
+      "book_id": "X1",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        2
+      ]
+    },
+    {
+      "point_id": "X1U1S1P3",
+      "name": "国家基本要素：人口、领土、政权、主权",
+      "book_id": "X1",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        3
+      ]
+    },
+    {
+      "point_id": "X1U1S1P4",
+      "name": "政治统治职能与社会管理职能",
+      "book_id": "X1",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        4,
+        5
+      ]
+    },
+    {
+      "point_id": "X1U1S1P5",
+      "name": "民主与专政相互统一",
+      "book_id": "X1",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        4,
+        5
+      ]
+    },
+    {
+      "point_id": "X1U1S1P6",
+      "name": "人民民主专政与全过程人民民主",
+      "book_id": "X1",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        5
+      ]
+    },
+    {
+      "point_id": "X1U1S1P7",
+      "name": "国体决定政体",
+      "book_id": "X1",
+      "teaching_role": "主干",
+      "exam_hot": true,
+      "bank_count": 0,
+      "printed": [
+        6
+      ]
+    },
+    {
+      "point_id": "X1U1S1P8",
+      "name": "影响政体的因素与代议制",
+      "book_id": "X1",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        6,
+        7
+      ]
+    },
+    {
+      "point_id": "X1U1S2P1",
+      "name": "人民代表大会制度的地位",
+      "book_id": "X1",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        7,
+        8
+      ]
+    },
+    {
+      "point_id": "X1U1S2P2",
+      "name": "人民代表大会制度的优越性",
+      "book_id": "X1",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        8
+      ]
+    },
+    {
+      "point_id": "X1U1S2P4",
+      "name": "资本主义共和制的政治外壳",
+      "book_id": "X1",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        9
+      ]
+    },
+    {
+      "point_id": "X1U1S3P1",
+      "name": "政党是阶级的领导者",
+      "book_id": "X1",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        11,
+        12
+      ]
+    },
+    {
+      "point_id": "X1U1S3P3",
+      "name": "中国新型政党制度",
+      "book_id": "X1",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        12
+      ]
+    },
+    {
+      "point_id": "X1U1S3P4",
+      "name": "利益集团影响公共政策",
+      "book_id": "X1",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        13
+      ]
+    },
+    {
+      "point_id": "X1U2S1P2",
+      "name": "主权国家的独立权、管辖权、平等权、自卫权",
+      "book_id": "X1",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        15
+      ]
+    },
+    {
+      "point_id": "X1U2S2P2",
+      "name": "联邦制",
+      "book_id": "X1",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        18,
+        19
+      ]
+    },
+    {
+      "point_id": "X1U2S2P3",
+      "name": "邦联不是完整的国家",
+      "book_id": "X1",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        19
+      ]
+    },
+    {
+      "point_id": "X1U3S1P2",
+      "name": "单极格局与多极格局",
+      "book_id": "X1",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        27
+      ]
+    },
+    {
+      "point_id": "X1U3S2P1",
+      "name": "国际关系的内容与竞争合作冲突",
+      "book_id": "X1",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        30,
+        31
+      ]
+    },
+    {
+      "point_id": "X1U3S2P2",
+      "name": "国际法与综合国力较量",
+      "book_id": "X1",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        31
+      ]
+    },
+    {
+      "point_id": "X1U3S2P4",
+      "name": "维护国家利益不能侵犯别国",
+      "book_id": "X1",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        33
+      ]
+    },
+    {
+      "point_id": "X1U4S1P2",
+      "name": "和平是发展的前提",
+      "book_id": "X1",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        35
+      ]
+    },
+    {
+      "point_id": "X1U4S1P3",
+      "name": "合作与共赢",
+      "book_id": "X1",
+      "teaching_role": "主干",
+      "exam_hot": true,
+      "bank_count": 0,
+      "printed": [
+        36,
+        37
+      ]
+    },
+    {
+      "point_id": "X1U5S1P4",
+      "name": "周边外交与正确义利观",
+      "book_id": "X1",
+      "teaching_role": "主干",
+      "exam_hot": true,
+      "bank_count": 0,
+      "printed": [
+        45
+      ]
+    },
+    {
+      "point_id": "X1U6S1P3",
+      "name": "经济全球化的生产力动因与市场经济基础",
+      "book_id": "X1",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        62,
+        63
+      ]
+    },
+    {
+      "point_id": "X1U6S1P4",
+      "name": "跨国公司是重要载体",
+      "book_id": "X1",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        63,
+        64
+      ]
+    },
+    {
+      "point_id": "X1U8S2P1",
+      "name": "联合国最具普遍性代表性和权威性",
+      "book_id": "X1",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        88
+      ]
+    },
+    {
+      "point_id": "X1U8S2P2",
+      "name": "宪章规定的原则",
+      "book_id": "X1",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        89
+      ]
+    },
+    {
+      "point_id": "X1U8S2P4",
+      "name": "集体安全与可持续发展",
+      "book_id": "X1",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        91,
+        92,
+        93
+      ]
+    },
+    {
+      "point_id": "X1U8S3P1",
+      "name": "一体化程度最高的欧盟",
+      "book_id": "X1",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        94,
+        95,
+        96
+      ]
+    },
+    {
+      "point_id": "X1U9S1P3",
+      "name": "支持增加发展中国家代表权",
+      "book_id": "X1",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        105,
+        106
+      ]
+    },
+    {
+      "point_id": "X2U10S1P1",
+      "name": "诉讼代理人、辩护人与回避",
+      "book_id": "X2",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        88,
+        89
+      ]
+    },
+    {
+      "point_id": "X2U10S1P2",
+      "name": "两审终审与上诉期限",
+      "book_id": "X2",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        89
+      ]
+    },
+    {
+      "point_id": "X2U10S2P1",
+      "name": "不告不理、管辖与答辩",
+      "book_id": "X2",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        91,
+        92
+      ]
+    },
+    {
+      "point_id": "X2U10S2P2",
+      "name": "公开审判与开庭审理",
+      "book_id": "X2",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        93
+      ]
+    },
+    {
+      "point_id": "X2U10S3P4",
+      "name": "行政诉讼与刑事诉讼的举证责任",
+      "book_id": "X2",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        97
+      ]
+    },
+    {
+      "point_id": "X2U1S1P3",
+      "name": "民事法律关系的客体与权利义务内容",
+      "book_id": "X2",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        4,
+        5
+      ]
+    },
+    {
+      "point_id": "X2U1S2P1",
+      "name": "生命权、身体权与健康权",
+      "book_id": "X2",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        7
+      ]
+    },
+    {
+      "point_id": "X2U2S1P1",
+      "name": "物权法定与平等保护",
+      "book_id": "X2",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        12
+      ]
+    },
+    {
+      "point_id": "X2U2S1P5",
+      "name": "担保物权：抵押与质押",
+      "book_id": "X2",
+      "teaching_role": "主干",
+      "exam_hot": true,
+      "bank_count": 0,
+      "printed": [
+        15,
+        16,
+        17
+      ]
+    },
+    {
+      "point_id": "X2U2S2P3",
+      "name": "注册商标专用权",
+      "book_id": "X2",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        20,
+        21
+      ]
+    },
+    {
+      "point_id": "X2U3S1P3",
+      "name": "有效合同的条件",
+      "book_id": "X2",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        25,
+        26
+      ]
+    },
+    {
+      "point_id": "X2U3S1P4",
+      "name": "合同的口头、书面与数据电文形式",
+      "book_id": "X2",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        26,
+        27,
+        28
+      ]
+    },
+    {
+      "point_id": "X2U3S2P4",
+      "name": "不可抗力可以免责",
+      "book_id": "X2",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        31
+      ]
+    },
+    {
+      "point_id": "X2U3S2P5",
+      "name": "违约金与定金的选用",
+      "book_id": "X2",
+      "teaching_role": "主干",
+      "exam_hot": true,
+      "bank_count": 0,
+      "printed": [
+        30
+      ]
+    },
+    {
+      "point_id": "X2U4S1P4",
+      "name": "无过错责任",
+      "book_id": "X2",
+      "teaching_role": "主干",
+      "exam_hot": true,
+      "bank_count": 0,
+      "printed": [
+        33,
+        34
+      ]
+    },
+    {
+      "point_id": "X2U4S1P5",
+      "name": "劝阻吸烟与因果关系",
+      "book_id": "X2",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        33,
+        34
+      ]
+    },
+    {
+      "point_id": "X2U4S2P1",
+      "name": "不得滥用权利",
+      "book_id": "X2",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        35
+      ]
+    },
+    {
+      "point_id": "X2U5S2P1",
+      "name": "遗产的范围与限定继承",
+      "book_id": "X2",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        45,
+        46
+      ]
+    },
+    {
+      "point_id": "X2U6S1P2",
+      "name": "结婚的条件与登记",
+      "book_id": "X2",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        50,
+        51
+      ]
+    },
+    {
+      "point_id": "X2U6S1P4",
+      "name": "协议离婚与诉讼离婚",
+      "book_id": "X2",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        52,
+        53
+      ]
+    },
+    {
+      "point_id": "X2U6S2P1",
+      "name": "夫妻人身关系平等",
+      "book_id": "X2",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        54
+      ]
+    },
+    {
+      "point_id": "X2U6S2P3",
+      "name": "夫妻共同债务",
+      "book_id": "X2",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        56
+      ]
+    },
+    {
+      "point_id": "X2U7S1P4",
+      "name": "无效劳动合同仍应支付报酬",
+      "book_id": "X2",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        64
+      ]
+    },
+    {
+      "point_id": "X3U10S1P1",
+      "name": "肯定方面与否定方面",
+      "book_id": "X3",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        85,
+        86
+      ]
+    },
+    {
+      "point_id": "X3U10S2P1",
+      "name": "感性具体与思维抽象",
+      "book_id": "X3",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        87,
+        88,
+        89
+      ]
+    },
+    {
+      "point_id": "X3U10S2P2",
+      "name": "思维具体是多样性的统一",
+      "book_id": "X3",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        89,
+        90,
+        91
+      ]
+    },
+    {
+      "point_id": "X3U1S1P2",
+      "name": "思维的间接性、概括性与能动性",
+      "book_id": "X3",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        3,
+        4
+      ]
+    },
+    {
+      "point_id": "X3U1S2P1",
+      "name": "抽象思维与形象思维",
+      "book_id": "X3",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        5
+      ]
+    },
+    {
+      "point_id": "X3U1S2P2",
+      "name": "两种基本形态相辅相成",
+      "book_id": "X3",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        6
+      ]
+    },
+    {
+      "point_id": "X3U2S1P2",
+      "name": "狭义逻辑学与广义逻辑学的区分",
+      "book_id": "X3",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        8,
+        9
+      ]
+    },
+    {
+      "point_id": "X3U2S2P2",
+      "name": "矛盾律",
+      "book_id": "X3",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        11,
+        12
+      ]
+    },
+    {
+      "point_id": "X3U2S2P3",
+      "name": "排中律",
+      "book_id": "X3",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        12,
+        13
+      ]
+    },
+    {
+      "point_id": "X3U3S1P1",
+      "name": "内容真实和形式正确",
+      "book_id": "X3",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        14
+      ]
+    },
+    {
+      "point_id": "X3U4S1P1",
+      "name": "内涵与外延",
+      "book_id": "X3",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        22,
+        23
+      ]
+    },
+    {
+      "point_id": "X3U5S1P1",
+      "name": "判断有所断定并且有真假",
+      "book_id": "X3",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        30,
+        31
+      ]
+    },
+    {
+      "point_id": "X3U5S2P1",
+      "name": "性质判断的结构与种类",
+      "book_id": "X3",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        32,
+        33,
+        34
+      ]
+    },
+    {
+      "point_id": "X3U5S2P2",
+      "name": "关系的对称性与传递性",
+      "book_id": "X3",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        34,
+        35
+      ]
+    },
+    {
+      "point_id": "X3U5S3P1",
+      "name": "复合判断的三种基本类型",
+      "book_id": "X3",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        36,
+        37
+      ]
+    },
+    {
+      "point_id": "X3U5S3P2",
+      "name": "联言支都真，联言判断才真",
+      "book_id": "X3",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        37,
+        38
+      ]
+    },
+    {
+      "point_id": "X3U5S3P5",
+      "name": "必要条件假言判断",
+      "book_id": "X3",
+      "teaching_role": "主干",
+      "exam_hot": true,
+      "bank_count": 0,
+      "printed": [
+        40,
+        41,
+        42
+      ]
+    },
+    {
+      "point_id": "X3U5S3P6",
+      "name": "充分必要条件假言判断",
+      "book_id": "X3",
+      "teaching_role": "主干",
+      "exam_hot": true,
+      "bank_count": 0,
+      "printed": [
+        40,
+        41,
+        42
+      ]
+    },
+    {
+      "point_id": "X3U6S3P1",
+      "name": "联言推理的合成与分解",
+      "book_id": "X3",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        51,
+        52
+      ]
+    },
+    {
+      "point_id": "X3U9S1P2",
+      "name": "连续性与间断性",
+      "book_id": "X3",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        81,
+        82
+      ]
+    },
+    {
+      "point_id": "X3U9S2P2",
+      "name": "过犹不及与促成质变",
+      "book_id": "X3",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        83,
+        84
+      ]
+    }
+  ],
+  "cold_points_all": [
+    {
+      "point_id": "B1U1S1P10",
+      "name": "资本主义经济危机的相对过剩",
+      "book_id": "B1",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        9
+      ]
+    },
+    {
+      "point_id": "B1U1S1P3",
+      "name": "私有制的产生与原始社会解体",
+      "book_id": "B1",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        3
+      ]
+    },
+    {
+      "point_id": "B1U1S1P4",
+      "name": "阶级的含义与奴隶制生产关系",
+      "book_id": "B1",
+      "teaching_role": "延伸",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        3,
+        4
+      ]
+    },
+    {
+      "point_id": "B1U1S1P5",
+      "name": "奴隶制国家与奴隶社会主要矛盾",
+      "book_id": "B1",
+      "teaching_role": "延伸",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        4
+      ]
+    },
+    {
+      "point_id": "B1U1S1P6",
+      "name": "封建制生产关系的特点",
+      "book_id": "B1",
+      "teaching_role": "延伸",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        5
+      ]
+    },
+    {
+      "point_id": "B1U1S1P7",
+      "name": "封建社会的主要矛盾与国家特征",
+      "book_id": "B1",
+      "teaching_role": "延伸",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        6
+      ]
+    },
+    {
+      "point_id": "B1U1S1P9",
+      "name": "资产阶级革命与资本主义社会的开始",
+      "book_id": "B1",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        8
+      ]
+    },
+    {
+      "point_id": "B1U1S2P10",
+      "name": "巴黎公社的原则与历史意义",
+      "book_id": "B1",
+      "teaching_role": "延伸",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        17
+      ]
+    },
+    {
+      "point_id": "B1U1S2P11",
+      "name": "社会主义生产关系的特点",
+      "book_id": "B1",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        18
+      ]
+    },
+    {
+      "point_id": "B1U1S2P3",
+      "name": "三大工人运动与科学社会主义的历史前提",
+      "book_id": "B1",
+      "teaching_role": "延伸",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        12,
+        13
+      ]
+    },
+    {
+      "point_id": "B1U1S2P4",
+      "name": "无产阶级阶级斗争的三种形式",
+      "book_id": "B1",
+      "teaching_role": "延伸",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        12,
+        13
+      ]
+    },
+    {
+      "point_id": "B1U1S2P8",
+      "name": "共产主义社会的理想目标",
+      "book_id": "B1",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        16
+      ]
+    },
+    {
+      "point_id": "B1U2S1P3",
+      "name": "资本主义道路在近代中国走不通",
+      "book_id": "B1",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        21,
+        22
+      ]
+    },
+    {
+      "point_id": "B1U2S1P6",
+      "name": "新民主主义革命的性质与“新”",
+      "book_id": "B1",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        24
+      ]
+    },
+    {
+      "point_id": "B1U2S1P8",
+      "name": "毛泽东思想的创立与中共七大",
+      "book_id": "B1",
+      "teaching_role": "延伸",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        25
+      ]
+    },
+    {
+      "point_id": "B1U2S2P1",
+      "name": "向社会主义过渡的历史必然性",
+      "book_id": "B1",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        25,
+        26
+      ]
+    },
+    {
+      "point_id": "B1U2S2P2",
+      "name": "过渡时期总路线与一化三改",
+      "book_id": "B1",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        26
+      ]
+    },
+    {
+      "point_id": "B1U2S2P3",
+      "name": "社会主义改造完成的标志",
+      "book_id": "B1",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        26
+      ]
+    },
+    {
+      "point_id": "B1U2S2P4",
+      "name": "社会主义制度确立的意义",
+      "book_id": "B1",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        27
+      ]
+    },
+    {
+      "point_id": "B1U2S2P6",
+      "name": "党的八大关于主要矛盾和主要任务",
+      "book_id": "B1",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        28
+      ]
+    },
+    {
+      "point_id": "B1U2S2P8",
+      "name": "毛泽东思想的历史地位",
+      "book_id": "B1",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        29
+      ]
+    },
+    {
+      "point_id": "B1U3S1P5",
+      "name": "南方谈话与十四大标志改革开放进入新阶段",
+      "book_id": "B1",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        32
+      ]
+    },
+    {
+      "point_id": "B1U3S1P6",
+      "name": "改革开放带来的三个伟大飞跃",
+      "book_id": "B1",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        34
+      ]
+    },
+    {
+      "point_id": "B1U3S2P10",
+      "name": "中国特色社会主义文化内涵及四者统一关系",
+      "book_id": "B1",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        40,
+        41
+      ]
+    },
+    {
+      "point_id": "B1U3S2P6",
+      "name": "改革开放以来取得一切成绩和进步的根本原因",
+      "book_id": "B1",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        38
+      ]
+    },
+    {
+      "point_id": "B1U4S1P1",
+      "name": "新时代的历史方位与五方面内涵",
+      "book_id": "B1",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        43
+      ]
+    },
+    {
+      "point_id": "B1U4S1P3",
+      "name": "社会主要矛盾转化与两个没有变",
+      "book_id": "B1",
+      "teaching_role": "主干",
+      "exam_hot": true,
+      "bank_count": 0,
+      "printed": [
+        44,
+        45
+      ]
+    },
+    {
+      "point_id": "B1U4S1P6",
+      "name": "三个一以贯之与社会革命自我革命",
+      "book_id": "B1",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        46,
+        47
+      ]
+    },
+    {
+      "point_id": "B1U4S1P7",
+      "name": "社会主义初级阶段的两层含义",
+      "book_id": "B1",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        45
+      ]
+    },
+    {
+      "point_id": "B1U4S2P1",
+      "name": "中国梦的本质",
+      "book_id": "B1",
+      "teaching_role": "主干",
+      "exam_hot": true,
+      "bank_count": 0,
+      "printed": [
+        48
+      ]
+    },
+    {
+      "point_id": "B1U4S2P3",
+      "name": "中国梦是每个人的梦并与世界梦相通",
+      "book_id": "B1",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        49
+      ]
+    },
+    {
+      "point_id": "B1U4S2P4",
+      "name": "初心使命与四个伟大的关系",
+      "book_id": "B1",
+      "teaching_role": "主干",
+      "exam_hot": true,
+      "bank_count": 0,
+      "printed": [
+        50,
+        52
+      ]
+    },
+    {
+      "point_id": "B1U4S2P8",
+      "name": "全面建设社会主义现代化国家的重大原则",
+      "book_id": "B1",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        53
+      ]
+    },
+    {
+      "point_id": "B1U4S3P2",
+      "name": "指导思想写入党章和宪法",
+      "book_id": "B1",
+      "teaching_role": "延伸",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        57
+      ]
+    },
+    {
+      "point_id": "B1U4S3P3",
+      "name": "思想创立的时代条件与实践基础",
+      "book_id": "B1",
+      "teaching_role": "延伸",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        57,
+        58,
+        59
+      ]
+    },
+    {
+      "point_id": "B1U4S3P5",
+      "name": "“十三个方面成就”及其意义",
+      "book_id": "B1",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        62,
+        63,
+        64
+      ]
+    },
+    {
+      "point_id": "B1U4S3P6",
+      "name": "三个组成部分构成科学理论体系",
+      "book_id": "B1",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        59,
+        64
+      ]
+    },
+    {
+      "point_id": "B1U4S3P8",
+      "name": "习思想是行动指南与根本遵循",
+      "book_id": "B1",
+      "teaching_role": "主干",
+      "exam_hot": true,
+      "bank_count": 0,
+      "printed": [
+        65
+      ]
+    },
+    {
+      "point_id": "B2U1S1P4",
+      "name": "物质资料生产与生产资料所有制的地位",
+      "book_id": "B2",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        3
+      ]
+    },
+    {
+      "point_id": "B2U1S1P5",
+      "name": "公有制为主体、多种所有制经济共同发展",
+      "book_id": "B2",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        3
+      ]
+    },
+    {
+      "point_id": "B2U1S1P6",
+      "name": "习近平经济思想",
+      "book_id": "B2",
+      "teaching_role": "延伸",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        3
+      ]
+    },
+    {
+      "point_id": "B2U1S1P8",
+      "name": "坚持以公有制为主体的原因",
+      "book_id": "B2",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        4
+      ]
+    },
+    {
+      "point_id": "B2U1S2P2",
+      "name": "公有制的多种实现形式与股份制",
+      "book_id": "B2",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        9,
+        10
+      ]
+    },
+    {
+      "point_id": "B2U1S2P3",
+      "name": "公司的组织机构",
+      "book_id": "B2",
+      "teaching_role": "延伸",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        10
+      ]
+    },
+    {
+      "point_id": "B2U1S2P6",
+      "name": "亲清政商关系与非公有制经济人士",
+      "book_id": "B2",
+      "teaching_role": "延伸",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        12,
+        13
+      ]
+    },
+    {
+      "point_id": "B2U2S1P3",
+      "name": "党对市场作用认识的深化",
+      "book_id": "B2",
+      "teaching_role": "延伸",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        15
+      ]
+    },
+    {
+      "point_id": "B2U2S1P5",
+      "name": "市场体系的构成",
+      "book_id": "B2",
+      "teaching_role": "延伸",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        17
+      ]
+    },
+    {
+      "point_id": "B2U2S1P7",
+      "name": "主要由市场决定价格",
+      "book_id": "B2",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        18,
+        19
+      ]
+    },
+    {
+      "point_id": "B2U2S2P2",
+      "name": "社会主义市场经济体制与党的领导",
+      "book_id": "B2",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        21
+      ]
+    },
+    {
+      "point_id": "B2U3S1P2",
+      "name": "以人民为中心是贯彻新发展理念的基本原则",
+      "book_id": "B2",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        34
+      ]
+    },
+    {
+      "point_id": "B2U3S1P9",
+      "name": "新发展理念是有机整体",
+      "book_id": "B2",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        38
+      ]
+    },
+    {
+      "point_id": "B2U3S2P11",
+      "name": "区域协调发展",
+      "book_id": "B2",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        41
+      ]
+    },
+    {
+      "point_id": "B2U3S2P6",
+      "name": "现代化经济体系",
+      "book_id": "B2",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        40
+      ]
+    },
+    {
+      "point_id": "B2U4S1P11",
+      "name": "共同富裕的含义",
+      "book_id": "B2",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        48
+      ]
+    },
+    {
+      "point_id": "B2U4S1P3",
+      "name": "生产资料所有制决定分配方式",
+      "book_id": "B2",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        44
+      ]
+    },
+    {
+      "point_id": "B2U4S1P5",
+      "name": "实行按劳分配的条件",
+      "book_id": "B2",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        45
+      ]
+    },
+    {
+      "point_id": "B2U4S1P7",
+      "name": "劳动是财富的源泉",
+      "book_id": "B2",
+      "teaching_role": "延伸",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        47
+      ]
+    },
+    {
+      "point_id": "B2U4S2P10",
+      "name": "全国社会保障基金",
+      "book_id": "B2",
+      "teaching_role": "延伸",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        54
+      ]
+    },
+    {
+      "point_id": "B2U4S2P11",
+      "name": "社会优抚",
+      "book_id": "B2",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        52
+      ]
+    },
+    {
+      "point_id": "B2U4S2P6",
+      "name": "商业保险与社会保险的区别",
+      "book_id": "B2",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        51
+      ]
+    },
+    {
+      "point_id": "B2U4S2P8",
+      "name": "社会保障水平与经济发展相适应",
+      "book_id": "B2",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        54
+      ]
+    },
+    {
+      "point_id": "B2U4S2P9",
+      "name": "社会保障权责清晰",
+      "book_id": "B2",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        55
+      ]
+    },
+    {
+      "point_id": "B3U1S1P1",
+      "name": "近代中国的基本国情与两大历史任务",
+      "book_id": "B3",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        3,
+        4
+      ]
+    },
+    {
+      "point_id": "B3U1S1P2",
+      "name": "旧式救国方案的失败与中国共产党的诞生",
+      "book_id": "B3",
+      "teaching_role": "延伸",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        5
+      ]
+    },
+    {
+      "point_id": "B3U1S1P3",
+      "name": "三种建国方案",
+      "book_id": "B3",
+      "teaching_role": "延伸",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        6,
+        7
+      ]
+    },
+    {
+      "point_id": "B3U1S1P4",
+      "name": "没有共产党就没有新中国",
+      "book_id": "B3",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        7,
+        8
+      ]
+    },
+    {
+      "point_id": "B3U1S2P1",
+      "name": "建立新中国，中国人民站起来",
+      "book_id": "B3",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        9
+      ]
+    },
+    {
+      "point_id": "B3U1S2P3",
+      "name": "过渡时期总路线与社会主义制度的确立",
+      "book_id": "B3",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        10
+      ]
+    },
+    {
+      "point_id": "B3U1S2P4",
+      "name": "社会主义建设的艰辛探索",
+      "book_id": "B3",
+      "teaching_role": "延伸",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        10,
+        11
+      ]
+    },
+    {
+      "point_id": "B3U1S2P5",
+      "name": "改革开放是决定当代中国命运的关键抉择",
+      "book_id": "B3",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        12
+      ]
+    },
+    {
+      "point_id": "B3U1S2P7",
+      "name": "中国特色社会主义进入新时代",
+      "book_id": "B3",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        13,
+        14
+      ]
+    },
+    {
+      "point_id": "B3U1S2P8",
+      "name": "四个伟大与党的领导是正确的选择",
+      "book_id": "B3",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        14
+      ]
+    },
+    {
+      "point_id": "B3U2S1P1",
+      "name": "伟大建党精神",
+      "book_id": "B3",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        15
+      ]
+    },
+    {
+      "point_id": "B3U2S1P2",
+      "name": "党的性质",
+      "book_id": "B3",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        16
+      ]
+    },
+    {
+      "point_id": "B3U2S2P1",
+      "name": "马克思主义是根本指导思想",
+      "book_id": "B3",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        20
+      ]
+    },
+    {
+      "point_id": "B3U2S2P3",
+      "name": "习近平新时代中国特色社会主义思想",
+      "book_id": "B3",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        21
+      ]
+    },
+    {
+      "point_id": "B3U3S1P2",
+      "name": "党的领导是全面的、系统的、整体的",
+      "book_id": "B3",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        25,
+        26
+      ]
+    },
+    {
+      "point_id": "B3U3S1P4",
+      "name": "解决大党独有难题",
+      "book_id": "B3",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        28
+      ]
+    },
+    {
+      "point_id": "B3U4S1P3",
+      "name": "阶级地位与爱国统一战线",
+      "book_id": "B3",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        37
+      ]
+    },
+    {
+      "point_id": "B3U4S1P4",
+      "name": "最管用的民主与不照搬别国模式",
+      "book_id": "B3",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        40,
+        41
+      ]
+    },
+    {
+      "point_id": "B3U4S2P1",
+      "name": "坚持民主与专政的统一",
+      "book_id": "B3",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        41,
+        42
+      ]
+    },
+    {
+      "point_id": "B3U5S1P5",
+      "name": "人大代表的权利",
+      "book_id": "B3",
+      "teaching_role": "主干",
+      "exam_hot": true,
+      "bank_count": 0,
+      "printed": [
+        48
+      ]
+    },
+    {
+      "point_id": "B3U5S2P2",
+      "name": "人民代表大会制度的含义",
+      "book_id": "B3",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        44,
+        49,
+        50,
+        51
+      ]
+    },
+    {
+      "point_id": "B3U5S2P5",
+      "name": "长期坚持和完善人民代表大会制度",
+      "book_id": "B3",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        53
+      ]
+    },
+    {
+      "point_id": "B3U6S1P3",
+      "name": "新型政党制度",
+      "book_id": "B3",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        56
+      ]
+    },
+    {
+      "point_id": "B3U6S2P1",
+      "name": "统一的多民族国家",
+      "book_id": "B3",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        59,
+        60
+      ]
+    },
+    {
+      "point_id": "B3U6S2P2",
+      "name": "行政区域类型与自治权不同于主权",
+      "book_id": "B3",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        60
+      ]
+    },
+    {
+      "point_id": "B3U6S2P6",
+      "name": "宗教信仰自由政策",
+      "book_id": "B3",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        63,
+        64
+      ]
+    },
+    {
+      "point_id": "B3U6S2P7",
+      "name": "依法管理宗教与独立自主自办",
+      "book_id": "B3",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        64,
+        65
+      ]
+    },
+    {
+      "point_id": "B3U7S1P1",
+      "name": "法律的产生与近代移植法治模式的失败",
+      "book_id": "B3",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        74,
+        75
+      ]
+    },
+    {
+      "point_id": "B3U7S1P2",
+      "name": "中华法系",
+      "book_id": "B3",
+      "teaching_role": "延伸",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        75
+      ]
+    },
+    {
+      "point_id": "B3U7S1P4",
+      "name": "新中国法治建设的成就",
+      "book_id": "B3",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        77,
+        78
+      ]
+    },
+    {
+      "point_id": "B3U7S2P2",
+      "name": "全面依法治国是一场深刻革命",
+      "book_id": "B3",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        81
+      ]
+    },
+    {
+      "point_id": "B3U8S1P2",
+      "name": "尊重和保障公民权利、规范国家权力",
+      "book_id": "B3",
+      "teaching_role": "主干",
+      "exam_hot": true,
+      "bank_count": 0,
+      "printed": [
+        86
+      ]
+    },
+    {
+      "point_id": "B3U8S1P3",
+      "name": "建设法治国家",
+      "book_id": "B3",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        87,
+        88
+      ]
+    },
+    {
+      "point_id": "B3U8S1P4",
+      "name": "建设法治国家的意义",
+      "book_id": "B3",
+      "teaching_role": "延伸",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        88
+      ]
+    },
+    {
+      "point_id": "B3U8S2P1",
+      "name": "法治政府的内涵",
+      "book_id": "B3",
+      "teaching_role": "主干",
+      "exam_hot": true,
+      "bank_count": 0,
+      "printed": [
+        89,
+        90
+      ]
+    },
+    {
+      "point_id": "B3U8S3P2",
+      "name": "法治社会的内涵",
+      "book_id": "B3",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        93,
+        94
+      ]
+    },
+    {
+      "point_id": "B3U9S4P2",
+      "name": "全民守法的内涵",
+      "book_id": "B3",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        107,
+        108
+      ]
+    },
+    {
+      "point_id": "B4U1S1P1",
+      "name": "哲学的本义与起源",
+      "book_id": "B4",
+      "teaching_role": "延伸",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        2,
+        3
+      ]
+    },
+    {
+      "point_id": "B4U1S1P2",
+      "name": "真正的哲学是时代精神的精华",
+      "book_id": "B4",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        3,
+        4
+      ]
+    },
+    {
+      "point_id": "B4U1S1P3",
+      "name": "哲学是系统化理论化的世界观",
+      "book_id": "B4",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        4,
+        5
+      ]
+    },
+    {
+      "point_id": "B4U1S1P4",
+      "name": "世界观与方法论的统一",
+      "book_id": "B4",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        6
+      ]
+    },
+    {
+      "point_id": "B4U1S1P5",
+      "name": "哲学与具体科学",
+      "book_id": "B4",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        6,
+        7
+      ]
+    },
+    {
+      "point_id": "B4U1S2P2",
+      "name": "思维和存在的关系问题为什么是基本问题",
+      "book_id": "B4",
+      "teaching_role": "延伸",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        9
+      ]
+    },
+    {
+      "point_id": "B4U1S2P3",
+      "name": "唯物主义与唯心主义的根本分歧",
+      "book_id": "B4",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        9,
+        10
+      ]
+    },
+    {
+      "point_id": "B4U1S2P4",
+      "name": "唯物主义的三种基本形态",
+      "book_id": "B4",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        10
+      ]
+    },
+    {
+      "point_id": "B4U1S2P5",
+      "name": "主观唯心主义与客观唯心主义",
+      "book_id": "B4",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        10,
+        11
+      ]
+    },
+    {
+      "point_id": "B4U1S3P1",
+      "name": "马克思主义哲学产生的条件",
+      "book_id": "B4",
+      "teaching_role": "延伸",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        11,
+        12
+      ]
+    },
+    {
+      "point_id": "B4U1S3P2",
+      "name": "历史使命与创立标志",
+      "book_id": "B4",
+      "teaching_role": "延伸",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        12,
+        13
+      ]
+    },
+    {
+      "point_id": "B4U1S3P3",
+      "name": "马克思主义哲学的基本特征",
+      "book_id": "B4",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        13,
+        14
+      ]
+    },
+    {
+      "point_id": "B4U1S3P4",
+      "name": "马克思主义中国化时代化的理论成果",
+      "book_id": "B4",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        15,
+        16
+      ]
+    },
+    {
+      "point_id": "B4U2S1P1",
+      "name": "物质的含义与自然界的物质性",
+      "book_id": "B4",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        17,
+        18
+      ]
+    },
+    {
+      "point_id": "B4U2S1P2",
+      "name": "人类社会的物质性",
+      "book_id": "B4",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        18,
+        19
+      ]
+    },
+    {
+      "point_id": "B4U2S1P3",
+      "name": "意识的起源",
+      "book_id": "B4",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        19
+      ]
+    },
+    {
+      "point_id": "B4U2S1P4",
+      "name": "意识是人脑对物质世界的反映",
+      "book_id": "B4",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        20,
+        21
+      ]
+    },
+    {
+      "point_id": "B4U2S1P5",
+      "name": "世界的真正统一性在于物质性",
+      "book_id": "B4",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        21
+      ]
+    },
+    {
+      "point_id": "B4U2S2P1",
+      "name": "运动是物质的存在方式",
+      "book_id": "B4",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        21,
+        22
+      ]
+    },
+    {
+      "point_id": "B4U2S2P2",
+      "name": "规律是客观的、普遍的",
+      "book_id": "B4",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        22,
+        23
+      ]
+    },
+    {
+      "point_id": "B4U3S3P6",
+      "name": "两点论与重点论相统一",
+      "book_id": "B4",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        41,
+        42
+      ]
+    },
+    {
+      "point_id": "B4U3S3P8",
+      "name": "矛盾的主要方面和次要方面",
+      "book_id": "B4",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        40,
+        41
+      ]
+    },
+    {
+      "point_id": "B4U4S1P1",
+      "name": "感性认识与理性认识",
+      "book_id": "B4",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        48,
+        49
+      ]
+    },
+    {
+      "point_id": "B4U5S1P1",
+      "name": "社会生活在本质上是实践的",
+      "book_id": "B4",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        58,
+        59
+      ]
+    },
+    {
+      "point_id": "B4U5S1P2",
+      "name": "历史观的基本问题",
+      "book_id": "B4",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        60
+      ]
+    },
+    {
+      "point_id": "B4U5S2P2",
+      "name": "生产关系一定要适应生产力状况",
+      "book_id": "B4",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        63
+      ]
+    },
+    {
+      "point_id": "B4U5S3P2",
+      "name": "人民群众是社会财富和社会变革的决定力量",
+      "book_id": "B4",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        67,
+        68
+      ]
+    },
+    {
+      "point_id": "B4U5S3P3",
+      "name": "党的群众观点",
+      "book_id": "B4",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        68,
+        69
+      ]
+    },
+    {
+      "point_id": "B4U5S3P4",
+      "name": "党的群众路线",
+      "book_id": "B4",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        69,
+        70
+      ]
+    },
+    {
+      "point_id": "B4U7S1P4",
+      "name": "文化的载体与相对独立性",
+      "book_id": "B4",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        91,
+        92
+      ]
+    },
+    {
+      "point_id": "B4U8S1P1",
+      "name": "民族文化是民族的独特标识",
+      "book_id": "B4",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        103,
+        104
+      ]
+    },
+    {
+      "point_id": "B4U8S1P2",
+      "name": "价值观是民族文化的核心和灵魂",
+      "book_id": "B4",
+      "teaching_role": "延伸",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        104
+      ]
+    },
+    {
+      "point_id": "B4U8S2P2",
+      "name": "文化交融是文化发展的必由之路",
+      "book_id": "B4",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        107
+      ]
+    },
+    {
+      "point_id": "B4U8S3P1",
+      "name": "反对文化复古主义和全盘西化论",
+      "book_id": "B4",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        108
+      ]
+    },
+    {
+      "point_id": "B4U8S3P3",
+      "name": "立足国情，交流互鉴",
+      "book_id": "B4",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        109,
+        110
+      ]
+    },
+    {
+      "point_id": "B4U9S1P1",
+      "name": "发展中国特色社会主义文化的含义",
+      "book_id": "B4",
+      "teaching_role": "延伸",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        111
+      ]
+    },
+    {
+      "point_id": "B4U9S1P3",
+      "name": "中国特色社会主义文化发展道路的历史必然性",
+      "book_id": "B4",
+      "teaching_role": "延伸",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        113,
+        114
+      ]
+    },
+    {
+      "point_id": "B4U9S2P1",
+      "name": "坚定理想信念，坚持自信自立",
+      "book_id": "B4",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        114,
+        115
+      ]
+    },
+    {
+      "point_id": "B4U9S3P1",
+      "name": "建设具有凝聚力和引领力的社会主义意识形态",
+      "book_id": "B4",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        118,
+        119
+      ]
+    },
+    {
+      "point_id": "X1U1S1P1",
+      "name": "国家是阶级矛盾不可调和的产物",
+      "book_id": "X1",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        2
+      ]
+    },
+    {
+      "point_id": "X1U1S1P3",
+      "name": "国家基本要素：人口、领土、政权、主权",
+      "book_id": "X1",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        3
+      ]
+    },
+    {
+      "point_id": "X1U1S1P4",
+      "name": "政治统治职能与社会管理职能",
+      "book_id": "X1",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        4,
+        5
+      ]
+    },
+    {
+      "point_id": "X1U1S1P5",
+      "name": "民主与专政相互统一",
+      "book_id": "X1",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        4,
+        5
+      ]
+    },
+    {
+      "point_id": "X1U1S1P6",
+      "name": "人民民主专政与全过程人民民主",
+      "book_id": "X1",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        5
+      ]
+    },
+    {
+      "point_id": "X1U1S1P7",
+      "name": "国体决定政体",
+      "book_id": "X1",
+      "teaching_role": "主干",
+      "exam_hot": true,
+      "bank_count": 0,
+      "printed": [
+        6
+      ]
+    },
+    {
+      "point_id": "X1U1S1P8",
+      "name": "影响政体的因素与代议制",
+      "book_id": "X1",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        6,
+        7
+      ]
+    },
+    {
+      "point_id": "X1U1S2P1",
+      "name": "人民代表大会制度的地位",
+      "book_id": "X1",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        7,
+        8
+      ]
+    },
+    {
+      "point_id": "X1U1S2P2",
+      "name": "人民代表大会制度的优越性",
+      "book_id": "X1",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        8
+      ]
+    },
+    {
+      "point_id": "X1U1S2P4",
+      "name": "资本主义共和制的政治外壳",
+      "book_id": "X1",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        9
+      ]
+    },
+    {
+      "point_id": "X1U1S3P1",
+      "name": "政党是阶级的领导者",
+      "book_id": "X1",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        11,
+        12
+      ]
+    },
+    {
+      "point_id": "X1U1S3P3",
+      "name": "中国新型政党制度",
+      "book_id": "X1",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        12
+      ]
+    },
+    {
+      "point_id": "X1U1S3P4",
+      "name": "利益集团影响公共政策",
+      "book_id": "X1",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        13
+      ]
+    },
+    {
+      "point_id": "X1U1S3P5",
+      "name": "利益集团不能消解阶级矛盾",
+      "book_id": "X1",
+      "teaching_role": "延伸",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        13
+      ]
+    },
+    {
+      "point_id": "X1U2S1P2",
+      "name": "主权国家的独立权、管辖权、平等权、自卫权",
+      "book_id": "X1",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        15
+      ]
+    },
+    {
+      "point_id": "X1U2S2P2",
+      "name": "联邦制",
+      "book_id": "X1",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        18,
+        19
+      ]
+    },
+    {
+      "point_id": "X1U2S2P3",
+      "name": "邦联不是完整的国家",
+      "book_id": "X1",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        19
+      ]
+    },
+    {
+      "point_id": "X1U3S1P2",
+      "name": "单极格局与多极格局",
+      "book_id": "X1",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        27
+      ]
+    },
+    {
+      "point_id": "X1U3S1P3",
+      "name": "多极化中的主要力量",
+      "book_id": "X1",
+      "teaching_role": "延伸",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        28,
+        29
+      ]
+    },
+    {
+      "point_id": "X1U3S2P1",
+      "name": "国际关系的内容与竞争合作冲突",
+      "book_id": "X1",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        30,
+        31
+      ]
+    },
+    {
+      "point_id": "X1U3S2P2",
+      "name": "国际法与综合国力较量",
+      "book_id": "X1",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        31
+      ]
+    },
+    {
+      "point_id": "X1U3S2P4",
+      "name": "维护国家利益不能侵犯别国",
+      "book_id": "X1",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        33
+      ]
+    },
+    {
+      "point_id": "X1U4S1P2",
+      "name": "和平是发展的前提",
+      "book_id": "X1",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        35
+      ]
+    },
+    {
+      "point_id": "X1U4S1P3",
+      "name": "合作与共赢",
+      "book_id": "X1",
+      "teaching_role": "主干",
+      "exam_hot": true,
+      "bank_count": 0,
+      "printed": [
+        36,
+        37
+      ]
+    },
+    {
+      "point_id": "X1U4S1P4",
+      "name": "全球发展倡议",
+      "book_id": "X1",
+      "teaching_role": "延伸",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        37
+      ]
+    },
+    {
+      "point_id": "X1U5S1P4",
+      "name": "周边外交与正确义利观",
+      "book_id": "X1",
+      "teaching_role": "主干",
+      "exam_hot": true,
+      "bank_count": 0,
+      "printed": [
+        45
+      ]
+    },
+    {
+      "point_id": "X1U6S1P2",
+      "name": "三种表现怎样展开",
+      "book_id": "X1",
+      "teaching_role": "延伸",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        60,
+        61
+      ]
+    },
+    {
+      "point_id": "X1U6S1P3",
+      "name": "经济全球化的生产力动因与市场经济基础",
+      "book_id": "X1",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        62,
+        63
+      ]
+    },
+    {
+      "point_id": "X1U6S1P4",
+      "name": "跨国公司是重要载体",
+      "book_id": "X1",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        63,
+        64
+      ]
+    },
+    {
+      "point_id": "X1U6S1P5",
+      "name": "跨国公司的负面影响",
+      "book_id": "X1",
+      "teaching_role": "延伸",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        64
+      ]
+    },
+    {
+      "point_id": "X1U8S1P2",
+      "name": "国际组织的大会、执行机构与秘书处",
+      "book_id": "X1",
+      "teaching_role": "延伸",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        85,
+        86
+      ]
+    },
+    {
+      "point_id": "X1U8S2P1",
+      "name": "联合国最具普遍性代表性和权威性",
+      "book_id": "X1",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        88
+      ]
+    },
+    {
+      "point_id": "X1U8S2P2",
+      "name": "宪章规定的原则",
+      "book_id": "X1",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        89
+      ]
+    },
+    {
+      "point_id": "X1U8S2P3",
+      "name": "六个主要机构与否决权",
+      "book_id": "X1",
+      "teaching_role": "延伸",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        89,
+        90
+      ]
+    },
+    {
+      "point_id": "X1U8S2P4",
+      "name": "集体安全与可持续发展",
+      "book_id": "X1",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        91,
+        92,
+        93
+      ]
+    },
+    {
+      "point_id": "X1U8S3P1",
+      "name": "一体化程度最高的欧盟",
+      "book_id": "X1",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        94,
+        95,
+        96
+      ]
+    },
+    {
+      "point_id": "X1U8S3P3",
+      "name": "东盟共同体",
+      "book_id": "X1",
+      "teaching_role": "延伸",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        98,
+        99
+      ]
+    },
+    {
+      "point_id": "X1U8S3P4",
+      "name": "非洲联盟联合自强",
+      "book_id": "X1",
+      "teaching_role": "延伸",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        100,
+        101
+      ]
+    },
+    {
+      "point_id": "X1U9S1P1",
+      "name": "中国是创始会员国与第2758号决议",
+      "book_id": "X1",
+      "teaching_role": "延伸",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        102,
+        103
+      ]
+    },
+    {
+      "point_id": "X1U9S1P3",
+      "name": "支持增加发展中国家代表权",
+      "book_id": "X1",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        105,
+        106
+      ]
+    },
+    {
+      "point_id": "X1U9S2P4",
+      "name": "中国倡议的多边金融机构",
+      "book_id": "X1",
+      "teaching_role": "延伸",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        110,
+        111,
+        112
+      ]
+    },
+    {
+      "point_id": "X2U10S1P1",
+      "name": "诉讼代理人、辩护人与回避",
+      "book_id": "X2",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        88,
+        89
+      ]
+    },
+    {
+      "point_id": "X2U10S1P2",
+      "name": "两审终审与上诉期限",
+      "book_id": "X2",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        89
+      ]
+    },
+    {
+      "point_id": "X2U10S1P3",
+      "name": "法律援助",
+      "book_id": "X2",
+      "teaching_role": "延伸",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        90,
+        91
+      ]
+    },
+    {
+      "point_id": "X2U10S2P1",
+      "name": "不告不理、管辖与答辩",
+      "book_id": "X2",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        91,
+        92
+      ]
+    },
+    {
+      "point_id": "X2U10S2P2",
+      "name": "公开审判与开庭审理",
+      "book_id": "X2",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        93
+      ]
+    },
+    {
+      "point_id": "X2U10S2P3",
+      "name": "二审、审判监督与少年法庭",
+      "book_id": "X2",
+      "teaching_role": "延伸",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        94
+      ]
+    },
+    {
+      "point_id": "X2U10S3P1",
+      "name": "诉讼证据与法律事实",
+      "book_id": "X2",
+      "teaching_role": "延伸",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        94,
+        95
+      ]
+    },
+    {
+      "point_id": "X2U10S3P2",
+      "name": "证据种类与日常留痕",
+      "book_id": "X2",
+      "teaching_role": "延伸",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        95,
+        96
+      ]
+    },
+    {
+      "point_id": "X2U10S3P4",
+      "name": "行政诉讼与刑事诉讼的举证责任",
+      "book_id": "X2",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        97
+      ]
+    },
+    {
+      "point_id": "X2U1S1P1",
+      "name": "民法典是社会生活的百科全书",
+      "book_id": "X2",
+      "teaching_role": "延伸",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        2,
+        3
+      ]
+    },
+    {
+      "point_id": "X2U1S1P3",
+      "name": "民事法律关系的客体与权利义务内容",
+      "book_id": "X2",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        4,
+        5
+      ]
+    },
+    {
+      "point_id": "X2U1S2P1",
+      "name": "生命权、身体权与健康权",
+      "book_id": "X2",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        7
+      ]
+    },
+    {
+      "point_id": "X2U2S1P1",
+      "name": "物权法定与平等保护",
+      "book_id": "X2",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        12
+      ]
+    },
+    {
+      "point_id": "X2U2S1P5",
+      "name": "担保物权：抵押与质押",
+      "book_id": "X2",
+      "teaching_role": "主干",
+      "exam_hot": true,
+      "bank_count": 0,
+      "printed": [
+        15,
+        16,
+        17
+      ]
+    },
+    {
+      "point_id": "X2U2S2P3",
+      "name": "注册商标专用权",
+      "book_id": "X2",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        20,
+        21
+      ]
+    },
+    {
+      "point_id": "X2U3S1P3",
+      "name": "有效合同的条件",
+      "book_id": "X2",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        25,
+        26
+      ]
+    },
+    {
+      "point_id": "X2U3S1P4",
+      "name": "合同的口头、书面与数据电文形式",
+      "book_id": "X2",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        26,
+        27,
+        28
+      ]
+    },
+    {
+      "point_id": "X2U3S2P4",
+      "name": "不可抗力可以免责",
+      "book_id": "X2",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        31
+      ]
+    },
+    {
+      "point_id": "X2U3S2P5",
+      "name": "违约金与定金的选用",
+      "book_id": "X2",
+      "teaching_role": "主干",
+      "exam_hot": true,
+      "bank_count": 0,
+      "printed": [
+        30
+      ]
+    },
+    {
+      "point_id": "X2U4S1P4",
+      "name": "无过错责任",
+      "book_id": "X2",
+      "teaching_role": "主干",
+      "exam_hot": true,
+      "bank_count": 0,
+      "printed": [
+        33,
+        34
+      ]
+    },
+    {
+      "point_id": "X2U4S1P5",
+      "name": "劝阻吸烟与因果关系",
+      "book_id": "X2",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        33,
+        34
+      ]
+    },
+    {
+      "point_id": "X2U4S2P1",
+      "name": "不得滥用权利",
+      "book_id": "X2",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        35
+      ]
+    },
+    {
+      "point_id": "X2U5S2P1",
+      "name": "遗产的范围与限定继承",
+      "book_id": "X2",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        45,
+        46
+      ]
+    },
+    {
+      "point_id": "X2U6S1P1",
+      "name": "婚姻家庭的基本原则",
+      "book_id": "X2",
+      "teaching_role": "延伸",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        50
+      ]
+    },
+    {
+      "point_id": "X2U6S1P2",
+      "name": "结婚的条件与登记",
+      "book_id": "X2",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        50,
+        51
+      ]
+    },
+    {
+      "point_id": "X2U6S1P4",
+      "name": "协议离婚与诉讼离婚",
+      "book_id": "X2",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        52,
+        53
+      ]
+    },
+    {
+      "point_id": "X2U6S2P1",
+      "name": "夫妻人身关系平等",
+      "book_id": "X2",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        54
+      ]
+    },
+    {
+      "point_id": "X2U6S2P3",
+      "name": "夫妻共同债务",
+      "book_id": "X2",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        56
+      ]
+    },
+    {
+      "point_id": "X2U7S1P3",
+      "name": "必备条款与订立原则",
+      "book_id": "X2",
+      "teaching_role": "延伸",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        62,
+        63
+      ]
+    },
+    {
+      "point_id": "X2U7S1P4",
+      "name": "无效劳动合同仍应支付报酬",
+      "book_id": "X2",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        64
+      ]
+    },
+    {
+      "point_id": "X2U8S1P2",
+      "name": "公司章程、登记与信息公示",
+      "book_id": "X2",
+      "teaching_role": "延伸",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        71,
+        72
+      ]
+    },
+    {
+      "point_id": "X2U8S2P2",
+      "name": "增值税与企业所得税",
+      "book_id": "X2",
+      "teaching_role": "延伸",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        76,
+        77
+      ]
+    },
+    {
+      "point_id": "X2U9S2P2",
+      "name": "诉讼的四个特点",
+      "book_id": "X2",
+      "teaching_role": "延伸",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        86
+      ]
+    },
+    {
+      "point_id": "X3U10S1P1",
+      "name": "肯定方面与否定方面",
+      "book_id": "X3",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        85,
+        86
+      ]
+    },
+    {
+      "point_id": "X3U10S2P1",
+      "name": "感性具体与思维抽象",
+      "book_id": "X3",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        87,
+        88,
+        89
+      ]
+    },
+    {
+      "point_id": "X3U10S2P2",
+      "name": "思维具体是多样性的统一",
+      "book_id": "X3",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        89,
+        90,
+        91
+      ]
+    },
+    {
+      "point_id": "X3U11S2P1",
+      "name": "联想反映普遍联系",
+      "book_id": "X3",
+      "teaching_role": "延伸",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        99,
+        100
+      ]
+    },
+    {
+      "point_id": "X3U12S2P2",
+      "name": "正逆互补",
+      "book_id": "X3",
+      "teaching_role": "延伸",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        111,
+        112
+      ]
+    },
+    {
+      "point_id": "X3U13S2P1",
+      "name": "超前思维的矛盾分析与调查研究",
+      "book_id": "X3",
+      "teaching_role": "延伸",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        116,
+        117
+      ]
+    },
+    {
+      "point_id": "X3U13S2P2",
+      "name": "超前思维帮助趋利避害抓住机遇",
+      "book_id": "X3",
+      "teaching_role": "延伸",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        117,
+        118
+      ]
+    },
+    {
+      "point_id": "X3U1S1P1",
+      "name": "狭义的思维是理性认识",
+      "book_id": "X3",
+      "teaching_role": "延伸",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        2,
+        3
+      ]
+    },
+    {
+      "point_id": "X3U1S1P2",
+      "name": "思维的间接性、概括性与能动性",
+      "book_id": "X3",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        3,
+        4
+      ]
+    },
+    {
+      "point_id": "X3U1S2P1",
+      "name": "抽象思维与形象思维",
+      "book_id": "X3",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        5
+      ]
+    },
+    {
+      "point_id": "X3U1S2P2",
+      "name": "两种基本形态相辅相成",
+      "book_id": "X3",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        6
+      ]
+    },
+    {
+      "point_id": "X3U2S1P1",
+      "name": "逻辑的不同用法",
+      "book_id": "X3",
+      "teaching_role": "延伸",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        7,
+        8
+      ]
+    },
+    {
+      "point_id": "X3U2S1P2",
+      "name": "狭义逻辑学与广义逻辑学的区分",
+      "book_id": "X3",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        8,
+        9
+      ]
+    },
+    {
+      "point_id": "X3U2S2P2",
+      "name": "矛盾律",
+      "book_id": "X3",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        11,
+        12
+      ]
+    },
+    {
+      "point_id": "X3U2S2P3",
+      "name": "排中律",
+      "book_id": "X3",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        12,
+        13
+      ]
+    },
+    {
+      "point_id": "X3U3S1P1",
+      "name": "内容真实和形式正确",
+      "book_id": "X3",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        14
+      ]
+    },
+    {
+      "point_id": "X3U3S2P1",
+      "name": "科学思维的思维素养意义",
+      "book_id": "X3",
+      "teaching_role": "延伸",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        16
+      ]
+    },
+    {
+      "point_id": "X3U3S2P2",
+      "name": "求真务实与科学精神",
+      "book_id": "X3",
+      "teaching_role": "延伸",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        16,
+        17
+      ]
+    },
+    {
+      "point_id": "X3U4S1P1",
+      "name": "内涵与外延",
+      "book_id": "X3",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        22,
+        23
+      ]
+    },
+    {
+      "point_id": "X3U5S1P1",
+      "name": "判断有所断定并且有真假",
+      "book_id": "X3",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        30,
+        31
+      ]
+    },
+    {
+      "point_id": "X3U5S1P2",
+      "name": "判断要用语句表达",
+      "book_id": "X3",
+      "teaching_role": "延伸",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        31
+      ]
+    },
+    {
+      "point_id": "X3U5S2P1",
+      "name": "性质判断的结构与种类",
+      "book_id": "X3",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        32,
+        33,
+        34
+      ]
+    },
+    {
+      "point_id": "X3U5S2P2",
+      "name": "关系的对称性与传递性",
+      "book_id": "X3",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        34,
+        35
+      ]
+    },
+    {
+      "point_id": "X3U5S3P1",
+      "name": "复合判断的三种基本类型",
+      "book_id": "X3",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        36,
+        37
+      ]
+    },
+    {
+      "point_id": "X3U5S3P2",
+      "name": "联言支都真，联言判断才真",
+      "book_id": "X3",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        37,
+        38
+      ]
+    },
+    {
+      "point_id": "X3U5S3P5",
+      "name": "必要条件假言判断",
+      "book_id": "X3",
+      "teaching_role": "主干",
+      "exam_hot": true,
+      "bank_count": 0,
+      "printed": [
+        40,
+        41,
+        42
+      ]
+    },
+    {
+      "point_id": "X3U5S3P6",
+      "name": "充分必要条件假言判断",
+      "book_id": "X3",
+      "teaching_role": "主干",
+      "exam_hot": true,
+      "bank_count": 0,
+      "printed": [
+        40,
+        41,
+        42
+      ]
+    },
+    {
+      "point_id": "X3U6S3P1",
+      "name": "联言推理的合成与分解",
+      "book_id": "X3",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        51,
+        52
+      ]
+    },
+    {
+      "point_id": "X3U7S2P2",
+      "name": "模拟方法是类比推理",
+      "book_id": "X3",
+      "teaching_role": "延伸",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        65,
+        66,
+        67
+      ]
+    },
+    {
+      "point_id": "X3U9S1P2",
+      "name": "连续性与间断性",
+      "book_id": "X3",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        81,
+        82
+      ]
+    },
+    {
+      "point_id": "X3U9S2P2",
+      "name": "过犹不及与促成质变",
+      "book_id": "X3",
+      "teaching_role": "主干",
+      "exam_hot": false,
+      "bank_count": 0,
+      "printed": [
+        83,
+        84
+      ]
+    }
+  ]
+}

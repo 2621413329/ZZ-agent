@@ -1,0 +1,165 @@
+{
+  "schema_version": "0.1",
+  "kind": "student_answer_submission",
+  "student": {
+    "name": "肖锦程",
+    "class_tag": "B07",
+    "class_name": "高2024级思想政治B07班"
+  },
+  "paper": {
+    "title": "高三政治个性化补弱练习卷",
+    "repo_docx": "组卷/学生卷/B07_肖锦程_补弱练习.docx",
+    "repo_docx_matches_photo": false,
+    "note": "身份以卷头为准。这张照片上的 10 道选择 + 1 道主观，与仓库里现有的 B07_肖锦程_补弱练习.docx 不是同一套题。question_id 按卷面题干对上题库。"
+  },
+  "capture": {
+    "source": "phone_photo",
+    "image_size": [1080, 1920],
+    "spread_count": 2,
+    "printed_pages": [101, 102, 103, 104],
+    "ocr_checked": true,
+    "checked_at": "2026-12-02"
+  },
+  "answers": [
+    {
+      "number": 1,
+      "question_id": "MK2701-Q06",
+      "type": "single_choice",
+      "choice": "C",
+      "text": null,
+      "marks": {"stem_blank": "C", "option_circled": "C", "struck": ["A", "B", "D"]},
+      "ocr_status": "confirmed",
+      "ocr_confidence": "high"
+    },
+    {
+      "number": 2,
+      "question_id": "MK2705-Q03",
+      "type": "single_choice",
+      "choice": "C",
+      "text": null,
+      "marks": {"stem_blank": "C"},
+      "ocr_status": "confirmed",
+      "ocr_confidence": "high",
+      "note": "选项链条里有划掉的箭头，选定字母是 C。"
+    },
+    {
+      "number": 3,
+      "question_id": "MK2612-Q06",
+      "type": "single_choice",
+      "choice": "B",
+      "text": null,
+      "marks": {"stem_blank": "B", "option_circled": "B", "struck": ["A", "C", "D"]},
+      "ocr_status": "confirmed",
+      "ocr_confidence": "high"
+    },
+    {
+      "number": 4,
+      "question_id": "MK2618-Q02",
+      "type": "single_choice",
+      "choice": "D",
+      "text": null,
+      "marks": {"stem_blank": "D", "struck": ["A", "B"]},
+      "ocr_status": "confirmed",
+      "ocr_confidence": "high"
+    },
+    {
+      "number": 5,
+      "question_id": "E2026G3-01-Q06",
+      "same_stem_ids": ["MK2505-Q10"],
+      "type": "single_choice",
+      "choice": "C",
+      "text": null,
+      "marks": {"stem_blank": "C", "option_circled": "C", "struck": ["A", "D"]},
+      "ocr_status": "confirmed",
+      "ocr_confidence": "high",
+      "note": "卷面来源是本校高三上期第一次阶段性考试。题干与 E2026G3-01-Q06、MK2505-Q10 相同，接口先挂本校这场的 id。"
+    },
+    {
+      "number": 6,
+      "question_id": "MK2503-Q06",
+      "type": "single_choice",
+      "choice": "D",
+      "text": null,
+      "marks": {"stem_blank": "D", "struck": ["A", "C"]},
+      "ocr_status": "confirmed",
+      "ocr_confidence": "high"
+    },
+    {
+      "number": 7,
+      "question_id": "MK2505-Q12",
+      "type": "single_choice",
+      "choice": "D",
+      "text": null,
+      "marks": {"stem_blank": "D", "struck": ["A", "B", "C"]},
+      "ocr_status": "confirmed",
+      "ocr_confidence": "high"
+    },
+    {
+      "number": 8,
+      "question_id": "MK2618-Q09",
+      "type": "single_choice",
+      "choice": "D",
+      "text": null,
+      "marks": {"stem_blank": "D", "option_circled": "C", "struck": ["A"], "resolved_choice": "D"},
+      "ocr_status": "confirmed",
+      "ocr_confidence": "high",
+      "note": "卷面题干括号与选项行不一致。老师确认作答为 D。"
+    },
+    {
+      "number": 9,
+      "question_id": "MK2608-Q06",
+      "type": "single_choice",
+      "choice": "A",
+      "text": null,
+      "marks": {"stem_blank": "A", "option_circled": "A", "struck": ["C", "D"]},
+      "ocr_status": "confirmed",
+      "ocr_confidence": "high"
+    },
+    {
+      "number": 10,
+      "question_id": "MK2702-Q07",
+      "type": "single_choice",
+      "choice": "B",
+      "text": null,
+      "marks": {"stem_blank": "B", "struck": ["A", "C"]},
+      "ocr_status": "confirmed",
+      "ocr_confidence": "high"
+    },
+    {
+      "number": 11,
+      "question_id": "MK2503-Q18",
+      "type": "subjective",
+      "max_score": 12,
+      "choice": null,
+      "text": "①坚持党的领导，发挥基层党组织的战斗堡垒作用以及先锋模范作用。社区党委牵头召开会议，畅谈小区治理的意见与建议。②发挥基层群众自治制度。边疆民族地区以基层党组织为核心，健全乡村振兴理事会、乡村治理协商委员会等基层自治组织构架，促进各族群众共建共治共享，有效破解乡村治理难题。③铸牢中华民族共同体意识，以中华民族共同体意识凝聚发展合力。④加强法律宣传与法治建设。把网格普法纳入基层治理，为居民提供多样化法律服务，营造浓厚的法治文化氛围。",
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "坚持党的领导，发挥基层党组织的战斗堡垒作用以及先锋模范作用。社区党委牵头召开会议，畅谈小区治理的意见与建议。",
+          "ocr_confidence": "low",
+          "uncertain": "前半句较稳。后半句的主语（社区党委 / 村党支部）和动词（召开会议 / 座谈会）看不清。"
+        },
+        {
+          "index": 2,
+          "text": "发挥基层群众自治制度。边疆民族地区以基层党组织为核心，健全乡村振兴理事会、乡村治理协商委员会等基层自治组织构架，促进各族群众共建共治共享，有效破解乡村治理难题。",
+          "ocr_confidence": "low",
+          "uncertain": "与材料里云南一段用词重合的短语较稳，开头「制度」还是「作用」未坐实。"
+        },
+        {
+          "index": 3,
+          "text": "铸牢中华民族共同体意识，以中华民族共同体意识凝聚发展合力。",
+          "ocr_confidence": "medium"
+        },
+        {
+          "index": 4,
+          "text": "加强法律宣传与法治建设。把网格普法纳入基层治理，为居民提供多样化法律服务，营造浓厚的法治文化氛围。",
+          "ocr_confidence": "low",
+          "uncertain": "末句「纳入基层治理，为居民提供多样化法律服务，营造浓厚的法治文化氛围」较稳。开头半句和「网格 / 包村」看不清。"
+        }
+      ],
+      "ocr_status": "draft",
+      "ocr_confidence": "low",
+      "note": "照片宽 1080，主观题手写单字只有十几像素。上面是对照材料后的草稿，不能当逐字定稿，也不据此给分。"
+    }
+  ]
+}

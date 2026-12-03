@@ -1,0 +1,780 @@
+{
+  "paper_id": "SJ321943",
+  "title": "2008年海南省高考政治试题及答案",
+  "source": "原卷/2008/2008_海南_答案_321943.rar",
+  "year": "2008",
+  "region": "海南",
+  "curriculum": "旧课标",
+  "status": "reviewed",
+  "questions": [
+    {
+      "no": "1",
+      "locator": "货币流通",
+      "confidence": "low",
+      "links": [
+        {
+          "point_id": "B2U2S1P4",
+          "weight": 1,
+          "role": "主考"
+        }
+      ],
+      "gap": "统编教材没有货币流通规律的独立考点。"
+    },
+    {
+      "no": "2",
+      "locator": "社会必要劳动",
+      "confidence": "low",
+      "links": [
+        {
+          "point_id": "B2U2S1P7",
+          "weight": 1,
+          "role": "主考"
+        }
+      ],
+      "gap": "统编教材没有社会必要劳动时间的独立考点。"
+    },
+    {
+      "no": "3",
+      "locator": "替代商品",
+      "confidence": "low",
+      "links": [
+        {
+          "point_id": "B2U2S1P4",
+          "weight": 1,
+          "role": "主考"
+        }
+      ],
+      "gap": "统编教材没有替代商品的独立考点。"
+    },
+    {
+      "no": "4",
+      "locator": "再分配",
+      "confidence": "mid",
+      "links": [
+        {
+          "point_id": "B2U4S1P2",
+          "weight": 1,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "5",
+      "locator": "全面小康",
+      "confidence": "low",
+      "links": [
+        {
+          "point_id": "B1U4S2P7",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B1U4S1P4",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ],
+      "gap": "三步走是旧表述，统编改为分两步走。"
+    },
+    {
+      "no": "6",
+      "locator": "企业所得税",
+      "confidence": "mid",
+      "links": [
+        {
+          "point_id": "B2U2S2P4",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "X2U8S2P2",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "7",
+      "locator": "价格违法",
+      "confidence": "mid",
+      "links": [
+        {
+          "point_id": "B2U2S2P1",
+          "weight": 1,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "8",
+      "locator": "民族自治区",
+      "confidence": "mid",
+      "links": [
+        {
+          "point_id": "B3U6S2P4",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B3U6S2P2",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "9",
+      "locator": "服务型政府",
+      "confidence": "mid",
+      "links": [
+        {
+          "point_id": "B3U8S2P1",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B3U2S1P4",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "10",
+      "locator": "代表接待站",
+      "confidence": "mid",
+      "links": [
+        {
+          "point_id": "B3U5S1P4",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B3U6S3P3",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "11",
+      "locator": "提案",
+      "confidence": "mid",
+      "links": [
+        {
+          "point_id": "B3U6S1P5",
+          "weight": 1,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "12",
+      "locator": "联合国",
+      "confidence": "mid",
+      "links": [
+        {
+          "point_id": "X1U8S2P1",
+          "weight": 1,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "13",
+      "locator": "生态平衡",
+      "confidence": "mid",
+      "links": [
+        {
+          "point_id": "B4U8S1P3",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B4U9S3P3",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "14",
+      "locator": "包容精神",
+      "confidence": "mid",
+      "links": [
+        {
+          "point_id": "B4U8S1P3",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B4U8S2P2",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "15",
+      "locator": "奥运理念",
+      "confidence": "mid",
+      "links": [
+        {
+          "point_id": "B4U4S1P3",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B4U4S1P5",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "16",
+      "locator": "原生态",
+      "confidence": "mid",
+      "links": [
+        {
+          "point_id": "B4U3S1P3",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B4U2S2P3",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "17",
+      "locator": "旅游经济",
+      "confidence": "mid",
+      "links": [
+        {
+          "point_id": "B4U7S1P1",
+          "weight": 1,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "18",
+      "locator": "嫦娥一号",
+      "confidence": "mid",
+      "links": [
+        {
+          "point_id": "B4U7S3P2",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B4U7S3P3",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "19",
+      "locator": "探月活动",
+      "confidence": "mid",
+      "links": [
+        {
+          "point_id": "B4U4S1P3",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B4U4S2P2",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "20",
+      "locator": "月面图像",
+      "confidence": "mid",
+      "links": [
+        {
+          "point_id": "B4U2S1P5",
+          "weight": 1,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "21",
+      "locator": "量变引起质变",
+      "confidence": "mid",
+      "links": [
+        {
+          "point_id": "B4U3S2P2",
+          "weight": 1,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "22",
+      "locator": "遮挡阳光",
+      "confidence": "low",
+      "links": [
+        {
+          "point_id": "B4U3S3P1",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B4U3S1P1",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ],
+      "gap": "统编教材没有内因根据的独立考点。"
+    },
+    {
+      "no": "23",
+      "locator": "只要敢想",
+      "confidence": "mid",
+      "links": [
+        {
+          "point_id": "B4U2S2P4",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B4U2S2P3",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "24(1)",
+      "locator": "最低工资",
+      "confidence": "mid",
+      "links": [
+        {
+          "point_id": "X2U7S2P1",
+          "weight": 1,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "24(2)",
+      "locator": "维护权益",
+      "confidence": "mid",
+      "links": [
+        {
+          "point_id": "X2U7S2P4",
+          "weight": 1,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "24(3)",
+      "locator": "裁员令",
+      "confidence": "mid",
+      "links": [
+        {
+          "point_id": "X2U7S2P3",
+          "weight": 1,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "25(1)",
+      "locator": "文化公园",
+      "confidence": "mid",
+      "links": [
+        {
+          "point_id": "B4U9S3P3",
+          "weight": 1,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "25(2)",
+      "locator": "循环经济",
+      "confidence": "mid",
+      "links": [
+        {
+          "point_id": "B2U3S1P6",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B2U2S2P1",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "26(1)",
+      "locator": "科学发展观",
+      "confidence": "mid",
+      "links": [
+        {
+          "point_id": "B2U3S1P1",
+          "weight": 1,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "26(2)",
+      "locator": "民生财政",
+      "confidence": "mid",
+      "links": [
+        {
+          "point_id": "B3U8S2P1",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B2U2S2P1",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "26(3)",
+      "locator": "和谐社会",
+      "confidence": "mid",
+      "links": [
+        {
+          "point_id": "B4U3S1P4",
+          "weight": 1,
+          "role": "主考"
+        }
+      ]
+    }
+  ],
+  "source_file": "原卷/2008/2008_海南_答案_321943.rar",
+  "points_fingerprint": "537551d1d9b7eeb09f297508b1508a34575ad41bcc241de1e7abcad837dd7f26",
+  "points": [
+    {
+      "point_id": "B2U2S1P4",
+      "name": "价格、供求、竞争机制",
+      "weight": 2.0,
+      "questions": [
+        "1",
+        "3"
+      ]
+    },
+    {
+      "point_id": "B2U2S2P1",
+      "name": "政府经济职能与宏观调控（市场监管、公共服务、财政政策）",
+      "weight": 1.8,
+      "questions": [
+        "7",
+        "25(2)",
+        "26(2)"
+      ]
+    },
+    {
+      "point_id": "B3U8S2P1",
+      "name": "法治政府的内涵",
+      "weight": 1.4,
+      "questions": [
+        "9",
+        "26(2)"
+      ]
+    },
+    {
+      "point_id": "B4U4S1P3",
+      "name": "实践是认识的来源和发展动力",
+      "weight": 1.4,
+      "questions": [
+        "15",
+        "19"
+      ]
+    },
+    {
+      "point_id": "B4U8S1P3",
+      "name": "文化多样性及其态度",
+      "weight": 1.4,
+      "questions": [
+        "13",
+        "14"
+      ]
+    },
+    {
+      "point_id": "B4U9S3P3",
+      "name": "推动文化事业文化产业，增强中华文明传播力影响力",
+      "weight": 1.3,
+      "questions": [
+        "13",
+        "25(1)"
+      ]
+    },
+    {
+      "point_id": "B2U2S1P7",
+      "name": "主要由市场决定价格",
+      "weight": 1.0,
+      "questions": [
+        "2"
+      ]
+    },
+    {
+      "point_id": "B2U3S1P1",
+      "name": "发展为了人民、依靠人民、成果由人民共享",
+      "weight": 1.0,
+      "questions": [
+        "26(1)"
+      ]
+    },
+    {
+      "point_id": "B2U4S1P2",
+      "name": "初次分配与再分配（手段与环节的对应）",
+      "weight": 1.0,
+      "questions": [
+        "4"
+      ]
+    },
+    {
+      "point_id": "B3U6S1P5",
+      "name": "人民政协的主题与职能",
+      "weight": 1.0,
+      "questions": [
+        "11"
+      ]
+    },
+    {
+      "point_id": "B4U2S1P5",
+      "name": "世界的真正统一性在于物质性",
+      "weight": 1.0,
+      "questions": [
+        "20"
+      ]
+    },
+    {
+      "point_id": "B4U3S1P4",
+      "name": "整体与部分的辩证关系",
+      "weight": 1.0,
+      "questions": [
+        "26(3)"
+      ]
+    },
+    {
+      "point_id": "B4U3S2P2",
+      "name": "量变与质变",
+      "weight": 1.0,
+      "questions": [
+        "21"
+      ]
+    },
+    {
+      "point_id": "B4U7S1P1",
+      "name": "文化的内涵及其与经济、政治的关系",
+      "weight": 1.0,
+      "questions": [
+        "17"
+      ]
+    },
+    {
+      "point_id": "X1U8S2P1",
+      "name": "最具普遍性、代表性和权威性",
+      "weight": 1.0,
+      "questions": [
+        "12"
+      ]
+    },
+    {
+      "point_id": "X2U7S2P1",
+      "name": "劳动报酬、工时与加班",
+      "weight": 1.0,
+      "questions": [
+        "24(1)"
+      ]
+    },
+    {
+      "point_id": "X2U7S2P3",
+      "name": "用人单位可以解除劳动合同的情形",
+      "weight": 1.0,
+      "questions": [
+        "24(3)"
+      ]
+    },
+    {
+      "point_id": "X2U7S2P4",
+      "name": "劳动争议先仲裁后诉讼",
+      "weight": 1.0,
+      "questions": [
+        "24(2)"
+      ]
+    },
+    {
+      "point_id": "B4U2S2P3",
+      "name": "人能够能动地认识和改造世界",
+      "weight": 0.8,
+      "questions": [
+        "16",
+        "23"
+      ]
+    },
+    {
+      "point_id": "B1U4S2P7",
+      "name": "分两步走的时间与目标",
+      "weight": 0.7,
+      "questions": [
+        "5"
+      ]
+    },
+    {
+      "point_id": "B2U2S2P4",
+      "name": "宏观调控的目标、任务与手段",
+      "weight": 0.7,
+      "questions": [
+        "6"
+      ]
+    },
+    {
+      "point_id": "B3U5S1P4",
+      "name": "人大代表的产生与职责",
+      "weight": 0.7,
+      "questions": [
+        "10"
+      ]
+    },
+    {
+      "point_id": "B3U6S2P4",
+      "name": "自治地方、自治机关与自治权",
+      "weight": 0.7,
+      "questions": [
+        "8"
+      ]
+    },
+    {
+      "point_id": "B4U3S1P3",
+      "name": "联系的多样性",
+      "weight": 0.7,
+      "questions": [
+        "16"
+      ]
+    },
+    {
+      "point_id": "B4U3S3P1",
+      "name": "矛盾的同一性和斗争性",
+      "weight": 0.7,
+      "questions": [
+        "22"
+      ]
+    },
+    {
+      "point_id": "B4U7S3P2",
+      "name": "中华民族精神的内涵",
+      "weight": 0.7,
+      "questions": [
+        "18"
+      ]
+    },
+    {
+      "point_id": "B2U3S1P6",
+      "name": "绿色发展",
+      "weight": 0.5,
+      "questions": [
+        "25(2)"
+      ]
+    },
+    {
+      "point_id": "B4U2S2P4",
+      "name": "尊重客观规律是发挥主观能动性的前提",
+      "weight": 0.5,
+      "questions": [
+        "23"
+      ]
+    },
+    {
+      "point_id": "B1U4S1P4",
+      "name": "党在社会主义初级阶段的基本路线（内容与生命线）",
+      "weight": 0.3,
+      "questions": [
+        "5"
+      ]
+    },
+    {
+      "point_id": "B3U2S1P4",
+      "name": "立党为公、执政为民",
+      "weight": 0.3,
+      "questions": [
+        "9"
+      ]
+    },
+    {
+      "point_id": "B3U6S2P2",
+      "name": "行政区域类型与自治权不同于主权",
+      "weight": 0.3,
+      "questions": [
+        "8"
+      ]
+    },
+    {
+      "point_id": "B3U6S3P3",
+      "name": "基层的民主选举、协商、决策、管理、监督",
+      "weight": 0.3,
+      "questions": [
+        "10"
+      ]
+    },
+    {
+      "point_id": "B4U3S1P1",
+      "name": "联系的普遍性",
+      "weight": 0.3,
+      "questions": [
+        "22"
+      ]
+    },
+    {
+      "point_id": "B4U4S1P5",
+      "name": "实践是认识的目的",
+      "weight": 0.3,
+      "questions": [
+        "15"
+      ]
+    },
+    {
+      "point_id": "B4U4S2P2",
+      "name": "真理是具体的、有条件的",
+      "weight": 0.3,
+      "questions": [
+        "19"
+      ]
+    },
+    {
+      "point_id": "B4U7S3P3",
+      "name": "民族精神随时代发展而丰富",
+      "weight": 0.3,
+      "questions": [
+        "18"
+      ]
+    },
+    {
+      "point_id": "B4U8S2P2",
+      "name": "文化交融是文化发展的必由之路",
+      "weight": 0.3,
+      "questions": [
+        "14"
+      ]
+    },
+    {
+      "point_id": "X2U8S2P2",
+      "name": "增值税与企业所得税",
+      "weight": 0.3,
+      "questions": [
+        "6"
+      ]
+    }
+  ],
+  "updated": "2026-11-30"
+}

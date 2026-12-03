@@ -24,8 +24,8 @@ agent_created: true
 **两层分家：`数据/` 是机器读写的，`看板/` 是人看的。** 老师平时只开 `看板/index.html`，`数据/` 不用进。
 
 ```
-引擎（skill 目录，唯一一份）
-~/.workbuddy/skills/exam-knowledge-profiling/
+引擎（本仓库 skills/exam-knowledge-profiling/，唯一一份）
+skills/exam-knowledge-profiling/
     scripts/    所有脚本        assets/  知识树模板        references/  规范
 
 <工作区根>/
@@ -92,8 +92,11 @@ python3 scripts/init_diagnosis.py \
   --date 2026-11-15 \
   --class-name "高2024级思想政治A04班" \
   --class-tag A04 \
+  --semester 2026-2027-1 \
   --kb <知识库目录>
 ```
+
+`--semester` 写成 `学年-学年-1或2`（1 是上期，2 是下期），例如 `2026-2027-1`。它记在材料目录 `run.json` 的 `exam.semester_id`，推送时用来把这场考试归入学期。同一场再次导入不用重写脚本。
 
 工程目录要放别处时加 `--work <工程目录>`；不写就按默认，**不要问用户工程目录放哪，他不需要关心这个**。
 
@@ -131,13 +134,29 @@ python3 scripts/check_intake.py --project <材料目录>
 python3 scripts/run_diagnosis.py --project <材料目录>
 ```
 
-按序执行 10 步，任一步阻塞就停下并说明缺什么：
+按序执行，任一步阻塞就停下并说明缺什么：
 
 | 层级 | 步骤 | 脚本 |
 |---|---|---|
 | 考试级（跑一次） | 体检 → 知识点索引 | `check_intake.py` → `build_docs.py` |
 | 班级级（每班一遍） | 画像 → Excel → Markdown → 仪表盘 → 画像累积 → 讲评意见 → 学情画像页 | `analyze_students.py` → `generate_report.py` → `export_markdown.py` → `build_dashboard.py` → `accumulate_student_profiles.py` → `build_class_review.py` → `build_student_pages.py` |
-| 全局（最后跑一次） | 总入口看板：汇总所有班所有考试 + 导出人看层 | `build_board.py` |
+| 全局（最后） | 总入口看板，然后把这次考试所在学期的画像推到学期分析 | `build_board.py` → `push_semester.py` |
+
+本地 `看板/` 照常生成，不需要登录。推送在看板之后：读 `数据/学生画像`，按学期重算掌握度（只平均该学期考过的场次，名次和班级均分按该场实考总分重算），调用 `POST /api/portrait/push`。线上入口是 https://zz.lcxxingyu.fun 。账号放在环境变量，或 `apps/学期分析/.env` 的 `ZZ_API_BASE`、`ZZ_API_LOGIN`、`ZZ_API_PASSWORD`。接口连不上时，本地产物保留，用下面的命令重推即可。
+
+学期归属记在 `数据/学生画像/semesters.json`。已登记的考试直接推；新考试用上面的 `--semester`，推送时会把编号补进这个文件。没有归属的考试不会写入。单场讲评不覆盖看板上的学期分析正文。
+
+只重推这一场（材料目录里的考试，含该学期里已经考过的场次）：
+
+```bash
+python3 scripts/push_semester.py --project <材料目录>
+```
+
+画像已在、要整库重推时：
+
+```bash
+python3 scripts/push_semester.py --store <学生画像目录>
+```
 
 多班：`data/` 下有多个 `students_<考试ID>_<班级>.json` 时自动逐班跑；只想跑一个班加 `--class A04`；
 从中间某步重跑用 `--from <步骤名>`（如 `--from review`）。
@@ -161,29 +180,58 @@ python3 scripts/run_diagnosis.py --project <材料目录>
 
 **第 5 步 · 题目入库（为以后积累）**
 
+入库和挂靠是同一步。**导入新题时必须先调用 `paper-point-link` 工具**，不能直接跑 `import_bank.py`。工具入口：
+
 ```bash
-python3 scripts/import_bank.py --project <材料目录>
+python tools/paper_point_link.py '{"action":"…"}'
+# 或
+python skills/paper-point-link/scripts/tool.py '{"action":"…"}'
 ```
 
-把本次题目抽进知识库题库，挂在考点上。**这是"薄弱考点 → 推同类题"能成立的前提**：题库空着，学生页只能推本次考试的原题。
+硬同步顺序（缺一步就停）：
 
-每次讲评完的卷子都入库，题库才越用越厚。导入会跳过已存在的题（按题干比对），可重复执行。
+1. 原卷已在 `知识库/高考真题/catalog.json` 或 `知识库/模考/catalog.json`（并重建该库索引）。
+2. `{"action":"pending"}` → 看这卷是否缺文本 / 缺关联。
+3. `{"action":"extract","paper":"<编号>"}` → 抽出 `.文本.txt`。
+4. `{"action":"stems","paper":"<编号>"}` 与 `{"action":"points","book":"B2"}` → 读题干、只从考点表选 id。
+5. 模型读题后 `{"action":"put_links","paper":"<编号>","status":"reviewed","questions":[…]}` → 工具落盘并 rollup；校验失败不会写成 `reviewed`。
+6. `{"action":"import_ready","paper":"<编号>"}` → `ready=true` 才允许入库。
+7. 把 `question_index.json` 每题的 `points` 改成与工具返回的 `point_ids` 相同，再跑：
 
-### 第 6 步（可选）· 个性化补弱组卷
+```bash
+python3 scripts/import_bank.py --project <材料目录> --paper <编号>
+```
 
-题库积累到一定量后，可按每个学生的薄弱考点出一套补弱卷：10 道选择 + 1 道主观，从题库抽题、从原卷搬答案，生成**学生卷（纯题，打印下发）+ 答案卷（纯答案，教师批改）**两份 Word。
+`import_bank.py` 会再调一次 `import_ready`；未通过或索引与关联不一致则拒绝写入。`point_ids` 以 `.关联.json` 的 `links` 为准。导入按题干去重，可重复执行。题库空着时，学生页只能推本次考试的原题。
 
-**必读 `references/paper-building.md`**——组卷口径、试题来源标注、主观题排除开放题（评析题保留）、答案用原卷原文、版面整理的全部约定和坑都在里面。
+### 第 6 步（可选）· 出卷
 
-流程：
-1. 先跑 `extract_original_answers.py` 从原卷抽答案原文到 `知识库/答案原文/answers.json`（题库新增题目后必跑；可加 `--report` 先校验覆盖率与客观题答案一致性）。
-2. 再跑 `build_personal_papers.py` 组卷，产出 `组卷/学生卷/` + `组卷/答案/` 两目录。
+三项参数必选清楚：**覆盖范围**、**定位**、**选题来源**。学生卷 + 答案卷（原卷原文）；换题靠 `出卷记录.json`；选题按关联权重（主考优先）。规范见 `references/paper-building.md`。
 
-关键约定（详见 paper-building.md）：
-- 只出必修 1-4；薄弱考点按"反复未过关 > 单次未过关 > 班级共性"排序
-- 主观题排除短评/提纲/解说词等开放题，**评析题保留**（老师拍板口径）
-- 答案一律印原卷原文，不自己写解析；原卷无答案的题不进卷
-- 题干 ①②③④ 各自另起一行；不印分值
+```bash
+python scripts/extract_original_answers.py --kb 知识库
+
+# 一人补弱
+python scripts/build_practice.py \
+  --store 数据/学生画像 --kb 知识库 \
+  --record 数据/诊断/<本次>/出卷记录.json \
+  --coverage fixed --source bank --student 陈忆萌
+
+# 一班全员、尽量全覆盖薄弱点
+python scripts/build_practice.py \
+  --store 数据/学生画像 --kb 知识库 \
+  --record 数据/诊断/<本次>/出卷记录.json \
+  --coverage full --source bank --class A04 --all
+```
+
+| 维度 | 参数 | 门禁 |
+|---|---|---|
+| 覆盖范围 | `--coverage fixed\|full`（可用 `--scope` 同义） | fixed：选不够或无主观 → 拒；full：零题或缺口占比 > `--max-gap-rate` → 拒 |
+| 定位 | `--student` / `--class`+`--all` / `--all` | **必须显式指定**；只写 `--class` 不写 `--all` 或姓名 → 拒；查无此人/此班 → 拒 |
+| 选题来源 | `--source bank\|links` | 无答案原文 → 拒；links 且无 reviewed 题 → 拒 |
+| 公共 | `--record` 必填 | 无原卷答案的题不进卷；已发题排除；先写记录再写 Word |
+
+渲染用 `build_personal_papers.py`，不要绕开 `build_practice.py`。
 
 ## 产出（人看的都在 `看板/`）
 
@@ -271,9 +319,11 @@ Excel 含：
 | `init_diagnosis.py` | 建材料目录 + 工程目录 + run.json | 每次考试 |
 | `check_intake.py` | 材料完整性体检（硬关卡，扫描材料目录、跳过产物） | 每次考试 |
 | `run_diagnosis.py` | 一键全流程 | 数据齐备后 |
-| `import_bank.py` | 题目入库（挂考点） | 讲评后 |
+| `import_bank.py` | 把已挂靠的题写入题库。必须 `--paper`；先调 paper-point-link 工具 `import_ready` | 工具返回 `ready=true` 之后 |
 | `extract_original_answers.py` | 从原卷抽答案原文到 `知识库/答案原文/answers.json`（`--diag-dir` 自动发现诊断答案文件，`--report` 只校验不写） | 组卷前；题库新增题目后 |
-| `build_personal_papers.py` | 按每人薄弱考点组卷，生成学生卷 + 答案卷两份 Word（`--store/--kb/--out`） | 抽取答案后；第 6 步 |
+| `build_practice.py` | 第 6 步出卷入口（参数化 + 出卷记录硬闸 + 按关联权重选题） | 抽取答案后 |
+| `practice_record.py` | 出卷记录读写与换题排除 | 被 `build_practice` 调用 |
+| `build_personal_papers.py` | 出卷渲染引擎（学生卷/答案卷） | 被 `build_practice` 调用 |
 | `build_docs.py` | 知识点/索引文档 | 单独调用时 |
 | `analyze_students.py` | 掌握度计算 | 单独调用时 |
 | `generate_report.py` | Excel 报告 | 单独调用时 |

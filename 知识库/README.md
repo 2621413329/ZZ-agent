@@ -14,6 +14,7 @@
 | `knowledge_tree.json` | 拼出来的索引，给现有诊断脚本读。禁止手改 | `build_tree.py` |
 | `教材/<书>/考点索引.md` | 按课、框、页列出的查找表。禁止手改 | `build_tree.py` |
 | `question_bank.json` | 题库：题目用 `point_ids` 挂考点，不另写知识点 | 拆题入库，见 `模考/题库入库报告.md` |
+| `rag/` | 检索 chunk + **真实题↔点索引**（`links/`）。挂题禁止语义猜点 | `rag/build_rag_chunks.py`、`rag/build_link_index.py` |
 | `高考真题/catalog.json` | 高考政治原卷清单。和教材分开 | 拉取脚本 |
 | `高考真题/原卷/` | 原卷文件 | 不手改内容 |
 | `高考真题/index.json`、`高考真题/索引.md` | 由清单生成的索引。禁止手改 | `高考真题/build_index.py` |
@@ -28,7 +29,8 @@
 
 ### 考点
 
-- **错题只挂 `points.json` 里的考点 id。** 必修1（2026-11-16）已按教材原页补全，四课九框 82 个考点，`confidence` 为 `high`。旧 id `B1U3S1P2` 改挂为 `B1U4S1P4`（见该书 `points.json` 的 `id_aliases`）。必修2同一天补全，四课八框 70 个考点，已挂题的 id 没有改。必修3同一天补全，九课二十二框 89 个考点，已挂题的 id 没有改。必修4同一天补全，九课二十五框 99 个考点；本书原先没有挂题。选必1同一天补全，九课二十框 81 个考点；第四课课名改为世界之问，第六课课名改为走进经济全球化，并补上第八课、第九课；本书原先没有挂题。选必2同一天补全，十课二十一框 72 个考点；本书原先没有挂题。选必3同一天补全，十三课二十八框 60 个考点；第八课课名是把握辩证分合，第十一至第十三课与前十课一样写入考点；本书原先没有挂题。
+- **错题只挂 `points.json` 里的考点 id。** 七本书（2026-11-16）已按教材原页补全，`confidence` 为 `high`。必修1旧 id `B1U3S1P2` 改挂为 `B1U4S1P4`（见该书 `id_aliases`）。
+- **2026-12-01 教学架构试点（七本齐）**：每点补齐课堂级 `error_types`；增加 `teaching_role`（主干/延伸）、`exam_hot`；增加 `prereq` / `part_of` / `contrast` 依赖边（汇总见 `knowledge_tree.json` 的 `meta.edges`）；打包名改为可命题判断名。已挂题的旧 id 没有改。拆点示例：B2 `B2U3S2P11`/`B2U4S2P11`；B3 `B3U5S1P5`；B4 `B4U3S3P8`/`B4U7S1P4`；X2 物权/违约/侵权若干；X3 `X3U5S3P5`/`P6`（必要/充要）。当前合计约 564 考点。
 - 新增考点的 id：`书(B1–B4/X1–X3) + 课(U) + 框(S) + 考点(P)`，如 `B2U4S1P1`。课、框 id 必须已在该书 `outline.json` 里。
 - 改完先拼索引，再跑校验：
 
@@ -39,14 +41,14 @@ python build_tree.py
 校验：
 
 ```bash
-python3 ~/.workbuddy/skills/exam-knowledge-profiling/scripts/check_kb.py --kb .
+python ../skills/exam-knowledge-profiling/scripts/check_kb.py --kb .
 ```
 
 ### 题库
 
 每道题必须挂至少一个 `point_ids`，否则永远不会被推到学生面前。
 
-现状（2026-11-30）：398 题。其中诊断题 21 题（`E2026G3-01-Qxx`），模考题 377 题（18 套，明细见 `模考/题库入库报告.md`）。扫描卷 MK2301、MK2609、MK2611 因无答案且文字层残缺，未留在题库。
+现状（2026-11-30）：398 题。其中诊断题 21 题（`E2026G3-01-Qxx`），模考题 377 题（18 套，明细见 `模考/题库入库报告.md`）。抽不出正文的原卷已从高考真题和模考清单删除。
 
 ### 高考真题
 
@@ -54,7 +56,7 @@ python3 ~/.workbuddy/skills/exam-knowledge-profiling/scripts/check_kb.py --kb .
 
 ### 题库入库时
 
-真题整卷不要直接倒进 `question_bank.json`。拆题入库时，`source` 写年份和卷别，`point_ids` 仍必须是教材里已有的考点。
+真题整卷不要直接倒进 `question_bank.json`。拆题入库按技能 `paper-point-link` 的「入库硬同步」：该卷先有 `reviewed` 的 `.关联.json`，`point_ids` 从 `links` 抄。`source` 写年份和卷别。
 
 ## 目录
 

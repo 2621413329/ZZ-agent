@@ -121,8 +121,15 @@ B2  U4  S1  P1
 | `confidence` | ✓ | high / mid / low，low 会进待核清单 |
 | `keywords` | | 教材原文术语，用于判断学生是否答到点 |
 | `error_types` | | 该考点常见错法，用于生成补练建议 |
+| `teaching_role` | | 可选。`主干` / `延伸`。主干是定盘星，补弱优先；挂题少也不能在架构里消失 |
+| `exam_hot` | | 可选。布尔。题库/关联高频挂靠；不等于比主干更重要 |
+| `prereq` | | 可选。先修考点 id 列表 |
+| `part_of` | | 可选。本点从属的上位考点 id 列表 |
+| `contrast` | | 可选。易混对照考点 id 列表 |
 | `questions` | | 反指：哪些题考了这个考点（用 `Q<题号>`） |
 | `verify` | | 仅 low 档需要，写清要核什么 |
+
+教学依赖边目前在必修2试点。`build_tree.py` 会校验边的目标 id 存在，并把全书边汇总到 `knowledge_tree.json` 的 `meta.edges`。
 
 ---
 

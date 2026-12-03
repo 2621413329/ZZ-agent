@@ -1,0 +1,52 @@
+{
+  "pages_total": 775,
+  "pages_aligned": 596,
+  "pages_unaligned": 179,
+  "by_book": {
+    "B1": {
+      "total": 83,
+      "aligned": 59,
+      "unaligned": 24,
+      "offset": 5
+    },
+    "B2": {
+      "total": 70,
+      "aligned": 45,
+      "unaligned": 25,
+      "offset": 5
+    },
+    "B3": {
+      "total": 122,
+      "aligned": 97,
+      "unaligned": 25,
+      "offset": 5
+    },
+    "B4": {
+      "total": 134,
+      "aligned": 112,
+      "unaligned": 22,
+      "offset": 5
+    },
+    "X1": {
+      "total": 126,
+      "aligned": 91,
+      "unaligned": 35,
+      "offset": 5
+    },
+    "X2": {
+      "total": 110,
+      "aligned": 87,
+      "unaligned": 23,
+      "offset": 5
+    },
+    "X3": {
+      "total": 130,
+      "aligned": 105,
+      "unaligned": 25,
+      "offset": 5
+    }
+  },
+  "chars_aligned": 411604,
+  "chars_unaligned": 91992,
+  "aligned_rate_pct": 76.9
+}

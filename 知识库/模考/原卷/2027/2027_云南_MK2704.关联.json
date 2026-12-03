@@ -1,0 +1,663 @@
+{
+  "paper_id": "MK2704",
+  "source_file": "原卷/2027/2027_云南_MK2704.docx",
+  "title": "2027年云南省普通高中学业水平选择性考试政治模拟试卷（二）",
+  "year": "2027",
+  "region": "云南",
+  "curriculum": "新教材",
+  "status": "reviewed",
+  "questions": [
+    {
+      "no": "1",
+      "locator": "中国式现代化",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B1U4S2P6",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B1U3S2P9",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "2",
+      "locator": "十五五规划纲要",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B3U5S1P1",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B3U5S2P3",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "3",
+      "locator": "入股分红",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B2U4S1P6",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B2U4S1P11",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "4",
+      "locator": "绿色发展",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B2U3S1P6",
+          "weight": 1,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "5",
+      "locator": "村民会议",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B3U6S3P1",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B3U6S3P4",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "6",
+      "locator": "地方立法",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B3U9S1P1",
+          "weight": 1,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "7",
+      "locator": "高效办成一件事",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B3U8S2P2",
+          "weight": 1,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "8",
+      "locator": "系统治理",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B4U3S1P5",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B4U3S1P4",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "9",
+      "locator": "相互转化",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B4U3S3P1",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B4U3S2P1",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "10",
+      "locator": "民族团结进步",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B4U7S1P3",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B3U6S2P3",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "11",
+      "locator": "澜湄合作",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "X1U3S2P1",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "X1U5S2P1",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "12",
+      "locator": "基础养老金",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B2U4S1P1",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B2U4S1P10",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "13",
+      "locator": "相邻关系",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "X2U4S2P3",
+          "weight": 1,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "14",
+      "locator": "名誉权",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "X2U1S2P3",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "X2U4S1P2",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "15",
+      "locator": "外延关系",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "X3U4S1P2",
+          "weight": 1,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "16",
+      "locator": "相容选言",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "X3U6S3P2",
+          "weight": 1,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "17(1)",
+      "locator": "全过程人民民主",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B3U4S1P1",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B3U6S3P3",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "17(2)",
+      "locator": "命运与共",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "X1U5S1P4",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "X1U5S2P1",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "18",
+      "locator": "价值选择",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B4U6S2P3",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B4U6S2P1",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "19",
+      "locator": "房屋归属",
+      "confidence": "mid",
+      "links": [
+        {
+          "point_id": "X2U5S2P3",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "X2U5S2P1",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ],
+      "gap": "教材没有遗赠扶养协议及其优先于遗嘱的考点。"
+    },
+    {
+      "no": "20(1)",
+      "locator": "分析综合",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "X3U8S2P1",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "X3U8S1P2",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "20(2)",
+      "locator": "假言推理",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "X3U6S3P3",
+          "weight": 1,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "21",
+      "locator": "绿色增收",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B2U3S1P6",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B2U4S1P1",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    }
+  ],
+  "points_fingerprint": "537551d1d9b7eeb09f297508b1508a34575ad41bcc241de1e7abcad837dd7f26",
+  "points": [
+    {
+      "point_id": "B2U3S1P6",
+      "name": "绿色发展",
+      "weight": 1.7,
+      "questions": [
+        "4",
+        "21"
+      ]
+    },
+    {
+      "point_id": "B3U8S2P2",
+      "name": "公开公正、智能高效、廉洁诚信、人民满意",
+      "weight": 1.0,
+      "questions": [
+        "7"
+      ]
+    },
+    {
+      "point_id": "B3U9S1P1",
+      "name": "科学立法（立法权限、立法质量、地方立法）",
+      "weight": 1.0,
+      "questions": [
+        "6"
+      ]
+    },
+    {
+      "point_id": "X1U5S2P1",
+      "name": "五个世界",
+      "weight": 1.0,
+      "questions": [
+        "11",
+        "17(2)"
+      ]
+    },
+    {
+      "point_id": "X2U4S2P3",
+      "name": "相邻关系的处理规则",
+      "weight": 1.0,
+      "questions": [
+        "13"
+      ]
+    },
+    {
+      "point_id": "X3U4S1P2",
+      "name": "概念的外延关系",
+      "weight": 1.0,
+      "questions": [
+        "15"
+      ]
+    },
+    {
+      "point_id": "X3U6S3P2",
+      "name": "选言推理要分相容和不相容",
+      "weight": 1.0,
+      "questions": [
+        "16"
+      ]
+    },
+    {
+      "point_id": "X3U6S3P3",
+      "name": "三种假言推理的规则",
+      "weight": 1.0,
+      "questions": [
+        "20(2)"
+      ]
+    },
+    {
+      "point_id": "B2U4S1P1",
+      "name": "居民收入来源（劳动性、财产性、经营性、转移性）",
+      "weight": 0.8,
+      "questions": [
+        "12",
+        "21"
+      ]
+    },
+    {
+      "point_id": "B2U4S1P6",
+      "name": "生产要素按贡献参与分配",
+      "weight": 0.7,
+      "questions": [
+        "3"
+      ]
+    },
+    {
+      "point_id": "B3U4S1P1",
+      "name": "全过程人民民主",
+      "weight": 0.7,
+      "questions": [
+        "17(1)"
+      ]
+    },
+    {
+      "point_id": "B3U5S1P1",
+      "name": "全国人大的职权（立法权、决定权、任免权、监督权）与人大代表的权利（表决权等）",
+      "weight": 0.7,
+      "questions": [
+        "2"
+      ]
+    },
+    {
+      "point_id": "B3U6S3P1",
+      "name": "村委会/居委会的性质（基层群众性自治组织，非基层政权）",
+      "weight": 0.7,
+      "questions": [
+        "5"
+      ]
+    },
+    {
+      "point_id": "X2U1S2P3",
+      "name": "名誉、荣誉与英烈条款",
+      "weight": 0.7,
+      "questions": [
+        "14"
+      ]
+    },
+    {
+      "point_id": "X2U5S2P3",
+      "name": "遗嘱继承优先于法定继承",
+      "weight": 0.7,
+      "questions": [
+        "19"
+      ]
+    },
+    {
+      "point_id": "X3U8S2P1",
+      "name": "分析与综合",
+      "weight": 0.7,
+      "questions": [
+        "20(1)"
+      ]
+    },
+    {
+      "point_id": "B1U3S2P9",
+      "name": "中国特色社会主义制度与治理体系的最大优势",
+      "weight": 0.5,
+      "questions": [
+        "1"
+      ]
+    },
+    {
+      "point_id": "B1U4S2P6",
+      "name": "中国式现代化的特色与本质要求",
+      "weight": 0.5,
+      "questions": [
+        "1"
+      ]
+    },
+    {
+      "point_id": "B2U4S1P10",
+      "name": "第三次分配与慈善",
+      "weight": 0.5,
+      "questions": [
+        "12"
+      ]
+    },
+    {
+      "point_id": "B3U6S2P3",
+      "name": "民族平等、民族团结、各民族共同繁荣",
+      "weight": 0.5,
+      "questions": [
+        "10"
+      ]
+    },
+    {
+      "point_id": "B4U3S1P4",
+      "name": "整体与部分的辩证关系",
+      "weight": 0.5,
+      "questions": [
+        "8"
+      ]
+    },
+    {
+      "point_id": "B4U3S1P5",
+      "name": "掌握系统优化的方法",
+      "weight": 0.5,
+      "questions": [
+        "8"
+      ]
+    },
+    {
+      "point_id": "B4U3S2P1",
+      "name": "发展的实质与新事物必然战胜旧事物",
+      "weight": 0.5,
+      "questions": [
+        "9"
+      ]
+    },
+    {
+      "point_id": "B4U3S3P1",
+      "name": "矛盾的同一性和斗争性",
+      "weight": 0.5,
+      "questions": [
+        "9"
+      ]
+    },
+    {
+      "point_id": "B4U6S2P1",
+      "name": "价值判断和价值选择要遵循客观规律",
+      "weight": 0.5,
+      "questions": [
+        "18"
+      ]
+    },
+    {
+      "point_id": "B4U6S2P3",
+      "name": "站在最广大人民的立场上",
+      "weight": 0.5,
+      "questions": [
+        "18"
+      ]
+    },
+    {
+      "point_id": "B4U7S1P3",
+      "name": "文化的功能",
+      "weight": 0.5,
+      "questions": [
+        "10"
+      ]
+    },
+    {
+      "point_id": "X1U3S2P1",
+      "name": "国际关系的内容与基本形式",
+      "weight": 0.5,
+      "questions": [
+        "11"
+      ]
+    },
+    {
+      "point_id": "X1U5S1P4",
+      "name": "周边外交与正确义利观",
+      "weight": 0.5,
+      "questions": [
+        "17(2)"
+      ]
+    },
+    {
+      "point_id": "B2U4S1P11",
+      "name": "共同富裕的含义",
+      "weight": 0.3,
+      "questions": [
+        "3"
+      ]
+    },
+    {
+      "point_id": "B3U5S2P3",
+      "name": "人民代表大会制度是根本政治制度",
+      "weight": 0.3,
+      "questions": [
+        "2"
+      ]
+    },
+    {
+      "point_id": "B3U6S3P3",
+      "name": "基层的民主选举、协商、决策、管理、监督",
+      "weight": 0.3,
+      "questions": [
+        "17(1)"
+      ]
+    },
+    {
+      "point_id": "B3U6S3P4",
+      "name": "村务公开、居务公开与基层群众自治制度的地位",
+      "weight": 0.3,
+      "questions": [
+        "5"
+      ]
+    },
+    {
+      "point_id": "X2U4S1P2",
+      "name": "过错责任",
+      "weight": 0.3,
+      "questions": [
+        "14"
+      ]
+    },
+    {
+      "point_id": "X2U5S2P1",
+      "name": "遗产的范围与限定继承",
+      "weight": 0.3,
+      "questions": [
+        "19"
+      ]
+    },
+    {
+      "point_id": "X3U8S1P2",
+      "name": "整体性与动态性",
+      "weight": 0.3,
+      "questions": [
+        "20(1)"
+      ]
+    }
+  ],
+  "updated": "2026-11-30"
+}

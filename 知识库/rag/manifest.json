@@ -1,0 +1,44 @@
+{
+  "updated": "2026-12-01",
+  "generated": true,
+  "do_not_edit": "由 rag/build_rag_chunks.py 生成。改考点只改各书 points.json，再重跑本脚本。",
+  "schema": "rag/schema.md",
+  "steps_done": [
+    "point_cards",
+    "page_alignment",
+    "question_cards",
+    "bm25_search",
+    "graph_expand",
+    "retrieve_eval",
+    "cold_points",
+    "question_bridge_hybrid",
+    "suggest_points"
+  ],
+  "counts": {
+    "points": 564,
+    "pages": 775,
+    "pages_aligned": 596,
+    "pages_unaligned": 179,
+    "page_aligned_rate_pct": 76.9,
+    "questions": 398,
+    "questions_aligned": 398,
+    "by_book": {
+      "B1": 82,
+      "B2": 72,
+      "B3": 90,
+      "B4": 101,
+      "X1": 81,
+      "X2": 76,
+      "X3": 62
+    }
+  },
+  "files": {
+    "points": "chunks/points.jsonl",
+    "pages": "chunks/pages.jsonl",
+    "questions": "chunks/questions.jsonl",
+    "alignment_report": "alignment_report.json",
+    "eval_report": "eval_report.json",
+    "cold_points": "cold_points.json",
+    "search": "search.py"
+  }
+}

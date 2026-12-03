@@ -2,7 +2,7 @@
   "book_id": "X1",
   "name": "选择性必修1 当代国际政治与经济",
   "status": "from_textbook",
-  "updated": "2026-11-16",
+  "updated": "2026-12-01",
   "source_rule": "本书考点只维护本文件。教材表述以同目录 pages/ 原图为准，text/ 只供检索。改完运行 知识库/build_tree.py。",
   "units": [
     {
@@ -27,7 +27,10 @@
                 "阶级矛盾",
                 "恩格斯"
               ],
-              "error_types": [],
+              "error_types": [
+                "把国家说成从来就有、永恒存在",
+                "把国家起源说成契约协商的结果而否认阶级矛盾"
+              ],
               "source": {
                 "book": "X1",
                 "printed": [
@@ -36,7 +39,9 @@
                 "files": [
                   "007.jpg"
                 ]
-              }
+              },
+              "teaching_role": "主干",
+              "exam_hot": false
             },
             {
               "id": "X1U1S1P2",
@@ -49,7 +54,10 @@
                 "统治阶级",
                 "国家性质"
               ],
-              "error_types": [],
+              "error_types": [
+                "把国家性质说成由人口多少或领土大小决定",
+                "否认国家的阶级本质、把国家说成全民中立机关"
+              ],
               "source": {
                 "book": "X1",
                 "printed": [
@@ -60,11 +68,16 @@
                   "007.jpg",
                   "008.jpg"
                 ]
-              }
+              },
+              "teaching_role": "主干",
+              "exam_hot": false,
+              "prereq": [
+                "X1U1S1P1"
+              ]
             },
             {
               "id": "X1U1S1P3",
-              "name": "人口、领土、政权和主权",
+              "name": "国家基本要素：人口、领土、政权、主权",
               "confidence": "high",
               "topic": "国家的本质",
               "summary": "国家得以存在和发展的基本要素是人口、领土、政权和主权，缺一不可，其中最重要的是主权。领土包括领陆、领水和领空，是国家行使主权的空间。",
@@ -77,7 +90,11 @@
                 "领水",
                 "领空"
               ],
-              "error_types": [],
+              "error_types": [
+                "四要素缺一仍称完整国家",
+                "把领土重要性置于主权之上",
+                "把政权等同于主权"
+              ],
               "source": {
                 "book": "X1",
                 "printed": [
@@ -86,7 +103,12 @@
                 "files": [
                   "008.jpg"
                 ]
-              }
+              },
+              "teaching_role": "主干",
+              "exam_hot": false,
+              "prereq": [
+                "X1U1S1P2"
+              ]
             },
             {
               "id": "X1U1S1P4",
@@ -99,7 +121,10 @@
                 "社会管理职能",
                 "根本职能"
               ],
-              "error_types": [],
+              "error_types": [
+                "把社会管理职能说成根本职能",
+                "否认政治统治职能与社会管理职能相互联系"
+              ],
               "source": {
                 "book": "X1",
                 "printed": [
@@ -110,7 +135,15 @@
                   "009.jpg",
                   "010.jpg"
                 ]
-              }
+              },
+              "teaching_role": "主干",
+              "exam_hot": false,
+              "prereq": [
+                "X1U1S1P2"
+              ],
+              "contrast": [
+                "X1U1S1P5"
+              ]
             },
             {
               "id": "X1U1S1P5",
@@ -123,7 +156,10 @@
                 "专政",
                 "阶级性"
               ],
-              "error_types": [],
+              "error_types": [
+                "把民主理解成超阶级的全民民主",
+                "把民主与专政对立起来、否认二者统一"
+              ],
               "source": {
                 "book": "X1",
                 "printed": [
@@ -134,7 +170,15 @@
                   "009.jpg",
                   "010.jpg"
                 ]
-              }
+              },
+              "teaching_role": "主干",
+              "exam_hot": false,
+              "prereq": [
+                "X1U1S1P2"
+              ],
+              "contrast": [
+                "X1U1S1P4"
+              ]
             },
             {
               "id": "X1U1S1P6",
@@ -148,7 +192,10 @@
                 "社会主义国家",
                 "资本主义国家"
               ],
-              "error_types": [],
+              "error_types": [
+                "把人民民主专政等同于资本主义民主共和外壳",
+                "把全过程人民民主说成只在投票时才有民主"
+              ],
               "source": {
                 "book": "X1",
                 "printed": [
@@ -157,7 +204,13 @@
                 "files": [
                   "010.jpg"
                 ]
-              }
+              },
+              "teaching_role": "主干",
+              "exam_hot": false,
+              "prereq": [
+                "X1U1S1P5",
+                "X1U1S1P2"
+              ]
             },
             {
               "id": "X1U1S1P7",
@@ -170,7 +223,10 @@
                 "政体",
                 "内容与形式"
               ],
-              "error_types": [],
+              "error_types": [
+                "把国体与政体颠倒：以为政体决定国体",
+                "把国体政体说成毫无联系的两套东西"
+              ],
               "source": {
                 "book": "X1",
                 "printed": [
@@ -179,7 +235,15 @@
                 "files": [
                   "011.jpg"
                 ]
-              }
+              },
+              "teaching_role": "主干",
+              "exam_hot": true,
+              "prereq": [
+                "X1U1S1P2"
+              ],
+              "contrast": [
+                "X1U1S1P8"
+              ]
             },
             {
               "id": "X1U1S1P8",
@@ -193,7 +257,10 @@
                 "文化传统",
                 "民主政体"
               ],
-              "error_types": [],
+              "error_types": [
+                "以为国体相同则政体必然完全相同",
+                "把代议制说成可有可无的装饰"
+              ],
               "source": {
                 "book": "X1",
                 "printed": [
@@ -204,7 +271,15 @@
                   "011.jpg",
                   "012.jpg"
                 ]
-              }
+              },
+              "teaching_role": "主干",
+              "exam_hot": false,
+              "prereq": [
+                "X1U1S1P7"
+              ],
+              "contrast": [
+                "X1U1S1P7"
+              ]
             }
           ]
         },
@@ -224,7 +299,10 @@
                 "根本政治制度",
                 "人民当家作主"
               ],
-              "error_types": [],
+              "error_types": [
+                "把人民代表大会制度说成基本政治制度而非根本政治制度",
+                "把人大制度理解成只解决选举、与日常治理无关"
+              ],
               "source": {
                 "book": "X1",
                 "printed": [
@@ -235,7 +313,13 @@
                   "012.jpg",
                   "013.jpg"
                 ]
-              }
+              },
+              "teaching_role": "主干",
+              "exam_hot": false,
+              "prereq": [
+                "X1U1S1P7",
+                "X1U1S1P6"
+              ]
             },
             {
               "id": "X1U1S2P2",
@@ -250,7 +334,10 @@
                 "党的领导",
                 "依法治国"
               ],
-              "error_types": [],
+              "error_types": [
+                "用西方三权分立标准衡量人大制度是否民主",
+                "把党的领导与人民当家作主对立起来"
+              ],
               "source": {
                 "book": "X1",
                 "printed": [
@@ -259,7 +346,12 @@
                 "files": [
                   "013.jpg"
                 ]
-              }
+              },
+              "teaching_role": "主干",
+              "exam_hot": false,
+              "prereq": [
+                "X1U1S2P1"
+              ]
             },
             {
               "id": "X1U1S2P3",
@@ -273,7 +365,10 @@
                 "选举",
                 "世袭"
               ],
-              "error_types": [],
+              "error_types": [
+                "把民主共和制与君主立宪制的元首产生方式记混",
+                "以为君主立宪就等于君主专制"
+              ],
               "source": {
                 "book": "X1",
                 "printed": [
@@ -282,7 +377,16 @@
                 "files": [
                   "014.jpg"
                 ]
-              }
+              },
+              "teaching_role": "主干",
+              "exam_hot": false,
+              "prereq": [
+                "X1U1S1P7"
+              ],
+              "contrast": [
+                "X1U1S2P5",
+                "X1U1S2P6"
+              ]
             },
             {
               "id": "X1U1S2P4",
@@ -295,7 +399,10 @@
                 "资产阶级",
                 "照搬"
               ],
-              "error_types": [],
+              "error_types": [
+                "把资本主义共和制当成超阶级的普世政体",
+                "以为照搬西方政体就能保障发展中国家人民权利"
+              ],
               "source": {
                 "book": "X1",
                 "printed": [
@@ -304,7 +411,12 @@
                 "files": [
                   "014.jpg"
                 ]
-              }
+              },
+              "teaching_role": "主干",
+              "exam_hot": false,
+              "prereq": [
+                "X1U1S2P3"
+              ]
             },
             {
               "id": "X1U1S2P5",
@@ -319,7 +431,10 @@
                 "两院制",
                 "一院制"
               ],
-              "error_types": [],
+              "error_types": [
+                "把议会制下政府对议会负责说成对选民直接负责",
+                "把不信任案与解散议会的关系记反"
+              ],
               "source": {
                 "book": "X1",
                 "printed": [
@@ -328,7 +443,15 @@
                 "files": [
                   "015.jpg"
                 ]
-              }
+              },
+              "teaching_role": "主干",
+              "exam_hot": true,
+              "prereq": [
+                "X1U1S2P3"
+              ],
+              "contrast": [
+                "X1U1S2P6"
+              ]
             },
             {
               "id": "X1U1S2P6",
@@ -342,7 +465,10 @@
                 "国家元首",
                 "政府首脑"
               ],
-              "error_types": [],
+              "error_types": [
+                "把总统制说成总统对议会负责",
+                "把半总统制与总统制、议会制完全等同"
+              ],
               "source": {
                 "book": "X1",
                 "printed": [
@@ -353,7 +479,15 @@
                   "015.jpg",
                   "016.jpg"
                 ]
-              }
+              },
+              "teaching_role": "主干",
+              "exam_hot": true,
+              "prereq": [
+                "X1U1S2P3"
+              ],
+              "contrast": [
+                "X1U1S2P5"
+              ]
             }
           ]
         },
@@ -375,7 +509,10 @@
                 "政纲",
                 "党章"
               ],
-              "error_types": [],
+              "error_types": [
+                "把政党说成超阶级的联谊组织",
+                "否认代议制下参加选举是争取执政的主要手段"
+              ],
               "source": {
                 "book": "X1",
                 "printed": [
@@ -386,7 +523,12 @@
                   "016.jpg",
                   "017.jpg"
                 ]
-              }
+              },
+              "teaching_role": "主干",
+              "exam_hot": false,
+              "prereq": [
+                "X1U1S1P2"
+              ]
             },
             {
               "id": "X1U1S3P2",
@@ -399,7 +541,10 @@
                 "两党制",
                 "多党制"
               ],
-              "error_types": [],
+              "error_types": [
+                "以为两党制多党制就能改变资产阶级专政性质",
+                "把政党制度形式差异当成阶级本质差异"
+              ],
               "source": {
                 "book": "X1",
                 "printed": [
@@ -408,7 +553,15 @@
                 "files": [
                   "017.jpg"
                 ]
-              }
+              },
+              "teaching_role": "主干",
+              "exam_hot": false,
+              "prereq": [
+                "X1U1S3P1"
+              ],
+              "contrast": [
+                "X1U1S3P3"
+              ]
             },
             {
               "id": "X1U1S3P3",
@@ -423,7 +576,10 @@
                 "新型政党制度",
                 "参政党"
               ],
-              "error_types": [],
+              "error_types": [
+                "把民主党派说成在野党或反对党",
+                "把新型政党制度说成西方多党制的中国版"
+              ],
               "source": {
                 "book": "X1",
                 "printed": [
@@ -432,7 +588,16 @@
                 "files": [
                   "017.jpg"
                 ]
-              }
+              },
+              "teaching_role": "主干",
+              "exam_hot": false,
+              "prereq": [
+                "X1U1S3P1"
+              ],
+              "contrast": [
+                "X1U1S3P2",
+                "X1U1S2P1"
+              ]
             },
             {
               "id": "X1U1S3P4",
@@ -447,7 +612,10 @@
                 "游说",
                 "公共政策"
               ],
-              "error_types": [],
+              "error_types": [
+                "把利益集团等同于政党、以夺取政权为目标",
+                "以为利益集团途径只有非法施压"
+              ],
               "source": {
                 "book": "X1",
                 "printed": [
@@ -456,7 +624,15 @@
                 "files": [
                   "018.jpg"
                 ]
-              }
+              },
+              "teaching_role": "主干",
+              "exam_hot": false,
+              "prereq": [
+                "X1U1S3P1"
+              ],
+              "contrast": [
+                "X1U1S3P1"
+              ]
             },
             {
               "id": "X1U1S3P5",
@@ -469,7 +645,10 @@
                 "公益型",
                 "阶级矛盾"
               ],
-              "error_types": [],
+              "error_types": [
+                "以为利益集团可以消解资本主义阶级矛盾",
+                "把自利型与公益型利益集团完全对立、否认都可能影响政策"
+              ],
               "source": {
                 "book": "X1",
                 "printed": [
@@ -478,7 +657,12 @@
                 "files": [
                   "018.jpg"
                 ]
-              }
+              },
+              "teaching_role": "延伸",
+              "exam_hot": false,
+              "prereq": [
+                "X1U1S3P4"
+              ]
             }
           ]
         }
@@ -506,7 +690,10 @@
                 "排他性",
                 "不可分割"
               ],
-              "error_types": [],
+              "error_types": [
+                "把主权说成可以分割转让给地方或外部势力",
+                "否认主权丧失意味着国家解体或灭亡"
+              ],
               "source": {
                 "book": "X1",
                 "printed": [
@@ -517,11 +704,19 @@
                   "019.jpg",
                   "020.jpg"
                 ]
-              }
+              },
+              "teaching_role": "主干",
+              "exam_hot": true,
+              "prereq": [
+                "X1U1S1P3"
+              ],
+              "part_of": [
+                "X1U1S1P3"
+              ]
             },
             {
               "id": "X1U2S1P2",
-              "name": "独立权、管辖权、平等权、自卫权",
+              "name": "主权国家的独立权、管辖权、平等权、自卫权",
               "confidence": "high",
               "topic": "国家主权",
               "summary": "国家主权原则是当代国际法的基石，各国主权平等。主权国家依据国际法享有独立权、管辖权、平等权和自卫权。",
@@ -532,7 +727,10 @@
                 "自卫权",
                 "主权平等"
               ],
-              "error_types": [],
+              "error_types": [
+                "四项基本权利漏记或与国内公民权利混同",
+                "把主权平等理解成综合国力必须相等"
+              ],
               "source": {
                 "book": "X1",
                 "printed": [
@@ -541,7 +739,18 @@
                 "files": [
                   "020.jpg"
                 ]
-              }
+              },
+              "teaching_role": "主干",
+              "exam_hot": false,
+              "prereq": [
+                "X1U2S1P1"
+              ],
+              "part_of": [
+                "X1U2S1P1"
+              ],
+              "contrast": [
+                "X1U1S1P3"
+              ]
             },
             {
               "id": "X1U2S1P3",
@@ -555,7 +764,10 @@
                 "特别行政区",
                 "民主集中制"
               ],
-              "error_types": [],
+              "error_types": [
+                "把地方职权理解成可以对抗中央",
+                "把特别行政区说成独立主权实体"
+              ],
               "source": {
                 "book": "X1",
                 "printed": [
@@ -566,7 +778,12 @@
                   "021.jpg",
                   "022.jpg"
                 ]
-              }
+              },
+              "teaching_role": "主干",
+              "exam_hot": false,
+              "prereq": [
+                "X1U2S1P1"
+              ]
             }
           ]
         },
@@ -586,7 +803,10 @@
                 "中央集权型",
                 "地方分权型"
               ],
-              "error_types": [],
+              "error_types": [
+                "把单一制说成地方毫无自主权",
+                "把中央集权型与地方分权型单一制混为一谈"
+              ],
               "source": {
                 "book": "X1",
                 "printed": [
@@ -597,7 +817,15 @@
                   "022.jpg",
                   "023.jpg"
                 ]
-              }
+              },
+              "teaching_role": "主干",
+              "exam_hot": false,
+              "prereq": [
+                "X1U2S1P1"
+              ],
+              "contrast": [
+                "X1U2S2P2"
+              ]
             },
             {
               "id": "X1U2S2P2",
@@ -611,7 +839,10 @@
                 "联邦宪法",
                 "相对主权"
               ],
-              "error_types": [],
+              "error_types": [
+                "把联邦组成单位权力说成联邦授予",
+                "把联邦制与单一制的权限来源说反"
+              ],
               "source": {
                 "book": "X1",
                 "printed": [
@@ -622,7 +853,16 @@
                   "023.jpg",
                   "024.jpg"
                 ]
-              }
+              },
+              "teaching_role": "主干",
+              "exam_hot": false,
+              "prereq": [
+                "X1U2S1P1"
+              ],
+              "contrast": [
+                "X1U2S2P1",
+                "X1U2S2P3"
+              ]
             },
             {
               "id": "X1U2S2P3",
@@ -635,7 +875,10 @@
                 "国家联盟",
                 "国际法主体"
               ],
-              "error_types": [],
+              "error_types": [
+                "把邦联当成完整主权国家",
+                "把邦联与联邦混称复合制下的同一种"
+              ],
               "source": {
                 "book": "X1",
                 "printed": [
@@ -644,7 +887,15 @@
                 "files": [
                   "024.jpg"
                 ]
-              }
+              },
+              "teaching_role": "主干",
+              "exam_hot": false,
+              "prereq": [
+                "X1U2S2P2"
+              ],
+              "contrast": [
+                "X1U2S2P2"
+              ]
             }
           ]
         }
@@ -672,7 +923,10 @@
                 "冷战",
                 "单极与多极"
               ],
-              "error_types": [],
+              "error_types": [
+                "把多极化说成已经完全实现、单极不再存在",
+                "否认多极化过程漫长曲折"
+              ],
               "source": {
                 "book": "X1",
                 "printed": [
@@ -683,7 +937,12 @@
                   "031.jpg",
                   "032.jpg"
                 ]
-              }
+              },
+              "teaching_role": "主干",
+              "exam_hot": true,
+              "prereq": [
+                "X1U2S1P1"
+              ]
             },
             {
               "id": "X1U3S1P2",
@@ -697,7 +956,10 @@
                 "多极格局",
                 "霸权国"
               ],
-              "error_types": [],
+              "error_types": [
+                "把“极”理解成任意小国都可称极",
+                "把单极与多极只看成数量差、忽视主导格局差异"
+              ],
               "source": {
                 "book": "X1",
                 "printed": [
@@ -706,7 +968,15 @@
                 "files": [
                   "032.jpg"
                 ]
-              }
+              },
+              "teaching_role": "主干",
+              "exam_hot": false,
+              "prereq": [
+                "X1U3S1P1"
+              ],
+              "contrast": [
+                "X1U3S1P1"
+              ]
             },
             {
               "id": "X1U3S1P3",
@@ -723,7 +993,10 @@
                 "南南合作",
                 "南北合作"
               ],
-              "error_types": [],
+              "error_types": [
+                "只谈美国超级大国、否认新兴力量与发展中国家作用",
+                "把南南合作与南北合作混为一谈"
+              ],
               "source": {
                 "book": "X1",
                 "printed": [
@@ -734,11 +1007,16 @@
                   "033.jpg",
                   "034.jpg"
                 ]
-              }
+              },
+              "teaching_role": "延伸",
+              "exam_hot": false,
+              "prereq": [
+                "X1U3S1P2"
+              ]
             },
             {
               "id": "X1U3S1P4",
-              "name": "中国推动世界和平与发展",
+              "name": "中国是推动世界和平与发展的重要力量",
               "confidence": "high",
               "topic": "世界主要力量",
               "summary": "中国坚定走中国特色社会主义道路，综合国力不断增强，提出共建“一带一路”倡议，发起创办亚洲基础设施投资银行，倡导构建人类命运共同体，国际影响力、感召力、塑造力进一步提高。",
@@ -748,7 +1026,10 @@
                 "人类命运共同体",
                 "综合国力"
               ],
-              "error_types": [],
+              "error_types": [
+                "把中国作用说成输出制度或谋求霸权",
+                "否认综合国力提升与国际贡献的联系"
+              ],
               "source": {
                 "book": "X1",
                 "printed": [
@@ -757,7 +1038,12 @@
                 "files": [
                   "034.jpg"
                 ]
-              }
+              },
+              "teaching_role": "主干",
+              "exam_hot": false,
+              "prereq": [
+                "X1U3S1P3"
+              ]
             }
           ]
         },
@@ -768,7 +1054,7 @@
           "points": [
             {
               "id": "X1U3S2P1",
-              "name": "国际关系的内容与基本形式",
+              "name": "国际关系的内容与竞争合作冲突",
               "confidence": "high",
               "topic": "认识国际关系",
               "summary": "国际关系是国家之间、国际组织之间以及国家与国际组织之间的关系，最主要的是国家与国家之间的关系。内容包括政治、经济、文化、军事等，基本形式是竞争、合作与冲突。",
@@ -778,7 +1064,10 @@
                 "合作",
                 "冲突"
               ],
-              "error_types": [],
+              "error_types": [
+                "把国际关系基本形式只说成冲突",
+                "把国际关系窄化为只有国家与国家"
+              ],
               "source": {
                 "book": "X1",
                 "printed": [
@@ -789,7 +1078,12 @@
                   "035.jpg",
                   "036.jpg"
                 ]
-              }
+              },
+              "teaching_role": "主干",
+              "exam_hot": false,
+              "prereq": [
+                "X1U2S1P1"
+              ]
             },
             {
               "id": "X1U3S2P2",
@@ -803,7 +1097,10 @@
                 "国际竞争",
                 "条约"
               ],
-              "error_types": [],
+              "error_types": [
+                "把国际竞争实质说成军事竞赛而非综合国力较量",
+                "否认国际法对国家交往的规范意义"
+              ],
               "source": {
                 "book": "X1",
                 "printed": [
@@ -812,7 +1109,12 @@
                 "files": [
                   "036.jpg"
                 ]
-              }
+              },
+              "teaching_role": "主干",
+              "exam_hot": false,
+              "prereq": [
+                "X1U3S2P1"
+              ]
             },
             {
               "id": "X1U3S2P3",
@@ -826,7 +1128,10 @@
                 "决定性因素",
                 "共同利益"
               ],
-              "error_types": [],
+              "error_types": [
+                "把国家利益理解成全民抽象利益、否认统治阶级属性",
+                "把共同利益说成永远一致、否认利益对立会引发冲突"
+              ],
               "source": {
                 "book": "X1",
                 "printed": [
@@ -835,7 +1140,12 @@
                 "files": [
                   "037.jpg"
                 ]
-              }
+              },
+              "teaching_role": "主干",
+              "exam_hot": true,
+              "prereq": [
+                "X1U3S2P1"
+              ]
             },
             {
               "id": "X1U3S2P4",
@@ -850,7 +1160,10 @@
                 "文化软实力",
                 "干涉内政"
               ],
-              "error_types": [],
+              "error_types": [
+                "维护本国利益就可以侵犯别国主权干涉内政",
+                "把硬实力与文化软实力割裂对立"
+              ],
               "source": {
                 "book": "X1",
                 "printed": [
@@ -859,7 +1172,15 @@
                 "files": [
                   "038.jpg"
                 ]
-              }
+              },
+              "teaching_role": "主干",
+              "exam_hot": false,
+              "prereq": [
+                "X1U3S2P3"
+              ],
+              "contrast": [
+                "X1U4S2P1"
+              ]
             }
           ]
         }
@@ -887,7 +1208,10 @@
                 "可持续发展",
                 "发展中国家"
               ],
-              "error_types": [],
+              "error_types": [
+                "把和平与发展说成已经彻底解决的问题",
+                "把发展只理解成发达国家增长、忽视发展中国家与可持续"
+              ],
               "source": {
                 "book": "X1",
                 "printed": [
@@ -898,7 +1222,12 @@
                   "039.jpg",
                   "040.jpg"
                 ]
-              }
+              },
+              "teaching_role": "主干",
+              "exam_hot": true,
+              "prereq": [
+                "X1U3S2P3"
+              ]
             },
             {
               "id": "X1U4S1P2",
@@ -911,7 +1240,10 @@
                 "基础",
                 "总钥匙"
               ],
-              "error_types": [],
+              "error_types": [
+                "把和平与发展的前提基础关系说反",
+                "以为有发展就可以不要和平"
+              ],
               "source": {
                 "book": "X1",
                 "printed": [
@@ -920,7 +1252,12 @@
                 "files": [
                   "040.jpg"
                 ]
-              }
+              },
+              "teaching_role": "主干",
+              "exam_hot": false,
+              "prereq": [
+                "X1U4S1P1"
+              ]
             },
             {
               "id": "X1U4S1P3",
@@ -933,7 +1270,10 @@
                 "共赢",
                 "零和游戏"
               ],
-              "error_types": [],
+              "error_types": [
+                "把共赢理解成零和博弈下的妥协话术",
+                "把合作共赢与和平发展主题割裂"
+              ],
               "source": {
                 "book": "X1",
                 "printed": [
@@ -944,7 +1284,15 @@
                   "041.jpg",
                   "042.jpg"
                 ]
-              }
+              },
+              "teaching_role": "主干",
+              "exam_hot": true,
+              "prereq": [
+                "X1U4S1P2"
+              ],
+              "contrast": [
+                "X1U4S2P1"
+              ]
             },
             {
               "id": "X1U4S1P4",
@@ -958,7 +1306,10 @@
                 "发展优先",
                 "普惠包容"
               ],
-              "error_types": [],
+              "error_types": [
+                "把全球发展倡议说成取代联合国2030议程",
+                "只记口号不记发展优先、普惠包容等主张"
+              ],
               "source": {
                 "book": "X1",
                 "printed": [
@@ -967,7 +1318,12 @@
                 "files": [
                   "042.jpg"
                 ]
-              }
+              },
+              "teaching_role": "延伸",
+              "exam_hot": false,
+              "prereq": [
+                "X1U4S1P3"
+              ]
             }
           ]
         },
@@ -990,7 +1346,10 @@
                 "安全赤字",
                 "治理赤字"
               ],
-              "error_types": [],
+              "error_types": [
+                "把霸权主义强权政治说成已经消失",
+                "四大赤字与霸权上升无关、只怪发展中国家"
+              ],
               "source": {
                 "book": "X1",
                 "printed": [
@@ -1001,7 +1360,16 @@
                   "043.jpg",
                   "044.jpg"
                 ]
-              }
+              },
+              "teaching_role": "主干",
+              "exam_hot": true,
+              "prereq": [
+                "X1U4S1P1"
+              ],
+              "contrast": [
+                "X1U4S1P3",
+                "X1U3S2P4"
+              ]
             },
             {
               "id": "X1U4S2P2",
@@ -1015,7 +1383,10 @@
                 "冷战思维",
                 "传统安全"
               ],
-              "error_types": [],
+              "error_types": [
+                "只谈非传统安全、否认霸权等传统安全威胁仍在",
+                "把传统安全与非传统安全完全割裂"
+              ],
               "source": {
                 "book": "X1",
                 "printed": [
@@ -1024,7 +1395,12 @@
                 "files": [
                   "044.jpg"
                 ]
-              }
+              },
+              "teaching_role": "主干",
+              "exam_hot": false,
+              "prereq": [
+                "X1U4S2P1"
+              ]
             },
             {
               "id": "X1U4S2P3",
@@ -1038,7 +1414,10 @@
                 "公平正义",
                 "主权平等"
               ],
-              "error_types": [],
+              "error_types": [
+                "把国际秩序说成永恒不变",
+                "把国际关系民主化理解成弱肉强食合理化"
+              ],
               "source": {
                 "book": "X1",
                 "printed": [
@@ -1049,11 +1428,17 @@
                   "045.jpg",
                   "046.jpg"
                 ]
-              }
+              },
+              "teaching_role": "主干",
+              "exam_hot": false,
+              "prereq": [
+                "X1U4S2P1",
+                "X1U2S1P2"
+              ]
             },
             {
               "id": "X1U4S2P4",
-              "name": "中国是国际秩序的参与者、维护者和改革者",
+              "name": "中国是国际秩序的参与者维护者改革者",
               "confidence": "high",
               "topic": "推动国际秩序朝着更加公正合理的方向发展",
               "summary": "中国主张共同维护以联合国为核心的国际体系、以国际法为基础的国际秩序、以《联合国宪章》宗旨和原则为基础的国际关系基本准则，弘扬和平、发展、公平、正义、民主、自由的全人类共同价值，推动构建相互尊重、公平正义、合作共赢的新型国际关系。",
@@ -1065,7 +1450,10 @@
                 "新型国际关系",
                 "全球南方"
               ],
-              "error_types": [],
+              "error_types": [
+                "把中国定位成国际秩序的颠覆者而非改革者",
+                "把维护联合国核心体系与改革完善对立起来"
+              ],
               "source": {
                 "book": "X1",
                 "printed": [
@@ -1074,7 +1462,12 @@
                 "files": [
                   "046.jpg"
                 ]
-              }
+              },
+              "teaching_role": "主干",
+              "exam_hot": false,
+              "prereq": [
+                "X1U4S2P3"
+              ]
             }
           ]
         }
@@ -1102,7 +1495,10 @@
                 "国家性质",
                 "国家利益"
               ],
-              "error_types": [],
+              "error_types": [
+                "把独立自主说成闭关锁国",
+                "否认外交政策由国家性质和国家利益决定"
+              ],
               "source": {
                 "book": "X1",
                 "printed": [
@@ -1113,11 +1509,17 @@
                   "047.jpg",
                   "048.jpg"
                 ]
-              }
+              },
+              "teaching_role": "主干",
+              "exam_hot": false,
+              "prereq": [
+                "X1U1S1P2",
+                "X1U3S2P3"
+              ]
             },
             {
               "id": "X1U5S1P2",
-              "name": "宗旨、基本目标与和平共处五项原则",
+              "name": "外交宗旨、基本目标与和平共处五项原则",
               "confidence": "high",
               "topic": "独立自主的和平外交政策",
               "summary": "维护世界和平、促进共同发展是我国外交政策的宗旨。维护我国的主权、安全和发展利益，促进世界和平与发展，是基本目标。和平共处五项原则是对外关系的基本准则，包括互相尊重主权和领土完整、互不侵犯、互不干涉内政、平等互利、和平共处。万隆会议十项原则是对它的引申和发展。",
@@ -1127,7 +1529,10 @@
                 "和平共处五项原则",
                 "万隆精神"
               ],
-              "error_types": [],
+              "error_types": [
+                "宗旨、基本目标、基本准则三者张冠李戴",
+                "和平共处五项原则漏记或不干涉内政等要点"
+              ],
               "source": {
                 "book": "X1",
                 "printed": [
@@ -1138,7 +1543,15 @@
                   "048.jpg",
                   "049.jpg"
                 ]
-              }
+              },
+              "teaching_role": "主干",
+              "exam_hot": true,
+              "prereq": [
+                "X1U5S1P1"
+              ],
+              "contrast": [
+                "X1U4S2P1"
+              ]
             },
             {
               "id": "X1U5S1P3",
@@ -1153,7 +1566,10 @@
                 "十个坚持",
                 "外交大权在党中央"
               ],
-              "error_types": [],
+              "error_types": [
+                "把人类命运共同体说成外交思想的细枝末节而非核心理念",
+                "否认外交大权在党中央"
+              ],
               "source": {
                 "book": "X1",
                 "printed": [
@@ -1166,7 +1582,12 @@
                   "050.jpg",
                   "051.jpg"
                 ]
-              }
+              },
+              "teaching_role": "主干",
+              "exam_hot": true,
+              "prereq": [
+                "X1U5S1P2"
+              ]
             },
             {
               "id": "X1U5S1P4",
@@ -1181,7 +1602,10 @@
                 "真实亲诚",
                 "正确义利观"
               ],
-              "error_types": [],
+              "error_types": [
+                "把亲诚惠容只用于非洲、真实亲诚只用于周边（对象记混）",
+                "正确义利观看成只要义不要利或只要利"
+              ],
               "source": {
                 "book": "X1",
                 "printed": [
@@ -1190,7 +1614,12 @@
                 "files": [
                   "050.jpg"
                 ]
-              }
+              },
+              "teaching_role": "主干",
+              "exam_hot": true,
+              "prereq": [
+                "X1U5S1P3"
+              ]
             }
           ]
         },
@@ -1213,7 +1642,10 @@
                 "开放包容",
                 "清洁美丽"
               ],
-              "error_types": [],
+              "error_types": [
+                "五个世界目标漏记或与路径混淆",
+                "把人类命运共同体理解成结盟对抗集团"
+              ],
               "source": {
                 "book": "X1",
                 "printed": [
@@ -1222,11 +1654,16 @@
                 "files": [
                   "052.jpg"
                 ]
-              }
+              },
+              "teaching_role": "主干",
+              "exam_hot": true,
+              "prereq": [
+                "X1U5S1P3"
+              ]
             },
             {
               "id": "X1U5S2P2",
-              "name": "政治、安全、经济、文化、生态五条路径",
+              "name": "构建人类命运共同体的五条路径",
               "confidence": "high",
               "topic": "人类命运共同体的内涵",
               "summary": "政治上要对话而不对抗、结伴而不结盟；安全上要以对话解决争端、以协商化解分歧，反对一切形式的恐怖主义；经济上要促进贸易和投资自由化便利化；文化上要以文明交流超越文明隔阂、文明互鉴超越文明冲突、文明共存超越文明优越；生态上要合作应对气候变化。",
@@ -1236,7 +1673,10 @@
                 "文明交流",
                 "贸易和投资自由化便利化"
               ],
-              "error_types": [],
+              "error_types": [
+                "政治上结盟对抗仍称结伴",
+                "文明上搞优劣等级仍称互鉴"
+              ],
               "source": {
                 "book": "X1",
                 "printed": [
@@ -1245,7 +1685,12 @@
                 "files": [
                   "053.jpg"
                 ]
-              }
+              },
+              "teaching_role": "主干",
+              "exam_hot": false,
+              "prereq": [
+                "X1U5S2P1"
+              ]
             },
             {
               "id": "X1U5S2P3",
@@ -1259,7 +1704,10 @@
                 "亚洲安全观",
                 "公共外交"
               ],
-              "error_types": [],
+              "error_types": [
+                "把共建“一带一路”说成地缘控制工具",
+                "把亚洲安全观理解成军事同盟安全观"
+              ],
               "source": {
                 "book": "X1",
                 "printed": [
@@ -1270,7 +1718,12 @@
                   "054.jpg",
                   "055.jpg"
                 ]
-              }
+              },
+              "teaching_role": "延伸",
+              "exam_hot": false,
+              "prereq": [
+                "X1U5S2P2"
+              ]
             }
           ]
         }
@@ -1288,7 +1741,7 @@
           "points": [
             {
               "id": "X1U6S1P1",
-              "name": "生产、贸易和金融全球化",
+              "name": "生产全球化、贸易全球化与金融全球化",
               "confidence": "high",
               "topic": "经济全球化的主要表现",
               "summary": "经济全球化是商品、服务以及技术、资金、劳务等要素，通过国际贸易和国际金融在全球迅速流动、广泛配置，使世界经济高度融合。它主要表现为生产全球化、贸易全球化和金融全球化。",
@@ -1298,7 +1751,10 @@
                 "贸易全球化",
                 "金融全球化"
               ],
-              "error_types": [],
+              "error_types": [
+                "经济全球化三种表现只记其一",
+                "把经济全球化说成纯主观政策选择、否认客观趋势"
+              ],
               "source": {
                 "book": "X1",
                 "printed": [
@@ -1309,7 +1765,12 @@
                   "063.jpg",
                   "064.jpg"
                 ]
-              }
+              },
+              "teaching_role": "主干",
+              "exam_hot": true,
+              "prereq": [
+                "X1U3S1P1"
+              ]
             },
             {
               "id": "X1U6S1P2",
@@ -1325,7 +1786,10 @@
                 "转口贸易",
                 "过境贸易"
               ],
-              "error_types": [],
+              "error_types": [
+                "把生产全球化理解成各国重复生产同一产品而无分工",
+                "贸易类型（出口进口转口过境）记混"
+              ],
               "source": {
                 "book": "X1",
                 "printed": [
@@ -1336,11 +1800,16 @@
                   "065.jpg",
                   "066.jpg"
                 ]
-              }
+              },
+              "teaching_role": "延伸",
+              "exam_hot": false,
+              "prereq": [
+                "X1U6S1P1"
+              ]
             },
             {
               "id": "X1U6S1P3",
-              "name": "生产力、利益追求与市场经济",
+              "name": "经济全球化的生产力动因与市场经济基础",
               "confidence": "high",
               "topic": "影响经济全球化的主要因素",
               "summary": "经济全球化是社会生产力发展的客观要求和科技进步的必然结果，不依人的意志为转移。它加速发展的根本动因，是各国对本国、本民族利益的追求。市场经济体制奠定了体制基础，市场竞争把世界经济联结成统一的世界市场。",
@@ -1351,7 +1820,10 @@
                 "市场经济体制",
                 "世界市场"
               ],
-              "error_types": [],
+              "error_types": [
+                "把根本动因说成少数国家恩赐而非各国利益追求",
+                "否认市场经济体制的基础作用"
+              ],
               "source": {
                 "book": "X1",
                 "printed": [
@@ -1362,7 +1834,12 @@
                   "067.jpg",
                   "068.jpg"
                 ]
-              }
+              },
+              "teaching_role": "主干",
+              "exam_hot": false,
+              "prereq": [
+                "X1U6S1P1"
+              ]
             },
             {
               "id": "X1U6S1P4",
@@ -1376,7 +1853,10 @@
                 "母国",
                 "东道国"
               ],
-              "error_types": [],
+              "error_types": [
+                "把跨国公司说成经济全球化的唯一力量",
+                "否认跨国公司集中决策与实体分享资源的特征"
+              ],
               "source": {
                 "book": "X1",
                 "printed": [
@@ -1387,7 +1867,12 @@
                   "068.jpg",
                   "069.jpg"
                 ]
-              }
+              },
+              "teaching_role": "主干",
+              "exam_hot": false,
+              "prereq": [
+                "X1U6S1P1"
+              ]
             },
             {
               "id": "X1U6S1P5",
@@ -1401,7 +1886,10 @@
                 "行业垄断",
                 "落后产能"
               ],
-              "error_types": [],
+              "error_types": [
+                "只谈跨国公司积极作用、否认垄断与污染转移等负面",
+                "把负面影响说成无法通过政策约束"
+              ],
               "source": {
                 "book": "X1",
                 "printed": [
@@ -1410,7 +1898,15 @@
                 "files": [
                   "069.jpg"
                 ]
-              }
+              },
+              "teaching_role": "延伸",
+              "exam_hot": false,
+              "prereq": [
+                "X1U6S1P4"
+              ],
+              "contrast": [
+                "X1U6S1P4"
+              ]
             }
           ]
         },
@@ -1421,7 +1917,7 @@
           "points": [
             {
               "id": "X1U6S2P1",
-              "name": "两个市场、两种资源",
+              "name": "经济全球化的机遇：两个市场两种资源",
               "confidence": "high",
               "topic": "经济全球化的机遇与挑战",
               "summary": "经济全球化符合经济规律和各方利益，推动世界范围内资源配置效率提高、科技进步、产业转移与结构升级。发展中国家参与其中，有利于利用国际国内两个市场、两种资源。",
@@ -1431,7 +1927,10 @@
                 "资源配置",
                 "产业转移"
               ],
-              "error_types": [],
+              "error_types": [
+                "只看到机遇否认挑战，或把机遇说成自动均等分享",
+                "把两个市场两种资源理解成只要国际不要国内"
+              ],
               "source": {
                 "book": "X1",
                 "printed": [
@@ -1442,7 +1941,15 @@
                   "069.jpg",
                   "070.jpg"
                 ]
-              }
+              },
+              "teaching_role": "主干",
+              "exam_hot": true,
+              "prereq": [
+                "X1U6S1P1"
+              ],
+              "contrast": [
+                "X1U6S2P2"
+              ]
             },
             {
               "id": "X1U6S2P2",
@@ -1457,7 +1964,10 @@
                 "经济危机",
                 "金融危机"
               ],
-              "error_types": [],
+              "error_types": [
+                "否认发展不平衡与全球风险传导",
+                "把发展中国家锁定低端说成不可改变的宿命而放弃作为"
+              ],
               "source": {
                 "book": "X1",
                 "printed": [
@@ -1466,11 +1976,19 @@
                 "files": [
                   "071.jpg"
                 ]
-              }
+              },
+              "teaching_role": "主干",
+              "exam_hot": true,
+              "prereq": [
+                "X1U6S1P1"
+              ],
+              "contrast": [
+                "X1U6S2P1"
+              ]
             },
             {
               "id": "X1U6S2P3",
-              "name": "开放、包容、普惠、平衡、共赢",
+              "name": "推动经济全球化开放包容普惠平衡共赢",
               "confidence": "high",
               "topic": "让经济全球化更有活力",
               "summary": "要推动经济全球化朝着更加开放、包容、普惠、平衡、共赢的方向发展，建设创新型、开放型、联动型、包容型世界经济，让经济全球化的好处惠及各国、各阶层。",
@@ -1485,7 +2003,10 @@
                 "联动型世界经济",
                 "包容型世界经济"
               ],
-              "error_types": [],
+              "error_types": [
+                "把开放包容普惠平衡共赢当成空洞口号与行动无关",
+                "建设四型世界经济只记名称不对应问题"
+              ],
               "source": {
                 "book": "X1",
                 "printed": [
@@ -1496,7 +2017,13 @@
                   "072.jpg",
                   "073.jpg"
                 ]
-              }
+              },
+              "teaching_role": "主干",
+              "exam_hot": false,
+              "prereq": [
+                "X1U6S2P1",
+                "X1U6S2P2"
+              ]
             },
             {
               "id": "X1U6S2P4",
@@ -1512,7 +2039,10 @@
                 "机会平等",
                 "规则平等"
               ],
-              "error_types": [],
+              "error_types": [
+                "完善全球治理等于推翻现有机制另起炉灶",
+                "否认增加新兴市场国家和发展中国家代表性的必要"
+              ],
               "source": {
                 "book": "X1",
                 "printed": [
@@ -1521,7 +2051,15 @@
                 "files": [
                   "073.jpg"
                 ]
-              }
+              },
+              "teaching_role": "主干",
+              "exam_hot": true,
+              "prereq": [
+                "X1U6S2P3"
+              ],
+              "contrast": [
+                "X1U4S2P3"
+              ]
             }
           ]
         }
@@ -1550,7 +2088,10 @@
                 "国际货币基金组织",
                 "经济联合国"
               ],
-              "error_types": [],
+              "error_types": [
+                "把三大国际经济组织职能完全混同",
+                "否认入世标志对外开放进入新阶段"
+              ],
               "source": {
                 "book": "X1",
                 "printed": [
@@ -1561,7 +2102,12 @@
                   "074.jpg",
                   "075.jpg"
                 ]
-              }
+              },
+              "teaching_role": "主干",
+              "exam_hot": false,
+              "prereq": [
+                "X1U6S2P1"
+              ]
             },
             {
               "id": "X1U7S1P2",
@@ -1577,7 +2123,10 @@
                 "负面清单",
                 "营商环境"
               ],
-              "error_types": [],
+              "error_types": [
+                "把制度型开放理解成只要商品进出、不要规则标准对接",
+                "建设贸易强国与缩减负面清单对立起来"
+              ],
               "source": {
                 "book": "X1",
                 "printed": [
@@ -1588,11 +2137,16 @@
                   "075.jpg",
                   "076.jpg"
                 ]
-              }
+              },
+              "teaching_role": "主干",
+              "exam_hot": true,
+              "prereq": [
+                "X1U7S1P1"
+              ]
             },
             {
               "id": "X1U7S1P3",
-              "name": "独立自主、自力更生",
+              "name": "对外开放必须坚持独立自主自力更生",
               "confidence": "high",
               "topic": "对外开放与自力更生",
               "summary": "对外开放必须始终坚持独立自主、自力更生，把国家和民族发展放在自己力量的基点上，实现关键核心技术自主可控。坚持自力更生不是闭关自守，也不是盲目排外。中国的对外开放不会停滞，更不会走回头路。",
@@ -1602,7 +2156,10 @@
                 "关键核心技术",
                 "自主可控"
               ],
-              "error_types": [],
+              "error_types": [
+                "把自力更生理解成闭关自守或盲目排外",
+                "对外开放与核心技术自主可控对立"
+              ],
               "source": {
                 "book": "X1",
                 "printed": [
@@ -1613,7 +2170,15 @@
                   "077.jpg",
                   "078.jpg"
                 ]
-              }
+              },
+              "teaching_role": "主干",
+              "exam_hot": false,
+              "prereq": [
+                "X1U7S1P2"
+              ],
+              "contrast": [
+                "X1U5S1P1"
+              ]
             }
           ]
         },
@@ -1634,7 +2199,10 @@
                 "减贫",
                 "互利共赢"
               ],
-              "error_types": [],
+              "error_types": [
+                "只谈中国受益否认贡献，或只谈贡献否认互利",
+                "把减贫贡献与市场机会提供割裂"
+              ],
               "source": {
                 "book": "X1",
                 "printed": [
@@ -1645,7 +2213,12 @@
                   "078.jpg",
                   "079.jpg"
                 ]
-              }
+              },
+              "teaching_role": "主干",
+              "exam_hot": true,
+              "prereq": [
+                "X1U7S1P2"
+              ]
             },
             {
               "id": "X1U7S2P2",
@@ -1659,7 +2232,10 @@
                 "贸易保护主义",
                 "多边贸易"
               ],
-              "error_types": [],
+              "error_types": [
+                "把真正的多边主义等同于单边保护主义话术",
+                "多边贸易与双边贸易概念混淆"
+              ],
               "source": {
                 "book": "X1",
                 "printed": [
@@ -1670,7 +2246,15 @@
                   "080.jpg",
                   "081.jpg"
                 ]
-              }
+              },
+              "teaching_role": "主干",
+              "exam_hot": false,
+              "prereq": [
+                "X1U7S2P1"
+              ],
+              "contrast": [
+                "X1U4S2P1"
+              ]
             },
             {
               "id": "X1U7S2P3",
@@ -1683,7 +2267,10 @@
                 "中国国际进口博览会",
                 "开放型世界经济"
               ],
-              "error_types": [],
+              "error_types": [
+                "把“一带一路”说成地缘扩张",
+                "把进博会说成只出口不进口的展示"
+              ],
               "source": {
                 "book": "X1",
                 "printed": [
@@ -1694,7 +2281,13 @@
                   "080.jpg",
                   "081.jpg"
                 ]
-              }
+              },
+              "teaching_role": "主干",
+              "exam_hot": true,
+              "prereq": [
+                "X1U7S2P1",
+                "X1U5S2P3"
+              ]
             }
           ]
         }
@@ -1725,7 +2318,10 @@
                 "一般性",
                 "专门性"
               ],
-              "error_types": [],
+              "error_types": [
+                "政府间与非政府间、世界性与区域性分类记混",
+                "把国际组织说成可取代主权国家的基石地位"
+              ],
               "source": {
                 "book": "X1",
                 "printed": [
@@ -1736,11 +2332,16 @@
                   "089.jpg",
                   "090.jpg"
                 ]
-              }
+              },
+              "teaching_role": "主干",
+              "exam_hot": false,
+              "prereq": [
+                "X1U2S1P1"
+              ]
             },
             {
               "id": "X1U8S1P2",
-              "name": "大会、执行机构和秘书处",
+              "name": "国际组织的大会、执行机构与秘书处",
               "confidence": "high",
               "topic": "国际组织的分类与机构",
               "summary": "全体成员参加的大会是议事和决策机构，休会期间由部分成员组成执行机构，秘书处处理日常事务，有的还设司法机构。国际组织有特定宗旨，代表各成员的共同利益，具有国际性、组织性和一定的自主性。",
@@ -1751,7 +2352,10 @@
                 "司法机构",
                 "宗旨"
               ],
-              "error_types": [],
+              "error_types": [
+                "把大会、执行机构、秘书处职能张冠李戴",
+                "否认国际组织具有一定自主性"
+              ],
               "source": {
                 "book": "X1",
                 "printed": [
@@ -1762,11 +2366,16 @@
                   "090.jpg",
                   "091.jpg"
                 ]
-              }
+              },
+              "teaching_role": "延伸",
+              "exam_hot": false,
+              "prereq": [
+                "X1U8S1P1"
+              ]
             },
             {
               "id": "X1U8S1P3",
-              "name": "作用与被大国控制的局限",
+              "name": "国际组织的作用与可能被大国控制的局限",
               "confidence": "high",
               "topic": "国际组织的产生及作用",
               "summary": "国际组织是国际关系发展到一定阶段的产物，适应当代世界多极化和经济全球化的需要。它促进政治、经济、文化领域的交流与合作，调停国际冲突和经济纠纷。个别大国也可能力图控制国际组织，使之成为推行霸权主义和强权政治的工具。",
@@ -1776,7 +2385,10 @@
                 "强权政治",
                 "局限性"
               ],
-              "error_types": [],
+              "error_types": [
+                "只谈国际组织积极作用、否认可能被大国操控的局限",
+                "把局限说成应彻底取消国际组织"
+              ],
               "source": {
                 "book": "X1",
                 "printed": [
@@ -1787,7 +2399,15 @@
                   "091.jpg",
                   "092.jpg"
                 ]
-              }
+              },
+              "teaching_role": "主干",
+              "exam_hot": false,
+              "prereq": [
+                "X1U8S1P1"
+              ],
+              "contrast": [
+                "X1U4S2P1"
+              ]
             }
           ]
         },
@@ -1798,7 +2418,7 @@
           "points": [
             {
               "id": "X1U8S2P1",
-              "name": "最具普遍性、代表性和权威性",
+              "name": "联合国最具普遍性代表性和权威性",
               "confidence": "high",
               "topic": "《联合国宪章》倡导的国际关系基本原则",
               "summary": "联合国是当今世界最具普遍性、代表性和权威性的政府间国际组织，是世界人民反法西斯斗争胜利的产物。其宗旨是维持国际和平及安全，发展以尊重人民平等权利及自决原则为根据的友好关系，促成国际合作，并构成协调各国行动的中心。",
@@ -1810,7 +2430,10 @@
                 "代表性",
                 "权威性"
               ],
-              "error_types": [],
+              "error_types": [
+                "把联合国宗旨记成个别大国意志",
+                "否认联合国的普遍性代表性权威性定位"
+              ],
               "source": {
                 "book": "X1",
                 "printed": [
@@ -1819,7 +2442,12 @@
                 "files": [
                   "093.jpg"
                 ]
-              }
+              },
+              "teaching_role": "主干",
+              "exam_hot": false,
+              "prereq": [
+                "X1U8S1P1"
+              ]
             },
             {
               "id": "X1U8S2P2",
@@ -1833,7 +2461,10 @@
                 "不使用武力",
                 "不干涉内政"
               ],
-              "error_types": [],
+              "error_types": [
+                "把不干涉内政理解成对侵略行径也不能采取强制行动",
+                "主权平等与宪章义务对立"
+              ],
               "source": {
                 "book": "X1",
                 "printed": [
@@ -1842,7 +2473,13 @@
                 "files": [
                   "094.jpg"
                 ]
-              }
+              },
+              "teaching_role": "主干",
+              "exam_hot": false,
+              "prereq": [
+                "X1U8S2P1",
+                "X1U2S1P2"
+              ]
             },
             {
               "id": "X1U8S2P3",
@@ -1860,7 +2497,10 @@
                 "否决权",
                 "大国一致"
               ],
-              "error_types": [],
+              "error_types": [
+                "把否决权理解成程序问题也可一票否决的任意解释",
+                "六个主要机构漏记或区位记错"
+              ],
               "source": {
                 "book": "X1",
                 "printed": [
@@ -1871,7 +2511,12 @@
                   "094.jpg",
                   "095.jpg"
                 ]
-              }
+              },
+              "teaching_role": "延伸",
+              "exam_hot": false,
+              "prereq": [
+                "X1U8S2P1"
+              ]
             },
             {
               "id": "X1U8S2P4",
@@ -1887,7 +2532,10 @@
                 "安理会改革",
                 "多边主义"
               ],
-              "error_types": [],
+              "error_types": [
+                "主张削弱联合国作用",
+                "改革可以不经广泛协商、核心不是安理会改革问题却喧宾夺主"
+              ],
               "source": {
                 "book": "X1",
                 "printed": [
@@ -1900,7 +2548,12 @@
                   "097.jpg",
                   "098.jpg"
                 ]
-              }
+              },
+              "teaching_role": "主干",
+              "exam_hot": false,
+              "prereq": [
+                "X1U8S2P3"
+              ]
             }
           ]
         },
@@ -1923,7 +2576,10 @@
                 "超国家",
                 "全面战略伙伴关系"
               ],
-              "error_types": [],
+              "error_types": [
+                "把欧盟说成普通政府间组织、否认超国家性与主权让渡",
+                "把欧盟一体化历程关键节点记乱"
+              ],
               "source": {
                 "book": "X1",
                 "printed": [
@@ -1936,7 +2592,15 @@
                   "100.jpg",
                   "101.jpg"
                 ]
-              }
+              },
+              "teaching_role": "主干",
+              "exam_hot": false,
+              "prereq": [
+                "X1U8S1P1"
+              ],
+              "contrast": [
+                "X1U2S2P3"
+              ]
             },
             {
               "id": "X1U8S3P2",
@@ -1950,7 +2614,10 @@
                 "协商一致",
                 "自主自愿"
               ],
-              "error_types": [],
+              "error_types": [
+                "把亚太经合组织方式理解成强制约束的同盟机制",
+                "否认灵活性渐进性开放性等原则"
+              ],
               "source": {
                 "book": "X1",
                 "printed": [
@@ -1961,7 +2628,12 @@
                   "101.jpg",
                   "102.jpg"
                 ]
-              }
+              },
+              "teaching_role": "延伸",
+              "exam_hot": false,
+              "prereq": [
+                "X1U8S1P1"
+              ]
             },
             {
               "id": "X1U8S3P3",
@@ -1976,7 +2648,10 @@
                 "互不干涉内政",
                 "东帝汶"
               ],
-              "error_types": [],
+              "error_types": [
+                "把东盟互不干涉说成可以干涉成员国内部事务",
+                "中国—东盟关系定位记错"
+              ],
               "source": {
                 "book": "X1",
                 "printed": [
@@ -1987,7 +2662,12 @@
                   "103.jpg",
                   "104.jpg"
                 ]
-              }
+              },
+              "teaching_role": "延伸",
+              "exam_hot": false,
+              "prereq": [
+                "X1U8S1P1"
+              ]
             },
             {
               "id": "X1U8S3P4",
@@ -2001,7 +2681,10 @@
                 "联合自强",
                 "首脑会议"
               ],
-              "error_types": [],
+              "error_types": [
+                "把非盟与非洲统一组织沿革说反",
+                "否认非盟在涉华核心利益问题上的支持意义"
+              ],
               "source": {
                 "book": "X1",
                 "printed": [
@@ -2012,7 +2695,12 @@
                   "105.jpg",
                   "106.jpg"
                 ]
-              }
+              },
+              "teaching_role": "延伸",
+              "exam_hot": false,
+              "prereq": [
+                "X1U8S1P1"
+              ]
             }
           ]
         }
@@ -2030,7 +2718,7 @@
           "points": [
             {
               "id": "X1U9S1P1",
-              "name": "创始会员国与第2758号决议",
+              "name": "中国是创始会员国与第2758号决议",
               "confidence": "high",
               "topic": "中国与联合国关系的历史演变",
               "summary": "中国是旧金山制宪会议发起国和联合国创始会员国。美国曾长期阻挠中华人民共和国恢复合法席位。1971年10月25日，第26届联合国大会以压倒多数通过第2758号决议，恢复中华人民共和国在联合国的一切合法权利。",
@@ -2039,7 +2727,10 @@
                 "第2758号决议",
                 "合法席位"
               ],
-              "error_types": [],
+              "error_types": [
+                "把恢复合法席位说成“加入”联合国",
+                "否认第2758号决议的决定性意义"
+              ],
               "source": {
                 "book": "X1",
                 "printed": [
@@ -2050,7 +2741,12 @@
                   "107.jpg",
                   "108.jpg"
                 ]
-              }
+              },
+              "teaching_role": "延伸",
+              "exam_hot": false,
+              "prereq": [
+                "X1U8S2P1"
+              ]
             },
             {
               "id": "X1U9S1P2",
@@ -2065,7 +2761,10 @@
                 "多边主义",
                 "第一大出兵国"
               ],
-              "error_types": [],
+              "error_types": [
+                "把中国维和贡献与多边安全主张割裂",
+                "常任理事国职责理解成可以随意使用武力"
+              ],
               "source": {
                 "book": "X1",
                 "printed": [
@@ -2076,7 +2775,13 @@
                   "109.jpg",
                   "110.jpg"
                 ]
-              }
+              },
+              "teaching_role": "主干",
+              "exam_hot": false,
+              "prereq": [
+                "X1U9S1P1",
+                "X1U8S2P3"
+              ]
             },
             {
               "id": "X1U9S1P3",
@@ -2091,7 +2796,10 @@
                 "发言权",
                 "南北对话"
               ],
-              "error_types": [],
+              "error_types": [
+                "改革可以削弱发展中国家代表权",
+                "南北对话与南南合作相互替代而非相互促进"
+              ],
               "source": {
                 "book": "X1",
                 "printed": [
@@ -2102,7 +2810,15 @@
                   "110.jpg",
                   "111.jpg"
                 ]
-              }
+              },
+              "teaching_role": "主干",
+              "exam_hot": false,
+              "prereq": [
+                "X1U9S1P2"
+              ],
+              "contrast": [
+                "X1U6S2P4"
+              ]
             }
           ]
         },
@@ -2123,7 +2839,10 @@
                 "全球经济治理观",
                 "杭州峰会"
               ],
-              "error_types": [],
+              "error_types": [
+                "把二十国集团说成封闭的富国俱乐部",
+                "否认其国际经济合作主要论坛地位"
+              ],
               "source": {
                 "book": "X1",
                 "printed": [
@@ -2134,7 +2853,12 @@
                   "111.jpg",
                   "112.jpg"
                 ]
-              }
+              },
+              "teaching_role": "延伸",
+              "exam_hot": false,
+              "prereq": [
+                "X1U8S1P1"
+              ]
             },
             {
               "id": "X1U9S2P2",
@@ -2149,7 +2873,10 @@
                 "金砖+",
                 "应急储备安排"
               ],
-              "error_types": [],
+              "error_types": [
+                "把金砖当成封闭军事同盟",
+                "金砖精神与“金砖+”理念被否认"
+              ],
               "source": {
                 "book": "X1",
                 "printed": [
@@ -2160,7 +2887,12 @@
                   "112.jpg",
                   "113.jpg"
                 ]
-              }
+              },
+              "teaching_role": "主干",
+              "exam_hot": false,
+              "prereq": [
+                "X1U9S2P1"
+              ]
             },
             {
               "id": "X1U9S2P3",
@@ -2174,7 +2906,10 @@
                 "三股势力",
                 "上海五国"
               ],
-              "error_types": [],
+              "error_types": [
+                "三股势力内容记混",
+                "把上海精神理解成强权规则"
+              ],
               "source": {
                 "book": "X1",
                 "printed": [
@@ -2185,7 +2920,12 @@
                   "114.jpg",
                   "115.jpg"
                 ]
-              }
+              },
+              "teaching_role": "主干",
+              "exam_hot": false,
+              "prereq": [
+                "X1U8S1P1"
+              ]
             },
             {
               "id": "X1U9S2P4",
@@ -2201,7 +2941,10 @@
                 "独立",
                 "问责"
               ],
-              "error_types": [],
+              "error_types": [
+                "把亚投行说成要取代其他多边开发银行",
+                "否认公开透明独立问责等运作原则"
+              ],
               "source": {
                 "book": "X1",
                 "printed": [
@@ -2214,12 +2957,25 @@
                   "116.jpg",
                   "117.jpg"
                 ]
-              }
+              },
+              "teaching_role": "延伸",
+              "exam_hot": false,
+              "prereq": [
+                "X1U6S2P4",
+                "X1U3S1P4"
+              ]
             }
           ]
         }
       ]
     }
   ],
-  "note": "九课二十框按本册原页整理。综合探究不单建考点。第四课课名是世界之问，第六课课名是走进经济全球化。印刷第7页框题之前的代议制表述归第一课第一框。印刷第11页框题之前的总统制、半总统制收束归第一课第二框。印刷第17页框题之前的民主集中制收束归第二课第一框。习近平外交思想的核心要义是相关链接中的栏题，不是目。世界贸易组织的非歧视、最惠国待遇、国民待遇、透明度、自由贸易、公平竞争写在第三单元综合探究，不单建课内考点。"
+  "note": "九课二十框按本册原页整理。综合探究不单建考点。第四课课名是世界之问，第六课课名是走进经济全球化。印刷第7页框题之前的代议制表述归第一课第一框。印刷第11页框题之前的总统制、半总统制收束归第一课第二框。印刷第17页框题之前的民主集中制收束归第二课第一框。习近平外交思想的核心要义是相关链接中的栏题，不是目。世界贸易组织的非歧视、最惠国待遇、国民待遇、透明度、自由贸易、公平竞争写在第三单元综合探究，不单建课内考点。 2026-12-01 教学试点：补全 error_types；teaching_role / exam_hot；prereq/part_of/contrast（国体政体、主权、和平与霸权、全球化机遇挑战等）；打包名改为可命题判断名，原挂题 id 保留；与必修3易混制度点仅在本书内对照。",
+  "schema_extra": {
+    "teaching_role": "主干 | 延伸。主干是定盘星，补弱和讲评优先。",
+    "exam_hot": "题库或关联里近期高频挂靠，不等于一定比主干更重要。",
+    "prereq": "应先掌握的考点 id 列表。",
+    "part_of": "本点从属的上位考点 id 列表。",
+    "contrast": "易混对照考点 id 列表。"
+  }
 }

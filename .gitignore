@@ -18,6 +18,16 @@
 __pycache__/
 *.pyc
 
+# 本机连接串，含数据库密码
+.env
+apps/学期分析/.env
+
+# 学情导入上传的试卷和小分，含学生姓名
+apps/学期分析/data/
+
+# RAG 本地索引（可由 rag/search.py --rebuild-index 重建）
+知识库/rag/bm25_index.pkl
+
 # 二进制：默认排除，但 7zip（paper-point-link skill 解压运行依赖）例外放行
 *.exe
 *.dll

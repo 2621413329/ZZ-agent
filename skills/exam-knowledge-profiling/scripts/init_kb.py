@@ -54,7 +54,7 @@ README = """# 知识库
 改完跑校验：
 
 ```bash
-python3 ~/.workbuddy/skills/exam-knowledge-profiling/scripts/check_kb.py --kb .
+python ../skills/exam-knowledge-profiling/scripts/check_kb.py --kb .
 ```
 
 **务必核对 `confidence: low` 的项**——那是 AI 凭记忆写的，不是照抄教材。核对后改成 `high` 并删掉 `verify`。

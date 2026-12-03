@@ -1,0 +1,525 @@
+{
+  "paper_id": "SJ321948",
+  "title": "2008山东高考文综政治试题及答案",
+  "source": "原卷/2008/2008_山东_答案_321948.rar",
+  "year": "2008",
+  "region": "山东",
+  "curriculum": "旧课标",
+  "status": "reviewed",
+  "questions": [
+    {
+      "no": "15",
+      "locator": "家电购置补贴",
+      "confidence": "low",
+      "links": [
+        {
+          "point_id": "B2U2S1P4",
+          "weight": 1,
+          "role": "主考"
+        }
+      ],
+      "gap": "需求曲线图未抽出。"
+    },
+    {
+      "no": "16",
+      "locator": "进出口总额",
+      "confidence": "mid",
+      "links": [
+        {
+          "point_id": "B2U3S2P9",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B2U3S1P7",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "17",
+      "locator": "政府信息",
+      "confidence": "mid",
+      "links": [
+        {
+          "point_id": "B3U8S2P2",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B3U8S1P2",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "18",
+      "locator": "文化大发展",
+      "confidence": "mid",
+      "links": [
+        {
+          "point_id": "B4U9S1P1",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B3U3S1P1",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "19",
+      "locator": "校园文化",
+      "confidence": "mid",
+      "links": [
+        {
+          "point_id": "B4U7S1P3",
+          "weight": 1,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "20",
+      "locator": "共同心声",
+      "confidence": "mid",
+      "links": [
+        {
+          "point_id": "B4U6S3P1",
+          "weight": 1,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "21",
+      "locator": "奥运志愿者",
+      "confidence": "mid",
+      "links": [
+        {
+          "point_id": "B4U8S1P3",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B4U8S2P1",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "22",
+      "locator": "江姐",
+      "confidence": "mid",
+      "links": [
+        {
+          "point_id": "B4U4S1P3",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B4U2S2P3",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "23",
+      "locator": "地球形状",
+      "confidence": "mid",
+      "links": [
+        {
+          "point_id": "B4U4S2P3",
+          "weight": 1,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "28(1)",
+      "locator": "财政措施",
+      "confidence": "low",
+      "links": [
+        {
+          "point_id": "B2U2S2P1",
+          "weight": 1,
+          "role": "主考"
+        }
+      ],
+      "gap": "图7未抽出。"
+    },
+    {
+      "no": "28(2)",
+      "locator": "传统文化",
+      "confidence": "mid",
+      "links": [
+        {
+          "point_id": "B4U7S2P4",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B4U7S3P1",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "28(3)",
+      "locator": "村民委员会",
+      "confidence": "low",
+      "links": [
+        {
+          "point_id": "B3U6S3P3",
+          "weight": 1,
+          "role": "主考"
+        }
+      ],
+      "gap": "设问后半在乱码中，只据换届材料挂基层自治。"
+    },
+    {
+      "no": "29(1)",
+      "locator": "春节消费",
+      "confidence": "low",
+      "links": [
+        {
+          "point_id": "B2U4S1P1",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B2U2S2P2",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ],
+      "gap": "消费项目图未抽出。"
+    },
+    {
+      "no": "29(2)",
+      "locator": "方法论原则",
+      "confidence": "mid",
+      "links": [
+        {
+          "point_id": "B4U8S3P3",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B4U3S3P7",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "30(1)",
+      "locator": "国际组织",
+      "confidence": "mid",
+      "links": [
+        {
+          "point_id": "X1U8S1P1",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "X1U4S2P3",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "30(2)",
+      "locator": "气候变化",
+      "confidence": "mid",
+      "links": [
+        {
+          "point_id": "X1U4S1P3",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "X1U8S1P3",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "31(1)",
+      "locator": "科技进步",
+      "confidence": "low",
+      "links": [
+        {
+          "point_id": "B4U6S1P2",
+          "weight": 1,
+          "role": "主考"
+        }
+      ],
+      "gap": "统编教材没有科技伦理的独立考点。"
+    },
+    {
+      "no": "31(2)",
+      "locator": "不应禁止",
+      "confidence": "low",
+      "links": [
+        {
+          "point_id": "B4U6S2P1",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B4U1S1P5",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ],
+      "gap": "统编教材没有科技伦理禁区的独立考点。"
+    }
+  ],
+  "source_file": "原卷/2008/2008_山东_答案_321948.rar",
+  "points_fingerprint": "537551d1d9b7eeb09f297508b1508a34575ad41bcc241de1e7abcad837dd7f26",
+  "points": [
+    {
+      "point_id": "B2U2S1P4",
+      "name": "价格、供求、竞争机制",
+      "weight": 1.0,
+      "questions": [
+        "15"
+      ]
+    },
+    {
+      "point_id": "B2U2S2P1",
+      "name": "政府经济职能与宏观调控（市场监管、公共服务、财政政策）",
+      "weight": 1.0,
+      "questions": [
+        "28(1)"
+      ]
+    },
+    {
+      "point_id": "B3U6S3P3",
+      "name": "基层的民主选举、协商、决策、管理、监督",
+      "weight": 1.0,
+      "questions": [
+        "28(3)"
+      ]
+    },
+    {
+      "point_id": "B4U4S2P3",
+      "name": "追求真理是一个过程",
+      "weight": 1.0,
+      "questions": [
+        "23"
+      ]
+    },
+    {
+      "point_id": "B4U6S1P2",
+      "name": "价值观的导向作用",
+      "weight": 1.0,
+      "questions": [
+        "31(1)"
+      ]
+    },
+    {
+      "point_id": "B4U6S3P1",
+      "name": "在劳动和奉献中创造人生价值",
+      "weight": 1.0,
+      "questions": [
+        "20"
+      ]
+    },
+    {
+      "point_id": "B4U7S1P3",
+      "name": "文化的功能",
+      "weight": 1.0,
+      "questions": [
+        "19"
+      ]
+    },
+    {
+      "point_id": "B2U3S2P9",
+      "name": "扩大高水平对外开放",
+      "weight": 0.7,
+      "questions": [
+        "16"
+      ]
+    },
+    {
+      "point_id": "B3U8S2P2",
+      "name": "公开公正、智能高效、廉洁诚信、人民满意",
+      "weight": 0.7,
+      "questions": [
+        "17"
+      ]
+    },
+    {
+      "point_id": "B4U6S2P1",
+      "name": "价值判断和价值选择要遵循客观规律",
+      "weight": 0.7,
+      "questions": [
+        "31(2)"
+      ]
+    },
+    {
+      "point_id": "B4U8S1P3",
+      "name": "文化多样性及其态度",
+      "weight": 0.7,
+      "questions": [
+        "21"
+      ]
+    },
+    {
+      "point_id": "X1U8S1P1",
+      "name": "国际组织的三类划分",
+      "weight": 0.7,
+      "questions": [
+        "30(1)"
+      ]
+    },
+    {
+      "point_id": "B2U2S2P2",
+      "name": "社会主义市场经济体制与党的领导",
+      "weight": 0.5,
+      "questions": [
+        "29(1)"
+      ]
+    },
+    {
+      "point_id": "B2U4S1P1",
+      "name": "居民收入来源（劳动性、财产性、经营性、转移性）",
+      "weight": 0.5,
+      "questions": [
+        "29(1)"
+      ]
+    },
+    {
+      "point_id": "B3U3S1P1",
+      "name": "党的领导地位与领导方式（科学执政、民主执政、依法执政）",
+      "weight": 0.5,
+      "questions": [
+        "18"
+      ]
+    },
+    {
+      "point_id": "B4U2S2P3",
+      "name": "人能够能动地认识和改造世界",
+      "weight": 0.5,
+      "questions": [
+        "22"
+      ]
+    },
+    {
+      "point_id": "B4U3S3P7",
+      "name": "具体问题具体分析",
+      "weight": 0.5,
+      "questions": [
+        "29(2)"
+      ]
+    },
+    {
+      "point_id": "B4U4S1P3",
+      "name": "实践是认识的来源和发展动力",
+      "weight": 0.5,
+      "questions": [
+        "22"
+      ]
+    },
+    {
+      "point_id": "B4U7S2P4",
+      "name": "中华优秀传统文化的当代价值",
+      "weight": 0.5,
+      "questions": [
+        "28(2)"
+      ]
+    },
+    {
+      "point_id": "B4U7S3P1",
+      "name": "创造性转化与创新性发展",
+      "weight": 0.5,
+      "questions": [
+        "28(2)"
+      ]
+    },
+    {
+      "point_id": "B4U8S3P3",
+      "name": "立足国情，交流互鉴",
+      "weight": 0.5,
+      "questions": [
+        "29(2)"
+      ]
+    },
+    {
+      "point_id": "B4U9S1P1",
+      "name": "发展中国特色社会主义文化的含义",
+      "weight": 0.5,
+      "questions": [
+        "18"
+      ]
+    },
+    {
+      "point_id": "X1U4S1P3",
+      "name": "合作与共赢",
+      "weight": 0.5,
+      "questions": [
+        "30(2)"
+      ]
+    },
+    {
+      "point_id": "X1U8S1P3",
+      "name": "作用与被大国控制的局限",
+      "weight": 0.5,
+      "questions": [
+        "30(2)"
+      ]
+    },
+    {
+      "point_id": "B2U3S1P7",
+      "name": "开放发展",
+      "weight": 0.3,
+      "questions": [
+        "16"
+      ]
+    },
+    {
+      "point_id": "B3U8S1P2",
+      "name": "尊重和保障公民权利、规范国家权力",
+      "weight": 0.3,
+      "questions": [
+        "17"
+      ]
+    },
+    {
+      "point_id": "B4U1S1P5",
+      "name": "哲学与具体科学",
+      "weight": 0.3,
+      "questions": [
+        "31(2)"
+      ]
+    },
+    {
+      "point_id": "B4U8S2P1",
+      "name": "文化交流推动文化发展",
+      "weight": 0.3,
+      "questions": [
+        "21"
+      ]
+    },
+    {
+      "point_id": "X1U4S2P3",
+      "name": "推动国际秩序更加公正合理",
+      "weight": 0.3,
+      "questions": [
+        "30(1)"
+      ]
+    }
+  ],
+  "updated": "2026-11-30"
+}

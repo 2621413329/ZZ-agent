@@ -1,0 +1,523 @@
+{
+  "paper_id": "SJ321959",
+  "title": "2010年北京高考文综政治试题及答案",
+  "source": "原卷/2010/2010_北京_答案_321959.rar",
+  "year": "2010",
+  "region": "北京",
+  "curriculum": "旧课标",
+  "status": "reviewed",
+  "questions": [
+    {
+      "no": "24",
+      "locator": "数字出版",
+      "confidence": "mid",
+      "links": [
+        {
+          "point_id": "B4U7S3P1",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B4U9S3P3",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "25",
+      "locator": "阿凡达",
+      "confidence": "mid",
+      "links": [
+        {
+          "point_id": "B4U7S1P1",
+          "weight": 1,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "26",
+      "locator": "艺术作品",
+      "confidence": "mid",
+      "links": [
+        {
+          "point_id": "B4U2S1P4",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B4U4S1P3",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "27",
+      "locator": "问孝",
+      "confidence": "mid",
+      "links": [
+        {
+          "point_id": "B4U3S3P7",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B4U3S3P3",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "28",
+      "locator": "志愿服务",
+      "confidence": "mid",
+      "links": [
+        {
+          "point_id": "B4U6S3P1",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B4U6S1P1",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "29",
+      "locator": "日间照料室",
+      "confidence": "mid",
+      "links": [
+        {
+          "point_id": "B3U6S3P3",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B3U6S3P1",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "30",
+      "locator": "依法执政",
+      "confidence": "mid",
+      "links": [
+        {
+          "point_id": "B3U3S1P1",
+          "weight": 1,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "31",
+      "locator": "备案",
+      "confidence": "mid",
+      "links": [
+        {
+          "point_id": "B3U5S2P1",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B3U8S2P3",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "32",
+      "locator": "非政府国际组织",
+      "confidence": "mid",
+      "links": [
+        {
+          "point_id": "X1U8S1P1",
+          "weight": 1,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "33",
+      "locator": "收入比重",
+      "confidence": "low",
+      "links": [
+        {
+          "point_id": "B2U4S1P2",
+          "weight": 1,
+          "role": "主考"
+        }
+      ],
+      "gap": "收入分组图未抽出。"
+    },
+    {
+      "no": "34",
+      "locator": "汽油价格",
+      "confidence": "low",
+      "links": [
+        {
+          "point_id": "B2U2S1P4",
+          "weight": 1,
+          "role": "主考"
+        }
+      ],
+      "gap": "相关商品需求关系式未抽出。"
+    },
+    {
+      "no": "35",
+      "locator": "汇率变化",
+      "confidence": "low",
+      "links": [
+        {
+          "point_id": "B2U3S2P9",
+          "weight": 1,
+          "role": "主考"
+        }
+      ],
+      "gap": "汇率图未抽出，统编教材没有汇率计算的独立考点。"
+    },
+    {
+      "no": "38(1)",
+      "locator": "物联网",
+      "confidence": "mid",
+      "links": [
+        {
+          "point_id": "B4U3S1P2",
+          "weight": 1,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "38(2)",
+      "locator": "个人消费",
+      "confidence": "mid",
+      "links": [
+        {
+          "point_id": "B2U1S2P7",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B2U3S1P4",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "38(3)",
+      "locator": "有所作为",
+      "confidence": "mid",
+      "links": [
+        {
+          "point_id": "B2U2S2P1",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "X1U3S2P2",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "38(4)",
+      "locator": "创新作用",
+      "confidence": "mid",
+      "links": [
+        {
+          "point_id": "B4U3S2P1",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B4U5S2P2",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "39",
+      "locator": "碳税",
+      "confidence": "low",
+      "links": [
+        {
+          "point_id": "B2U2S1P1",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B2U2S2P4",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ],
+      "gap": "统编教材没有碳税的独立考点。"
+    },
+    {
+      "no": "40",
+      "locator": "抗震救灾精神",
+      "confidence": "mid",
+      "links": [
+        {
+          "point_id": "B4U7S3P2",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B4U7S3P4",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    }
+  ],
+  "source_file": "原卷/2010/2010_北京_答案_321959.rar",
+  "points_fingerprint": "537551d1d9b7eeb09f297508b1508a34575ad41bcc241de1e7abcad837dd7f26",
+  "points": [
+    {
+      "point_id": "B2U2S1P4",
+      "name": "价格、供求、竞争机制",
+      "weight": 1.0,
+      "questions": [
+        "34"
+      ]
+    },
+    {
+      "point_id": "B2U3S2P9",
+      "name": "扩大高水平对外开放",
+      "weight": 1.0,
+      "questions": [
+        "35"
+      ]
+    },
+    {
+      "point_id": "B2U4S1P2",
+      "name": "初次分配与再分配（手段与环节的对应）",
+      "weight": 1.0,
+      "questions": [
+        "33"
+      ]
+    },
+    {
+      "point_id": "B3U3S1P1",
+      "name": "党的领导地位与领导方式（科学执政、民主执政、依法执政）",
+      "weight": 1.0,
+      "questions": [
+        "30"
+      ]
+    },
+    {
+      "point_id": "B4U3S1P2",
+      "name": "联系的客观性",
+      "weight": 1.0,
+      "questions": [
+        "38(1)"
+      ]
+    },
+    {
+      "point_id": "B4U7S1P1",
+      "name": "文化的内涵及其与经济、政治的关系",
+      "weight": 1.0,
+      "questions": [
+        "25"
+      ]
+    },
+    {
+      "point_id": "X1U8S1P1",
+      "name": "国际组织的三类划分",
+      "weight": 1.0,
+      "questions": [
+        "32"
+      ]
+    },
+    {
+      "point_id": "B2U2S1P1",
+      "name": "市场调节的局限性（自发性、盲目性、滞后性）",
+      "weight": 0.7,
+      "questions": [
+        "39"
+      ]
+    },
+    {
+      "point_id": "B2U2S2P1",
+      "name": "政府经济职能与宏观调控（市场监管、公共服务、财政政策）",
+      "weight": 0.7,
+      "questions": [
+        "38(3)"
+      ]
+    },
+    {
+      "point_id": "B3U5S2P1",
+      "name": "民主集中制原则（人大与其他国家机关的关系）",
+      "weight": 0.7,
+      "questions": [
+        "31"
+      ]
+    },
+    {
+      "point_id": "B3U6S3P3",
+      "name": "基层的民主选举、协商、决策、管理、监督",
+      "weight": 0.7,
+      "questions": [
+        "29"
+      ]
+    },
+    {
+      "point_id": "B4U2S1P4",
+      "name": "意识是人脑对物质世界的反映",
+      "weight": 0.7,
+      "questions": [
+        "26"
+      ]
+    },
+    {
+      "point_id": "B4U3S2P1",
+      "name": "发展的实质与新事物必然战胜旧事物",
+      "weight": 0.7,
+      "questions": [
+        "38(4)"
+      ]
+    },
+    {
+      "point_id": "B4U3S3P7",
+      "name": "具体问题具体分析",
+      "weight": 0.7,
+      "questions": [
+        "27"
+      ]
+    },
+    {
+      "point_id": "B4U6S3P1",
+      "name": "在劳动和奉献中创造人生价值",
+      "weight": 0.7,
+      "questions": [
+        "28"
+      ]
+    },
+    {
+      "point_id": "B4U7S3P1",
+      "name": "创造性转化与创新性发展",
+      "weight": 0.7,
+      "questions": [
+        "24"
+      ]
+    },
+    {
+      "point_id": "B4U7S3P2",
+      "name": "中华民族精神的内涵",
+      "weight": 0.7,
+      "questions": [
+        "40"
+      ]
+    },
+    {
+      "point_id": "B2U1S2P7",
+      "name": "企业经营成功的自身因素",
+      "weight": 0.5,
+      "questions": [
+        "38(2)"
+      ]
+    },
+    {
+      "point_id": "B2U3S1P4",
+      "name": "创新发展",
+      "weight": 0.5,
+      "questions": [
+        "38(2)"
+      ]
+    },
+    {
+      "point_id": "B2U2S2P4",
+      "name": "宏观调控的目标、任务与手段",
+      "weight": 0.3,
+      "questions": [
+        "39"
+      ]
+    },
+    {
+      "point_id": "B3U6S3P1",
+      "name": "村委会/居委会的性质（基层群众性自治组织，非基层政权）",
+      "weight": 0.3,
+      "questions": [
+        "29"
+      ]
+    },
+    {
+      "point_id": "B3U8S2P3",
+      "name": "建设法治政府",
+      "weight": 0.3,
+      "questions": [
+        "31"
+      ]
+    },
+    {
+      "point_id": "B4U3S3P3",
+      "name": "矛盾的特殊性",
+      "weight": 0.3,
+      "questions": [
+        "27"
+      ]
+    },
+    {
+      "point_id": "B4U4S1P3",
+      "name": "实践是认识的来源和发展动力",
+      "weight": 0.3,
+      "questions": [
+        "26"
+      ]
+    },
+    {
+      "point_id": "B4U5S2P2",
+      "name": "生产关系一定要适应生产力状况",
+      "weight": 0.3,
+      "questions": [
+        "38(4)"
+      ]
+    },
+    {
+      "point_id": "B4U6S1P1",
+      "name": "人的价值在于对社会的贡献",
+      "weight": 0.3,
+      "questions": [
+        "28"
+      ]
+    },
+    {
+      "point_id": "B4U7S3P4",
+      "name": "弘扬和培育民族精神",
+      "weight": 0.3,
+      "questions": [
+        "40"
+      ]
+    },
+    {
+      "point_id": "B4U9S3P3",
+      "name": "推动文化事业文化产业，增强中华文明传播力影响力",
+      "weight": 0.3,
+      "questions": [
+        "24"
+      ]
+    },
+    {
+      "point_id": "X1U3S2P2",
+      "name": "国际法与综合国力较量",
+      "weight": 0.3,
+      "questions": [
+        "38(3)"
+      ]
+    }
+  ],
+  "updated": "2026-11-30"
+}

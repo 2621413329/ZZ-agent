@@ -1,0 +1,18 @@
+{
+  "updated": "2026-12-01",
+  "generated": true,
+  "do_not_edit": "由 rag/build_link_index.py 生成。真源是 reviewed 的 .关联.json 与 question_bank 的 point_ids。",
+  "policy": "挂题/推题只认本索引。禁止用语义 BM25/hybrid 结果写入关联。",
+  "counts": {
+    "edges": 11938,
+    "questions": 6444,
+    "points": 511,
+    "from_bank_writes": 878,
+    "from_reviewed_writes": 11740
+  },
+  "files": {
+    "question_to_points": "links/question_to_points.jsonl",
+    "point_to_questions": "links/point_to_questions.jsonl",
+    "edges": "links/edges.jsonl"
+  }
+}

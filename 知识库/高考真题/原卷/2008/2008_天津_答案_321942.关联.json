@@ -1,0 +1,494 @@
+{
+  "paper_id": "SJ321942",
+  "title": "2008年高考试题(天津卷)文综政治(word答案)",
+  "source": "原卷/2008/2008_天津_答案_321942.rar",
+  "year": "2008",
+  "region": "天津",
+  "curriculum": "旧课标",
+  "status": "reviewed",
+  "questions": [
+    {
+      "no": "25",
+      "locator": "理想",
+      "confidence": "mid",
+      "links": [
+        {
+          "point_id": "B4U6S3P3",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B4U6S1P2",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "26",
+      "locator": "泥人张",
+      "confidence": "low",
+      "links": [
+        {
+          "point_id": "B2U3S2P9",
+          "weight": 1,
+          "role": "主考"
+        }
+      ],
+      "gap": "统编教材没有汇率标价计算的独立考点。"
+    },
+    {
+      "no": "27",
+      "locator": "汶川地震",
+      "confidence": "mid",
+      "links": [
+        {
+          "point_id": "B3U2S1P4",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B3U4S2P2",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "28",
+      "locator": "参政议政",
+      "confidence": "mid",
+      "links": [
+        {
+          "point_id": "B3U6S1P2",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B3U6S1P5",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "29",
+      "locator": "情有独钟",
+      "confidence": "low",
+      "links": [
+        {
+          "point_id": "B4U4S1P1",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B4U3S1P4",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ],
+      "gap": "漫画未抽出。"
+    },
+    {
+      "no": "30",
+      "locator": "大部制",
+      "confidence": "mid",
+      "links": [
+        {
+          "point_id": "B2U2S2P5",
+          "weight": 1,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "31",
+      "locator": "环境保护部",
+      "confidence": "mid",
+      "links": [
+        {
+          "point_id": "B2U3S1P3",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B3U8S2P1",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "32",
+      "locator": "循序渐进",
+      "confidence": "mid",
+      "links": [
+        {
+          "point_id": "B4U3S2P4",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B4U3S2P2",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "33",
+      "locator": "限塑令",
+      "confidence": "mid",
+      "links": [
+        {
+          "point_id": "B4U4S1P5",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B4U4S1P1",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "34",
+      "locator": "淘汰类",
+      "confidence": "mid",
+      "links": [
+        {
+          "point_id": "B2U2S2P4",
+          "weight": 1,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "35",
+      "locator": "京都议定书",
+      "confidence": "mid",
+      "links": [
+        {
+          "point_id": "X1U4S1P3",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "X1U6S2P3",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "39(1)",
+      "locator": "个人活动",
+      "confidence": "mid",
+      "links": [
+        {
+          "point_id": "B4U6S3P2",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B4U5S3P1",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "39(2)",
+      "locator": "离不开世界",
+      "confidence": "mid",
+      "links": [
+        {
+          "point_id": "B2U3S2P9",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "X1U6S2P1",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "39(3)",
+      "locator": "认识中国",
+      "confidence": "mid",
+      "links": [
+        {
+          "point_id": "X1U5S1P2",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "X1U3S1P4",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "40(1)",
+      "locator": "粮食安全",
+      "confidence": "low",
+      "links": [
+        {
+          "point_id": "B2U2S1P4",
+          "weight": 1,
+          "role": "主考"
+        }
+      ],
+      "gap": "粮食图未抽出。"
+    },
+    {
+      "no": "40(2)",
+      "locator": "供求与价格",
+      "confidence": "mid",
+      "links": [
+        {
+          "point_id": "B2U2S1P4",
+          "weight": 1,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "40(3)",
+      "locator": "矛盾分析法",
+      "confidence": "mid",
+      "links": [
+        {
+          "point_id": "B4U3S3P6",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B2U3S2P8",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    }
+  ],
+  "source_file": "原卷/2008/2008_天津_答案_321942.rar",
+  "points_fingerprint": "537551d1d9b7eeb09f297508b1508a34575ad41bcc241de1e7abcad837dd7f26",
+  "points": [
+    {
+      "point_id": "B2U2S1P4",
+      "name": "价格、供求、竞争机制",
+      "weight": 2.0,
+      "questions": [
+        "40(1)",
+        "40(2)"
+      ]
+    },
+    {
+      "point_id": "B2U3S2P9",
+      "name": "扩大高水平对外开放",
+      "weight": 1.7,
+      "questions": [
+        "26",
+        "39(2)"
+      ]
+    },
+    {
+      "point_id": "B2U2S2P4",
+      "name": "宏观调控的目标、任务与手段",
+      "weight": 1.0,
+      "questions": [
+        "34"
+      ]
+    },
+    {
+      "point_id": "B2U2S2P5",
+      "name": "有效市场和有为政府",
+      "weight": 1.0,
+      "questions": [
+        "30"
+      ]
+    },
+    {
+      "point_id": "B4U4S1P1",
+      "name": "感性认识与理性认识",
+      "weight": 0.8,
+      "questions": [
+        "29",
+        "33"
+      ]
+    },
+    {
+      "point_id": "B3U6S1P2",
+      "name": "参政权与依法参政",
+      "weight": 0.7,
+      "questions": [
+        "28"
+      ]
+    },
+    {
+      "point_id": "B4U3S2P4",
+      "name": "前途是光明的，道路是曲折的",
+      "weight": 0.7,
+      "questions": [
+        "32"
+      ]
+    },
+    {
+      "point_id": "B4U3S3P6",
+      "name": "两点论与重点论相统一",
+      "weight": 0.7,
+      "questions": [
+        "40(3)"
+      ]
+    },
+    {
+      "point_id": "B4U4S1P5",
+      "name": "实践是认识的目的",
+      "weight": 0.7,
+      "questions": [
+        "33"
+      ]
+    },
+    {
+      "point_id": "B4U6S3P2",
+      "name": "在个人与社会的统一中实现价值",
+      "weight": 0.7,
+      "questions": [
+        "39(1)"
+      ]
+    },
+    {
+      "point_id": "B4U6S3P3",
+      "name": "在砥砺自我中创造和实现价值",
+      "weight": 0.7,
+      "questions": [
+        "25"
+      ]
+    },
+    {
+      "point_id": "X1U4S1P3",
+      "name": "合作与共赢",
+      "weight": 0.7,
+      "questions": [
+        "35"
+      ]
+    },
+    {
+      "point_id": "X1U5S1P2",
+      "name": "宗旨、基本目标与和平共处五项原则",
+      "weight": 0.7,
+      "questions": [
+        "39(3)"
+      ]
+    },
+    {
+      "point_id": "B2U3S1P3",
+      "name": "完整、准确、全面贯彻新发展理念",
+      "weight": 0.5,
+      "questions": [
+        "31"
+      ]
+    },
+    {
+      "point_id": "B3U2S1P4",
+      "name": "立党为公、执政为民",
+      "weight": 0.5,
+      "questions": [
+        "27"
+      ]
+    },
+    {
+      "point_id": "B3U4S2P2",
+      "name": "人民民主专政的对内对外职能",
+      "weight": 0.5,
+      "questions": [
+        "27"
+      ]
+    },
+    {
+      "point_id": "B3U8S2P1",
+      "name": "法治政府的内涵",
+      "weight": 0.5,
+      "questions": [
+        "31"
+      ]
+    },
+    {
+      "point_id": "B4U3S1P4",
+      "name": "整体与部分的辩证关系",
+      "weight": 0.5,
+      "questions": [
+        "29"
+      ]
+    },
+    {
+      "point_id": "B2U3S2P8",
+      "name": "乡村全面振兴与区域协调发展",
+      "weight": 0.3,
+      "questions": [
+        "40(3)"
+      ]
+    },
+    {
+      "point_id": "B3U6S1P5",
+      "name": "人民政协的主题与职能",
+      "weight": 0.3,
+      "questions": [
+        "28"
+      ]
+    },
+    {
+      "point_id": "B4U3S2P2",
+      "name": "量变与质变",
+      "weight": 0.3,
+      "questions": [
+        "32"
+      ]
+    },
+    {
+      "point_id": "B4U5S3P1",
+      "name": "人民群众是历史的创造者",
+      "weight": 0.3,
+      "questions": [
+        "39(1)"
+      ]
+    },
+    {
+      "point_id": "B4U6S1P2",
+      "name": "价值观的导向作用",
+      "weight": 0.3,
+      "questions": [
+        "25"
+      ]
+    },
+    {
+      "point_id": "X1U3S1P4",
+      "name": "中国推动世界和平与发展",
+      "weight": 0.3,
+      "questions": [
+        "39(3)"
+      ]
+    },
+    {
+      "point_id": "X1U6S2P1",
+      "name": "两个市场、两种资源",
+      "weight": 0.3,
+      "questions": [
+        "39(2)"
+      ]
+    },
+    {
+      "point_id": "X1U6S2P3",
+      "name": "开放、包容、普惠、平衡、共赢",
+      "weight": 0.3,
+      "questions": [
+        "35"
+      ]
+    }
+  ],
+  "updated": "2026-11-30"
+}

@@ -1,0 +1,710 @@
+{
+  "paper_id": "MK2608",
+  "source_file": "原卷/2026/2026_江苏_MK2608.docx",
+  "title": "2026-2027学年高三第一次模拟政治模拟卷（江苏）",
+  "year": "2026",
+  "region": "江苏",
+  "curriculum": "新教材",
+  "status": "reviewed",
+  "questions": [
+    {
+      "no": "1",
+      "locator": "科学社会主义诞生",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B1U1S2P1",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B1U1S2P5",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "2",
+      "locator": "十一届三中全会",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B1U3S1P3",
+          "weight": 1,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "3",
+      "locator": "航油的重组",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B2U1S2P1",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B2U1S1P9",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "4",
+      "locator": "利润总额同比增速",
+      "confidence": "low",
+      "links": [
+        {
+          "point_id": "B2U1S2P7",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B2U3S2P1",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ],
+      "gap": "增速图没有抽出，企业利润与营收关系无专条，就近挂企业经营因素和高质量发展。"
+    },
+    {
+      "no": "5",
+      "locator": "半殖民地半封建社会",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B1U2S1P1",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B3U1S1P1",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "6",
+      "locator": "双周协商座谈会",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B3U6S1P5",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B3U6S1P4",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "7",
+      "locator": "民族团结进步促进法",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B3U6S2P3",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B3U7S2P3",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "8",
+      "locator": "星星之火",
+      "confidence": "mid",
+      "links": [
+        {
+          "point_id": "B4U4S2P2",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B1U3S2P8",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ],
+      "gap": "缺不同阶段理论提法把握规律的专条，就近挂真理的具体性和理论体系飞跃。"
+    },
+    {
+      "no": "9",
+      "locator": "悬磁仪",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B4U4S1P3",
+          "weight": 1,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "10",
+      "locator": "平凡的世界",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B4U9S2P3",
+          "weight": 1,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "11",
+      "locator": "鲁班工坊",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B4U7S2P4",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "X1U5S1P3",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "12",
+      "locator": "金砖国家",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "X1U9S2P2",
+          "weight": 1,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "13",
+      "locator": "AI换脸",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "X2U1S2P2",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B3U9S3P2",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "14",
+      "locator": "口头邀约",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "X2U7S2P3",
+          "weight": 0.4,
+          "role": "主考"
+        },
+        {
+          "point_id": "X2U7S1P2",
+          "weight": 0.3,
+          "role": "兼考"
+        },
+        {
+          "point_id": "X2U7S2P4",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "15",
+      "locator": "三段论的中项",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "X3U6S2P2",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "X3U6S1P2",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "16",
+      "locator": "聚合思维",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "X3U12S1P2",
+          "weight": 1,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "17(1)",
+      "locator": "政企协同效能",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B2U2S2P5",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B2U1S1P9",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "17(2)",
+      "locator": "民主政治特点",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B3U7S2P3",
+          "weight": 0.4,
+          "role": "主考"
+        },
+        {
+          "point_id": "B3U5S2P3",
+          "weight": 0.3,
+          "role": "兼考"
+        },
+        {
+          "point_id": "B3U6S1P5",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "18(1)",
+      "locator": "茶文化的当代价值",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B4U7S2P4",
+          "weight": 1,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "18(2)",
+      "locator": "保护历史文化遗产",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "B4U7S3P1",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B3U9S1P3",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "19",
+      "locator": "一国两制",
+      "confidence": "mid",
+      "links": [
+        {
+          "point_id": "X1U2S2P1",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "X1U2S1P3",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ],
+      "gap": "教材考点没有一国两制专条，就近挂单一制和中央与地方职权划分。"
+    },
+    {
+      "no": "20(1)",
+      "locator": "剪纸图案",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "X2U2S2P1",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "X2U4S1P1",
+          "weight": 0.3,
+          "role": "兼考"
+        },
+        {
+          "point_id": "X2U4S2P2",
+          "weight": 0.2,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "20(2)",
+      "locator": "文字游戏",
+      "confidence": "high",
+      "links": [
+        {
+          "point_id": "X3U2S2P1",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "X3U4S1P1",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    }
+  ],
+  "points_fingerprint": "537551d1d9b7eeb09f297508b1508a34575ad41bcc241de1e7abcad837dd7f26",
+  "points": [
+    {
+      "point_id": "B4U7S2P4",
+      "name": "中华优秀传统文化的当代价值",
+      "weight": 1.7,
+      "questions": [
+        "11",
+        "18(1)"
+      ]
+    },
+    {
+      "point_id": "B1U3S1P3",
+      "name": "十一届三中全会伟大转折与对外开放格局形成",
+      "weight": 1.0,
+      "questions": [
+        "2"
+      ]
+    },
+    {
+      "point_id": "B3U6S1P5",
+      "name": "人民政协的主题与职能",
+      "weight": 1.0,
+      "questions": [
+        "6",
+        "17(2)"
+      ]
+    },
+    {
+      "point_id": "B4U4S1P3",
+      "name": "实践是认识的来源和发展动力",
+      "weight": 1.0,
+      "questions": [
+        "9"
+      ]
+    },
+    {
+      "point_id": "B4U9S2P3",
+      "name": "立足时代之基，回答时代问题",
+      "weight": 1.0,
+      "questions": [
+        "10"
+      ]
+    },
+    {
+      "point_id": "X1U9S2P2",
+      "name": "金砖精神与“金砖+”",
+      "weight": 1.0,
+      "questions": [
+        "12"
+      ]
+    },
+    {
+      "point_id": "X3U12S1P2",
+      "name": "聚合思维寻求最优方案",
+      "weight": 1.0,
+      "questions": [
+        "16"
+      ]
+    },
+    {
+      "point_id": "B3U7S2P3",
+      "name": "党的领导、人民主体地位、法律面前人人平等",
+      "weight": 0.9,
+      "questions": [
+        "7",
+        "17(2)"
+      ]
+    },
+    {
+      "point_id": "B2U1S1P9",
+      "name": "国有企业的地位",
+      "weight": 0.8,
+      "questions": [
+        "3",
+        "17(1)"
+      ]
+    },
+    {
+      "point_id": "B2U1S2P1",
+      "name": "国有企业改革与国有经济布局优化（重组、混合所有制辨析）",
+      "weight": 0.7,
+      "questions": [
+        "3"
+      ]
+    },
+    {
+      "point_id": "B2U1S2P7",
+      "name": "企业经营成功的自身因素",
+      "weight": 0.7,
+      "questions": [
+        "4"
+      ]
+    },
+    {
+      "point_id": "B4U4S2P2",
+      "name": "真理是具体的、有条件的",
+      "weight": 0.7,
+      "questions": [
+        "8"
+      ]
+    },
+    {
+      "point_id": "B4U7S3P1",
+      "name": "创造性转化与创新性发展",
+      "weight": 0.7,
+      "questions": [
+        "18(2)"
+      ]
+    },
+    {
+      "point_id": "X3U6S2P2",
+      "name": "三段论的项和规则",
+      "weight": 0.7,
+      "questions": [
+        "15"
+      ]
+    },
+    {
+      "point_id": "B1U1S2P1",
+      "name": "空想社会主义是科学社会主义的思想来源",
+      "weight": 0.5,
+      "questions": [
+        "1"
+      ]
+    },
+    {
+      "point_id": "B1U1S2P5",
+      "name": "唯物史观和剩余价值学说",
+      "weight": 0.5,
+      "questions": [
+        "1"
+      ]
+    },
+    {
+      "point_id": "B1U2S1P1",
+      "name": "近代中国沦为半殖民地半封建社会",
+      "weight": 0.5,
+      "questions": [
+        "5"
+      ]
+    },
+    {
+      "point_id": "B2U2S2P5",
+      "name": "有效市场和有为政府",
+      "weight": 0.5,
+      "questions": [
+        "17(1)"
+      ]
+    },
+    {
+      "point_id": "B3U1S1P1",
+      "name": "近代中国的基本国情、主要矛盾和两大历史任务",
+      "weight": 0.5,
+      "questions": [
+        "5"
+      ]
+    },
+    {
+      "point_id": "B3U6S2P3",
+      "name": "民族平等、民族团结、各民族共同繁荣",
+      "weight": 0.5,
+      "questions": [
+        "7"
+      ]
+    },
+    {
+      "point_id": "B3U9S3P2",
+      "name": "推进公正司法",
+      "weight": 0.5,
+      "questions": [
+        "13"
+      ]
+    },
+    {
+      "point_id": "X1U2S1P3",
+      "name": "中央与地方的职权划分",
+      "weight": 0.5,
+      "questions": [
+        "19"
+      ]
+    },
+    {
+      "point_id": "X1U2S2P1",
+      "name": "单一制",
+      "weight": 0.5,
+      "questions": [
+        "19"
+      ]
+    },
+    {
+      "point_id": "X2U1S2P2",
+      "name": "姓名权与肖像权",
+      "weight": 0.5,
+      "questions": [
+        "13"
+      ]
+    },
+    {
+      "point_id": "X2U2S2P1",
+      "name": "著作权的内容与保护期",
+      "weight": 0.5,
+      "questions": [
+        "20(1)"
+      ]
+    },
+    {
+      "point_id": "X3U2S2P1",
+      "name": "同一律",
+      "weight": 0.5,
+      "questions": [
+        "20(2)"
+      ]
+    },
+    {
+      "point_id": "X3U4S1P1",
+      "name": "内涵与外延",
+      "weight": 0.5,
+      "questions": [
+        "20(2)"
+      ]
+    },
+    {
+      "point_id": "X2U7S2P3",
+      "name": "用人单位可以解除劳动合同的情形",
+      "weight": 0.4,
+      "questions": [
+        "14"
+      ]
+    },
+    {
+      "point_id": "B1U3S2P8",
+      "name": "理论体系回答基本问题并实现中国化时代化新飞跃",
+      "weight": 0.3,
+      "questions": [
+        "8"
+      ]
+    },
+    {
+      "point_id": "B2U3S2P1",
+      "name": "高质量发展是首要任务",
+      "weight": 0.3,
+      "questions": [
+        "4"
+      ]
+    },
+    {
+      "point_id": "B3U5S2P3",
+      "name": "人民代表大会制度是根本政治制度",
+      "weight": 0.3,
+      "questions": [
+        "17(2)"
+      ]
+    },
+    {
+      "point_id": "B3U6S1P4",
+      "name": "人民政协的性质",
+      "weight": 0.3,
+      "questions": [
+        "6"
+      ]
+    },
+    {
+      "point_id": "B3U9S1P3",
+      "name": "推进科学立法",
+      "weight": 0.3,
+      "questions": [
+        "18(2)"
+      ]
+    },
+    {
+      "point_id": "X1U5S1P3",
+      "name": "中国特色大国外交与习近平外交思想",
+      "weight": 0.3,
+      "questions": [
+        "11"
+      ]
+    },
+    {
+      "point_id": "X2U4S1P1",
+      "name": "侵权责任的方式与诉讼时效",
+      "weight": 0.3,
+      "questions": [
+        "20(1)"
+      ]
+    },
+    {
+      "point_id": "X2U7S1P2",
+      "name": "书面劳动合同",
+      "weight": 0.3,
+      "questions": [
+        "14"
+      ]
+    },
+    {
+      "point_id": "X2U7S2P4",
+      "name": "劳动争议先仲裁后诉讼",
+      "weight": 0.3,
+      "questions": [
+        "14"
+      ]
+    },
+    {
+      "point_id": "X3U6S1P2",
+      "name": "前提真实并且结构正确",
+      "weight": 0.3,
+      "questions": [
+        "15"
+      ]
+    },
+    {
+      "point_id": "X2U4S2P2",
+      "name": "合理使用与法定许可",
+      "weight": 0.2,
+      "questions": [
+        "20(1)"
+      ]
+    }
+  ],
+  "updated": "2026-11-30"
+}

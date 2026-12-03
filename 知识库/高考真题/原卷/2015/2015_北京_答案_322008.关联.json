@@ -1,0 +1,535 @@
+{
+  "paper_id": "SJ322008",
+  "title": "2015年北京高考文综政治试题及答案",
+  "source": "原卷/2015/2015_北京_答案_322008.rar",
+  "year": "2015",
+  "region": "北京",
+  "curriculum": "旧课标",
+  "status": "reviewed",
+  "questions": [
+    {
+      "no": "24",
+      "locator": "节气与农业",
+      "confidence": "low",
+      "gap": "谷雨节气图未抽出。",
+      "links": [
+        {
+          "point_id": "B4U4S1P3",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B4U2S2P2",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "25",
+      "locator": "职业生涯",
+      "confidence": "mid",
+      "links": [
+        {
+          "point_id": "B4U2S2P5",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B4U6S3P3",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "26",
+      "locator": "盘龙藻井",
+      "confidence": "mid",
+      "links": [
+        {
+          "point_id": "B4U7S3P1",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B4U7S2P4",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "27",
+      "locator": "英雄家书",
+      "confidence": "mid",
+      "links": [
+        {
+          "point_id": "B4U7S3P2",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B4U7S1P3",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "28",
+      "locator": "居委会竞选",
+      "confidence": "low",
+      "gap": "社区问卷调查结果图未抽出。",
+      "links": [
+        {
+          "point_id": "B3U6S3P1",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B3U6S3P3",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "29",
+      "locator": "模拟政协",
+      "confidence": "mid",
+      "links": [
+        {
+          "point_id": "B3U6S1P5",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B3U4S1P1",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "30",
+      "locator": "法治精神",
+      "confidence": "mid",
+      "links": [
+        {
+          "point_id": "B3U9S1P2",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B3U9S3P1",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "31",
+      "locator": "纪念邮票",
+      "confidence": "low",
+      "gap": "纪念邮票上的国际组织图未抽出。",
+      "links": [
+        {
+          "point_id": "X1U9S1P2",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "X1U8S2P1",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "32",
+      "locator": "球票价格",
+      "confidence": "low",
+      "gap": "球票销售价格表未完整抽出。",
+      "links": [
+        {
+          "point_id": "B2U2S1P4",
+          "weight": 1,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "33",
+      "locator": "财政新常态",
+      "confidence": "mid",
+      "links": [
+        {
+          "point_id": "B2U2S2P1",
+          "weight": 1,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "34",
+      "locator": "币重万物轻",
+      "confidence": "low",
+      "gap": "统编教材没有货币流通规律的独立考点。",
+      "links": [
+        {
+          "point_id": "B2U2S1P4",
+          "weight": 1,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "35",
+      "locator": "斯密",
+      "confidence": "low",
+      "gap": "统编教材没有斯密自由放任与凯恩斯国家干预比较的独立考点。",
+      "links": [
+        {
+          "point_id": "B2U2S1P2",
+          "weight": 1,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "38(1)",
+      "locator": "共同劳作",
+      "confidence": "mid",
+      "links": [
+        {
+          "point_id": "B4U3S1P4",
+          "weight": 0.4,
+          "role": "主考"
+        },
+        {
+          "point_id": "B4U3S2P2",
+          "weight": 0.3,
+          "role": "兼考"
+        },
+        {
+          "point_id": "B4U4S1P2",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "38(2)",
+      "locator": "智能储物柜",
+      "confidence": "mid",
+      "links": [
+        {
+          "point_id": "B2U1S2P7",
+          "weight": 0.4,
+          "role": "主考"
+        },
+        {
+          "point_id": "B2U2S1P2",
+          "weight": 0.3,
+          "role": "兼考"
+        },
+        {
+          "point_id": "B2U1S2P2",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "38(3)",
+      "locator": "公民与政府",
+      "confidence": "mid",
+      "links": [
+        {
+          "point_id": "B3U8S2P2",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B3U4S1P1",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "39",
+      "locator": "漫游北京",
+      "confidence": "mid",
+      "links": [
+        {
+          "point_id": "B4U7S2P2",
+          "weight": 0.4,
+          "role": "主考"
+        },
+        {
+          "point_id": "B4U7S3P2",
+          "weight": 0.3,
+          "role": "兼考"
+        },
+        {
+          "point_id": "B4U7S3P1",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "40",
+      "locator": "茶叶企业",
+      "confidence": "mid",
+      "links": [
+        {
+          "point_id": "B4U3S1P3",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B4U3S2P1",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    }
+  ],
+  "source_file": "原卷/2015/2015_北京_答案_322008.rar",
+  "points_fingerprint": "537551d1d9b7eeb09f297508b1508a34575ad41bcc241de1e7abcad837dd7f26",
+  "points": [
+    {
+      "point_id": "B2U2S1P4",
+      "name": "价格、供求、竞争机制",
+      "weight": 2.0,
+      "questions": [
+        "32",
+        "34"
+      ]
+    },
+    {
+      "point_id": "B2U2S1P2",
+      "name": "资源配置与两种基本手段",
+      "weight": 1.3,
+      "questions": [
+        "35",
+        "38(2)"
+      ]
+    },
+    {
+      "point_id": "B2U2S2P1",
+      "name": "政府经济职能与宏观调控（市场监管、公共服务、财政政策）",
+      "weight": 1.0,
+      "questions": [
+        "33"
+      ]
+    },
+    {
+      "point_id": "B3U4S1P1",
+      "name": "全过程人民民主",
+      "weight": 1.0,
+      "questions": [
+        "29",
+        "38(3)"
+      ]
+    },
+    {
+      "point_id": "B4U7S3P1",
+      "name": "创造性转化与创新性发展",
+      "weight": 1.0,
+      "questions": [
+        "26",
+        "39"
+      ]
+    },
+    {
+      "point_id": "B4U7S3P2",
+      "name": "中华民族精神的内涵",
+      "weight": 0.8,
+      "questions": [
+        "27",
+        "39"
+      ]
+    },
+    {
+      "point_id": "B4U4S1P3",
+      "name": "实践是认识的来源和发展动力",
+      "weight": 0.7,
+      "questions": [
+        "24"
+      ]
+    },
+    {
+      "point_id": "B3U6S1P5",
+      "name": "人民政协的主题与职能",
+      "weight": 0.5,
+      "questions": [
+        "29"
+      ]
+    },
+    {
+      "point_id": "B3U6S3P1",
+      "name": "村委会/居委会的性质（基层群众性自治组织，非基层政权）",
+      "weight": 0.5,
+      "questions": [
+        "28"
+      ]
+    },
+    {
+      "point_id": "B3U6S3P3",
+      "name": "基层的民主选举、协商、决策、管理、监督",
+      "weight": 0.5,
+      "questions": [
+        "28"
+      ]
+    },
+    {
+      "point_id": "B3U8S2P2",
+      "name": "公开公正、智能高效、廉洁诚信、人民满意",
+      "weight": 0.5,
+      "questions": [
+        "38(3)"
+      ]
+    },
+    {
+      "point_id": "B3U9S1P2",
+      "name": "科学立法的内涵",
+      "weight": 0.5,
+      "questions": [
+        "30"
+      ]
+    },
+    {
+      "point_id": "B3U9S3P1",
+      "name": "公正司法的内涵",
+      "weight": 0.5,
+      "questions": [
+        "30"
+      ]
+    },
+    {
+      "point_id": "B4U2S2P5",
+      "name": "一切从实际出发，实事求是",
+      "weight": 0.5,
+      "questions": [
+        "25"
+      ]
+    },
+    {
+      "point_id": "B4U3S1P3",
+      "name": "联系的多样性",
+      "weight": 0.5,
+      "questions": [
+        "40"
+      ]
+    },
+    {
+      "point_id": "B4U3S2P1",
+      "name": "发展的实质与新事物必然战胜旧事物",
+      "weight": 0.5,
+      "questions": [
+        "40"
+      ]
+    },
+    {
+      "point_id": "B4U6S3P3",
+      "name": "在砥砺自我中创造和实现价值",
+      "weight": 0.5,
+      "questions": [
+        "25"
+      ]
+    },
+    {
+      "point_id": "B4U7S1P3",
+      "name": "文化的功能",
+      "weight": 0.5,
+      "questions": [
+        "27"
+      ]
+    },
+    {
+      "point_id": "X1U8S2P1",
+      "name": "最具普遍性、代表性和权威性",
+      "weight": 0.5,
+      "questions": [
+        "31"
+      ]
+    },
+    {
+      "point_id": "X1U9S1P2",
+      "name": "常任理事国的职责",
+      "weight": 0.5,
+      "questions": [
+        "31"
+      ]
+    },
+    {
+      "point_id": "B2U1S2P7",
+      "name": "企业经营成功的自身因素",
+      "weight": 0.4,
+      "questions": [
+        "38(2)"
+      ]
+    },
+    {
+      "point_id": "B4U3S1P4",
+      "name": "整体与部分的辩证关系",
+      "weight": 0.4,
+      "questions": [
+        "38(1)"
+      ]
+    },
+    {
+      "point_id": "B4U7S2P2",
+      "name": "源远流长、博大精深与五个突出特性",
+      "weight": 0.4,
+      "questions": [
+        "39"
+      ]
+    },
+    {
+      "point_id": "B2U1S2P2",
+      "name": "公有制的多种实现形式与股份制",
+      "weight": 0.3,
+      "questions": [
+        "38(2)"
+      ]
+    },
+    {
+      "point_id": "B4U2S2P2",
+      "name": "规律是客观的、普遍的",
+      "weight": 0.3,
+      "questions": [
+        "24"
+      ]
+    },
+    {
+      "point_id": "B4U3S2P2",
+      "name": "量变与质变",
+      "weight": 0.3,
+      "questions": [
+        "38(1)"
+      ]
+    },
+    {
+      "point_id": "B4U4S1P2",
+      "name": "实践的含义与特点",
+      "weight": 0.3,
+      "questions": [
+        "38(1)"
+      ]
+    },
+    {
+      "point_id": "B4U7S2P4",
+      "name": "中华优秀传统文化的当代价值",
+      "weight": 0.3,
+      "questions": [
+        "26"
+      ]
+    }
+  ],
+  "updated": "2026-11-30"
+}

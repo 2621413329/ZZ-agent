@@ -1,0 +1,16 @@
+[Unit]
+Description=学期分析 API
+After=network.target postgresql-15.service
+Wants=postgresql-15.service
+# 手动后台启动。不随开机自启；需要时 systemctl start，停用 systemctl stop。
+
+[Service]
+User=dream
+Group=dream
+WorkingDirectory=/home/dream/zzct
+ExecStart=/home/dream/zzct/.venv/bin/python /home/dream/zzct/backend/main.py
+Restart=on-failure
+RestartSec=3
+
+[Install]
+WantedBy=multi-user.target

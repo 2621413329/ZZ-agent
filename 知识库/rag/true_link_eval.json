@@ -1,0 +1,398 @@
+{
+  "policy": "本报告评估真实挂靠（reviewed 关联 + 题库 point_ids），不评估语义检索。",
+  "coverage": {
+    "kb_points": 564,
+    "points_with_links": 511,
+    "point_coverage_pct": 90.6,
+    "questions_in_link_index": 6444,
+    "edges": 11938,
+    "bank_questions": 398,
+    "bank_unmounted": 0,
+    "reviewed_papers": 265,
+    "reviewed_question_rows": 6406,
+    "cold_points": 53,
+    "cold_main_points": 34,
+    "exam_hot_but_unlinked": 6,
+    "by_book": {
+      "B1": {
+        "points": 82,
+        "linked": 68,
+        "cold_main": 8,
+        "linked_pct": 82.9
+      },
+      "B2": {
+        "points": 72,
+        "linked": 67,
+        "cold_main": 5,
+        "linked_pct": 93.1
+      },
+      "B3": {
+        "points": 90,
+        "linked": 80,
+        "cold_main": 5,
+        "linked_pct": 88.9
+      },
+      "B4": {
+        "points": 101,
+        "linked": 98,
+        "cold_main": 2,
+        "linked_pct": 97.0
+      },
+      "X1": {
+        "points": 81,
+        "linked": 75,
+        "cold_main": 6,
+        "linked_pct": 92.6
+      },
+      "X2": {
+        "points": 76,
+        "linked": 69,
+        "cold_main": 5,
+        "linked_pct": 90.8
+      },
+      "X3": {
+        "points": 62,
+        "linked": 54,
+        "cold_main": 3,
+        "linked_pct": 87.1
+      }
+    }
+  },
+  "edge_quality": {
+    "broken_point_id_edges": 0,
+    "bank_point_id_broken_refs": [],
+    "bank_broken_count": 0,
+    "roles": {
+      "主考": 8512,
+      "兼考": 3426
+    },
+    "sources": {
+      "question_bank": 198,
+      "reviewed_link": 11740
+    },
+    "weight_histogram": {
+      "0.5": 3981,
+      "0.3": 3060,
+      "0.7": 2098,
+      "1.0": 1746,
+      "0.4": 576,
+      "0.2": 312,
+      "0.1429": 42,
+      "0.1": 31,
+      "0.1667": 25,
+      "0.25": 24,
+      "0.125": 16,
+      "0.3333": 10
+    },
+    "questions_single_point": 1746,
+    "questions_multi_point": 4698
+  },
+  "bank_vs_reviewed_same_id": {
+    "questions_with_both_sources": 347,
+    "exact_point_set_match_rate": 1.0,
+    "primary_point_match_rate": 1.0,
+    "bank_subset_of_reviewed_rate": 1.0,
+    "mean_jaccard": 1.0,
+    "note": "只对拍题库 id 与关联文件 {paper_id}-Q{no} 能对上的题（多为 MK*）。诊断卷 E* 通常无同名关联文件。真源以 reviewed 关联为准。",
+    "disagree_examples": []
+  },
+  "top_linked_points": [
+    {
+      "point_id": "B2U2S1P4",
+      "name": "市场机制：价格、供求、竞争",
+      "book_id": "B2",
+      "question_count": 302,
+      "teaching_role": "主干"
+    },
+    {
+      "point_id": "B2U2S2P1",
+      "name": "政府的经济职能",
+      "book_id": "B2",
+      "question_count": 262,
+      "teaching_role": "主干"
+    },
+    {
+      "point_id": "B2U2S2P4",
+      "name": "宏观调控的目标、任务与手段",
+      "book_id": "B2",
+      "question_count": 201,
+      "teaching_role": "主干"
+    },
+    {
+      "point_id": "B2U3S1P4",
+      "name": "创新发展",
+      "book_id": "B2",
+      "question_count": 190,
+      "teaching_role": "主干"
+    },
+    {
+      "point_id": "B4U2S2P3",
+      "name": "人能够能动地认识和改造世界",
+      "book_id": "B4",
+      "question_count": 176,
+      "teaching_role": "主干"
+    },
+    {
+      "point_id": "B2U3S2P9",
+      "name": "扩大高水平对外开放",
+      "book_id": "B2",
+      "question_count": 162,
+      "teaching_role": "主干"
+    },
+    {
+      "point_id": "B4U7S3P1",
+      "name": "创造性转化与创新性发展",
+      "book_id": "B4",
+      "question_count": 151,
+      "teaching_role": "主干"
+    },
+    {
+      "point_id": "B2U1S2P7",
+      "name": "企业经营成功的自身因素",
+      "book_id": "B2",
+      "question_count": 149,
+      "teaching_role": "延伸"
+    },
+    {
+      "point_id": "B2U3S2P8",
+      "name": "乡村全面振兴",
+      "book_id": "B2",
+      "question_count": 139,
+      "teaching_role": "主干"
+    },
+    {
+      "point_id": "B4U4S1P3",
+      "name": "实践是认识的来源和发展动力",
+      "book_id": "B4",
+      "question_count": 136,
+      "teaching_role": "主干"
+    },
+    {
+      "point_id": "B4U7S1P3",
+      "name": "文化的功能",
+      "book_id": "B4",
+      "question_count": 128,
+      "teaching_role": "主干"
+    },
+    {
+      "point_id": "B3U4S1P1",
+      "name": "全过程人民民主",
+      "book_id": "B3",
+      "question_count": 123,
+      "teaching_role": "主干"
+    },
+    {
+      "point_id": "B2U3S1P6",
+      "name": "绿色发展",
+      "book_id": "B2",
+      "question_count": 117,
+      "teaching_role": "主干"
+    },
+    {
+      "point_id": "B4U9S3P3",
+      "name": "发展文化事业产业与增强传播力",
+      "book_id": "B4",
+      "question_count": 109,
+      "teaching_role": "主干"
+    },
+    {
+      "point_id": "B3U6S3P3",
+      "name": "基层民主的选举协商决策管理监督",
+      "book_id": "B3",
+      "question_count": 99,
+      "teaching_role": "主干"
+    },
+    {
+      "point_id": "B4U3S3P1",
+      "name": "矛盾的同一性和斗争性",
+      "book_id": "B4",
+      "question_count": 95,
+      "teaching_role": "主干"
+    },
+    {
+      "point_id": "B4U7S2P4",
+      "name": "中华优秀传统文化的当代价值",
+      "book_id": "B4",
+      "question_count": 95,
+      "teaching_role": "主干"
+    },
+    {
+      "point_id": "B3U8S2P2",
+      "name": "法治政府的公开公正与人民满意",
+      "book_id": "B3",
+      "question_count": 92,
+      "teaching_role": "主干"
+    },
+    {
+      "point_id": "B3U6S3P2",
+      "name": "自治法治德治相结合的基层治理",
+      "book_id": "B3",
+      "question_count": 90,
+      "teaching_role": "主干"
+    },
+    {
+      "point_id": "B2U3S2P7",
+      "name": "实体经济与现代化产业体系",
+      "book_id": "B2",
+      "question_count": 89,
+      "teaching_role": "主干"
+    }
+  ],
+  "cold_main_sample": [
+    {
+      "point_id": "B1U1S1P3",
+      "name": "私有制的产生与原始社会解体",
+      "book_id": "B1"
+    },
+    {
+      "point_id": "B1U1S1P9",
+      "name": "资产阶级革命与资本主义社会的开始",
+      "book_id": "B1"
+    },
+    {
+      "point_id": "B1U2S1P3",
+      "name": "资本主义道路在近代中国走不通",
+      "book_id": "B1"
+    },
+    {
+      "point_id": "B1U2S2P1",
+      "name": "向社会主义过渡的历史必然性",
+      "book_id": "B1"
+    },
+    {
+      "point_id": "B1U2S2P2",
+      "name": "过渡时期总路线与一化三改",
+      "book_id": "B1"
+    },
+    {
+      "point_id": "B1U2S2P6",
+      "name": "党的八大关于主要矛盾和主要任务",
+      "book_id": "B1"
+    },
+    {
+      "point_id": "B1U2S2P8",
+      "name": "毛泽东思想的历史地位",
+      "book_id": "B1"
+    },
+    {
+      "point_id": "B1U4S3P6",
+      "name": "三个组成部分构成科学理论体系",
+      "book_id": "B1"
+    },
+    {
+      "point_id": "B2U1S1P8",
+      "name": "坚持以公有制为主体的原因",
+      "book_id": "B2"
+    },
+    {
+      "point_id": "B2U3S2P11",
+      "name": "区域协调发展",
+      "book_id": "B2"
+    },
+    {
+      "point_id": "B2U4S1P5",
+      "name": "实行按劳分配的条件",
+      "book_id": "B2"
+    },
+    {
+      "point_id": "B2U4S2P11",
+      "name": "社会优抚",
+      "book_id": "B2"
+    },
+    {
+      "point_id": "B2U4S2P9",
+      "name": "社会保障权责清晰",
+      "book_id": "B2"
+    },
+    {
+      "point_id": "B3U1S2P2",
+      "name": "旧民主主义革命与新民主主义革命",
+      "book_id": "B3"
+    },
+    {
+      "point_id": "B3U1S2P3",
+      "name": "过渡时期总路线与社会主义制度的确立",
+      "book_id": "B3"
+    },
+    {
+      "point_id": "B3U1S2P7",
+      "name": "中国特色社会主义进入新时代",
+      "book_id": "B3"
+    },
+    {
+      "point_id": "B3U5S1P5",
+      "name": "人大代表的权利",
+      "book_id": "B3"
+    },
+    {
+      "point_id": "B3U7S1P1",
+      "name": "法律的产生与近代移植法治模式的失败",
+      "book_id": "B3"
+    },
+    {
+      "point_id": "B4U3S3P8",
+      "name": "矛盾的主要方面和次要方面",
+      "book_id": "B4"
+    },
+    {
+      "point_id": "B4U7S1P4",
+      "name": "文化的载体与相对独立性",
+      "book_id": "B4"
+    },
+    {
+      "point_id": "X1U1S1P1",
+      "name": "国家是阶级矛盾不可调和的产物",
+      "book_id": "X1"
+    },
+    {
+      "point_id": "X1U1S1P6",
+      "name": "人民民主专政与全过程人民民主",
+      "book_id": "X1"
+    },
+    {
+      "point_id": "X1U1S2P1",
+      "name": "人民代表大会制度的地位",
+      "book_id": "X1"
+    },
+    {
+      "point_id": "X1U1S2P2",
+      "name": "人民代表大会制度的优越性",
+      "book_id": "X1"
+    },
+    {
+      "point_id": "X1U1S3P3",
+      "name": "中国新型政党制度",
+      "book_id": "X1"
+    },
+    {
+      "point_id": "X1U2S2P3",
+      "name": "邦联不是完整的国家",
+      "book_id": "X1"
+    },
+    {
+      "point_id": "X2U10S2P2",
+      "name": "公开审判与开庭审理",
+      "book_id": "X2"
+    },
+    {
+      "point_id": "X2U2S1P5",
+      "name": "担保物权：抵押与质押",
+      "book_id": "X2"
+    },
+    {
+      "point_id": "X2U3S2P5",
+      "name": "违约金与定金的选用",
+      "book_id": "X2"
+    },
+    {
+      "point_id": "X2U4S1P4",
+      "name": "无过错责任",
+      "book_id": "X2"
+    }
+  ],
+  "verdict_hints": [
+    "考点覆盖 90.6%：多数考点已有真实挂题，可支撑按点出练。",
+    "未发现指向缺失考点的坏链。",
+    "可对拍题集合一致率 100%：题库抄本同步良好。"
+  ]
+}

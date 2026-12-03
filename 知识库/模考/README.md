@@ -11,14 +11,14 @@
 ## 拆题入库口径（2026-11-29 起执行）
 
 - 题目 id：`<模考编号>-Q<两位题号>`，如 `MK2612-Q16`。`source` 写「编号｜年份｜卷名」，`source_file` 写 `原卷/年份/文件名`。
-- `point_ids` 只能取教材 `points.json` 里已有的考点 id；选择题按题干主旨挂，干扰项的错误知识点不挂。
+- `point_ids` 从该卷 `.关联.json` 的 `links` 抄，不另挂。做法见技能 `paper-point-link` 的「入库硬同步」。干扰项的错误知识点不挂。
 - 主观题 `answer` 置 `null`（原卷详解文字不入库），采分点写进 `scoring_points`。
 - 扫描件没有答案、或题干和选项无法从原卷文字层核对的，不入库，不猜答案。
 - 时政常识填空没有教材考点的，不入库。
 
 ```bash
 python 知识库/模考/build_index.py
-python .grok/skills/paper-point-link/scripts/link_paper.py pending --lib 模考
+python ../../skills/paper-point-link/scripts/link_paper.py pending --lib 模考
 ```
 
 原卷只供本校诊断检索，不向外传。

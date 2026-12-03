@@ -1,0 +1,483 @@
+{
+  "paper_id": "SJ321970",
+  "title": "2011年高考试题(天津卷)文综政治(word答案)",
+  "source": "原卷/2011/2011_天津_答案_321970.rar",
+  "year": "2011",
+  "region": "天津",
+  "curriculum": "旧课标",
+  "status": "reviewed",
+  "questions": [
+    {
+      "no": "1",
+      "locator": "诞生90周年",
+      "confidence": "mid",
+      "links": [
+        {
+          "point_id": "B3U2S1P3",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B3U2S1P2",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "2",
+      "locator": "不附带任何政治条件",
+      "confidence": "mid",
+      "links": [
+        {
+          "point_id": "X1U5S1P2",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "X1U2S1P2",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "3",
+      "locator": "交叉地带",
+      "confidence": "low",
+      "links": [
+        {
+          "point_id": "B3U8S2P3",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B2U2S2P1",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ],
+      "gap": "漫画《交叉地带》未抽出。"
+    },
+    {
+      "no": "4",
+      "locator": "你柿我的冰激凌",
+      "confidence": "mid",
+      "links": [
+        {
+          "point_id": "B4U7S1P1",
+          "weight": 1,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "5",
+      "locator": "扶危济困",
+      "confidence": "mid",
+      "links": [
+        {
+          "point_id": "B4U7S2P4",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B4U6S2P2",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "6",
+      "locator": "恐惧记忆抑制",
+      "confidence": "mid",
+      "links": [
+        {
+          "point_id": "B4U2S1P4",
+          "weight": 1,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "7",
+      "locator": "太极图",
+      "confidence": "mid",
+      "links": [
+        {
+          "point_id": "B4U3S3P1",
+          "weight": 1,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "8",
+      "locator": "拆字法解读幸福",
+      "confidence": "mid",
+      "links": [
+        {
+          "point_id": "B2U4S1P9",
+          "weight": 0.4,
+          "role": "主考"
+        },
+        {
+          "point_id": "B2U2S2P4",
+          "weight": 0.3,
+          "role": "兼考"
+        },
+        {
+          "point_id": "B2U4S1P2",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "9",
+      "locator": "幸福感",
+      "confidence": "mid",
+      "links": [
+        {
+          "point_id": "B4U5S1P3",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B4U5S1P4",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "10",
+      "locator": "高速动车组",
+      "confidence": "low",
+      "links": [
+        {
+          "point_id": "B2U2S1P4",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B2U3S2P4",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ],
+      "gap": "统编教材没有生产与消费辩证关系的独立考点。"
+    },
+    {
+      "no": "11",
+      "locator": "工薪收入所得税",
+      "confidence": "low",
+      "links": [
+        {
+          "point_id": "X2U8S2P3",
+          "weight": 1,
+          "role": "主考"
+        }
+      ],
+      "gap": "统编教材没有个人所得税累进计算的独立考点。"
+    },
+    {
+      "no": "12(1)",
+      "locator": "有质量和效益",
+      "confidence": "mid",
+      "links": [
+        {
+          "point_id": "B2U3S2P1",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B2U3S2P3",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "12(2)",
+      "locator": "劳动二重性",
+      "confidence": "low",
+      "links": [
+        {
+          "point_id": "B2U4S1P7",
+          "weight": 1,
+          "role": "主考"
+        }
+      ],
+      "gap": "统编教材没有劳动二重性的独立考点。"
+    },
+    {
+      "no": "12(3)",
+      "locator": "系统优化的方法",
+      "confidence": "mid",
+      "links": [
+        {
+          "point_id": "B4U3S1P5",
+          "weight": 1,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "13",
+      "locator": "民主评议",
+      "confidence": "mid",
+      "links": [
+        {
+          "point_id": "B3U6S3P3",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B3U6S3P4",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "14",
+      "locator": "禁止吸烟",
+      "confidence": "mid",
+      "links": [
+        {
+          "point_id": "B3U9S4P1",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B3U8S3P1",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    }
+  ],
+  "source_file": "原卷/2011/2011_天津_答案_321970.rar",
+  "points_fingerprint": "537551d1d9b7eeb09f297508b1508a34575ad41bcc241de1e7abcad837dd7f26",
+  "points": [
+    {
+      "point_id": "B2U4S1P7",
+      "name": "劳动是财富的源泉",
+      "weight": 1.0,
+      "questions": [
+        "12(2)"
+      ]
+    },
+    {
+      "point_id": "B4U2S1P4",
+      "name": "意识是人脑对物质世界的反映",
+      "weight": 1.0,
+      "questions": [
+        "6"
+      ]
+    },
+    {
+      "point_id": "B4U3S1P5",
+      "name": "掌握系统优化的方法",
+      "weight": 1.0,
+      "questions": [
+        "12(3)"
+      ]
+    },
+    {
+      "point_id": "B4U3S3P1",
+      "name": "矛盾的同一性和斗争性",
+      "weight": 1.0,
+      "questions": [
+        "7"
+      ]
+    },
+    {
+      "point_id": "B4U7S1P1",
+      "name": "文化的内涵及其与经济、政治的关系",
+      "weight": 1.0,
+      "questions": [
+        "4"
+      ]
+    },
+    {
+      "point_id": "X2U8S2P3",
+      "name": "个人所得税与绿色税制",
+      "weight": 1.0,
+      "questions": [
+        "11"
+      ]
+    },
+    {
+      "point_id": "B2U2S1P4",
+      "name": "价格、供求、竞争机制",
+      "weight": 0.7,
+      "questions": [
+        "10"
+      ]
+    },
+    {
+      "point_id": "B3U2S1P3",
+      "name": "根本立场、根本宗旨与三个务必",
+      "weight": 0.7,
+      "questions": [
+        "1"
+      ]
+    },
+    {
+      "point_id": "B4U7S2P4",
+      "name": "中华优秀传统文化的当代价值",
+      "weight": 0.7,
+      "questions": [
+        "5"
+      ]
+    },
+    {
+      "point_id": "X1U5S1P2",
+      "name": "宗旨、基本目标与和平共处五项原则",
+      "weight": 0.7,
+      "questions": [
+        "2"
+      ]
+    },
+    {
+      "point_id": "B2U2S2P1",
+      "name": "政府经济职能与宏观调控（市场监管、公共服务、财政政策）",
+      "weight": 0.5,
+      "questions": [
+        "3"
+      ]
+    },
+    {
+      "point_id": "B2U3S2P1",
+      "name": "高质量发展是首要任务",
+      "weight": 0.5,
+      "questions": [
+        "12(1)"
+      ]
+    },
+    {
+      "point_id": "B2U3S2P3",
+      "name": "经济增长不等于经济发展",
+      "weight": 0.5,
+      "questions": [
+        "12(1)"
+      ]
+    },
+    {
+      "point_id": "B3U6S3P3",
+      "name": "基层的民主选举、协商、决策、管理、监督",
+      "weight": 0.5,
+      "questions": [
+        "13"
+      ]
+    },
+    {
+      "point_id": "B3U6S3P4",
+      "name": "村务公开、居务公开与基层群众自治制度的地位",
+      "weight": 0.5,
+      "questions": [
+        "13"
+      ]
+    },
+    {
+      "point_id": "B3U8S2P3",
+      "name": "建设法治政府",
+      "weight": 0.5,
+      "questions": [
+        "3"
+      ]
+    },
+    {
+      "point_id": "B3U8S3P1",
+      "name": "法治社会建设（法治宣传教育、公共法律服务体系）",
+      "weight": 0.5,
+      "questions": [
+        "14"
+      ]
+    },
+    {
+      "point_id": "B3U9S4P1",
+      "name": "全民守法（增强法治意识、营造法治环境）",
+      "weight": 0.5,
+      "questions": [
+        "14"
+      ]
+    },
+    {
+      "point_id": "B4U5S1P3",
+      "name": "社会存在决定社会意识",
+      "weight": 0.5,
+      "questions": [
+        "9"
+      ]
+    },
+    {
+      "point_id": "B4U5S1P4",
+      "name": "社会意识的相对独立性",
+      "weight": 0.5,
+      "questions": [
+        "9"
+      ]
+    },
+    {
+      "point_id": "B2U4S1P9",
+      "name": "居民收入增长与经济增长同步",
+      "weight": 0.4,
+      "questions": [
+        "8"
+      ]
+    },
+    {
+      "point_id": "B2U2S2P4",
+      "name": "宏观调控的目标、任务与手段",
+      "weight": 0.3,
+      "questions": [
+        "8"
+      ]
+    },
+    {
+      "point_id": "B2U3S2P4",
+      "name": "构建新发展格局",
+      "weight": 0.3,
+      "questions": [
+        "10"
+      ]
+    },
+    {
+      "point_id": "B2U4S1P2",
+      "name": "初次分配与再分配（手段与环节的对应）",
+      "weight": 0.3,
+      "questions": [
+        "8"
+      ]
+    },
+    {
+      "point_id": "B3U2S1P2",
+      "name": "党的性质",
+      "weight": 0.3,
+      "questions": [
+        "1"
+      ]
+    },
+    {
+      "point_id": "B4U6S2P2",
+      "name": "价值判断和价值选择的社会历史性",
+      "weight": 0.3,
+      "questions": [
+        "5"
+      ]
+    },
+    {
+      "point_id": "X1U2S1P2",
+      "name": "独立权、管辖权、平等权、自卫权",
+      "weight": 0.3,
+      "questions": [
+        "2"
+      ]
+    }
+  ],
+  "updated": "2026-11-30"
+}

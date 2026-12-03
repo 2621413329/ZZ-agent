@@ -1,0 +1,519 @@
+{
+  "paper_id": "SJ321974",
+  "title": "2011年全国统一高考政治试卷（新课标）（含解析版）",
+  "source": "原卷/2011/2011_新课标_含解析版_321974.rar",
+  "year": "2011",
+  "region": "新课标",
+  "curriculum": "旧课标",
+  "status": "reviewed",
+  "questions": [
+    {
+      "no": "1",
+      "locator": "劳动生产率提高",
+      "confidence": "low",
+      "links": [
+        {
+          "point_id": "B2U1S2P7",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B2U2S1P4",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ],
+      "gap": "统编教材没有个别劳动生产率与商品价值总量的独立考点。"
+    },
+    {
+      "no": "2",
+      "locator": "自主品牌建设",
+      "confidence": "mid",
+      "links": [
+        {
+          "point_id": "B2U1S2P7",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B2U3S1P4",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "3",
+      "locator": "多样化的月饼消费",
+      "confidence": "low",
+      "links": [
+        {
+          "point_id": "B2U2S1P4",
+          "weight": 1,
+          "role": "主考"
+        }
+      ],
+      "gap": "统编教材没有消费对生产反作用的独立考点。"
+    },
+    {
+      "no": "4",
+      "locator": "信息技术产业",
+      "confidence": "mid",
+      "links": [
+        {
+          "point_id": "B2U3S1P4",
+          "weight": 1,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "5",
+      "locator": "死亡赔偿金",
+      "confidence": "mid",
+      "links": [
+        {
+          "point_id": "B3U7S2P3",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B3U8S1P2",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "6",
+      "locator": "人大会议对外开放",
+      "confidence": "mid",
+      "links": [
+        {
+          "point_id": "B3U5S2P4",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B3U5S1P4",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "7",
+      "locator": "中国共产党90年",
+      "confidence": "mid",
+      "links": [
+        {
+          "point_id": "B3U2S1P2",
+          "weight": 0.4,
+          "role": "主考"
+        },
+        {
+          "point_id": "B3U3S2P1",
+          "weight": 0.3,
+          "role": "兼考"
+        },
+        {
+          "point_id": "B3U3S2P2",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "8",
+      "locator": "秸秆的材质特性",
+      "confidence": "mid",
+      "links": [
+        {
+          "point_id": "B4U3S1P2",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B4U3S2P3",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "9",
+      "locator": "复杂历史问题",
+      "confidence": "mid",
+      "links": [
+        {
+          "point_id": "B4U4S2P3",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B4U4S2P2",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "10",
+      "locator": "因怕犯错误",
+      "confidence": "low",
+      "links": [
+        {
+          "point_id": "B4U4S1P2",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B4U3S2P4",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ],
+      "gap": "所批评观点的引文残缺。"
+    },
+    {
+      "no": "11",
+      "locator": "扣带前回",
+      "confidence": "mid",
+      "links": [
+        {
+          "point_id": "B4U2S1P4",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B4U2S1P3",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "12",
+      "locator": "看菜吃饭",
+      "confidence": "mid",
+      "links": [
+        {
+          "point_id": "B4U3S3P7",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B4U3S3P3",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "13(1)",
+      "locator": "科学技术进步法",
+      "confidence": "mid",
+      "links": [
+        {
+          "point_id": "B3U5S1P1",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B3U9S1P1",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "13(2)",
+      "locator": "自主创新",
+      "confidence": "mid",
+      "links": [
+        {
+          "point_id": "B2U3S1P4",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B2U1S2P7",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "14(1)",
+      "locator": "妈祖文化",
+      "confidence": "mid",
+      "links": [
+        {
+          "point_id": "B4U7S3P2",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B4U7S2P4",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "14(2)",
+      "locator": "社会意识相对独立性",
+      "confidence": "mid",
+      "links": [
+        {
+          "point_id": "B4U5S1P4",
+          "weight": 1,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "14(3)",
+      "locator": "发挥妈祖文化的作用",
+      "confidence": "mid",
+      "links": [
+        {
+          "point_id": "B4U7S3P1",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B4U8S2P1",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    }
+  ],
+  "source_file": "原卷/2011/2011_新课标_含解析版_321974.rar",
+  "points_fingerprint": "537551d1d9b7eeb09f297508b1508a34575ad41bcc241de1e7abcad837dd7f26",
+  "points": [
+    {
+      "point_id": "B2U3S1P4",
+      "name": "创新发展",
+      "weight": 2.0,
+      "questions": [
+        "2",
+        "4",
+        "13(2)"
+      ]
+    },
+    {
+      "point_id": "B2U1S2P7",
+      "name": "企业经营成功的自身因素",
+      "weight": 1.7,
+      "questions": [
+        "1",
+        "2",
+        "13(2)"
+      ]
+    },
+    {
+      "point_id": "B2U2S1P4",
+      "name": "价格、供求、竞争机制",
+      "weight": 1.3,
+      "questions": [
+        "1",
+        "3"
+      ]
+    },
+    {
+      "point_id": "B4U5S1P4",
+      "name": "社会意识的相对独立性",
+      "weight": 1.0,
+      "questions": [
+        "14(2)"
+      ]
+    },
+    {
+      "point_id": "B3U5S1P1",
+      "name": "全国人大的职权（立法权、决定权、任免权、监督权）与人大代表的权利（表决权等）",
+      "weight": 0.7,
+      "questions": [
+        "13(1)"
+      ]
+    },
+    {
+      "point_id": "B3U7S2P3",
+      "name": "党的领导、人民主体地位、法律面前人人平等",
+      "weight": 0.7,
+      "questions": [
+        "5"
+      ]
+    },
+    {
+      "point_id": "B4U2S1P4",
+      "name": "意识是人脑对物质世界的反映",
+      "weight": 0.7,
+      "questions": [
+        "11"
+      ]
+    },
+    {
+      "point_id": "B4U3S3P7",
+      "name": "具体问题具体分析",
+      "weight": 0.7,
+      "questions": [
+        "12"
+      ]
+    },
+    {
+      "point_id": "B3U5S1P4",
+      "name": "人大代表的产生与职责",
+      "weight": 0.5,
+      "questions": [
+        "6"
+      ]
+    },
+    {
+      "point_id": "B3U5S2P4",
+      "name": "人民代表大会制度的显著优势",
+      "weight": 0.5,
+      "questions": [
+        "6"
+      ]
+    },
+    {
+      "point_id": "B4U3S1P2",
+      "name": "联系的客观性",
+      "weight": 0.5,
+      "questions": [
+        "8"
+      ]
+    },
+    {
+      "point_id": "B4U3S2P3",
+      "name": "辩证否定",
+      "weight": 0.5,
+      "questions": [
+        "8"
+      ]
+    },
+    {
+      "point_id": "B4U3S2P4",
+      "name": "前途是光明的，道路是曲折的",
+      "weight": 0.5,
+      "questions": [
+        "10"
+      ]
+    },
+    {
+      "point_id": "B4U4S1P2",
+      "name": "实践的含义与特点",
+      "weight": 0.5,
+      "questions": [
+        "10"
+      ]
+    },
+    {
+      "point_id": "B4U4S2P2",
+      "name": "真理是具体的、有条件的",
+      "weight": 0.5,
+      "questions": [
+        "9"
+      ]
+    },
+    {
+      "point_id": "B4U4S2P3",
+      "name": "追求真理是一个过程",
+      "weight": 0.5,
+      "questions": [
+        "9"
+      ]
+    },
+    {
+      "point_id": "B4U7S2P4",
+      "name": "中华优秀传统文化的当代价值",
+      "weight": 0.5,
+      "questions": [
+        "14(1)"
+      ]
+    },
+    {
+      "point_id": "B4U7S3P1",
+      "name": "创造性转化与创新性发展",
+      "weight": 0.5,
+      "questions": [
+        "14(3)"
+      ]
+    },
+    {
+      "point_id": "B4U7S3P2",
+      "name": "中华民族精神的内涵",
+      "weight": 0.5,
+      "questions": [
+        "14(1)"
+      ]
+    },
+    {
+      "point_id": "B4U8S2P1",
+      "name": "文化交流推动文化发展",
+      "weight": 0.5,
+      "questions": [
+        "14(3)"
+      ]
+    },
+    {
+      "point_id": "B3U2S1P2",
+      "name": "党的性质",
+      "weight": 0.4,
+      "questions": [
+        "7"
+      ]
+    },
+    {
+      "point_id": "B3U3S2P1",
+      "name": "全面从严治党（作风建设、小事小节、抓早抓小）",
+      "weight": 0.3,
+      "questions": [
+        "7"
+      ]
+    },
+    {
+      "point_id": "B3U3S2P2",
+      "name": "科学执政、民主执政、依法执政",
+      "weight": 0.3,
+      "questions": [
+        "7"
+      ]
+    },
+    {
+      "point_id": "B3U8S1P2",
+      "name": "尊重和保障公民权利、规范国家权力",
+      "weight": 0.3,
+      "questions": [
+        "5"
+      ]
+    },
+    {
+      "point_id": "B3U9S1P1",
+      "name": "科学立法（立法权限、立法质量、地方立法）",
+      "weight": 0.3,
+      "questions": [
+        "13(1)"
+      ]
+    },
+    {
+      "point_id": "B4U2S1P3",
+      "name": "意识的起源",
+      "weight": 0.3,
+      "questions": [
+        "11"
+      ]
+    },
+    {
+      "point_id": "B4U3S3P3",
+      "name": "矛盾的特殊性",
+      "weight": 0.3,
+      "questions": [
+        "12"
+      ]
+    }
+  ],
+  "updated": "2026-11-30"
+}

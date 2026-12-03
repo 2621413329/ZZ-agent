@@ -1,0 +1,516 @@
+{
+  "paper_id": "SJ321968",
+  "title": "2010浙江高考文综政治试题及答案",
+  "source": "原卷/2010/2010_浙江_答案_321968.rar",
+  "year": "2010",
+  "region": "浙江",
+  "curriculum": "旧课标",
+  "status": "reviewed",
+  "questions": [
+    {
+      "no": "24",
+      "locator": "出口竞争力",
+      "confidence": "mid",
+      "links": [
+        {
+          "point_id": "B2U1S2P7",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B2U3S1P4",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "25",
+      "locator": "保障性住房",
+      "confidence": "mid",
+      "links": [
+        {
+          "point_id": "B2U2S1P4",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B2U2S2P1",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "26",
+      "locator": "呈贬值趋势",
+      "confidence": "low",
+      "links": [
+        {
+          "point_id": "B2U2S1P4",
+          "weight": 1,
+          "role": "主考"
+        }
+      ],
+      "gap": "统编教材没有汇率与资本流向的独立考点。"
+    },
+    {
+      "no": "27",
+      "locator": "世博会",
+      "confidence": "mid",
+      "links": [
+        {
+          "point_id": "B4U8S2P1",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B4U8S1P3",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "28",
+      "locator": "让生活更美好",
+      "confidence": "mid",
+      "links": [
+        {
+          "point_id": "B4U5S1P4",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B4U2S2P3",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "29",
+      "locator": "高铁的发展",
+      "confidence": "mid",
+      "links": [
+        {
+          "point_id": "B4U3S2P3",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B4U3S2P1",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "30",
+      "locator": "哲学启示",
+      "confidence": "low",
+      "links": [
+        {
+          "point_id": "B4U3S2P2",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B4U4S1P3",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ],
+      "gap": "题干材料被抽丢，只剩设问和哲学选项。"
+    },
+    {
+      "no": "31",
+      "locator": "预测未来",
+      "confidence": "mid",
+      "links": [
+        {
+          "point_id": "B4U2S2P2",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B4U3S1P1",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "32",
+      "locator": "哥本哈根",
+      "confidence": "mid",
+      "links": [
+        {
+          "point_id": "X1U3S2P3",
+          "weight": 1,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "33",
+      "locator": "推销其民主",
+      "confidence": "mid",
+      "links": [
+        {
+          "point_id": "X1U1S2P4",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "X1U1S1P5",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "34",
+      "locator": "单一制国家",
+      "confidence": "mid",
+      "links": [
+        {
+          "point_id": "X1U2S2P2",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "X1U2S2P1",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "35",
+      "locator": "联合组阁",
+      "confidence": "mid",
+      "links": [
+        {
+          "point_id": "X1U1S2P5",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "X1U1S3P2",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "40(1)",
+      "locator": "行政裁量权",
+      "confidence": "mid",
+      "links": [
+        {
+          "point_id": "B3U8S2P3",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B3U8S1P2",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "40(2)",
+      "locator": "政府权威",
+      "confidence": "mid",
+      "links": [
+        {
+          "point_id": "B4U3S3P1",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B3U8S2P1",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "41(1)",
+      "locator": "人均纯收入",
+      "confidence": "low",
+      "links": [
+        {
+          "point_id": "B2U4S1P1",
+          "weight": 1,
+          "role": "主考"
+        }
+      ],
+      "gap": "收入结构图表未完整抽出。"
+    },
+    {
+      "no": "41(2)",
+      "locator": "统筹城乡",
+      "confidence": "mid",
+      "links": [
+        {
+          "point_id": "B2U3S2P8",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B2U2S2P1",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "41(3)",
+      "locator": "文化生活",
+      "confidence": "low",
+      "links": [
+        {
+          "point_id": "B4U7S1P1",
+          "weight": 1,
+          "role": "主考"
+        }
+      ],
+      "gap": "被评析的观点原文被抽丢。"
+    }
+  ],
+  "gap": "第36至39题在抽出文本中为乱码，题干无法辨认，未写入。",
+  "source_file": "原卷/2010/2010_浙江_答案_321968.rar",
+  "points_fingerprint": "537551d1d9b7eeb09f297508b1508a34575ad41bcc241de1e7abcad837dd7f26",
+  "points": [
+    {
+      "point_id": "B2U2S1P4",
+      "name": "价格、供求、竞争机制",
+      "weight": 1.7,
+      "questions": [
+        "25",
+        "26"
+      ]
+    },
+    {
+      "point_id": "B2U4S1P1",
+      "name": "居民收入来源（劳动性、财产性、经营性、转移性）",
+      "weight": 1.0,
+      "questions": [
+        "41(1)"
+      ]
+    },
+    {
+      "point_id": "B4U7S1P1",
+      "name": "文化的内涵及其与经济、政治的关系",
+      "weight": 1.0,
+      "questions": [
+        "41(3)"
+      ]
+    },
+    {
+      "point_id": "X1U3S2P3",
+      "name": "国家利益和国家实力起决定作用",
+      "weight": 1.0,
+      "questions": [
+        "32"
+      ]
+    },
+    {
+      "point_id": "B2U3S2P8",
+      "name": "乡村全面振兴与区域协调发展",
+      "weight": 0.7,
+      "questions": [
+        "41(2)"
+      ]
+    },
+    {
+      "point_id": "B3U8S2P3",
+      "name": "建设法治政府",
+      "weight": 0.7,
+      "questions": [
+        "40(1)"
+      ]
+    },
+    {
+      "point_id": "B4U2S2P2",
+      "name": "规律是客观的、普遍的",
+      "weight": 0.7,
+      "questions": [
+        "31"
+      ]
+    },
+    {
+      "point_id": "B4U3S2P3",
+      "name": "辩证否定",
+      "weight": 0.7,
+      "questions": [
+        "29"
+      ]
+    },
+    {
+      "point_id": "B4U3S3P1",
+      "name": "矛盾的同一性和斗争性",
+      "weight": 0.7,
+      "questions": [
+        "40(2)"
+      ]
+    },
+    {
+      "point_id": "B4U5S1P4",
+      "name": "社会意识的相对独立性",
+      "weight": 0.7,
+      "questions": [
+        "28"
+      ]
+    },
+    {
+      "point_id": "B4U8S2P1",
+      "name": "文化交流推动文化发展",
+      "weight": 0.7,
+      "questions": [
+        "27"
+      ]
+    },
+    {
+      "point_id": "X1U1S2P4",
+      "name": "资本主义共和制的政治外壳",
+      "weight": 0.7,
+      "questions": [
+        "33"
+      ]
+    },
+    {
+      "point_id": "X1U1S2P5",
+      "name": "议会制",
+      "weight": 0.7,
+      "questions": [
+        "35"
+      ]
+    },
+    {
+      "point_id": "X1U2S2P2",
+      "name": "联邦制",
+      "weight": 0.7,
+      "questions": [
+        "34"
+      ]
+    },
+    {
+      "point_id": "B2U2S2P1",
+      "name": "政府经济职能与宏观调控（市场监管、公共服务、财政政策）",
+      "weight": 0.6,
+      "questions": [
+        "25",
+        "41(2)"
+      ]
+    },
+    {
+      "point_id": "B2U1S2P7",
+      "name": "企业经营成功的自身因素",
+      "weight": 0.5,
+      "questions": [
+        "24"
+      ]
+    },
+    {
+      "point_id": "B2U3S1P4",
+      "name": "创新发展",
+      "weight": 0.5,
+      "questions": [
+        "24"
+      ]
+    },
+    {
+      "point_id": "B4U3S2P2",
+      "name": "量变与质变",
+      "weight": 0.5,
+      "questions": [
+        "30"
+      ]
+    },
+    {
+      "point_id": "B4U4S1P3",
+      "name": "实践是认识的来源和发展动力",
+      "weight": 0.5,
+      "questions": [
+        "30"
+      ]
+    },
+    {
+      "point_id": "B3U8S1P2",
+      "name": "尊重和保障公民权利、规范国家权力",
+      "weight": 0.3,
+      "questions": [
+        "40(1)"
+      ]
+    },
+    {
+      "point_id": "B3U8S2P1",
+      "name": "法治政府的内涵",
+      "weight": 0.3,
+      "questions": [
+        "40(2)"
+      ]
+    },
+    {
+      "point_id": "B4U2S2P3",
+      "name": "人能够能动地认识和改造世界",
+      "weight": 0.3,
+      "questions": [
+        "28"
+      ]
+    },
+    {
+      "point_id": "B4U3S1P1",
+      "name": "联系的普遍性",
+      "weight": 0.3,
+      "questions": [
+        "31"
+      ]
+    },
+    {
+      "point_id": "B4U3S2P1",
+      "name": "发展的实质与新事物必然战胜旧事物",
+      "weight": 0.3,
+      "questions": [
+        "29"
+      ]
+    },
+    {
+      "point_id": "B4U8S1P3",
+      "name": "文化多样性及其态度",
+      "weight": 0.3,
+      "questions": [
+        "27"
+      ]
+    },
+    {
+      "point_id": "X1U1S1P5",
+      "name": "民主与专政相互统一",
+      "weight": 0.3,
+      "questions": [
+        "33"
+      ]
+    },
+    {
+      "point_id": "X1U1S3P2",
+      "name": "资本主义政党制度的性质",
+      "weight": 0.3,
+      "questions": [
+        "35"
+      ]
+    },
+    {
+      "point_id": "X1U2S2P1",
+      "name": "单一制",
+      "weight": 0.3,
+      "questions": [
+        "34"
+      ]
+    }
+  ],
+  "updated": "2026-11-30"
+}

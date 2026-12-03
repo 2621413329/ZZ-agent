@@ -1,0 +1,1168 @@
+<!DOCTYPE html>
+<html lang="zh-CN" class="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>考点轨迹</title>
+<link rel="stylesheet" href="vendor/element-plus.css">
+<link rel="stylesheet" href="vendor/element-plus-dark.css">
+<link rel="stylesheet" href="app.css?v=20261203e">
+</head>
+<body>
+<div id="app" v-cloak>
+  <div v-if="!user" class="login-screen">
+    <div class="login-stage">
+      <section class="login-aside">
+        <div class="login-brand">
+          <span class="mark"></span>
+          <div>
+            <p class="brand">错题诊断</p>
+            <strong>考点轨迹</strong>
+          </div>
+        </div>
+        <h1>按每次考试回看成绩和考点变化</h1>
+        <p class="sub">教师从班级进入，学生从自己的轨迹进入。分数、名次和考点都按场次回看。</p>
+        <ol class="login-points">
+          <li><span>01</span><div><strong>学生</strong><em>一场考试的分数、名次，以及考点掌握变化</em></div></li>
+          <li><span>02</span><div><strong>班级</strong><em>综合均分、分数段，以及需要跟进的学生</em></div></li>
+        </ol>
+      </section>
+      <el-card class="login-card" shadow="never">
+        <p class="login-kicker">登录</p>
+        <el-form label-position="top" @submit.prevent="login">
+          <el-form-item label="账号">
+            <el-input v-model="loginName" autocomplete="username" placeholder="请输入账号"></el-input>
+          </el-form-item>
+          <el-form-item label="密码">
+            <el-input v-model="loginPassword" type="password" show-password autocomplete="current-password" placeholder="请输入密码" @keyup.enter="login"></el-input>
+          </el-form-item>
+          <el-button type="primary" class="login-go" :loading="busy" @click="login">登录</el-button>
+          <p v-if="loginError" class="err">{{ loginError }}</p>
+        </el-form>
+      </el-card>
+    </div>
+  </div>
+
+  <el-container v-else class="shell">
+    <el-header class="top" height="64px">
+      <div class="brand-lock">
+        <span class="mark"></span>
+        <div>
+          <strong>考点轨迹</strong>
+          <em>{{ whoText }}</em>
+        </div>
+      </div>
+      <div class="top-gap"></div>
+      <el-button text @click="logout">退出</el-button>
+    </el-header>
+
+    <el-container v-if="isAdmin" class="body admin-shell">
+      <el-aside width="220px" class="admin-nav">
+        <p class="admin-nav-label">主导航</p>
+        <div v-for="item in adminNav" :key="item.id" class="nav-group">
+          <button type="button" class="nav-main" :class="{on: item.id === adminNavId}" @click="openAdminNav(item.id)">
+            {{ item.label }}
+          </button>
+          <div v-if="item.id === adminNavId && item.tabs.length > 1" class="nav-sub">
+            <button v-for="tab in item.tabs" :key="tab.id" type="button" :class="{on: tab.id === adminTabId}" @click="openAdminTab(tab.id)">
+              {{ tab.label }}
+            </button>
+          </div>
+        </div>
+      </el-aside>
+      <el-main class="main maintain" v-loading="busy">
+        <div class="maintain-head">
+          <div>
+            <h2>{{ currentAdminNav.tabs.length > 1 ? currentAdminTab.label : currentAdminNav.label }}</h2>
+            <p>{{ currentAdminTab.note }}</p>
+          </div>
+        </div>
+        <template v-for="tab in currentAdminNav.tabs" :key="tab.id">
+          <div v-if="tab.id === adminTabId">
+            <div v-if="tab.id === 'classes'" class="maintain-card">
+              <template v-if="!classFocus">
+                <div class="card-title">
+                  <el-button type="primary" @click="openClass()">新建班级</el-button>
+                </div>
+                <div class="table-scroll">
+                  <table>
+                    <thead>
+                      <tr>
+                        <th>代号</th>
+                        <th>名称</th>
+                        <th>学生</th>
+                        <th></th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr v-for="item in adminClasses" :key="item.tag">
+                        <td>{{ item.tag }}</td>
+                        <td>{{ item.name }}</td>
+                        <td>{{ item.student_count }} 人</td>
+                        <td class="row-actions">
+                          <el-button text @click="openClassStudents(item)">学生</el-button>
+                          <el-button text @click="openClass(item)">改名称</el-button>
+                        </td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+                <el-empty v-if="!adminClasses.length" description="还没有班级" :image-size="72"></el-empty>
+              </template>
+              <template v-else>
+                <div class="card-title">
+                  <p>{{ classFocus.name }}（{{ classFocus.tag }}）的学生。新账号的用户名和密码都是姓名首字母加序号。</p>
+                  <span>
+                    <el-button @click="closeClassStudents">返回班级</el-button>
+                    <el-button type="primary" @click="openStudentForm()">添加学生</el-button>
+                  </span>
+                </div>
+                <div class="table-scroll">
+                  <table>
+                    <thead>
+                      <tr>
+                        <th>姓名</th>
+                        <th>账号</th>
+                        <th>状态</th>
+                        <th></th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr v-for="item in classStudents" :key="item.id">
+                        <td>{{ item.name }}</td>
+                        <td>{{ item.login_name || "未建账号" }}</td>
+                        <td>{{ item.active && item.login_status !== 'disabled' ? '在读' : '停用' }}</td>
+                        <td class="row-actions">
+                          <el-button text @click="openStudentForm(item)">改姓名</el-button>
+                          <el-button text @click="setStudentStatus(item, item.active && item.login_status !== 'disabled' ? 'disabled' : 'active')">
+                            {{ item.active && item.login_status !== 'disabled' ? '停用' : '启用' }}
+                          </el-button>
+                        </td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+                <el-empty v-if="!classStudents.length" description="这个班还没有学生" :image-size="72"></el-empty>
+              </template>
+            </div>
+            <div v-else-if="tab.id === 'teachers'" class="maintain-card">
+              <div class="card-title">
+                <el-button type="primary" @click="openTeacher()">新建教师</el-button>
+              </div>
+              <div class="table-scroll">
+                <table>
+                  <thead>
+                    <tr>
+                      <th>账号</th>
+                      <th>姓名</th>
+                      <th>班级</th>
+                      <th>状态</th>
+                      <th></th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr v-for="item in adminTeachers" :key="item.user_id">
+                      <td>{{ item.login_name }}</td>
+                      <td>{{ item.display_name }}</td>
+                      <td>{{ teacherClassText(item) }}</td>
+                      <td>{{ item.status === 'active' ? '启用' : '停用' }}</td>
+                      <td class="row-actions">
+                        <el-button text @click="openTeacher(item)">编辑</el-button>
+                        <el-button text @click="setAccountStatus(item, item.status === 'active' ? 'disabled' : 'active')">
+                          {{ item.status === 'active' ? '停用' : '启用' }}
+                        </el-button>
+                      </td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+              <el-empty v-if="!adminTeachers.length" description="还没有教师账号" :image-size="72"></el-empty>
+            </div>
+            <div v-else-if="tab.id === 'intake'" class="maintain-card">
+              <template v-if="!importJob">
+                <el-form label-position="top" class="import-form">
+                  <el-form-item label="教师">
+                    <el-select v-model="importForm.teacher_id" filterable placeholder="从已维护的教师里选" style="width: 100%" @change="onImportTeacher">
+                      <el-option v-for="item in importTeachers" :key="item.user_id" :label="item.display_name" :value="item.user_id"></el-option>
+                    </el-select>
+                  </el-form-item>
+                  <el-form-item label="班级">
+                    <el-select v-model="importForm.class_tags" multiple filterable placeholder="这位教师当前任课的班" style="width: 100%">
+                      <el-option v-for="item in importClassOptions" :key="item.class_tag" :label="item.class_name" :value="item.class_tag"></el-option>
+                    </el-select>
+                  </el-form-item>
+                  <div class="file-row">
+                    <label class="file-pick">试题
+                      <input type="file" accept=".docx,.pdf,.txt" @change="onImportFile('questions', $event)">
+                      <em>{{ importFiles.questions ? importFiles.questions.name : "未选择" }}</em>
+                    </label>
+                    <label class="file-pick">答案
+                      <input type="file" accept=".docx,.pdf,.txt,.xlsx,.csv" @change="onImportFile('answers', $event)">
+                      <em>{{ importFiles.answers ? importFiles.answers.name : "未选择" }}</em>
+                    </label>
+                    <label class="file-pick">小分
+                      <input type="file" accept=".xlsx,.csv" @change="onImportFile('scores', $event)">
+                      <em>{{ importFiles.scores ? importFiles.scores.name : "未选择" }}</em>
+                    </label>
+                  </div>
+                  <el-button type="primary" :loading="busy" @click="startImport">读取材料</el-button>
+                </el-form>
+                <div class="table-scroll import-list">
+                  <table>
+                    <thead>
+                      <tr>
+                        <th>考试</th>
+                        <th>教师</th>
+                        <th>班级</th>
+                        <th>状态</th>
+                        <th></th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr v-for="item in importJobs" :key="item.id">
+                        <td>{{ item.exam_id || item.name || "未编号" }}</td>
+                        <td>{{ item.teacher_name }}</td>
+                        <td>{{ (item.classes || []).join("、") }}</td>
+                        <td>{{ importStatus(item.status) }}</td>
+                        <td class="row-actions"><el-button text @click="openImport(item.id)">打开</el-button></td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+                <el-empty v-if="!importJobs.length" description="还没有导入" :image-size="72"></el-empty>
+              </template>
+              <div v-else class="import-layout">
+                <div>
+                  <div class="card-title">
+                    <p>{{ importJob.exam_id || "编号待定" }} · {{ importStatus(importJob.status) }}</p>
+                    <el-button text @click="closeImport">返回列表</el-button>
+                  </div>
+                  <p class="import-meta" v-if="importJob.preview">
+                    {{ importJob.preview.teacher }}
+                    · {{ importJob.preview.name || "名称待补" }}
+                    · {{ importJob.preview.date || "日期待补" }}
+                    · {{ importJob.preview.semester_label || "学期待定" }}
+                    · 满分 {{ importJob.preview.total_score || "待补" }}
+                  </p>
+                  <p class="import-meta" v-for="item in (importJob.preview && importJob.preview.classes) || []" :key="item.tag">
+                    {{ item.name }}：名单 {{ item.roster }} 人，对上 {{ item.matched }} 人，缺考 {{ item.absent.length }} 人
+                    <template v-if="item.class_avg != null">，均分 {{ item.class_avg }}</template>
+                  </p>
+                  <p class="import-meta" v-if="importJob.created_students && importJob.created_students.length">
+                    新建 {{ importJob.created_students.length }} 个学生账号，用户名和密码都是这串首字母加序号：
+                    <template v-for="(item, index) in importJob.created_students" :key="item.id">{{ index ? "、" : "" }}{{ item.name }} {{ item.login }}</template>
+                  </p>
+                  <p class="import-meta" v-if="importJob.notes && importJob.notes.length">{{ importJob.notes.join("；") }}</p>
+                  <p class="import-meta" v-if="importJob.unmatched && importJob.unmatched.length">小分里对不上的姓名：{{ importJob.unmatched.join("、") }}</p>
+                  <div class="import-actions">
+                    <el-button v-if="importJob.missing && importJob.missing.length" @click="openImportFill">补录</el-button>
+                    <el-button v-else text @click="openImportFill">改正读到的信息</el-button>
+                    <el-button type="primary" :loading="importLinking" :disabled="!!(importJob.missing && importJob.missing.length)" @click="linkImport()">开始挂靠</el-button>
+                  </div>
+                  <div class="table-scroll" v-if="importJob.preview && importJob.preview.questions.length">
+                    <table class="import-questions">
+                      <thead>
+                        <tr>
+                          <th>题</th>
+                          <th>考点</th>
+                          <th>把握</th>
+                          <th></th>
+                        </tr>
+                      </thead>
+                      <tbody>
+                        <tr v-for="item in importJob.preview.questions" :key="item.no" :class="{low: item.confidence === 'low'}">
+                          <td>第 {{ item.no }} 题</td>
+                          <td class="point-cell">
+                            <template v-if="item.points.length">
+                              <span v-for="point in item.points" :key="point.point_id">{{ point.point_name }} {{ point.role }} {{ point.weight }}</span>
+                            </template>
+                            <template v-else>未挂</template>
+                            <em v-if="item.note">{{ item.note }}</em>
+                          </td>
+                          <td>{{ item.confidence === 'low' ? '待核' : (item.confidence === 'high' ? '高' : (item.confidence === 'mid' ? '中' : '—')) }}</td>
+                          <td class="row-actions">
+                            <el-button text :disabled="importLinking" @click="linkImport(item.no)">重新挂靠</el-button>
+                          </td>
+                        </tr>
+                      </tbody>
+                    </table>
+                  </div>
+                  <div class="import-actions" v-if="importJob.preview && importJob.preview.questions.length">
+                    <el-checkbox v-model="importChecked" :disabled="!importJob.preview.ready">信息无误</el-checkbox>
+                    <el-button type="primary" :disabled="!importChecked || !importJob.preview.ready || importLinking" @click="pushImport">推送</el-button>
+                    <span class="import-meta" v-if="importJob.preview.block">{{ importJob.preview.block }}</span>
+                  </div>
+                </div>
+                <div>
+                  <p class="import-meta">挂靠日志</p>
+                  <ol class="grade-log import-log">
+                    <li v-for="(line, index) in importLogs" :key="index">{{ line }}</li>
+                    <li v-if="!importLogs.length">挂靠开始后，模型的分析会显示在这里。</li>
+                  </ol>
+                </div>
+              </div>
+              <el-dialog v-model="importMissingOpen" title="补录" width="460px">
+                <el-alert v-if="importJob && importJob.missing && importJob.missing.includes('questions')" title="试题没有拆出题目，请返回后重新上传试题。" type="warning" :closable="false"></el-alert>
+                <el-alert v-if="importJob && importJob.missing && importJob.missing.includes('scores')" title="还没有小分表。" type="warning" :closable="false"></el-alert>
+                <el-form label-position="top">
+                  <el-form-item label="考试名称">
+                    <el-input v-model="importFill.name" placeholder="材料里没有读到名称"></el-input>
+                  </el-form-item>
+                  <el-form-item label="考试日期">
+                    <el-date-picker v-model="importFill.date" type="date" value-format="YYYY-MM-DD" placeholder="选择日期" style="width: 100%"></el-date-picker>
+                  </el-form-item>
+                  <el-form-item label="满分">
+                    <el-input v-model="importFill.total_score" placeholder="例如 100"></el-input>
+                  </el-form-item>
+                </el-form>
+                <template #footer>
+                  <el-button @click="importMissingOpen = false">取消</el-button>
+                  <el-button type="primary" :loading="busy" @click="saveImportFill">保存</el-button>
+                </template>
+              </el-dialog>
+            </div>
+          </div>
+        </template>
+
+        <el-dialog v-model="classDialog" :title="classForm.editing ? '修改班级' : '新建班级'" width="420px">
+          <el-form label-position="top">
+            <el-form-item label="班级代号">
+              <el-input v-model="classForm.tag" :disabled="classForm.editing" placeholder="例如 A04"></el-input>
+            </el-form-item>
+            <el-form-item label="班级名称">
+              <el-input v-model="classForm.name" placeholder="例如 高一 A04"></el-input>
+            </el-form-item>
+          </el-form>
+          <template #footer>
+            <el-button @click="classDialog = false">取消</el-button>
+            <el-button type="primary" :loading="busy" @click="saveClass">保存</el-button>
+          </template>
+        </el-dialog>
+
+        <el-dialog v-model="studentDialog" :title="studentForm.id ? '修改学生' : '添加学生'" width="420px">
+          <el-form label-position="top">
+            <el-form-item label="姓名">
+              <el-input v-model="studentForm.name" placeholder="学生姓名"></el-input>
+            </el-form-item>
+            <p class="import-meta" v-if="!studentForm.id">保存后按姓名首字母生成账号，密码与账号相同。例如张三是 zs001。</p>
+            <p class="import-meta" v-else>改姓名不会改已有账号。</p>
+          </el-form>
+          <template #footer>
+            <el-button @click="studentDialog = false">取消</el-button>
+            <el-button type="primary" :loading="busy" @click="saveStudent">保存</el-button>
+          </template>
+        </el-dialog>
+
+        <el-dialog v-model="teacherDialog" :title="teacherForm.user_id ? '编辑教师' : '新建教师'" width="480px">
+          <el-form label-position="top">
+            <el-form-item label="账号">
+              <el-input v-model="teacherForm.login_name" :disabled="!!teacherForm.user_id" placeholder="登录名"></el-input>
+            </el-form-item>
+            <el-form-item label="姓名">
+              <el-input v-model="teacherForm.display_name" placeholder="教师姓名"></el-input>
+            </el-form-item>
+            <el-form-item :label="teacherForm.user_id ? '新密码' : '密码'">
+              <el-input v-model="teacherForm.password" type="password" show-password :placeholder="teacherForm.user_id ? '留空则不修改，至少 8 位' : '至少 8 位'"></el-input>
+            </el-form-item>
+            <el-form-item label="关联班级">
+              <el-select v-model="teacherForm.class_tags" multiple filterable placeholder="选择班级" style="width: 100%">
+                <el-option v-for="item in adminClasses" :key="item.tag" :label="item.name" :value="item.tag"></el-option>
+              </el-select>
+            </el-form-item>
+            <el-form-item label="当前班">
+              <el-select v-model="teacherForm.current_tag" filterable placeholder="打开页面时看到的班" style="width: 100%">
+                <el-option v-for="tag in teacherForm.class_tags" :key="tag" :label="classNameOf(tag)" :value="tag"></el-option>
+              </el-select>
+            </el-form-item>
+          </el-form>
+          <template #footer>
+            <el-button @click="teacherDialog = false">取消</el-button>
+            <el-button type="primary" :loading="busy" @click="saveTeacher">保存</el-button>
+          </template>
+        </el-dialog>
+      </el-main>
+    </el-container>
+
+    <el-container v-else class="body" :class="{'admin-shell': !isStudent, 'teacher-phone': phone && !isStudent, 'phone-detail': phoneDetail, 'phone-roster': phone && !isStudent && teachTabId === 'student' && !phoneDetail}">
+      <aside v-if="!isStudent && !phone" class="drawer nav-drawer" :class="{closed: !navOpen}">
+        <div class="drawer-body admin-nav">
+          <p class="admin-nav-label">平台</p>
+          <div v-for="item in teachNav" :key="item.id" class="nav-group">
+            <button type="button" class="nav-main" :class="{on: item.id === teachNavId}" @click="openTeachNav(item.id)">
+              {{ item.label }}
+            </button>
+            <div v-if="item.id === teachNavId && item.tabs.length > 1" class="nav-sub">
+              <button v-for="tab in item.tabs" :key="tab.id" type="button" :class="{on: tab.id === teachTabId}" @click="openTeachTab(tab.id)">
+                {{ tab.label }}
+              </button>
+            </div>
+          </div>
+        </div>
+        <button v-if="!navOpen" type="button" class="drawer-hint" title="展开平台" @click="toggleNav">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="4" width="6.5" height="16" rx="1.4"/><rect x="12.5" y="4" width="8" height="7" rx="1.4"/><rect x="12.5" y="13" width="8" height="7" rx="1.4"/></svg>
+        </button>
+        <button v-else type="button" class="drawer-toggle" title="收起平台" @click="toggleNav">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 6.5 9 12l5.5 5.5"/></svg>
+        </button>
+      </aside>
+      <el-container v-if="isStudent || teachTabId === 'student'" class="body">
+      <aside v-if="!isStudent" class="drawer roster-drawer" :class="{closed: !rosterOpen}">
+      <div class="drawer-body side">
+        <div class="side-tools">
+          <el-select v-if="phone" v-model="classTag" class="class-pick" filterable placeholder="选择班级" :disabled="isClass" @change="onClass">
+            <el-option v-for="item in classes" :key="item.class_tag" :label="item.class_name" :value="item.class_tag"></el-option>
+          </el-select>
+          <el-input v-model="rosterQuery" clearable placeholder="搜索学生"></el-input>
+          <div class="sort-switch" role="group" aria-label="学生排序">
+            <button type="button" :class="{on: sortKey === 'score'}" :title="sortTitle('score')" @click="setSort('score')">
+              <span>分数</span>
+              <em v-if="sortKey === 'score'">{{ sortAsc ? "正序 ↑" : "倒序 ↓" }}</em>
+            </button>
+            <button type="button" :class="{on: sortKey === 'name'}" :title="sortTitle('name')" @click="setSort('name')">
+              <span>姓名</span>
+              <em v-if="sortKey === 'name'">{{ sortAsc ? "正序 ↑" : "倒序 ↓" }}</em>
+            </button>
+          </div>
+        </div>
+        <div class="roster">
+          <button v-for="stu in roster" :key="stu.id" type="button" class="stu" :class="{on: stu.id === studentId}" @click="openRosterStudent(stu.id)">
+            <span class="stu-name">{{ stu.name }}</span>
+            <span class="stu-meta">
+              <template v-if="stu.latest_total != null">{{ stu.latest_total }} 分</template>
+              <template v-else>暂无成绩</template>
+            </span>
+          </button>
+          <el-empty v-if="!roster.length" description="没有匹配的学生" :image-size="72"></el-empty>
+        </div>
+      </div>
+        <button v-if="!rosterOpen" type="button" class="drawer-hint" title="展开名单" @click="toggleRoster">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="2.6"/><path d="M4 18.5c.5-2.7 2.4-4.2 5-4.2s4.5 1.5 5 4.2"/><circle cx="16.6" cy="9" r="2"/><path d="M15.2 14.6c1.8.3 3.2 1.5 3.8 3.9"/></svg>
+        </button>
+        <button v-else type="button" class="drawer-toggle" title="收起名单" @click="toggleRoster">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 6.5 9 12l5.5 5.5"/></svg>
+        </button>
+      </aside>
+
+      <el-main class="main student-main">
+        <div v-if="!isStudent" class="page-filters">
+          <span>班级</span>
+          <el-select v-model="classTag" class="class-pick" filterable placeholder="选择班级" :disabled="isClass" @change="onClass">
+            <el-option v-for="item in classes" :key="item.class_tag" :label="item.class_name" :value="item.class_tag"></el-option>
+          </el-select>
+        </div>
+        <div v-loading="busy" class="page-body">
+        <template v-if="board">
+          <div class="student-head">
+            <div>
+              <button v-if="phone && !isStudent && phoneDetail" type="button" class="phone-back" @click="phoneBack">{{ phoneReturn === 'class' ? '返回班级' : '返回名单' }}</button>
+              <h2>{{ board.student.name }}</h2>
+              <p>{{ viewTab === 'practice' ? practiceLine : (viewTab === 'mastery' ? masteryLine : headLine) }}</p>
+            </div>
+            <button v-if="phone && viewTab === 'analysis'" type="button" class="scope-chip" @click="scopeSheet = 'student'">{{ studentScopeText }}</button>
+            <div v-show="viewTab === 'analysis'" class="scope-filters">
+              <el-radio-group v-model="semester" size="default">
+                <el-radio-button value="all">全部考试</el-radio-button>
+                <el-radio-button v-for="item in board.semesters" :key="item.id" :value="item.id">{{ item.label }}</el-radio-button>
+              </el-radio-group>
+              <div class="scope-row">
+                <span>场次</span>
+                <el-radio-group v-model="examScope" size="default">
+                  <el-radio-button value="all">全部</el-radio-button>
+                  <el-radio-button v-for="item in scopeExams" :key="item.semester_id + '|' + item.exam_id" :value="item.exam_id" :title="item.exam_name">{{ examOptionLabel(item) }}</el-radio-button>
+                </el-radio-group>
+              </div>
+            </div>
+          </div>
+
+          <el-tabs v-model="viewTab" class="view-tabs">
+          <el-tab-pane label="考情分析" name="analysis">
+          <div class="kpis" :class="{compact: !showExamCards, 'filter-active': levelFilter !== null}">
+            <template v-if="showExamCards && focusScore">
+              <div class="kpi">
+                <span>{{ shortExam(focusScore.exam_name) }}</span>
+                <strong v-if="focusScore.absent || focusScore.total == null">缺考</strong>
+                <strong v-else>{{ focusScore.total }}<i>分</i></strong>
+                <em v-if="!focusScore.absent">客观 {{ unit(focusScore.objective_score, "分") }} · 主观 {{ unit(focusScore.subjective_score, "分") }}</em>
+              </div>
+              <div class="kpi">
+                <span>较班级均分</span>
+                <strong :class="gapClass">{{ gapText }}<i v-if="gapText !== '—'">分</i></strong>
+                <em>班级均分 {{ unit(focusScore.class_avg, "分") }}</em>
+              </div>
+              <div class="kpi">
+                <span>班级名次</span>
+                <strong>{{ focusScore.rank != null ? focusScore.rank : "—" }}<i v-if="focusScore.rank != null">名</i></strong>
+                <em>名次越小越靠前</em>
+              </div>
+            </template>
+            <button type="button" class="kpi good" :class="{on: levelFilter === 2}" @click="toggleLevel(2)">
+              <span>掌握</span>
+              <strong>{{ levelCount[2] }}<i>个</i></strong>
+              <em>得分率不低于 80%</em>
+            </button>
+            <button type="button" class="kpi mid" :class="{on: levelFilter === 1}" @click="toggleLevel(1)">
+              <span>薄弱</span>
+              <strong>{{ levelCount[1] }}<i>个</i></strong>
+              <em>得分率 50% 到 80%</em>
+            </button>
+            <button type="button" class="kpi bad" :class="{on: levelFilter === 0}" @click="toggleLevel(0)">
+              <span>未掌握</span>
+              <strong>{{ levelCount[0] }}<i>个</i></strong>
+              <em>得分率低于 50%</em>
+            </button>
+          </div>
+
+          <div class="block-charts">
+          <button v-if="phone" type="button" class="fold-toggle" @click="toggleStudentCharts">
+            {{ studentChartsOpen ? "收起图表" : "展开图表" }}
+            <small>成绩曲线、掌握结构、考点曲线。点曲线上的一场考试，可筛到这一场</small>
+          </button>
+          <div v-show="!phone || studentChartsOpen">
+          <div class="chart-grid">
+            <el-card shadow="never" class="panel">
+              <template #header>
+                <div class="panel-h">
+                  <span>成绩曲线</span>
+                  <small>多次考试不单列某一场分数。点一次考试后，才显示这场分数和名次</small>
+                </div>
+              </template>
+              <div id="score-chart" class="chart"></div>
+            </el-card>
+            <el-card shadow="never" class="panel">
+              <template #header>
+                <div class="panel-h">
+                  <span>{{ pieTitle }}</span>
+                  <small>点上方卡片或扇区，按掌握档位筛选下方考点，再点一次取消</small>
+                </div>
+              </template>
+              <div id="pie-chart" class="chart"></div>
+            </el-card>
+          </div>
+
+          <el-card shadow="never" class="panel curve-panel">
+            <template #header>
+              <div class="panel-h">
+                <span>考点曲线</span>
+                <small>横轴是各次考试，纵轴是该考点得分率。虚线分别是 80% 和 50%</small>
+              </div>
+            </template>
+            <div class="curve-tools">
+              <el-tag v-for="point in curvePoints" :key="point.point_id" closable effect="dark" @close="removePoint(point)">{{ point.point_name }}</el-tag>
+              <el-button v-if="manualPoints" size="small" @click="resetPoints">恢复推荐</el-button>
+              <span v-if="!curvePoints.length" class="hint">点击下方表格中的考点，把它画到曲线上</span>
+            </div>
+            <div id="point-chart" class="chart chart-wide"></div>
+          </el-card>
+          </div>
+          </div>
+
+          <el-card shadow="never" class="panel">
+            <template #header>
+              <div class="panel-h">
+                <span>考点明细</span>
+                <div class="filters">
+                  <el-select v-model="bookFilter" clearable filterable placeholder="全部教材" style="width: 180px">
+                    <el-option v-for="book in books" :key="book" :label="book" :value="book"></el-option>
+                  </el-select>
+                  <el-input v-model="pointQuery" clearable placeholder="搜索考点" style="width: 180px"></el-input>
+                  <el-tag v-if="levelFilter !== null" closable effect="plain" @close="levelFilter = null">{{ levelName(levelFilter) }}</el-tag>
+                  <el-tag v-if="focusedExam" closable effect="plain" type="info" @close="focusedExam = ''">{{ focusScore ? shortExam(focusScore.exam_name) : "本场" }}</el-tag>
+                </div>
+              </div>
+            </template>
+            <div class="desk-only">
+            <el-table :data="tablePoints" height="460" stripe @row-click="togglePoint" :row-class-name="rowClass">
+              <el-table-column prop="point_name" label="考点" min-width="180"></el-table-column>
+              <el-table-column prop="book" label="教材" min-width="140" show-overflow-tooltip></el-table-column>
+              <el-table-column label="考查" width="72" align="center">
+                <template #default="{ row }">{{ row.tested_count }} 次</template>
+              </el-table-column>
+              <el-table-column :label="rateColumn" width="120" align="right">
+                <template #default="{ row }">{{ pct(displayRate(row)) }}</template>
+              </el-table-column>
+              <el-table-column label="档位" width="100">
+                <template #default="{ row }">
+                  <el-tag :type="levelType(displayLevel(row))" effect="dark" size="small">{{ levelName(displayLevel(row)) }}</el-tag>
+                </template>
+              </el-table-column>
+              <el-table-column label="趋势" width="90">
+                <template #default="{ row }">{{ trendName(row.trend) }}</template>
+              </el-table-column>
+              <el-table-column label="曲线" width="80" align="center">
+                <template #default="{ row }">{{ curveIds.indexOf(row.point_id) >= 0 ? "已选" : "" }}</template>
+              </el-table-column>
+            </el-table>
+            </div>
+            <div class="point-cards">
+              <button v-for="row in tablePoints" :key="row.point_id" type="button" class="point-card" :class="{'is-picked': curveIds.indexOf(row.point_id) >= 0}" @click="togglePoint(row)">
+                <span class="point-card-top">
+                  <strong>{{ row.point_name }}</strong>
+                  <em>{{ pct(displayRate(row)) }}</em>
+                </span>
+                <span class="point-card-sub">
+                  <small>{{ row.book }}</small>
+                  <el-tag :type="levelType(displayLevel(row))" effect="dark" size="small">{{ levelName(displayLevel(row)) }}</el-tag>
+                  <small>{{ row.tested_count }} 次 · {{ trendName(row.trend) }}</small>
+                  <small v-if="curveIds.indexOf(row.point_id) >= 0">已选</small>
+                </span>
+              </button>
+              <p v-if="!tablePoints.length" class="hint">没有符合条件的考点</p>
+            </div>
+          </el-card>
+          </el-tab-pane>
+          <el-tab-pane label="掌握情况" name="mastery">
+            <div class="kpis compact filter-kpis">
+              <button type="button" class="kpi good" :class="{on: masteryLevel === 2}" @click="toggleMasteryLevel(2)"><span>掌握</span><strong>{{ masteryCount[2] }}<i>个</i></strong><em>得分率不低于 80%</em></button>
+              <button type="button" class="kpi mid" :class="{on: masteryLevel === 1}" @click="toggleMasteryLevel(1)"><span>薄弱</span><strong>{{ masteryCount[1] }}<i>个</i></strong><em>得分率 50% 到 80%</em></button>
+              <button type="button" class="kpi bad" :class="{on: masteryLevel === 0}" @click="toggleMasteryLevel(0)"><span>未掌握</span><strong>{{ masteryCount[0] }}<i>个</i></strong><em>得分率低于 50%</em></button>
+            </div>
+            <el-card shadow="never" class="panel">
+              <template #header>
+                <div class="panel-h">
+                  <span>考点故事</span>
+                  <small>点书名可收起。点上面的掌握、薄弱、未掌握进行筛选，再点一次取消</small>
+                </div>
+              </template>
+              <el-empty v-if="!masteryBooks.length" :description="masteryLevel === null ? '还没有考点掌握记录' : '这个程度下还没有考点'" :image-size="72"></el-empty>
+              <el-collapse v-else v-model="bookOpen" class="book-fold">
+                <el-collapse-item v-for="group in masteryBooks" :key="group.book" :name="group.book">
+                  <template #title>
+                    <div class="book-title">
+                      <strong>{{ group.book }}</strong>
+                      <small>{{ group.points.length }} 个考点</small>
+                    </div>
+                  </template>
+                  <el-collapse v-model="pointStoryOpen" class="mastery-list">
+                    <el-collapse-item v-for="point in group.points" :key="point.point_id" :name="point.point_id">
+                      <template #title>
+                        <div class="mastery-title">
+                          <strong>{{ point.point_name }}</strong>
+                          <span v-if="pageLabel(point)" class="page-ref">{{ pageLabel(point) }}</span>
+                          <el-tag :type="levelType(point.showLevel)" effect="dark" size="small">{{ levelName(point.showLevel) }}</el-tag>
+                          <span>{{ pct(point.showRate) }}</span>
+                        </div>
+                      </template>
+                      <div v-if="point.series.length" class="spark-wrap">
+                        <svg viewBox="0 0 160 46" class="spark">
+                          <polyline :points="sparkLine(point.series)" />
+                          <circle v-for="(dot, index) in sparkDots(point.series)" :key="index" :cx="dot.x" :cy="dot.y" r="2.6" />
+                        </svg>
+                        <div class="spark-labels">
+                          <span v-for="(item, index) in point.series" :key="index">{{ item.label }} {{ pct(item.rate) }}</span>
+                        </div>
+                      </div>
+                      <p class="story">{{ point.story }}</p>
+                    </el-collapse-item>
+                  </el-collapse>
+                </el-collapse-item>
+              </el-collapse>
+            </el-card>
+            <el-card shadow="never" class="panel">
+              <template #header>
+                <div class="panel-h">
+                  <span>补弱后分析</span>
+                  <small>{{ practiceReport ? "最近一次已写入本学期掌握" : "提交后出现" }}</small>
+                </div>
+              </template>
+              <el-collapse v-model="analysisOpen" class="mastery-list">
+                <el-collapse-item name="analysis" :title="practiceReport ? '学期总体分析' : '还没有生成'">
+                  <section v-if="practiceReport" class="report">
+                    <div class="report-head">
+                      <span>学期总体分析</span>
+                      <button type="button" class="text-btn" @click="openReport(practiceReport)">打开报告</button>
+                    </div>
+                    <p v-for="(part, index) in narrativeParts(practiceReport)" :key="index">{{ part }}</p>
+                    <div class="report-kpis">
+                      <div><strong>{{ practiceReport.correct }}<i>道</i></strong><span>选择题答对</span></div>
+                      <div><strong>{{ practiceReport.total }}<i>道</i></strong><span>题量</span></div>
+                      <div><strong class="up">{{ practiceReport.up }}<i>个</i></strong><span>档位上升</span></div>
+                      <div><strong class="down">{{ practiceReport.down }}<i>个</i></strong><span>档位下降</span></div>
+                    </div>
+                    <article v-for="(point, index) in reportPoints" :key="point.point_id" class="report-row" :style="{animationDelay: (0.08 + index * 0.04) + 's'}">
+                      <div class="report-name">
+                        <strong>{{ point.point_name }}</strong>
+                        <em :class="deltaClass(point)">{{ deltaText(point) }}</em>
+                      </div>
+                      <div class="spark-wrap">
+                        <svg viewBox="0 0 160 46" class="spark">
+                          <polyline :points="sparkLine([{rate: point.before == null ? point.after : point.before}, {rate: point.after}])" />
+                        </svg>
+                        <div class="spark-labels">
+                          <span>练习前 {{ pct(point.before) }}</span>
+                          <span>练习后 {{ pct(point.after) }}</span>
+                        </div>
+                      </div>
+                    </article>
+                  </section>
+                  <p v-else class="hint">补弱练习全部作答后，这里记下每个考点掌握程度的升降，并写入当前学期。</p>
+                </el-collapse-item>
+              </el-collapse>
+            </el-card>
+          </el-tab-pane>
+          <el-tab-pane label="错题提升" name="practice">
+            <div class="round-layout">
+              <aside class="round-list">
+                <button v-if="!isStudent" type="button" class="issue" :disabled="issuing" @click="openIssue">再出一套</button>
+                <div
+                  v-for="paper in papers"
+                  :key="paper.id"
+                  class="round-pick"
+                  :class="{on: activePaper && paper.id === activePaper.id}"
+                  role="button"
+                  tabindex="0"
+                  @click="selectPaper(paper)"
+                  @keydown.enter="selectPaper(paper)"
+                >
+                  <span class="round-meta">
+                    <strong>第 {{ roundNo(paper) }} 次</strong>
+                    <small>{{ paper.issued || "未记日期" }} · {{ paperStatus(paper) }}</small>
+                  </span>
+                  <button v-if="canViewReport(paper)" type="button" class="round-report" @click.stop="openReport(paper.submissions[0].report)">查看报告</button>
+                  <button v-else-if="canDeletePaper(paper)" type="button" class="round-del" @click.stop="deletePractice(paper)">删除</button>
+                </div>
+                <p v-if="!papers.length" class="hint">还没有补弱练习。点上面先选档位、范围和题型，看过题目再发给学生。</p>
+              </aside>
+              <div v-if="activePaper" class="round-main">
+                <div class="round-tools">
+                  <div>
+                    <strong>第 {{ roundNo(activePaper) }} 次补弱练习</strong>
+                    <small>已答 {{ answeredCount(activePaper) }}/{{ activePaper.questions.length }} 题</small>
+                  </div>
+                  <button v-if="canViewReport(activePaper)" type="button" class="round-report-main" @click="openReport(activePaper.submissions[0].report)">查看报告</button>
+                </div>
+                <p v-if="activePaper.reason" class="hint paper-reason">{{ activePaper.reason }}</p>
+                <p v-if="!paperLocked(activePaper)" class="hint">先作答选择题，答案在提交后对照。主观题可以暂存，也可以留空提交。留空会直接给出结果；写下作答再提交，页面会显示正在调用 AI 分析。</p>
+                <article v-for="question in activePaper.questions" :key="question.id" class="question">
+                  <header>
+                    <strong>第 {{ question.question_no }} 题</strong>
+                    <span>{{ question.source_paper }}<template v-if="question.year"> · {{ question.year }}</template><template v-if="question.qtype"> · {{ question.qtype }}</template></span>
+                  </header>
+                  <p class="stem">{{ formatStem(question.stem) || "题干未收入题库" }}</p>
+                  <div v-if="isChoice(question)" class="choices">
+                    <button
+                      v-for="option in optionRows(question.options)"
+                      :key="option.key"
+                      type="button"
+                      :disabled="paperLocked(activePaper)"
+                      :class="{on: question.chosen === option.key}"
+                      @click="answerQuestion(activePaper, question, option.key)"
+                    ><b>{{ option.key }}</b><span>{{ formatOption(option.text) }}</span></button>
+                  </div>
+                  <div v-else class="written">
+                    <textarea v-model="question.draft" :disabled="paperLocked(activePaper)" rows="5" placeholder="在这里写下这道题的作答"></textarea>
+                    <div v-if="!paperLocked(activePaper)" class="written-actions">
+                      <button type="button" class="ghost" :disabled="!(question.draft || '').trim() || question.busy" @click="stashQuestion(activePaper, question)">暂存</button>
+                      <button type="button" class="solid" :disabled="question.busy || reportBusy" @click="submitWritten(activePaper, question)">提交</button>
+                    </div>
+                    <p v-if="question.chosen && !paperLocked(activePaper)" class="hint">已暂存，还可以继续修改。</p>
+                  </div>
+                  <div v-if="question.points && question.points.length" class="q-points">
+                    <span>考点</span>
+                    <em v-for="point in question.points" :key="point.id">{{ point.name }}</em>
+                  </div>
+                </article>
+                <div class="submit-bar">
+                  <button type="button" class="ghost" @click="resetPractice(activePaper)">重新作答</button>
+                  <button v-if="canViewReport(activePaper)" type="button" class="solid" @click="openReport(activePaper.submissions[0].report)">查看报告</button>
+                </div>
+              </div>
+            </div>
+            <el-dialog v-model="issueOpen" title="再出一套" width="760px" class="issue-dialog" append-to-body>
+              <p class="issue-label">掌握档位（可多选）</p>
+              <div class="issue-options">
+                <button v-for="item in issueLevels" :key="item.id" type="button" :class="{on: issueForm.levels.includes(item.id)}" @click="toggleIssueLevel(item.id)">{{ item.label }}</button>
+              </div>
+              <p class="issue-label">考试范围</p>
+              <div class="issue-options">
+                <button v-for="item in issueScopes" :key="item.id" type="button" :class="{on: issueForm.scope === item.id}" @click="setIssue('scope', item.id)">{{ item.label }}</button>
+              </div>
+              <p class="issue-label">题型</p>
+              <div class="issue-counts">
+                <span>选择题</span>
+                <el-input-number v-model="issueForm.choice_n" :min="0" :max="30" :step="1" @change="clearIssueDraft" />
+                <span>道</span>
+                <span>主观题</span>
+                <el-input-number v-model="issueForm.subjective_n" :min="0" :max="8" :step="1" @change="clearIssueDraft" />
+                <span>道</span>
+              </div>
+              <label class="issue-word"><input type="checkbox" v-model="issueWord" /> 生成本地 Word 文档</label>
+              <div class="issue-actions">
+                <button type="button" class="solid" :disabled="issuing" @click="buildIssueDraft">{{ issuing && !issueDraft.length ? "正在出题" : "生成预览" }}</button>
+              </div>
+              <template v-if="issueDraft.length">
+                <p class="issue-summary">{{ issueSummary }}</p>
+                <p v-if="issueNote" class="hint">{{ issueNote }}</p>
+                <article v-for="(question, index) in issueDraft" :key="question.bank_id" class="review-q">
+                  <div class="review-q-main">
+                    <header>
+                      <strong>第 {{ index + 1 }} 题</strong>
+                      <span>{{ question.qtype }}<template v-if="question.source_paper"> · {{ question.source_paper }}</template><template v-if="question.year"> · {{ question.year }}</template></span>
+                    </header>
+                    <p class="stem">{{ formatStem(question.stem) || "题干未收入题库" }}</p>
+                    <ol v-if="optionRows(question.options).length" class="review-options">
+                      <li v-for="option in optionRows(question.options)" :key="option.key"><b>{{ option.key }}</b><span>{{ formatOption(option.text) }}</span></li>
+                    </ol>
+                    <p class="hint review-answer">参考答案 {{ question.answer }}</p>
+                    <div v-if="question.points && question.points.length" class="q-points">
+                      <span>考点</span>
+                      <em v-for="point in question.points" :key="point.id">{{ point.name }}</em>
+                    </div>
+                  </div>
+                  <button type="button" class="swap-one" :disabled="!!swappingId" @click="swapDraft(question)">{{ swappingId === question.bank_id ? "更换中" : "换一题" }}</button>
+                </article>
+              </template>
+              <template #footer>
+                <el-button @click="issueOpen = false">取消</el-button>
+                <el-button type="primary" :disabled="!issueDraft.length" :loading="issuing" @click="confirmIssue">{{ issueWord ? "发给学生+生成本地word文档" : "发给学生" }}</el-button>
+              </template>
+            </el-dialog>
+            <el-dialog v-model="reportOpen" title="学期总体分析" width="680px" class="report-dialog" append-to-body>
+              <div v-if="reportBusy" class="report-wait">
+                <p class="grade-title">{{ gradeCalling ? "正在调用 AI 分析主观题的作答记录，请稍后" : "正在生成这次作答结果" }}</p>
+                <ol class="grade-log">
+                  <li v-for="(line, index) in gradeLog" :key="index">{{ line }}</li>
+                </ol>
+              </div>
+              <section v-else-if="activeReport" class="report">
+                <div class="report-head">
+                  <span>学期总体分析</span>
+                  <small>{{ activeReport.semester_label }}</small>
+                </div>
+                <p v-for="(part, index) in narrativeParts(activeReport)" :key="index">{{ part }}</p>
+                <div class="report-kpis">
+                  <div><strong>{{ activeReport.correct }}<i>道</i></strong><span>选择题答对</span></div>
+                  <div><strong>{{ activeReport.total }}<i>道</i></strong><span>题量</span></div>
+                  <div><strong class="up">{{ activeReport.up }}<i>个</i></strong><span>档位上升</span></div>
+                  <div><strong class="down">{{ activeReport.down }}<i>个</i></strong><span>档位下降</span></div>
+                </div>
+                <article v-for="(point, index) in dialogPoints" :key="point.point_id" class="report-row" :style="{animationDelay: (0.12 + index * 0.05) + 's'}">
+                  <div class="report-name">
+                    <strong>{{ point.point_name }}</strong>
+                    <em :class="deltaClass(point)">{{ deltaText(point) }}</em>
+                  </div>
+                  <div class="meters">
+                    <div class="meter" v-if="point.before != null"><i :style="meterStyle(point.before)"></i></div>
+                    <div class="meter"><i class="now" :style="meterStyle(point.after, point.after_level)"></i></div>
+                  </div>
+                  <small>{{ levelName(point.before_level) }} → {{ levelName(point.after_level) }} · 练习答对 {{ point.practice_hit }}/{{ point.practice_total }} 题</small>
+                </article>
+                <div class="review-block">
+                  <div class="report-head">
+                    <span>作答分析</span>
+                    <small>提交后才对照</small>
+                  </div>
+                  <article v-for="item in (activeReport.reviews || [])" :key="item.seq" class="report-row">
+                    <div class="report-name">
+                      <strong>第 {{ item.question_no }} 题</strong>
+                      <em v-if="item.kind === 'choice'" :class="item.correct ? 'up' : 'down'">{{ item.correct ? "答对" : "答错" }}</em>
+                    </div>
+                    <p v-if="item.kind === 'choice'" class="story">选择 {{ item.chosen }}，正确答案 {{ item.answer }}。</p>
+                    <template v-else>
+                      <p class="story">你的作答</p>
+                      <p class="stem-bit">{{ item.chosen || "未作答" }}</p>
+                      <p class="story">参考答案</p>
+                      <p class="stem-bit">{{ formatStem(item.answer) }}</p>
+                      <p class="story">阅卷</p>
+                      <p class="stem-bit">{{ item.grade || "这道主观题还没有阅卷结果。" }}</p>
+                    </template>
+                  </article>
+                </div>
+              </section>
+            </el-dialog>
+          </el-tab-pane>
+          </el-tabs>
+        </template>
+        <el-empty v-else-if="!busy" description="选择一位学生后显示考点轨迹"></el-empty>
+        </div>
+      </el-main>
+      </el-container>
+      <el-main v-else class="main class-main">
+        <div class="page-filters">
+          <span>班级</span>
+          <el-select v-model="classTag" class="class-pick" filterable placeholder="选择班级" :disabled="isClass" @change="onClass">
+            <el-option v-for="item in classes" :key="item.class_tag" :label="item.class_name" :value="item.class_tag"></el-option>
+          </el-select>
+        </div>
+        <div v-loading="busy" class="page-body">
+        <template v-if="classBoard">
+          <div class="class-stack">
+          <div class="student-head block-head">
+            <div>
+              <h2>{{ classBoard.class.name }}</h2>
+              <p>{{ classBoard.head }}</p>
+              <p class="class-brief">{{ classBoard.brief }}</p>
+            </div>
+            <button v-if="phone" type="button" class="scope-chip" @click="scopeSheet = 'class'">{{ classScopeText }}</button>
+            <div class="scope-filters">
+              <el-radio-group v-model="classSemester" size="default">
+                <el-radio-button value="all">全部考试</el-radio-button>
+                <el-radio-button v-for="item in classBoard.semesters" :key="item.id" :value="item.id">{{ item.label }}</el-radio-button>
+              </el-radio-group>
+              <div class="scope-row">
+                <span>场次</span>
+                <el-radio-group v-model="classExam" size="default">
+                  <el-radio-button value="all">全部</el-radio-button>
+                  <el-radio-button v-for="item in classBoard.scope_exams" :key="item.key" :value="item.key">{{ shortExam(item.exam_name) }}</el-radio-button>
+                </el-radio-group>
+              </div>
+            </div>
+          </div>
+          <div class="kpis block-kpi">
+            <div class="kpi">
+              <span>综合均分</span>
+              <strong>{{ classBoard.kpi.avg_total == null ? "—" : classBoard.kpi.avg_total }}<i v-if="classBoard.kpi.avg_total != null">分</i></strong>
+              <em>实考学生的平均</em>
+            </div>
+            <div class="kpi">
+              <span>客观均分</span>
+              <strong>{{ classBoard.kpi.avg_objective == null ? "—" : classBoard.kpi.avg_objective }}<i v-if="classBoard.kpi.avg_objective != null">分</i></strong>
+              <em>选择题部分</em>
+            </div>
+            <div class="kpi">
+              <span>主观均分</span>
+              <strong>{{ classBoard.kpi.avg_subjective == null ? "—" : classBoard.kpi.avg_subjective }}<i v-if="classBoard.kpi.avg_subjective != null">分</i></strong>
+              <em>材料题部分</em>
+            </div>
+            <div class="kpi">
+              <span>中位数</span>
+              <strong>{{ classBoard.kpi.median == null ? "—" : classBoard.kpi.median }}<i v-if="classBoard.kpi.median != null">分</i></strong>
+              <em>最高 {{ classBoard.kpi.max == null ? "—" : classBoard.kpi.max }} · 最低 {{ classBoard.kpi.min == null ? "—" : classBoard.kpi.min }}</em>
+            </div>
+            <div class="kpi">
+              <span>及格率</span>
+              <strong>{{ classBoard.kpi.pass_rate == null ? "—" : Math.round(classBoard.kpi.pass_rate * 100) }}<i v-if="classBoard.kpi.pass_rate != null">%</i></strong>
+              <em>60 分及以上</em>
+            </div>
+            <div class="kpi">
+              <span>优秀率</span>
+              <strong>{{ classBoard.kpi.good_rate == null ? "—" : Math.round(classBoard.kpi.good_rate * 100) }}<i v-if="classBoard.kpi.good_rate != null">%</i></strong>
+              <em>80 分及以上</em>
+            </div>
+          </div>
+          <div class="kpis compact filter-kpis block-levels" :class="{'filter-active': classLevelFilter !== null}">
+            <button type="button" class="kpi good" :class="{on: classLevelFilter === 2}" @click="toggleClassLevel(2)">
+              <span>掌握</span>
+              <strong>{{ classBoard.levels[2] }}<i>个</i></strong>
+              <em>全班综合得分率不低于 80%</em>
+            </button>
+            <button type="button" class="kpi mid" :class="{on: classLevelFilter === 1}" @click="toggleClassLevel(1)">
+              <span>薄弱</span>
+              <strong>{{ classBoard.levels[1] }}<i>个</i></strong>
+              <em>全班综合得分率 50% 到 80%</em>
+            </button>
+            <button type="button" class="kpi bad" :class="{on: classLevelFilter === 0}" @click="toggleClassLevel(0)">
+              <span>未掌握</span>
+              <strong>{{ classBoard.levels[0] }}<i>个</i></strong>
+              <em>全班综合得分率低于 50%</em>
+            </button>
+          </div>
+          <div class="block-charts">
+          <button v-if="phone" type="button" class="fold-toggle" @click="toggleClassCharts">
+            {{ classChartsOpen ? "收起图表" : "展开图表" }}
+            <small>成绩曲线、分数段、教材模块、掌握结构</small>
+          </button>
+          <div v-show="!phone || classChartsOpen">
+          <div class="chart-grid">
+            <el-card shadow="never" class="panel">
+              <template #header>
+                <div class="panel-h">
+                  <span>班级成绩曲线</span>
+                  <small>总分、客观、主观三条均分。场次筛选会在曲线上标出这一场</small>
+                </div>
+              </template>
+              <div id="class-score-chart" class="chart"></div>
+            </el-card>
+            <el-card shadow="never" class="panel">
+              <template #header>
+                <div class="panel-h">
+                  <span>分数段</span>
+                  <small>按当前场次里每位学生的综合分</small>
+                </div>
+              </template>
+              <div id="class-band-chart" class="chart"></div>
+            </el-card>
+          </div>
+          <div class="chart-grid">
+            <el-card shadow="never" class="panel">
+              <template #header>
+                <div class="panel-h">
+                  <span>教材模块</span>
+                  <small>虚线是 80% 和 50%。低于 50% 的模块优先回讲</small>
+                </div>
+              </template>
+              <div id="class-book-chart" class="chart"></div>
+            </el-card>
+            <el-card shadow="never" class="panel">
+              <template #header>
+                <div class="panel-h">
+                  <span>班级掌握结构</span>
+                  <small>点扇区可筛选下方考点</small>
+                </div>
+              </template>
+              <div id="class-pie-chart" class="chart"></div>
+            </el-card>
+          </div>
+          </div>
+          </div>
+          <div class="watch-grid block-watch">
+            <div v-if="phone" class="watch-switch" role="group" aria-label="需要跟进的学生">
+              <button v-for="item in watchTabs" :key="item.id" type="button" :class="{on: classWatch === item.id}" @click="classWatch = item.id">
+                <span>{{ item.label }}</span>
+                <em>{{ item.count }}</em>
+              </button>
+            </div>
+            <el-card v-show="!phone || classWatch === 'below'" shadow="never" class="panel">
+              <template #header>
+                <div class="panel-h"><span>低于综合均分</span><small>{{ classBoard.below.length }} 人 · 点姓名看这位学生</small></div>
+              </template>
+              <div class="watch-list">
+                <button v-for="item in classBoard.below" :key="item.id" type="button" @click="openClassStudent(item.id)">
+                  <span>{{ item.name }}</span><em>{{ item.score }} 分 · 低 {{ item.gap }}</em>
+                </button>
+                <p v-if="!classBoard.below.length" class="hint">没有人低于综合均分</p>
+              </div>
+            </el-card>
+            <el-card v-show="!phone || classWatch === 'drop'" shadow="never" class="panel">
+              <template #header>
+                <div class="panel-h"><span>比上一场下滑</span><small>最近一场比上一场至少低 5 分</small></div>
+              </template>
+              <div class="watch-list">
+                <button v-for="item in classBoard.drop" :key="item.id" type="button" @click="openClassStudent(item.id)">
+                  <span>{{ item.name }}</span><em>降 {{ item.drop }} 分 · 现 {{ item.last }}</em>
+                </button>
+                <p v-if="!classBoard.drop.length" class="hint">{{ classBoard.chart.length < 2 ? "只有一场时看不出升降" : "没有人下滑达到 5 分" }}</p>
+              </div>
+            </el-card>
+            <el-card v-show="!phone || classWatch === 'subjective'" shadow="never" class="panel">
+              <template #header>
+                <div class="panel-h"><span>主观题拖分</span><small>客观不低于班均，主观低于班均 3 分以上</small></div>
+              </template>
+              <div class="watch-list">
+                <button v-for="item in classBoard.subjective" :key="item.id" type="button" @click="openClassStudent(item.id)">
+                  <span>{{ item.name }}</span><em>主观低 {{ item.gap }} 分</em>
+                </button>
+                <p v-if="!classBoard.subjective.length" class="hint">没有明显的主观题拖分</p>
+              </div>
+            </el-card>
+            <el-card v-show="!phone || classWatch === 'absent'" shadow="never" class="panel">
+              <template #header>
+                <div class="panel-h"><span>缺考</span><small>这个范围里整场缺考的人</small></div>
+              </template>
+              <div class="watch-list">
+                <button v-for="item in classBoard.absent" :key="item.id" type="button" @click="openClassStudent(item.id)">
+                  <span>{{ item.name }}</span><em>缺考</em>
+                </button>
+                <p v-if="!classBoard.absent.length" class="hint">没有整场缺考</p>
+              </div>
+            </el-card>
+          </div>
+          <el-card shadow="never" class="panel block-points">
+            <template #header>
+              <div class="panel-h">
+                <span>共性考点</span>
+                <div class="filters">
+                  <el-select v-model="classBook" clearable filterable placeholder="全部教材" style="width: 180px">
+                    <el-option v-for="item in classBoard.books" :key="item.book" :label="item.book" :value="item.book"></el-option>
+                  </el-select>
+                  <el-input v-model="classPointQuery" clearable placeholder="搜索考点" style="width: 180px"></el-input>
+                  <el-tag v-if="classLevelFilter !== null" closable effect="plain" @close="classLevelFilter = null">{{ levelName(classLevelFilter) }}</el-tag>
+                </div>
+              </div>
+            </template>
+            <div class="desk-only">
+            <el-table :data="classTablePoints" height="460" stripe>
+              <el-table-column prop="point_name" label="考点" min-width="180"></el-table-column>
+              <el-table-column prop="book" label="教材" min-width="140" show-overflow-tooltip></el-table-column>
+              <el-table-column label="综合得分率" width="120" align="right">
+                <template #default="{ row }">{{ pct(row.avg_rate) }}</template>
+              </el-table-column>
+              <el-table-column label="考查人次" width="100" align="center">
+                <template #default="{ row }">{{ row.tested }}</template>
+              </el-table-column>
+              <el-table-column label="未掌握人次" width="110" align="center">
+                <template #default="{ row }">{{ row.level0 }}</template>
+              </el-table-column>
+              <el-table-column label="薄弱人次" width="100" align="center">
+                <template #default="{ row }">{{ row.level1 }}</template>
+              </el-table-column>
+              <el-table-column label="掌握人次" width="100" align="center">
+                <template #default="{ row }">{{ row.level2 }}</template>
+              </el-table-column>
+              <el-table-column label="档位" width="100">
+                <template #default="{ row }">
+                  <el-tag :type="levelType(row.level)" effect="dark" size="small">{{ levelName(row.level) }}</el-tag>
+                </template>
+              </el-table-column>
+            </el-table>
+            </div>
+            <div class="point-cards">
+              <article v-for="row in classTablePoints" :key="row.point_id" class="point-card">
+                <span class="point-card-top">
+                  <strong>{{ row.point_name }}</strong>
+                  <em>{{ pct(row.avg_rate) }}</em>
+                </span>
+                <span class="point-card-sub">
+                  <small>{{ row.book }}</small>
+                  <el-tag :type="levelType(row.level)" effect="dark" size="small">{{ levelName(row.level) }}</el-tag>
+                </span>
+                <span class="point-card-sub">
+                  <small>考查 {{ row.tested }}</small>
+                  <small>未掌握 {{ row.level0 }}</small>
+                  <small>薄弱 {{ row.level1 }}</small>
+                  <small>掌握 {{ row.level2 }}</small>
+                </span>
+              </article>
+              <p v-if="!classTablePoints.length" class="hint">没有符合条件的考点</p>
+            </div>
+          </el-card>
+          </div>
+        </template>
+        <el-empty v-else-if="!busy" description="这个班还没有可汇总的考试" :image-size="72"></el-empty>
+        </div>
+      </el-main>
+      <nav v-if="phone && !isStudent" class="phone-tabs" aria-label="教师导航">
+        <button type="button" :class="{on: teachTabId === 'class'}" @click="openPhoneTab('class')">班级</button>
+        <button type="button" :class="{on: teachTabId === 'student'}" @click="openPhoneTab('student')">学生</button>
+      </nav>
+    </el-container>
+  </el-container>
+  <div v-if="scopeSheet" class="sheet-mask" @click="scopeSheet = ''">
+    <div class="sheet" role="dialog" aria-label="选择范围" @click.stop>
+      <div class="sheet-head">
+        <strong>选择范围</strong>
+        <button type="button" class="text-btn" @click="scopeSheet = ''">完成</button>
+      </div>
+      <template v-if="scopeSheet === 'class' && classBoard">
+        <p class="sheet-label">学期</p>
+        <div class="sheet-options">
+          <button type="button" :class="{on: classSemester === 'all'}" @click="classSemester = 'all'">全部考试</button>
+          <button v-for="item in classBoard.semesters" :key="item.id" type="button" :class="{on: classSemester === item.id}" @click="classSemester = item.id">{{ item.label }}</button>
+        </div>
+        <p class="sheet-label">场次</p>
+        <div class="sheet-options">
+          <button type="button" :class="{on: classExam === 'all'}" @click="classExam = 'all'">全部场次</button>
+          <button v-for="item in classBoard.scope_exams" :key="item.key" type="button" :class="{on: classExam === item.key}" @click="classExam = item.key">{{ shortExam(item.exam_name) }}</button>
+        </div>
+      </template>
+      <template v-else-if="scopeSheet === 'student' && board">
+        <p class="sheet-label">学期</p>
+        <div class="sheet-options">
+          <button type="button" :class="{on: semester === 'all'}" @click="semester = 'all'">全部考试</button>
+          <button v-for="item in board.semesters" :key="item.id" type="button" :class="{on: semester === item.id}" @click="semester = item.id">{{ item.label }}</button>
+        </div>
+        <p class="sheet-label">场次</p>
+        <div class="sheet-options">
+          <button type="button" :class="{on: examScope === 'all'}" @click="examScope = 'all'">全部场次</button>
+          <button v-for="item in scopeExams" :key="item.semester_id + '|' + item.exam_id" type="button" :class="{on: examScope === item.exam_id}" @click="examScope = item.exam_id">{{ examOptionLabel(item) }}</button>
+        </div>
+      </template>
+    </div>
+  </div>
+</div>
+<script src="vendor/vue.global.prod.js"></script>
+<script src="vendor/element-plus.full.min.js"></script>
+<script src="vendor/element-plus-zh-cn.js"></script>
+<script src="vendor/echarts.min.js"></script>
+<script src="app.js?v=20261203e"></script>
+</body>
+</html>

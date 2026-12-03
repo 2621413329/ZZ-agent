@@ -1,0 +1,9 @@
+pypdf
+openpyxl
+python-docx
+fastapi
+python-multipart
+uvicorn
+psycopg[binary]
+cursor-sdk
+pypinyin

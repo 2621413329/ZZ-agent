@@ -1,0 +1,1298 @@
+{
+  "paper_id": "SJ321947",
+  "title": "2008年上海市高中毕业统一学业考试政治试卷（word版）",
+  "source": "原卷/2008/2008_上海_word版_321947.rar",
+  "year": "2008",
+  "region": "上海",
+  "curriculum": "旧课标",
+  "status": "reviewed",
+  "gap": "分叉题用A、B前缀。正文夹有乱码和参考答案。企业对比表、恩格尔表和投资曲线未抽出。",
+  "questions": [
+    {
+      "no": "A1",
+      "locator": "审结案件",
+      "confidence": "low",
+      "links": [
+        {
+          "point_id": "B3U9S3P1",
+          "weight": 1,
+          "role": "主考"
+        }
+      ],
+      "gap": "统编教材没有人民法院审判权的独立考点。"
+    },
+    {
+      "no": "A2",
+      "locator": "农民工提案",
+      "confidence": "mid",
+      "links": [
+        {
+          "point_id": "B3U4S1P1",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B3U5S1P4",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "A3",
+      "locator": "扶贫标准",
+      "confidence": "mid",
+      "links": [
+        {
+          "point_id": "B2U4S2P4",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B2U4S1P11",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "A4",
+      "locator": "风险提示",
+      "confidence": "mid",
+      "links": [
+        {
+          "point_id": "X2U8S2P1",
+          "weight": 1,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "A16",
+      "locator": "和平发展",
+      "confidence": "mid",
+      "links": [
+        {
+          "point_id": "X1U3S1P4",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "X1U7S1P3",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "A17",
+      "locator": "人民代表",
+      "confidence": "mid",
+      "links": [
+        {
+          "point_id": "B3U5S1P4",
+          "weight": 1,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "A18",
+      "locator": "翻两番",
+      "confidence": "low",
+      "links": [
+        {
+          "point_id": "B1U4S2P7",
+          "weight": 1,
+          "role": "主考"
+        }
+      ],
+      "gap": "人均指标的设问被抽掉，只能按翻两番目标挂靠。"
+    },
+    {
+      "no": "A19",
+      "locator": "纳税人权利",
+      "confidence": "low",
+      "links": [
+        {
+          "point_id": "B3U8S1P2",
+          "weight": 1,
+          "role": "主考"
+        }
+      ],
+      "gap": "统编教材没有纳税人权利的独立考点。"
+    },
+    {
+      "no": "A33(1)",
+      "locator": "劳动合同",
+      "confidence": "mid",
+      "links": [
+        {
+          "point_id": "X2U7S1P2",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "X2U7S1P1",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "A33(2)",
+      "locator": "劳动争议",
+      "confidence": "mid",
+      "links": [
+        {
+          "point_id": "X2U7S2P4",
+          "weight": 1,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "B1",
+      "locator": "不分民族",
+      "confidence": "mid",
+      "links": [
+        {
+          "point_id": "B3U4S1P1",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B3U7S2P3",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "B2",
+      "locator": "特殊强制性",
+      "confidence": "mid",
+      "links": [
+        {
+          "point_id": "X1U1S1P2",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "X1U1S1P4",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "B3",
+      "locator": "环境友好",
+      "confidence": "mid",
+      "links": [
+        {
+          "point_id": "B2U3S1P6",
+          "weight": 1,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "B4",
+      "locator": "贵金属",
+      "confidence": "low",
+      "links": [
+        {
+          "point_id": "B2U2S1P4",
+          "weight": 1,
+          "role": "主考"
+        }
+      ],
+      "gap": "统编教材没有货币材料选择的独立考点。"
+    },
+    {
+      "no": "B16",
+      "locator": "新秩序",
+      "confidence": "mid",
+      "links": [
+        {
+          "point_id": "X1U4S2P3",
+          "weight": 1,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "B17",
+      "locator": "驴象之战",
+      "confidence": "mid",
+      "links": [
+        {
+          "point_id": "X1U1S3P2",
+          "weight": 1,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "B18",
+      "locator": "交换价值",
+      "confidence": "mid",
+      "links": [
+        {
+          "point_id": "B2U2S1P7",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B2U2S1P4",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "B19",
+      "locator": "属于企业",
+      "confidence": "mid",
+      "links": [
+        {
+          "point_id": "X2U8S1P1",
+          "weight": 1,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "B33",
+      "locator": "经济效益",
+      "confidence": "low",
+      "links": [
+        {
+          "point_id": "B2U1S2P7",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B2U3S2P3",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ],
+      "gap": "两家企业的成本收益表未抽出。"
+    },
+    {
+      "no": "5",
+      "locator": "塑料购物袋",
+      "confidence": "mid",
+      "links": [
+        {
+          "point_id": "B3U4S2P2",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B2U3S1P6",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "6",
+      "locator": "救灾拨款",
+      "confidence": "mid",
+      "links": [
+        {
+          "point_id": "B2U2S2P1",
+          "weight": 1,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "7",
+      "locator": "食品安全",
+      "confidence": "mid",
+      "links": [
+        {
+          "point_id": "B2U2S1P6",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B2U2S2P1",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "8",
+      "locator": "恩格尔系数",
+      "confidence": "low",
+      "links": [
+        {
+          "point_id": "B2U4S1P1",
+          "weight": 1,
+          "role": "主考"
+        }
+      ],
+      "gap": "消费表未完整抽出，统编没有恩格尔系数考点。"
+    },
+    {
+      "no": "9",
+      "locator": "衣食足",
+      "confidence": "mid",
+      "links": [
+        {
+          "point_id": "B4U5S1P3",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B2U1S1P4",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "10",
+      "locator": "风险与收益",
+      "confidence": "low",
+      "links": [
+        {
+          "point_id": "B2U4S1P1",
+          "weight": 1,
+          "role": "主考"
+        }
+      ],
+      "gap": "收益风险曲线未抽出，统编没有投资权衡的考点。"
+    },
+    {
+      "no": "11",
+      "locator": "私营经济",
+      "confidence": "mid",
+      "links": [
+        {
+          "point_id": "B2U1S1P3",
+          "weight": 1,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "12",
+      "locator": "没有中国制造",
+      "confidence": "mid",
+      "links": [
+        {
+          "point_id": "X1U6S1P1",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B2U3S1P7",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "13",
+      "locator": "信息化",
+      "confidence": "mid",
+      "links": [
+        {
+          "point_id": "B2U3S1P4",
+          "weight": 1,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "14",
+      "locator": "风气无不移易",
+      "confidence": "mid",
+      "links": [
+        {
+          "point_id": "B4U2S2P1",
+          "weight": 1,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "15",
+      "locator": "自由落体",
+      "confidence": "mid",
+      "links": [
+        {
+          "point_id": "B4U4S1P4",
+          "weight": 1,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "20",
+      "locator": "西藏问题",
+      "confidence": "mid",
+      "links": [
+        {
+          "point_id": "X1U2S1P1",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "X1U2S1P2",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "21",
+      "locator": "劳动报酬",
+      "confidence": "mid",
+      "links": [
+        {
+          "point_id": "B2U4S1P2",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B2U4S1P4",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "22",
+      "locator": "解放思想",
+      "confidence": "mid",
+      "links": [
+        {
+          "point_id": "B4U2S2P3",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B3U2S2P5",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "23",
+      "locator": "量体裁衣",
+      "confidence": "mid",
+      "links": [
+        {
+          "point_id": "B4U3S3P7",
+          "weight": 1,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "24",
+      "locator": "改革开放",
+      "confidence": "mid",
+      "links": [
+        {
+          "point_id": "B1U3S2P6",
+          "weight": 1,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "25",
+      "locator": "科学发展观",
+      "confidence": "mid",
+      "links": [
+        {
+          "point_id": "B1U3S2P4",
+          "weight": 1,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "26",
+      "locator": "长征三号",
+      "confidence": "low",
+      "links": [
+        {
+          "point_id": "B2U3S1P4",
+          "weight": 1,
+          "role": "主考"
+        }
+      ],
+      "gap": "卫星名称是时政填空。"
+    },
+    {
+      "no": "27",
+      "locator": "宏观调控",
+      "confidence": "low",
+      "links": [
+        {
+          "point_id": "B2U2S2P4",
+          "weight": 1,
+          "role": "主考"
+        }
+      ],
+      "gap": "两个防止的用语是时政填空。"
+    },
+    {
+      "no": "28",
+      "locator": "放假办法",
+      "confidence": "low",
+      "links": [
+        {
+          "point_id": "B4U7S2P1",
+          "weight": 1,
+          "role": "主考"
+        }
+      ],
+      "gap": "新增节日是时政填空。"
+    },
+    {
+      "no": "29",
+      "locator": "城市精神",
+      "confidence": "low",
+      "links": [
+        {
+          "point_id": "B4U7S3P4",
+          "weight": 1,
+          "role": "主考"
+        }
+      ],
+      "gap": "城市精神用语是时政填空。"
+    },
+    {
+      "no": "30",
+      "locator": "联合反恐",
+      "confidence": "low",
+      "links": [
+        {
+          "point_id": "X1U9S2P3",
+          "weight": 1,
+          "role": "主考"
+        }
+      ],
+      "gap": "演习代号是时政填空。"
+    },
+    {
+      "no": "31",
+      "locator": "巴厘岛",
+      "confidence": "low",
+      "links": [
+        {
+          "point_id": "X1U5S2P2",
+          "weight": 1,
+          "role": "主考"
+        }
+      ],
+      "gap": "公约名称是时政填空。"
+    },
+    {
+      "no": "32",
+      "locator": "北京奥运",
+      "confidence": "low",
+      "links": [
+        {
+          "point_id": "B2U3S1P6",
+          "weight": 0.4,
+          "role": "主考"
+        },
+        {
+          "point_id": "B2U3S1P4",
+          "weight": 0.3,
+          "role": "兼考"
+        },
+        {
+          "point_id": "B4U8S2P1",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ],
+      "gap": "奥运主题是时政填空。"
+    },
+    {
+      "no": "34",
+      "locator": "法律体系",
+      "confidence": "mid",
+      "links": [
+        {
+          "point_id": "B3U9S1P1",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B3U7S2P1",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "35(1)",
+      "locator": "社会保障体系",
+      "confidence": "mid",
+      "links": [
+        {
+          "point_id": "B2U4S2P8",
+          "weight": 1,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "35(2)",
+      "locator": "最低生活保障",
+      "confidence": "mid",
+      "links": [
+        {
+          "point_id": "B2U4S2P4",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B2U4S2P7",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "35(3)",
+      "locator": "一个舰队",
+      "confidence": "mid",
+      "links": [
+        {
+          "point_id": "B4U3S1P4",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B4U3S1P1",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "36",
+      "locator": "政党制度",
+      "confidence": "mid",
+      "links": [
+        {
+          "point_id": "B3U6S1P1",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B3U6S1P2",
+          "weight": 0.3,
+          "role": "兼考"
+        },
+        {
+          "point_id": "B3U6S1P5",
+          "weight": 0.2,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "no": "37(1)",
+      "locator": "粮食出口",
+      "confidence": "mid",
+      "links": [
+        {
+          "point_id": "B2U2S1P4",
+          "weight": 1,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "37(2)",
+      "locator": "出口管理",
+      "confidence": "mid",
+      "links": [
+        {
+          "point_id": "B2U2S2P4",
+          "weight": 1,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "37(3)",
+      "locator": "粮食安全",
+      "confidence": "mid",
+      "links": [
+        {
+          "point_id": "B2U2S2P1",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B2U3S2P8",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "no": "38",
+      "locator": "基层群众自治",
+      "confidence": "mid",
+      "links": [
+        {
+          "point_id": "B3U6S3P1",
+          "weight": 0.4,
+          "role": "主考"
+        },
+        {
+          "point_id": "B3U6S3P3",
+          "weight": 0.3,
+          "role": "兼考"
+        },
+        {
+          "point_id": "B3U4S1P1",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    }
+  ],
+  "source_file": "原卷/2008/2008_上海_word版_321947.rar",
+  "points_fingerprint": "537551d1d9b7eeb09f297508b1508a34575ad41bcc241de1e7abcad837dd7f26",
+  "points": [
+    {
+      "point_id": "B2U2S1P4",
+      "name": "价格、供求、竞争机制",
+      "weight": 2.5,
+      "questions": [
+        "B4",
+        "B18",
+        "37(1)"
+      ]
+    },
+    {
+      "point_id": "B2U3S1P4",
+      "name": "创新发展",
+      "weight": 2.3,
+      "questions": [
+        "13",
+        "26",
+        "32"
+      ]
+    },
+    {
+      "point_id": "B2U2S2P1",
+      "name": "政府经济职能与宏观调控（市场监管、公共服务、财政政策）",
+      "weight": 2.0,
+      "questions": [
+        "6",
+        "7",
+        "37(3)"
+      ]
+    },
+    {
+      "point_id": "B2U2S2P4",
+      "name": "宏观调控的目标、任务与手段",
+      "weight": 2.0,
+      "questions": [
+        "27",
+        "37(2)"
+      ]
+    },
+    {
+      "point_id": "B2U4S1P1",
+      "name": "居民收入来源（劳动性、财产性、经营性、转移性）",
+      "weight": 2.0,
+      "questions": [
+        "8",
+        "10"
+      ]
+    },
+    {
+      "point_id": "B2U3S1P6",
+      "name": "绿色发展",
+      "weight": 1.7,
+      "questions": [
+        "B3",
+        "5",
+        "32"
+      ]
+    },
+    {
+      "point_id": "B3U4S1P1",
+      "name": "全过程人民民主",
+      "weight": 1.7,
+      "questions": [
+        "A2",
+        "B1",
+        "38"
+      ]
+    },
+    {
+      "point_id": "B2U4S2P4",
+      "name": "社会救助",
+      "weight": 1.4,
+      "questions": [
+        "A3",
+        "35(2)"
+      ]
+    },
+    {
+      "point_id": "B3U5S1P4",
+      "name": "人大代表的产生与职责",
+      "weight": 1.3,
+      "questions": [
+        "A2",
+        "A17"
+      ]
+    },
+    {
+      "point_id": "B1U3S2P4",
+      "name": "科学发展观回答实现什么样的发展、怎样发展",
+      "weight": 1.0,
+      "questions": [
+        "25"
+      ]
+    },
+    {
+      "point_id": "B1U3S2P6",
+      "name": "改革开放以来取得一切成绩和进步的根本原因",
+      "weight": 1.0,
+      "questions": [
+        "24"
+      ]
+    },
+    {
+      "point_id": "B1U4S2P7",
+      "name": "分两步走的时间与目标",
+      "weight": 1.0,
+      "questions": [
+        "A18"
+      ]
+    },
+    {
+      "point_id": "B2U1S1P3",
+      "name": "非公有制经济的地位与政策",
+      "weight": 1.0,
+      "questions": [
+        "11"
+      ]
+    },
+    {
+      "point_id": "B2U4S2P8",
+      "name": "社会保障水平与经济发展相适应",
+      "weight": 1.0,
+      "questions": [
+        "35(1)"
+      ]
+    },
+    {
+      "point_id": "B3U8S1P2",
+      "name": "尊重和保障公民权利、规范国家权力",
+      "weight": 1.0,
+      "questions": [
+        "A19"
+      ]
+    },
+    {
+      "point_id": "B3U9S3P1",
+      "name": "公正司法的内涵",
+      "weight": 1.0,
+      "questions": [
+        "A1"
+      ]
+    },
+    {
+      "point_id": "B4U2S2P1",
+      "name": "运动是物质的存在方式",
+      "weight": 1.0,
+      "questions": [
+        "14"
+      ]
+    },
+    {
+      "point_id": "B4U3S3P7",
+      "name": "具体问题具体分析",
+      "weight": 1.0,
+      "questions": [
+        "23"
+      ]
+    },
+    {
+      "point_id": "B4U4S1P4",
+      "name": "实践是检验认识真理性的唯一标准",
+      "weight": 1.0,
+      "questions": [
+        "15"
+      ]
+    },
+    {
+      "point_id": "B4U7S2P1",
+      "name": "中华优秀传统文化的主要内容",
+      "weight": 1.0,
+      "questions": [
+        "28"
+      ]
+    },
+    {
+      "point_id": "B4U7S3P4",
+      "name": "弘扬和培育民族精神",
+      "weight": 1.0,
+      "questions": [
+        "29"
+      ]
+    },
+    {
+      "point_id": "X1U1S3P2",
+      "name": "资本主义政党制度的性质",
+      "weight": 1.0,
+      "questions": [
+        "B17"
+      ]
+    },
+    {
+      "point_id": "X1U4S2P3",
+      "name": "推动国际秩序更加公正合理",
+      "weight": 1.0,
+      "questions": [
+        "B16"
+      ]
+    },
+    {
+      "point_id": "X1U5S2P2",
+      "name": "政治、安全、经济、文化、生态五条路径",
+      "weight": 1.0,
+      "questions": [
+        "31"
+      ]
+    },
+    {
+      "point_id": "X1U9S2P3",
+      "name": "上海精神与三股势力",
+      "weight": 1.0,
+      "questions": [
+        "30"
+      ]
+    },
+    {
+      "point_id": "X2U7S2P4",
+      "name": "劳动争议先仲裁后诉讼",
+      "weight": 1.0,
+      "questions": [
+        "A33(2)"
+      ]
+    },
+    {
+      "point_id": "X2U8S1P1",
+      "name": "市场主体与责任形式",
+      "weight": 1.0,
+      "questions": [
+        "B19"
+      ]
+    },
+    {
+      "point_id": "X2U8S2P1",
+      "name": "消费者的权利与维权途径",
+      "weight": 1.0,
+      "questions": [
+        "A4"
+      ]
+    },
+    {
+      "point_id": "B2U1S2P7",
+      "name": "企业经营成功的自身因素",
+      "weight": 0.7,
+      "questions": [
+        "B33"
+      ]
+    },
+    {
+      "point_id": "B2U4S1P2",
+      "name": "初次分配与再分配（手段与环节的对应）",
+      "weight": 0.7,
+      "questions": [
+        "21"
+      ]
+    },
+    {
+      "point_id": "B3U4S2P2",
+      "name": "人民民主专政的对内对外职能",
+      "weight": 0.7,
+      "questions": [
+        "5"
+      ]
+    },
+    {
+      "point_id": "B4U2S2P3",
+      "name": "人能够能动地认识和改造世界",
+      "weight": 0.7,
+      "questions": [
+        "22"
+      ]
+    },
+    {
+      "point_id": "B4U3S1P4",
+      "name": "整体与部分的辩证关系",
+      "weight": 0.7,
+      "questions": [
+        "35(3)"
+      ]
+    },
+    {
+      "point_id": "X1U1S1P2",
+      "name": "国家的阶级本质",
+      "weight": 0.7,
+      "questions": [
+        "B2"
+      ]
+    },
+    {
+      "point_id": "X1U2S1P1",
+      "name": "国家主权统一且不可分割",
+      "weight": 0.7,
+      "questions": [
+        "20"
+      ]
+    },
+    {
+      "point_id": "X1U3S1P4",
+      "name": "中国推动世界和平与发展",
+      "weight": 0.7,
+      "questions": [
+        "A16"
+      ]
+    },
+    {
+      "point_id": "X1U6S1P1",
+      "name": "生产、贸易和金融全球化",
+      "weight": 0.7,
+      "questions": [
+        "12"
+      ]
+    },
+    {
+      "point_id": "X2U7S1P2",
+      "name": "书面劳动合同",
+      "weight": 0.7,
+      "questions": [
+        "A33(1)"
+      ]
+    },
+    {
+      "point_id": "B2U1S1P4",
+      "name": "物质资料生产与生产资料所有制的地位",
+      "weight": 0.5,
+      "questions": [
+        "9"
+      ]
+    },
+    {
+      "point_id": "B2U2S1P6",
+      "name": "统一开放、竞争有序的市场体系",
+      "weight": 0.5,
+      "questions": [
+        "7"
+      ]
+    },
+    {
+      "point_id": "B2U2S1P7",
+      "name": "主要由市场决定价格",
+      "weight": 0.5,
+      "questions": [
+        "B18"
+      ]
+    },
+    {
+      "point_id": "B2U3S2P8",
+      "name": "乡村全面振兴与区域协调发展",
+      "weight": 0.5,
+      "questions": [
+        "37(3)"
+      ]
+    },
+    {
+      "point_id": "B3U6S1P1",
+      "name": "中国共产党领导的多党合作和政治协商制度",
+      "weight": 0.5,
+      "questions": [
+        "36"
+      ]
+    },
+    {
+      "point_id": "B3U7S2P1",
+      "name": "全面推进依法治国的总目标",
+      "weight": 0.5,
+      "questions": [
+        "34"
+      ]
+    },
+    {
+      "point_id": "B3U9S1P1",
+      "name": "科学立法（立法权限、立法质量、地方立法）",
+      "weight": 0.5,
+      "questions": [
+        "34"
+      ]
+    },
+    {
+      "point_id": "B4U5S1P3",
+      "name": "社会存在决定社会意识",
+      "weight": 0.5,
+      "questions": [
+        "9"
+      ]
+    },
+    {
+      "point_id": "B3U6S3P1",
+      "name": "村委会/居委会的性质（基层群众性自治组织，非基层政权）",
+      "weight": 0.4,
+      "questions": [
+        "38"
+      ]
+    },
+    {
+      "point_id": "B2U3S1P7",
+      "name": "开放发展",
+      "weight": 0.3,
+      "questions": [
+        "12"
+      ]
+    },
+    {
+      "point_id": "B2U3S2P3",
+      "name": "经济增长不等于经济发展",
+      "weight": 0.3,
+      "questions": [
+        "B33"
+      ]
+    },
+    {
+      "point_id": "B2U4S1P11",
+      "name": "共同富裕的含义",
+      "weight": 0.3,
+      "questions": [
+        "A3"
+      ]
+    },
+    {
+      "point_id": "B2U4S1P4",
+      "name": "按劳分配的内容与意义",
+      "weight": 0.3,
+      "questions": [
+        "21"
+      ]
+    },
+    {
+      "point_id": "B2U4S2P7",
+      "name": "社会保障要公平并照顾弱势群体",
+      "weight": 0.3,
+      "questions": [
+        "35(2)"
+      ]
+    },
+    {
+      "point_id": "B3U2S2P5",
+      "name": "解放思想、实事求是、与时俱进、求真务实",
+      "weight": 0.3,
+      "questions": [
+        "22"
+      ]
+    },
+    {
+      "point_id": "B3U6S1P2",
+      "name": "参政权与依法参政",
+      "weight": 0.3,
+      "questions": [
+        "36"
+      ]
+    },
+    {
+      "point_id": "B3U6S3P3",
+      "name": "基层的民主选举、协商、决策、管理、监督",
+      "weight": 0.3,
+      "questions": [
+        "38"
+      ]
+    },
+    {
+      "point_id": "B3U7S2P3",
+      "name": "党的领导、人民主体地位、法律面前人人平等",
+      "weight": 0.3,
+      "questions": [
+        "B1"
+      ]
+    },
+    {
+      "point_id": "B4U3S1P1",
+      "name": "联系的普遍性",
+      "weight": 0.3,
+      "questions": [
+        "35(3)"
+      ]
+    },
+    {
+      "point_id": "B4U8S2P1",
+      "name": "文化交流推动文化发展",
+      "weight": 0.3,
+      "questions": [
+        "32"
+      ]
+    },
+    {
+      "point_id": "X1U1S1P4",
+      "name": "政治统治职能与社会管理职能",
+      "weight": 0.3,
+      "questions": [
+        "B2"
+      ]
+    },
+    {
+      "point_id": "X1U2S1P2",
+      "name": "独立权、管辖权、平等权、自卫权",
+      "weight": 0.3,
+      "questions": [
+        "20"
+      ]
+    },
+    {
+      "point_id": "X1U7S1P3",
+      "name": "独立自主、自力更生",
+      "weight": 0.3,
+      "questions": [
+        "A16"
+      ]
+    },
+    {
+      "point_id": "X2U7S1P1",
+      "name": "劳动法保护劳动者",
+      "weight": 0.3,
+      "questions": [
+        "A33(1)"
+      ]
+    },
+    {
+      "point_id": "B3U6S1P5",
+      "name": "人民政协的主题与职能",
+      "weight": 0.2,
+      "questions": [
+        "36"
+      ]
+    }
+  ],
+  "updated": "2026-11-30"
+}

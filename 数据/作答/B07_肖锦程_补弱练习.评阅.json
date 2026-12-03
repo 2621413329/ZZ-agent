@@ -1,0 +1,185 @@
+{
+  "schema_version": "0.1",
+  "kind": "practice_grading",
+  "student": {
+    "student_id": "S-B07-019",
+    "name": "肖锦程",
+    "class_tag": "B07"
+  },
+  "source_submission": "数据/作答/B07_肖锦程_补弱练习.作答.json",
+  "graded_at": "2026-12-02",
+  "score": {
+    "objective": {"correct": 6, "total": 10},
+    "subjective": {"got": 10, "full": 12, "rubric": "官方答案的采分点，分值自拟为四层各 3 分"},
+    "note": "选择题卷面没有印分值，只记对错，不折成总分。主观分依据手写草稿，第 8 题按老师确认的 D。"
+  },
+  "items": [
+    {
+      "number": 1,
+      "question_id": "MK2701-Q06",
+      "type": "single_choice",
+      "student": "C",
+      "key": "C",
+      "correct": true,
+      "point_ids": ["B3U6S3P2", "B2U2S2P1"]
+    },
+    {
+      "number": 2,
+      "question_id": "MK2705-Q03",
+      "type": "single_choice",
+      "student": "C",
+      "key": "B",
+      "correct": false,
+      "point_ids": ["B2U3S2P2", "B2U3S2P7"],
+      "why": "C 的第一步反了：消费券拉动需求，不能直接增加文旅服务供给。通顺的是 B，飞行数据到航路规划再到低空经济高效发展。"
+    },
+    {
+      "number": 3,
+      "question_id": "MK2612-Q06",
+      "type": "single_choice",
+      "student": "B",
+      "key": "B",
+      "correct": true,
+      "point_ids": ["B3U6S3P2", "B3U3S1P2"]
+    },
+    {
+      "number": 4,
+      "question_id": "MK2618-Q02",
+      "type": "single_choice",
+      "student": "D",
+      "key": "A",
+      "correct": false,
+      "point_ids": ["B1U4S1P6", "B3U2S1P3"],
+      "why": "D 是②④。②把党的建设说成伟大斗争，对应的是伟大工程。④组织建设不是新时代党的建设主线。应选 A，①③。"
+    },
+    {
+      "number": 5,
+      "question_id": "E2026G3-01-Q06",
+      "type": "single_choice",
+      "student": "C",
+      "key": "C",
+      "correct": true,
+      "point_ids": ["B2U1S1P1", "B2U4S1P1"]
+    },
+    {
+      "number": 6,
+      "question_id": "MK2503-Q06",
+      "type": "single_choice",
+      "student": "D",
+      "key": "B",
+      "correct": false,
+      "point_ids": ["B2U3S1P4", "B2U3S2P2"],
+      "why": "D 是③④。②把培育小巨人说成全面建设社会主义现代化国家的首要任务，首要任务是高质量发展。③与第一产业无关，不是为了推动一二三产业协调发展。应选 B，①④。"
+    },
+    {
+      "number": 7,
+      "question_id": "MK2505-Q12",
+      "type": "single_choice",
+      "student": "D",
+      "key": "A",
+      "correct": false,
+      "point_ids": ["B2U2S2P4"],
+      "why": "发行超长期特别国债是财政政策，不是货币政策；推进重点领域投资刺激的是总需求，不是总供给。应选 A，下调存款准备金率。"
+    },
+    {
+      "number": 8,
+      "question_id": "MK2618-Q09",
+      "type": "single_choice",
+      "student": "D",
+      "key": "D",
+      "correct": true,
+      "point_ids": ["B2U4S1P6", "B2U2S1P6"],
+      "why": "老师确认作答为 D。③④正确：明晰产权、要素市场化配置。①数据要素地位不是这次登记才确立。②市场起决定性作用，政府不主导数据资源配置。"
+    },
+    {
+      "number": 9,
+      "question_id": "MK2608-Q06",
+      "type": "single_choice",
+      "student": "A",
+      "key": "A",
+      "correct": true,
+      "point_ids": ["B3U6S1P5", "B3U6S1P4"]
+    },
+    {
+      "number": 10,
+      "question_id": "MK2702-Q07",
+      "type": "single_choice",
+      "student": "B",
+      "key": "B",
+      "correct": true,
+      "point_ids": ["B3U5S1P1", "B3U5S1P4"]
+    },
+    {
+      "number": 11,
+      "question_id": "MK2503-Q18",
+      "type": "subjective",
+      "full": 12,
+      "got": 10,
+      "rubric_source": "官方答案，分值自拟",
+      "task": "如何完善基层治理",
+      "point_ids": ["B3U6S3P2", "B3U3S1P3", "B3U6S2P3", "B3U8S3P1"],
+      "material_use": "分则",
+      "layers": [
+        {
+          "name": "党的领导",
+          "got": 3,
+          "full": 3,
+          "hit": "坚持党的领导，基层党组织战斗堡垒，党员先锋模范，并扣了社区党委牵头",
+          "miss": []
+        },
+        {
+          "name": "基层自治",
+          "got": 3,
+          "full": 3,
+          "hit": "基层群众自治制度，乡村振兴理事会和乡村治理协商委员会，共建共治共享",
+          "miss": []
+        },
+        {
+          "name": "民族发展",
+          "got": 2,
+          "full": 3,
+          "hit": "铸牢中华民族共同体意识，凝聚发展合力",
+          "miss": ["新型民族关系", "一县一业、一村一品增强内生动力"]
+        },
+        {
+          "name": "法治社会",
+          "got": 2,
+          "full": 3,
+          "hit": "法律宣传、网格普法、多样化法律服务、法治文化氛围",
+          "miss": ["六尺巷所代表的矛盾就地化解"]
+        }
+      ],
+      "not_scored": "官方答案另有「党的领导、人民当家作主、全面依法治国有机统一」。解析把它收在法治角度末尾，本次按四则材料各 3 分，不另设一档。",
+      "error_types": ["未扣材料"],
+      "ocr_note": "分数按手写草稿。民族层和法治层的漏点若手写里其实有，这两层可以回到 3 分。"
+    }
+  ],
+  "mastery": {
+    "legend": {"2": "掌握", "1": "薄弱", "0": "未掌握"},
+    "rule": "当前掌握程度是画像里历次诊断得分率的算术平均，阈值 0.8 掌握、0.5 薄弱。这次练习没有写回画像。本次对错另列，选择题对记 1、错记 0，主观题按 10/12 记到该题挂的四个考点。",
+    "profile_updated_at": "2026-11-29",
+    "profile_exams": ["E2026G3-00", "E2026G3-01", "E2026G3-02"],
+    "points": [
+      {"point_id": "B3U6S3P2", "name": "自治法治德治相结合的基层治理", "book": "必修3 政治与法治", "current_avg_rate": 0.291, "level": 0, "level_label": "未掌握", "tested_count": 2, "trend": "down", "this_paper": "第1、3题对，第11题 10/12", "this_rate": 0.944},
+      {"point_id": "B2U2S2P1", "name": "政府的经济职能", "book": "必修2 经济与社会", "current_avg_rate": 0.328, "level": 0, "level_label": "未掌握", "tested_count": 2, "trend": "up", "this_paper": "第1题对", "this_rate": 1.0},
+      {"point_id": "B2U3S2P2", "name": "新质生产力", "book": "必修2 经济与社会", "current_avg_rate": 0.667, "level": 1, "level_label": "薄弱", "tested_count": 1, "trend": "new", "this_paper": "第2、6题错", "this_rate": 0.0},
+      {"point_id": "B2U3S2P7", "name": "实体经济与现代化产业体系", "book": "必修2 经济与社会", "current_avg_rate": 0.333, "level": 0, "level_label": "未掌握", "tested_count": 1, "trend": "new", "this_paper": "第2题错", "this_rate": 0.0},
+      {"point_id": "B3U3S1P2", "name": "党的领导是全面的、系统的、整体的", "book": "必修3 政治与法治", "current_avg_rate": null, "level": null, "level_label": "未测", "tested_count": 0, "trend": null, "this_paper": "第3题对", "this_rate": 1.0},
+      {"point_id": "B1U4S1P6", "name": "三个一以贯之与社会革命自我革命", "book": "必修1 中国特色社会主义", "current_avg_rate": null, "level": null, "level_label": "未测", "tested_count": 0, "trend": null, "this_paper": "第4题错", "this_rate": 0.0},
+      {"point_id": "B3U2S1P3", "name": "人民立场、根本宗旨与三个务必", "book": "必修3 政治与法治", "current_avg_rate": 1.0, "level": 2, "level_label": "掌握", "tested_count": 1, "trend": "new", "this_paper": "第4题错", "this_rate": 0.0},
+      {"point_id": "B2U1S1P1", "name": "集体经济的性质与巩固发展", "book": "必修2 经济与社会", "current_avg_rate": 0.0, "level": 0, "level_label": "未掌握", "tested_count": 1, "trend": "new", "this_paper": "第5题对", "this_rate": 1.0},
+      {"point_id": "B2U4S1P1", "name": "居民收入的四种来源", "book": "必修2 经济与社会", "current_avg_rate": 0.333, "level": 0, "level_label": "未掌握", "tested_count": 1, "trend": "new", "this_paper": "第5题对", "this_rate": 1.0},
+      {"point_id": "B2U3S1P4", "name": "创新发展", "book": "必修2 经济与社会", "current_avg_rate": 0.0, "level": 0, "level_label": "未掌握", "tested_count": 1, "trend": "new", "this_paper": "第6题错", "this_rate": 0.0},
+      {"point_id": "B2U2S2P4", "name": "宏观调控的目标、任务与手段", "book": "必修2 经济与社会", "current_avg_rate": 0.0, "level": 0, "level_label": "未掌握", "tested_count": 1, "trend": "new", "this_paper": "第7题错", "this_rate": 0.0},
+      {"point_id": "B2U4S1P6", "name": "生产要素按贡献参与分配", "book": "必修2 经济与社会", "current_avg_rate": 0.0, "level": 0, "level_label": "未掌握", "tested_count": 1, "trend": "new", "this_paper": "第8题对", "this_rate": 1.0},
+      {"point_id": "B2U2S1P6", "name": "统一开放、竞争有序的市场体系", "book": "必修2 经济与社会", "current_avg_rate": 1.0, "level": 2, "level_label": "掌握", "tested_count": 1, "trend": "new", "this_paper": "第8题对", "this_rate": 1.0},
+      {"point_id": "B3U6S1P5", "name": "人民政协的主题与职能", "book": "必修3 政治与法治", "current_avg_rate": 0.0, "level": 0, "level_label": "未掌握", "tested_count": 1, "trend": "new", "this_paper": "第9题对", "this_rate": 1.0},
+      {"point_id": "B3U6S1P4", "name": "人民政协的性质", "book": "必修3 政治与法治", "current_avg_rate": 0.0, "level": 0, "level_label": "未掌握", "tested_count": 1, "trend": "new", "this_paper": "第9题对", "this_rate": 1.0},
+      {"point_id": "B3U5S1P1", "name": "全国人民代表大会的职权", "book": "必修3 政治与法治", "current_avg_rate": 0.25, "level": 0, "level_label": "未掌握", "tested_count": 1, "trend": "new", "this_paper": "第10题对", "this_rate": 1.0},
+      {"point_id": "B3U5S1P4", "name": "人大代表的产生与职责", "book": "必修3 政治与法治", "current_avg_rate": 0.6, "level": 1, "level_label": "薄弱", "tested_count": 1, "trend": "new", "this_paper": "第10题对", "this_rate": 1.0},
+      {"point_id": "B3U3S1P3", "name": "坚持和加强党的全面领导", "book": "必修3 政治与法治", "current_avg_rate": null, "level": null, "level_label": "未测", "tested_count": 0, "trend": null, "this_paper": "第11题 10/12", "this_rate": 0.833},
+      {"point_id": "B3U6S2P3", "name": "民族平等团结共同繁荣", "book": "必修3 政治与法治", "current_avg_rate": null, "level": null, "level_label": "未测", "tested_count": 0, "trend": null, "this_paper": "第11题 10/12", "this_rate": 0.833},
+      {"point_id": "B3U8S3P1", "name": "建设法治社会的主要任务", "book": "必修3 政治与法治", "current_avg_rate": 1.0, "level": 2, "level_label": "掌握", "tested_count": 1, "trend": "new", "this_paper": "第11题 10/12", "this_rate": 0.833}
+    ]
+  }
+}

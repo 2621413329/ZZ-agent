@@ -9,6 +9,7 @@
         --date 2026-11-15 \\
         --class-name "高2024级思想政治A04班" \\
         --class-tag A04 \\
+        --semester 2026-2027-1 \\
         --kb "…/知识库" \\
         [--work "…/_工程_二段"]
 
@@ -71,7 +72,7 @@ MATERIALS_README = """# 本次考试的目录
 ## 怎么跑
 
 ```bash
-python3 ~/.workbuddy/skills/exam-knowledge-profiling/scripts/run_diagnosis.py --project .
+python "{script}" --project .
 ```
 
 跑完看本目录下的 html（浏览器打开）、xlsx 和 md，就是全部结论。
@@ -123,6 +124,8 @@ def main():
     cfg["exam"]["id"] = arg("--exam-id", cfg["exam"].get("id", ""))
     cfg["exam"]["name"] = arg("--exam-name", cfg["exam"].get("name", ""))
     cfg["exam"]["date"] = arg("--date", cfg["exam"].get("date", ""))
+    if arg("--semester"):
+        cfg["exam"]["semester_id"] = arg("--semester")
     if arg("--total-score"):
         cfg["exam"]["total_score"] = int(arg("--total-score"))
     cfg["class"]["name"] = arg("--class-name", cfg["class"].get("name", ""))
@@ -144,7 +147,12 @@ def main():
 
     readme = materials / "README.md"
     if not readme.exists():
-        readme.write_text(MATERIALS_README, encoding="utf-8")
+        run_script = Path(__file__).resolve().parents[1] / "scripts" / "run_diagnosis.py"
+        try:
+            shown = Path(os.path.relpath(run_script, materials)).as_posix()
+        except ValueError:
+            shown = str(run_script)
+        readme.write_text(MATERIALS_README.format(script=shown), encoding="utf-8")
 
     print(f"✅ 材料目录：{materials}")
     print(f"   工程目录：{work}")
@@ -152,7 +160,8 @@ def main():
     print(f"   配置：{run_path}")
     print()
     print("下一步：把试题/答案/学生小分三份文件直接放进材料目录，然后跑")
-    print(f"   python3 run_diagnosis.py --project {materials}")
+    run_script = Path(__file__).resolve().parents[1] / "scripts" / "run_diagnosis.py"
+    print(f"   python \"{run_script}\" --project \"{materials}\"")
     return 0
 
 

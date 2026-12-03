@@ -1,0 +1,5357 @@
+{
+  "updated": "2026-12-01",
+  "dry_run": false,
+  "bank_total": 398,
+  "with_reviewed_match": 347,
+  "synced": 228,
+  "unchanged": 119,
+  "no_reviewed_match": 51,
+  "changes": [
+    {
+      "question_id": "MK2503-Q01",
+      "old": [
+        "B1U2S1P7",
+        "B1U2S2P7"
+      ],
+      "new": [
+        "B1U2S1P5",
+        "B1U2S2P7"
+      ],
+      "links": [
+        {
+          "point_id": "B1U2S1P5",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B1U2S2P7",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2503-Q02",
+      "old": [
+        "B1U3S2P1",
+        "B1U3S1P7",
+        "B1U3S1P8"
+      ],
+      "new": [
+        "B1U3S1P7",
+        "B1U3S1P8"
+      ],
+      "links": [
+        {
+          "point_id": "B1U3S1P7",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B1U3S1P8",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2503-Q05",
+      "old": [
+        "B2U3S2P1"
+      ],
+      "new": [
+        "B2U3S1P4",
+        "B2U3S2P1"
+      ],
+      "links": [
+        {
+          "point_id": "B2U3S1P4",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B2U3S2P1",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2503-Q06",
+      "old": [
+        "B2U3S1P4",
+        "B2U3S2P1",
+        "B2U3S2P2"
+      ],
+      "new": [
+        "B2U3S1P4",
+        "B2U3S2P2"
+      ],
+      "links": [
+        {
+          "point_id": "B2U3S1P4",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B2U3S2P2",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2503-Q08",
+      "old": [
+        "B3U5S1P1",
+        "B3U5S2P1"
+      ],
+      "new": [
+        "B3U5S2P1",
+        "B3U5S1P1"
+      ],
+      "links": [
+        {
+          "point_id": "B3U5S2P1",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B3U5S1P1",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2503-Q09",
+      "old": [
+        "B3U9S2P1",
+        "B3U9S3P1"
+      ],
+      "new": [
+        "B3U9S2P2",
+        "B3U9S3P2"
+      ],
+      "links": [
+        {
+          "point_id": "B3U9S2P2",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B3U9S3P2",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2503-Q12",
+      "old": [
+        "B4U7S1P2",
+        "B4U7S3P1",
+        "B4U8S3P2"
+      ],
+      "new": [
+        "B4U7S3P1",
+        "B4U8S3P2",
+        "B4U7S1P2"
+      ],
+      "links": [
+        {
+          "point_id": "B4U7S3P1",
+          "weight": 0.4,
+          "role": "主考"
+        },
+        {
+          "point_id": "B4U8S3P2",
+          "weight": 0.3,
+          "role": "兼考"
+        },
+        {
+          "point_id": "B4U7S1P2",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2503-Q16",
+      "old": [
+        "X3U5S3P3",
+        "X3U5S3P4",
+        "X3U6S3P3"
+      ],
+      "new": [
+        "X3U6S3P3",
+        "X3U5S3P3"
+      ],
+      "links": [
+        {
+          "point_id": "X3U6S3P3",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "X3U5S3P3",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2503-Q18",
+      "old": [
+        "B3U3S1P3",
+        "B3U2S2P6",
+        "B3U6S3P1",
+        "B3U6S3P3",
+        "B3U6S3P2",
+        "B3U8S3P1",
+        "B3U6S2P3"
+      ],
+      "new": [
+        "B3U6S3P2",
+        "B3U3S1P3",
+        "B3U6S2P3",
+        "B3U8S3P1"
+      ],
+      "links": [
+        {
+          "point_id": "B3U6S3P2",
+          "weight": 0.4,
+          "role": "主考"
+        },
+        {
+          "point_id": "B3U3S1P3",
+          "weight": 0.2,
+          "role": "兼考"
+        },
+        {
+          "point_id": "B3U6S2P3",
+          "weight": 0.2,
+          "role": "兼考"
+        },
+        {
+          "point_id": "B3U8S3P1",
+          "weight": 0.2,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2505-Q01",
+      "old": [
+        "B1U1S2P12",
+        "B1U1S2P13"
+      ],
+      "new": [
+        "B1U1S2P6",
+        "B1U1S2P12"
+      ],
+      "links": [
+        {
+          "point_id": "B1U1S2P6",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B1U1S2P12",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2505-Q02",
+      "old": [
+        "B1U1S2P5",
+        "B1U1S1P8"
+      ],
+      "new": [
+        "B1U1S1P8"
+      ],
+      "links": [
+        {
+          "point_id": "B1U1S1P8",
+          "weight": 1.0,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2505-Q04",
+      "old": [
+        "B1U3S1P7",
+        "B1U3S1P8"
+      ],
+      "new": [
+        "B1U3S1P7",
+        "B1U3S1P4"
+      ],
+      "links": [
+        {
+          "point_id": "B1U3S1P7",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B1U3S1P4",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2505-Q06",
+      "old": [
+        "B3U1S2P2",
+        "B1U4S2P9",
+        "B1U4S2P7"
+      ],
+      "new": [
+        "B1U4S2P1",
+        "B1U2S1P6"
+      ],
+      "links": [
+        {
+          "point_id": "B1U4S2P1",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B1U2S1P6",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2505-Q07",
+      "old": [
+        "B1U4S1P5",
+        "B1U4S1P4"
+      ],
+      "new": [
+        "B1U4S1P6",
+        "B1U4S1P4"
+      ],
+      "links": [
+        {
+          "point_id": "B1U4S1P6",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B1U4S1P4",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2505-Q08",
+      "old": [
+        "B3U7S1P5"
+      ],
+      "new": [
+        "B3U7S2P1",
+        "B1U4S3P7"
+      ],
+      "links": [
+        {
+          "point_id": "B3U7S2P1",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B1U4S3P7",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2505-Q09",
+      "old": [
+        "B2U1S1P2",
+        "B2U1S2P1"
+      ],
+      "new": [
+        "B2U1S1P2",
+        "B2U1S1P9"
+      ],
+      "links": [
+        {
+          "point_id": "B2U1S1P2",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B2U1S1P9",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2505-Q10",
+      "old": [
+        "B2U4S1P1",
+        "B2U3S2P8",
+        "B2U2S1P2"
+      ],
+      "new": [
+        "B2U1S2P4",
+        "B2U4S1P1",
+        "B2U2S1P6"
+      ],
+      "links": [
+        {
+          "point_id": "B2U1S2P4",
+          "weight": 0.4,
+          "role": "主考"
+        },
+        {
+          "point_id": "B2U4S1P1",
+          "weight": 0.3,
+          "role": "兼考"
+        },
+        {
+          "point_id": "B2U2S1P6",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2505-Q13",
+      "old": [
+        "B2U1S1P3",
+        "B2U3S1P7"
+      ],
+      "new": [
+        "X1U6S1P1",
+        "B2U1S1P3"
+      ],
+      "links": [
+        {
+          "point_id": "X1U6S1P1",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B2U1S1P3",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2505-Q18",
+      "old": [
+        "B3U2S1P3"
+      ],
+      "new": [
+        "B3U2S1P4"
+      ],
+      "links": [
+        {
+          "point_id": "B3U2S1P4",
+          "weight": 1.0,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2505-Q19",
+      "old": [
+        "B3U4S2P2",
+        "B3U3S2P1"
+      ],
+      "new": [
+        "B3U4S2P2",
+        "B3U4S2P1"
+      ],
+      "links": [
+        {
+          "point_id": "B3U4S2P2",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B3U4S2P1",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2505-Q21",
+      "old": [
+        "B3U6S1P1",
+        "B3U6S1P2"
+      ],
+      "new": [
+        "B3U6S1P2",
+        "B3U6S1P3"
+      ],
+      "links": [
+        {
+          "point_id": "B3U6S1P2",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B3U6S1P3",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2505-Q23",
+      "old": [
+        "B3U4S2P2",
+        "B2U2S2P1"
+      ],
+      "new": [
+        "B2U4S2P5",
+        "B3U4S1P4"
+      ],
+      "links": [
+        {
+          "point_id": "B2U4S2P5",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B3U4S1P4",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2505-Q25",
+      "old": [
+        "B3U9S3P2"
+      ],
+      "new": [
+        "B3U9S3P1",
+        "X2U8S1P3"
+      ],
+      "links": [
+        {
+          "point_id": "B3U9S3P1",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "X2U8S1P3",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2505-Q26",
+      "old": [
+        "X3U12S2P1",
+        "X3U11S2P2",
+        "X3U7S2P1",
+        "X3U13S1P1"
+      ],
+      "new": [
+        "X3U12S2P1",
+        "X3U7S2P1",
+        "X3U11S2P2",
+        "X3U13S1P1"
+      ],
+      "links": [
+        {
+          "point_id": "X3U12S2P1",
+          "weight": 0.4,
+          "role": "主考"
+        },
+        {
+          "point_id": "X3U7S2P1",
+          "weight": 0.2,
+          "role": "兼考"
+        },
+        {
+          "point_id": "X3U11S2P2",
+          "weight": 0.2,
+          "role": "兼考"
+        },
+        {
+          "point_id": "X3U13S1P1",
+          "weight": 0.2,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2505-Q27",
+      "old": [
+        "B3U3S2P1",
+        "B3U3S1P3",
+        "B3U2S2P5"
+      ],
+      "new": [
+        "B3U3S2P1",
+        "B3U3S1P3"
+      ],
+      "links": [
+        {
+          "point_id": "B3U3S2P1",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B3U3S1P3",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2505-Q28",
+      "old": [
+        "B3U3S1P1",
+        "B3U5S1P1",
+        "B3U5S2P1",
+        "B3U4S1P1"
+      ],
+      "new": [
+        "B3U4S1P1",
+        "B3U5S1P1",
+        "B3U3S1P3"
+      ],
+      "links": [
+        {
+          "point_id": "B3U4S1P1",
+          "weight": 0.4,
+          "role": "主考"
+        },
+        {
+          "point_id": "B3U5S1P1",
+          "weight": 0.3,
+          "role": "兼考"
+        },
+        {
+          "point_id": "B3U3S1P3",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2608-Q01",
+      "old": [
+        "B1U1S2P1",
+        "B1U1S2P5",
+        "B1U1S2P6"
+      ],
+      "new": [
+        "B1U1S2P1",
+        "B1U1S2P5"
+      ],
+      "links": [
+        {
+          "point_id": "B1U1S2P1",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B1U1S2P5",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2608-Q02",
+      "old": [
+        "B1U3S1P3",
+        "B1U3S1P4"
+      ],
+      "new": [
+        "B1U3S1P3"
+      ],
+      "links": [
+        {
+          "point_id": "B1U3S1P3",
+          "weight": 1.0,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2608-Q03",
+      "old": [
+        "B2U1S2P1",
+        "B2U1S1P2"
+      ],
+      "new": [
+        "B2U1S2P1",
+        "B2U1S1P9"
+      ],
+      "links": [
+        {
+          "point_id": "B2U1S2P1",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B2U1S1P9",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2608-Q04",
+      "old": [
+        "B2U2S1P4"
+      ],
+      "new": [
+        "B2U1S2P7",
+        "B2U3S2P1"
+      ],
+      "links": [
+        {
+          "point_id": "B2U1S2P7",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B2U3S2P1",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2608-Q05",
+      "old": [
+        "B1U2S1P1",
+        "B1U2S1P2",
+        "B1U2S2P5"
+      ],
+      "new": [
+        "B1U2S1P1",
+        "B3U1S1P1"
+      ],
+      "links": [
+        {
+          "point_id": "B1U2S1P1",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B3U1S1P1",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2608-Q06",
+      "old": [
+        "B3U6S1P4",
+        "B3U6S1P5"
+      ],
+      "new": [
+        "B3U6S1P5",
+        "B3U6S1P4"
+      ],
+      "links": [
+        {
+          "point_id": "B3U6S1P5",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B3U6S1P4",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2608-Q07",
+      "old": [
+        "B3U6S2P3",
+        "B3U6S2P5",
+        "B3U7S2P3"
+      ],
+      "new": [
+        "B3U6S2P3",
+        "B3U7S2P3"
+      ],
+      "links": [
+        {
+          "point_id": "B3U6S2P3",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B3U7S2P3",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2608-Q08",
+      "old": [
+        "B3U2S2P2",
+        "B3U2S2P4"
+      ],
+      "new": [
+        "B4U4S2P2",
+        "B1U3S2P8"
+      ],
+      "links": [
+        {
+          "point_id": "B4U4S2P2",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B1U3S2P8",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2608-Q09",
+      "old": [
+        "B4U4S1P2",
+        "B4U4S1P3"
+      ],
+      "new": [
+        "B4U4S1P3"
+      ],
+      "links": [
+        {
+          "point_id": "B4U4S1P3",
+          "weight": 1.0,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2608-Q10",
+      "old": [
+        "B4U9S2P2"
+      ],
+      "new": [
+        "B4U9S2P3"
+      ],
+      "links": [
+        {
+          "point_id": "B4U9S2P3",
+          "weight": 1.0,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2608-Q11",
+      "old": [
+        "B4U8S2P1",
+        "B4U9S3P3"
+      ],
+      "new": [
+        "B4U7S2P4",
+        "X1U5S1P3"
+      ],
+      "links": [
+        {
+          "point_id": "B4U7S2P4",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "X1U5S1P3",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2608-Q12",
+      "old": [
+        "X1U9S2P2",
+        "X1U9S2P1"
+      ],
+      "new": [
+        "X1U9S2P2"
+      ],
+      "links": [
+        {
+          "point_id": "X1U9S2P2",
+          "weight": 1.0,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2608-Q13",
+      "old": [
+        "B3U9S3P1",
+        "B3U9S3P2",
+        "X2U1S2P2"
+      ],
+      "new": [
+        "X2U1S2P2",
+        "B3U9S3P2"
+      ],
+      "links": [
+        {
+          "point_id": "X2U1S2P2",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B3U9S3P2",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2608-Q14",
+      "old": [
+        "X2U7S1P2",
+        "X2U7S2P3",
+        "X2U7S2P4"
+      ],
+      "new": [
+        "X2U7S2P3",
+        "X2U7S1P2",
+        "X2U7S2P4"
+      ],
+      "links": [
+        {
+          "point_id": "X2U7S2P3",
+          "weight": 0.4,
+          "role": "主考"
+        },
+        {
+          "point_id": "X2U7S1P2",
+          "weight": 0.3,
+          "role": "兼考"
+        },
+        {
+          "point_id": "X2U7S2P4",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2608-Q16",
+      "old": [
+        "X3U12S1P1",
+        "X3U12S2P1"
+      ],
+      "new": [
+        "X3U12S1P2"
+      ],
+      "links": [
+        {
+          "point_id": "X3U12S1P2",
+          "weight": 1.0,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2608-Q19",
+      "old": [
+        "X1U2S2P1",
+        "X1U2S1P1",
+        "X1U2S1P3"
+      ],
+      "new": [
+        "X1U2S2P1",
+        "X1U2S1P3"
+      ],
+      "links": [
+        {
+          "point_id": "X1U2S2P1",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "X1U2S1P3",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2610-Q01",
+      "old": [
+        "B4U7S1P1",
+        "B4U7S1P3"
+      ],
+      "new": [
+        "B4U9S3P3",
+        "B4U7S1P1"
+      ],
+      "links": [
+        {
+          "point_id": "B4U9S3P3",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B4U7S1P1",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2610-Q02",
+      "old": [
+        "X3U6S1P1",
+        "X3U6S2P2"
+      ],
+      "new": [
+        "X3U6S1P1",
+        "X3U6S1P2"
+      ],
+      "links": [
+        {
+          "point_id": "X3U6S1P1",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "X3U6S1P2",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2610-Q05",
+      "old": [
+        "B4U5S2P3"
+      ],
+      "new": [
+        "B4U5S2P3",
+        "B3U7S1P3"
+      ],
+      "links": [
+        {
+          "point_id": "B4U5S2P3",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B3U7S1P3",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2610-Q06",
+      "old": [
+        "B4U3S2P2",
+        "B4U3S2P4",
+        "B4U2S2P4"
+      ],
+      "new": [
+        "B4U3S2P4",
+        "B4U3S2P2",
+        "B4U2S2P4"
+      ],
+      "links": [
+        {
+          "point_id": "B4U3S2P4",
+          "weight": 0.4,
+          "role": "主考"
+        },
+        {
+          "point_id": "B4U3S2P2",
+          "weight": 0.3,
+          "role": "兼考"
+        },
+        {
+          "point_id": "B4U2S2P4",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2610-Q07",
+      "old": [
+        "B4U7S2P3",
+        "B4U7S3P1",
+        "B4U7S2P4",
+        "B4U4S1P5"
+      ],
+      "new": [
+        "B4U7S3P1",
+        "B4U7S2P3",
+        "B4U3S2P3",
+        "B4U4S1P3"
+      ],
+      "links": [
+        {
+          "point_id": "B4U7S3P1",
+          "weight": 0.4,
+          "role": "主考"
+        },
+        {
+          "point_id": "B4U7S2P3",
+          "weight": 0.2,
+          "role": "兼考"
+        },
+        {
+          "point_id": "B4U3S2P3",
+          "weight": 0.2,
+          "role": "兼考"
+        },
+        {
+          "point_id": "B4U4S1P3",
+          "weight": 0.2,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2610-Q09",
+      "old": [
+        "B4U3S3P1"
+      ],
+      "new": [
+        "B3U6S3P3"
+      ],
+      "links": [
+        {
+          "point_id": "B3U6S3P3",
+          "weight": 1.0,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2610-Q11",
+      "old": [
+        "B4U7S2P1"
+      ],
+      "new": [
+        "B4U7S2P1",
+        "B4U7S2P4"
+      ],
+      "links": [
+        {
+          "point_id": "B4U7S2P1",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B4U7S2P4",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2610-Q12(1)",
+      "old": [
+        "B4U3S3P3",
+        "B4U3S3P7",
+        "B4U3S1P4"
+      ],
+      "new": [
+        "B4U3S3P3",
+        "B4U3S3P4",
+        "B4U3S3P7",
+        "B4U3S1P4"
+      ],
+      "links": [
+        {
+          "point_id": "B4U3S3P3",
+          "weight": 0.4,
+          "role": "主考"
+        },
+        {
+          "point_id": "B4U3S3P4",
+          "weight": 0.2,
+          "role": "兼考"
+        },
+        {
+          "point_id": "B4U3S3P7",
+          "weight": 0.2,
+          "role": "兼考"
+        },
+        {
+          "point_id": "B4U3S1P4",
+          "weight": 0.2,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2610-Q12(2)",
+      "old": [
+        "B4U8S1P3",
+        "B4U8S2P1"
+      ],
+      "new": [
+        "B4U8S1P3",
+        "B4U8S3P2"
+      ],
+      "links": [
+        {
+          "point_id": "B4U8S1P3",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B4U8S3P2",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2610-Q14",
+      "old": [
+        "X1U6S1P1",
+        "X1U6S2P3",
+        "X1U6S2P4",
+        "X1U3S1P1",
+        "X1U5S2P1",
+        "X1U5S2P3",
+        "X1U7S2P1"
+      ],
+      "new": [
+        "X1U6S2P3",
+        "X1U3S1P1"
+      ],
+      "links": [
+        {
+          "point_id": "X1U6S2P3",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "X1U3S1P1",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2612-Q02",
+      "old": [
+        "B2U3S2P2",
+        "B2U2S1P6"
+      ],
+      "new": [
+        "B2U3S1P4",
+        "B2U3S2P2"
+      ],
+      "links": [
+        {
+          "point_id": "B2U3S1P4",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B2U3S2P2",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2612-Q03",
+      "old": [
+        "B2U3S2P1",
+        "B2U3S2P3"
+      ],
+      "new": [
+        "B2U3S2P1",
+        "B2U3S2P10"
+      ],
+      "links": [
+        {
+          "point_id": "B2U3S2P1",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B2U3S2P10",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2612-Q04",
+      "old": [
+        "B2U4S1P2",
+        "B2U4S2P2"
+      ],
+      "new": [
+        "B2U4S2P1",
+        "B2U4S1P2"
+      ],
+      "links": [
+        {
+          "point_id": "B2U4S2P1",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B2U4S1P2",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2612-Q06",
+      "old": [
+        "B3U6S3P2",
+        "B3U3S1P1"
+      ],
+      "new": [
+        "B3U6S3P2",
+        "B3U3S1P2"
+      ],
+      "links": [
+        {
+          "point_id": "B3U6S3P2",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B3U3S1P2",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2612-Q10",
+      "old": [
+        "X1U8S1P3",
+        "X1U3S1P4"
+      ],
+      "new": [
+        "X1U8S1P1",
+        "X1U3S1P4"
+      ],
+      "links": [
+        {
+          "point_id": "X1U8S1P1",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "X1U3S1P4",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2612-Q13",
+      "old": [
+        "X2U2S2P1"
+      ],
+      "new": [
+        "X2U2S2P1",
+        "X2U4S2P2"
+      ],
+      "links": [
+        {
+          "point_id": "X2U2S2P1",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "X2U4S2P2",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2612-Q14",
+      "old": [
+        "X3U6S3P3",
+        "X3U5S3P4"
+      ],
+      "new": [
+        "X3U5S3P4",
+        "X3U6S3P3"
+      ],
+      "links": [
+        {
+          "point_id": "X3U5S3P4",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "X3U6S3P3",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2612-Q15",
+      "old": [
+        "X3U11S1P1",
+        "X3U10S1P2"
+      ],
+      "new": [
+        "X3U11S1P2",
+        "X3U10S1P2"
+      ],
+      "links": [
+        {
+          "point_id": "X3U11S1P2",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "X3U10S1P2",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2612-Q16",
+      "old": [
+        "B3U9S1P1",
+        "B3U9S2P2",
+        "B3U9S3P2",
+        "B3U9S4P1"
+      ],
+      "new": [
+        "B3U9S3P2",
+        "B3U9S2P2"
+      ],
+      "links": [
+        {
+          "point_id": "B3U9S3P2",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B3U9S2P2",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2612-Q17",
+      "old": [
+        "B2U3S2P5",
+        "B2U3S2P10"
+      ],
+      "new": [
+        "B2U3S2P5",
+        "B2U3S2P4"
+      ],
+      "links": [
+        {
+          "point_id": "B2U3S2P5",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B2U3S2P4",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2612-Q20",
+      "old": [
+        "B1U4S2P7",
+        "B1U3S2P1",
+        "B3U1S2P6"
+      ],
+      "new": [
+        "B1U4S2P1",
+        "B1U2S1P2"
+      ],
+      "links": [
+        {
+          "point_id": "B1U4S2P1",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B1U2S1P2",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2613-Q02",
+      "old": [
+        "B1U3S2P8",
+        "B3U2S2P2"
+      ],
+      "new": [
+        "B1U3S2P8",
+        "B1U3S2P10"
+      ],
+      "links": [
+        {
+          "point_id": "B1U3S2P8",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B1U3S2P10",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2613-Q03",
+      "old": [
+        "B2U4S2P1",
+        "B2U2S1P1"
+      ],
+      "new": [
+        "B2U2S1P4",
+        "B2U4S2P1"
+      ],
+      "links": [
+        {
+          "point_id": "B2U2S1P4",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B2U4S2P1",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2613-Q04",
+      "old": [
+        "B2U3S2P4",
+        "B2U1S2P5"
+      ],
+      "new": [
+        "B2U2S2P4",
+        "B2U1S2P5"
+      ],
+      "links": [
+        {
+          "point_id": "B2U2S2P4",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B2U1S2P5",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2613-Q05",
+      "old": [
+        "B2U3S2P8",
+        "B2U2S1P8"
+      ],
+      "new": [
+        "B2U2S2P1",
+        "B2U3S2P8"
+      ],
+      "links": [
+        {
+          "point_id": "B2U2S2P1",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B2U3S2P8",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2613-Q06",
+      "old": [
+        "B2U3S2P4",
+        "B2U3S1P4"
+      ],
+      "new": [
+        "B2U3S2P4",
+        "B2U3S2P7"
+      ],
+      "links": [
+        {
+          "point_id": "B2U3S2P4",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B2U3S2P7",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2613-Q07",
+      "old": [
+        "X2U2S2P2",
+        "B2U3S2P2"
+      ],
+      "new": [
+        "X2U2S2P2",
+        "B2U2S2P1"
+      ],
+      "links": [
+        {
+          "point_id": "X2U2S2P2",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B2U2S2P1",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2613-Q08",
+      "old": [
+        "B2U4S1P2",
+        "B2U4S2P3"
+      ],
+      "new": [
+        "B2U4S1P2",
+        "B2U4S2P1"
+      ],
+      "links": [
+        {
+          "point_id": "B2U4S1P2",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B2U4S2P1",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2613-Q09",
+      "old": [
+        "B3U3S2P1"
+      ],
+      "new": [
+        "B3U3S2P1",
+        "B3U2S1P5"
+      ],
+      "links": [
+        {
+          "point_id": "B3U3S2P1",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B3U2S1P5",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2613-Q11",
+      "old": [
+        "B3U9S1P1",
+        "B3U5S1P2"
+      ],
+      "new": [
+        "B3U9S1P1",
+        "B3U4S1P1"
+      ],
+      "links": [
+        {
+          "point_id": "B3U9S1P1",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B3U4S1P1",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2613-Q12",
+      "old": [
+        "B3U6S1P5"
+      ],
+      "new": [
+        "B3U6S1P5",
+        "B3U6S1P4"
+      ],
+      "links": [
+        {
+          "point_id": "B3U6S1P5",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B3U6S1P4",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2613-Q13",
+      "old": [
+        "B4U7S2P4",
+        "B3U6S2P3"
+      ],
+      "new": [
+        "B3U6S2P3",
+        "B4U7S2P4"
+      ],
+      "links": [
+        {
+          "point_id": "B3U6S2P3",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B4U7S2P4",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2613-Q15",
+      "old": [
+        "B3U8S3P1",
+        "B2U2S2P1"
+      ],
+      "new": [
+        "B3U9S4P1",
+        "B2U2S2P1"
+      ],
+      "links": [
+        {
+          "point_id": "B3U9S4P1",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B2U2S2P1",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2613-Q17",
+      "old": [
+        "X2U9S1P3",
+        "X2U3S2P3"
+      ],
+      "new": [
+        "X2U8S2P1",
+        "X2U9S1P3"
+      ],
+      "links": [
+        {
+          "point_id": "X2U8S2P1",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "X2U9S1P3",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2613-Q20",
+      "old": [
+        "X3U7S1P2"
+      ],
+      "new": [
+        "X3U7S1P2",
+        "X3U7S1P1"
+      ],
+      "links": [
+        {
+          "point_id": "X3U7S1P2",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "X3U7S1P1",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2613-Q21",
+      "old": [
+        "B2U3S2P8",
+        "B2U3S2P2",
+        "B2U1S2P7"
+      ],
+      "new": [
+        "B2U3S2P8",
+        "B2U3S1P4",
+        "B2U2S2P1"
+      ],
+      "links": [
+        {
+          "point_id": "B2U3S2P8",
+          "weight": 0.4,
+          "role": "主考"
+        },
+        {
+          "point_id": "B2U3S1P4",
+          "weight": 0.3,
+          "role": "兼考"
+        },
+        {
+          "point_id": "B2U2S2P1",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2613-Q22",
+      "old": [
+        "B3U4S1P1",
+        "B3U5S2P1",
+        "B3U6S3P3"
+      ],
+      "new": [
+        "B3U4S1P1",
+        "B3U5S1P4"
+      ],
+      "links": [
+        {
+          "point_id": "B3U4S1P1",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B3U5S1P4",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2613-Q24",
+      "old": [
+        "X3U9S1P1",
+        "X3U9S2P1",
+        "B4U3S2P2"
+      ],
+      "new": [
+        "X3U9S1P1",
+        "X3U9S2P2"
+      ],
+      "links": [
+        {
+          "point_id": "X3U9S1P1",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "X3U9S2P2",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2614-Q01",
+      "old": [
+        "B1U4S2P6",
+        "B2U4S1P4"
+      ],
+      "new": [
+        "B1U4S2P6",
+        "B1U4S1P7",
+        "B2U4S1P4"
+      ],
+      "links": [
+        {
+          "point_id": "B1U4S2P6",
+          "weight": 0.4,
+          "role": "主考"
+        },
+        {
+          "point_id": "B1U4S1P7",
+          "weight": 0.3,
+          "role": "兼考"
+        },
+        {
+          "point_id": "B2U4S1P4",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2614-Q02",
+      "old": [
+        "B2U2S1P6",
+        "B2U2S2P1"
+      ],
+      "new": [
+        "B2U2S1P6",
+        "B2U2S2P5"
+      ],
+      "links": [
+        {
+          "point_id": "B2U2S1P6",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B2U2S2P5",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2614-Q03",
+      "old": [
+        "B2U1S2P5",
+        "B3U9S2P1"
+      ],
+      "new": [
+        "B2U1S2P5",
+        "B3U9S2P2"
+      ],
+      "links": [
+        {
+          "point_id": "B2U1S2P5",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B3U9S2P2",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2614-Q04",
+      "old": [
+        "B2U4S2P3",
+        "B2U4S2P1"
+      ],
+      "new": [
+        "B2U4S2P1"
+      ],
+      "links": [
+        {
+          "point_id": "B2U4S2P1",
+          "weight": 1.0,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2614-Q05",
+      "old": [
+        "B2U4S2P5",
+        "B2U4S2P7"
+      ],
+      "new": [
+        "B2U4S2P5",
+        "B2U4S2P3"
+      ],
+      "links": [
+        {
+          "point_id": "B2U4S2P5",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B2U4S2P3",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2614-Q08",
+      "old": [
+        "B3U9S3P2",
+        "B3U9S2P2"
+      ],
+      "new": [
+        "B3U9S3P2",
+        "B3U8S2P3"
+      ],
+      "links": [
+        {
+          "point_id": "B3U9S3P2",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B3U8S2P3",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2614-Q10",
+      "old": [
+        "B4U6S3P2",
+        "B4U6S1P1"
+      ],
+      "new": [
+        "B4U6S3P1",
+        "B4U6S3P2"
+      ],
+      "links": [
+        {
+          "point_id": "B4U6S3P1",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B4U6S3P2",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2614-Q11",
+      "old": [
+        "B4U4S2P2",
+        "B4U4S1P4",
+        "B4U4S2P3"
+      ],
+      "new": [
+        "B4U4S1P4",
+        "B4U4S2P2",
+        "B4U4S2P3"
+      ],
+      "links": [
+        {
+          "point_id": "B4U4S1P4",
+          "weight": 0.4,
+          "role": "主考"
+        },
+        {
+          "point_id": "B4U4S2P2",
+          "weight": 0.3,
+          "role": "兼考"
+        },
+        {
+          "point_id": "B4U4S2P3",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2614-Q12",
+      "old": [
+        "X1U7S1P2",
+        "X1U6S2P3"
+      ],
+      "new": [
+        "X1U7S1P2",
+        "X1U9S2P2"
+      ],
+      "links": [
+        {
+          "point_id": "X1U7S1P2",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "X1U9S2P2",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2614-Q13",
+      "old": [
+        "X1U7S2P2",
+        "X1U9S1P2"
+      ],
+      "new": [
+        "X1U8S2P1",
+        "X1U7S2P2"
+      ],
+      "links": [
+        {
+          "point_id": "X1U8S2P1",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "X1U7S2P2",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2614-Q16",
+      "old": [
+        "X3U6S3P3",
+        "X3U5S3P4"
+      ],
+      "new": [
+        "X3U6S3P3"
+      ],
+      "links": [
+        {
+          "point_id": "X3U6S3P3",
+          "weight": 1.0,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2614-Q17",
+      "old": [
+        "B3U4S1P1",
+        "B3U5S1P1",
+        "B3U9S1P2"
+      ],
+      "new": [
+        "B3U9S1P1",
+        "B3U5S1P4",
+        "B3U4S1P1"
+      ],
+      "links": [
+        {
+          "point_id": "B3U9S1P1",
+          "weight": 0.4,
+          "role": "主考"
+        },
+        {
+          "point_id": "B3U5S1P4",
+          "weight": 0.3,
+          "role": "兼考"
+        },
+        {
+          "point_id": "B3U4S1P1",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2615-Q03",
+      "old": [
+        "B1U4S2P6",
+        "B1U4S2P5"
+      ],
+      "new": [
+        "B1U4S1P2",
+        "B1U4S2P6"
+      ],
+      "links": [
+        {
+          "point_id": "B1U4S1P2",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B1U4S2P6",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2615-Q04",
+      "old": [
+        "B2U4S1P8",
+        "B2U4S1P1"
+      ],
+      "new": [
+        "B2U4S1P1",
+        "B2U4S1P11"
+      ],
+      "links": [
+        {
+          "point_id": "B2U4S1P1",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B2U4S1P11",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2615-Q05",
+      "old": [
+        "B3U4S1P1",
+        "B3U5S2P4"
+      ],
+      "new": [
+        "B3U4S1P1",
+        "B3U8S2P1"
+      ],
+      "links": [
+        {
+          "point_id": "B3U4S1P1",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B3U8S2P1",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2615-Q06",
+      "old": [
+        "B3U8S2P3"
+      ],
+      "new": [
+        "B3U8S2P1",
+        "B3U9S3P1"
+      ],
+      "links": [
+        {
+          "point_id": "B3U8S2P1",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B3U9S3P1",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2615-Q07",
+      "old": [
+        "B3U2S1P3",
+        "B3U2S1P5"
+      ],
+      "new": [
+        "B3U2S1P3",
+        "B3U3S2P1"
+      ],
+      "links": [
+        {
+          "point_id": "B3U2S1P3",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B3U3S2P1",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2615-Q09",
+      "old": [
+        "B4U9S1P2",
+        "B4U7S3P2"
+      ],
+      "new": [
+        "B4U6S1P3",
+        "B4U9S2P2"
+      ],
+      "links": [
+        {
+          "point_id": "B4U6S1P3",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B4U9S2P2",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2615-Q11",
+      "old": [
+        "X1U6S2P4"
+      ],
+      "new": [
+        "X1U6S2P4",
+        "X1U7S2P1"
+      ],
+      "links": [
+        {
+          "point_id": "X1U6S2P4",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "X1U7S2P1",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2615-Q12",
+      "old": [
+        "X1U7S1P2"
+      ],
+      "new": [
+        "X1U7S1P2",
+        "X1U7S1P1"
+      ],
+      "links": [
+        {
+          "point_id": "X1U7S1P2",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "X1U7S1P1",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2615-Q18",
+      "old": [
+        "B4U3S1P1",
+        "B4U3S1P2",
+        "B4U3S1P3",
+        "B4U3S1P4",
+        "B4U3S1P5"
+      ],
+      "new": [
+        "B4U3S1P1",
+        "B4U3S1P5"
+      ],
+      "links": [
+        {
+          "point_id": "B4U3S1P1",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B4U3S1P5",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2616-Q03",
+      "old": [
+        "B1U4S3P1",
+        "B1U4S3P4"
+      ],
+      "new": [
+        "B1U4S3P1",
+        "B3U3S1P3"
+      ],
+      "links": [
+        {
+          "point_id": "B1U4S3P1",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B3U3S1P3",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2616-Q04",
+      "old": [
+        "B2U3S2P2",
+        "B2U3S2P10"
+      ],
+      "new": [
+        "B2U3S1P4",
+        "B2U3S2P7"
+      ],
+      "links": [
+        {
+          "point_id": "B2U3S1P4",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B2U3S2P7",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2616-Q06",
+      "old": [
+        "B3U6S3P2",
+        "B3U6S3P3"
+      ],
+      "new": [
+        "B3U6S3P3",
+        "B3U6S3P2"
+      ],
+      "links": [
+        {
+          "point_id": "B3U6S3P3",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B3U6S3P2",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2616-Q07",
+      "old": [
+        "B3U8S2P3"
+      ],
+      "new": [
+        "B3U8S2P2"
+      ],
+      "links": [
+        {
+          "point_id": "B3U8S2P2",
+          "weight": 1.0,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2616-Q08",
+      "old": [
+        "B4U2S2P5",
+        "B4U3S3P7",
+        "B4U6S2P3"
+      ],
+      "new": [
+        "B4U3S3P7",
+        "B4U6S2P3"
+      ],
+      "links": [
+        {
+          "point_id": "B4U3S3P7",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B4U6S2P3",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2616-Q10",
+      "old": [
+        "B4U7S3P2",
+        "B4U7S2P4"
+      ],
+      "new": [
+        "B4U7S3P2",
+        "B4U7S2P2"
+      ],
+      "links": [
+        {
+          "point_id": "B4U7S3P2",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B4U7S2P2",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2616-Q11",
+      "old": [
+        "X1U6S2P2"
+      ],
+      "new": [
+        "X1U6S2P2",
+        "B2U2S2P4"
+      ],
+      "links": [
+        {
+          "point_id": "X1U6S2P2",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B2U2S2P4",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2616-Q12",
+      "old": [
+        "X1U7S1P2"
+      ],
+      "new": [
+        "X1U7S1P2",
+        "B2U3S2P9"
+      ],
+      "links": [
+        {
+          "point_id": "X1U7S1P2",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B2U3S2P9",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2616-Q13",
+      "old": [
+        "X2U4S1P2",
+        "X2U2S1P4"
+      ],
+      "new": [
+        "X2U1S1P2",
+        "X2U4S1P2",
+        "X2U2S1P4"
+      ],
+      "links": [
+        {
+          "point_id": "X2U1S1P2",
+          "weight": 0.4,
+          "role": "主考"
+        },
+        {
+          "point_id": "X2U4S1P2",
+          "weight": 0.3,
+          "role": "兼考"
+        },
+        {
+          "point_id": "X2U2S1P4",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2616-Q15",
+      "old": [
+        "X3U11S2P2"
+      ],
+      "new": [
+        "X3U11S2P2",
+        "X3U1S2P1"
+      ],
+      "links": [
+        {
+          "point_id": "X3U11S2P2",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "X3U1S2P1",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2616-Q16",
+      "old": [
+        "X3U12S1P1",
+        "X3U12S1P2",
+        "X3U11S1P2"
+      ],
+      "new": [
+        "X3U11S1P2",
+        "X3U12S1P2"
+      ],
+      "links": [
+        {
+          "point_id": "X3U11S1P2",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "X3U12S1P2",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2616-Q17",
+      "old": [
+        "B2U3S1P4",
+        "B2U3S1P5",
+        "B2U3S2P8",
+        "B2U2S2P5"
+      ],
+      "new": [
+        "B2U3S1P5",
+        "B2U3S2P2"
+      ],
+      "links": [
+        {
+          "point_id": "B2U3S1P5",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B2U3S2P2",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2616-Q20",
+      "old": [
+        "X1U4S1P1",
+        "X1U5S2P1",
+        "X1U6S2P4",
+        "X1U7S2P1"
+      ],
+      "new": [
+        "X1U6S2P4",
+        "X1U5S2P1"
+      ],
+      "links": [
+        {
+          "point_id": "X1U6S2P4",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "X1U5S2P1",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2617-Q01",
+      "old": [
+        "B1U1S2P13",
+        "B1U1S2P9"
+      ],
+      "new": [
+        "B4U5S2P4",
+        "B4U4S2P2"
+      ],
+      "links": [
+        {
+          "point_id": "B4U5S2P4",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B4U4S2P2",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2617-Q03",
+      "old": [
+        "B2U4S1P8",
+        "B2U4S1P9"
+      ],
+      "new": [
+        "B2U4S1P1",
+        "B2U4S1P8"
+      ],
+      "links": [
+        {
+          "point_id": "B2U4S1P1",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B2U4S1P8",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2617-Q04",
+      "old": [
+        "B2U3S2P2",
+        "B2U3S1P4"
+      ],
+      "new": [
+        "B2U3S2P2",
+        "B2U3S2P7"
+      ],
+      "links": [
+        {
+          "point_id": "B2U3S2P2",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B2U3S2P7",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2617-Q06",
+      "old": [
+        "B3U5S1P1",
+        "B3U7S2P3"
+      ],
+      "new": [
+        "B3U5S1P1",
+        "B3U7S2P3",
+        "B3U9S1P1"
+      ],
+      "links": [
+        {
+          "point_id": "B3U5S1P1",
+          "weight": 0.4,
+          "role": "主考"
+        },
+        {
+          "point_id": "B3U7S2P3",
+          "weight": 0.3,
+          "role": "兼考"
+        },
+        {
+          "point_id": "B3U9S1P1",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2617-Q07",
+      "old": [
+        "B3U6S3P1",
+        "B3U6S3P3"
+      ],
+      "new": [
+        "B3U6S3P3",
+        "B3U6S3P1"
+      ],
+      "links": [
+        {
+          "point_id": "B3U6S3P3",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B3U6S3P1",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2617-Q09",
+      "old": [
+        "B4U5S3P1",
+        "B4U2S2P3"
+      ],
+      "new": [
+        "B4U7S1P3",
+        "B4U5S3P1"
+      ],
+      "links": [
+        {
+          "point_id": "B4U7S1P3",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B4U5S3P1",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2617-Q10",
+      "old": [
+        "B4U8S2P1",
+        "B4U8S1P3"
+      ],
+      "new": [
+        "B4U8S2P1",
+        "X1U5S2P1"
+      ],
+      "links": [
+        {
+          "point_id": "B4U8S2P1",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "X1U5S2P1",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2617-Q11",
+      "old": [
+        "X1U7S1P2"
+      ],
+      "new": [
+        "X1U7S1P2",
+        "B2U3S2P9"
+      ],
+      "links": [
+        {
+          "point_id": "X1U7S1P2",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B2U3S2P9",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2617-Q12",
+      "old": [
+        "X1U8S1P1",
+        "X1U6S2P4"
+      ],
+      "new": [
+        "X1U8S1P1",
+        "X1U6S2P4",
+        "X1U6S1P1"
+      ],
+      "links": [
+        {
+          "point_id": "X1U8S1P1",
+          "weight": 0.4,
+          "role": "主考"
+        },
+        {
+          "point_id": "X1U6S2P4",
+          "weight": 0.3,
+          "role": "兼考"
+        },
+        {
+          "point_id": "X1U6S1P1",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2617-Q13",
+      "old": [
+        "X2U8S1P1",
+        "X2U8S2P3"
+      ],
+      "new": [
+        "X2U8S1P1",
+        "X2U8S2P3",
+        "X2U2S2P3"
+      ],
+      "links": [
+        {
+          "point_id": "X2U8S1P1",
+          "weight": 0.4,
+          "role": "主考"
+        },
+        {
+          "point_id": "X2U8S2P3",
+          "weight": 0.3,
+          "role": "兼考"
+        },
+        {
+          "point_id": "X2U2S2P3",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2617-Q14",
+      "old": [
+        "X2U5S2P2",
+        "X2U5S2P3",
+        "X2U6S2P2"
+      ],
+      "new": [
+        "X2U5S2P2",
+        "X2U5S2P3"
+      ],
+      "links": [
+        {
+          "point_id": "X2U5S2P2",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "X2U5S2P3",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2617-Q19",
+      "old": [
+        "B4U3S3P2",
+        "B4U3S3P1",
+        "B4U3S3P7"
+      ],
+      "new": [
+        "B4U3S3P1",
+        "B4U3S3P7"
+      ],
+      "links": [
+        {
+          "point_id": "B4U3S3P1",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B4U3S3P7",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2618-Q01",
+      "old": [
+        "B1U1S1P12"
+      ],
+      "new": [
+        "B1U1S1P12",
+        "B1U1S1P8"
+      ],
+      "links": [
+        {
+          "point_id": "B1U1S1P12",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B1U1S1P8",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2618-Q02",
+      "old": [
+        "B3U4S1P1",
+        "B3U2S1P3"
+      ],
+      "new": [
+        "B1U4S1P6",
+        "B3U2S1P3"
+      ],
+      "links": [
+        {
+          "point_id": "B1U4S1P6",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B3U2S1P3",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2618-Q03",
+      "old": [
+        "B2U2S2P1",
+        "B2U4S2P2"
+      ],
+      "new": [
+        "B2U2S2P4",
+        "B2U4S2P1"
+      ],
+      "links": [
+        {
+          "point_id": "B2U2S2P4",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B2U4S2P1",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2618-Q04",
+      "old": [
+        "X1U2S1P1",
+        "X1U5S1P2"
+      ],
+      "new": [
+        "X1U2S1P2",
+        "X1U5S1P3"
+      ],
+      "links": [
+        {
+          "point_id": "X1U2S1P2",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "X1U5S1P3",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2618-Q06",
+      "old": [
+        "B2U1S2P4",
+        "B2U3S2P8"
+      ],
+      "new": [
+        "B2U3S2P8",
+        "B2U1S1P1"
+      ],
+      "links": [
+        {
+          "point_id": "B2U3S2P8",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B2U1S1P1",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2618-Q07",
+      "old": [
+        "X1U1S2P5"
+      ],
+      "new": [
+        "X1U1S2P5",
+        "X1U1S1P7"
+      ],
+      "links": [
+        {
+          "point_id": "X1U1S2P5",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "X1U1S1P7",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2618-Q08",
+      "old": [
+        "B3U9S1P1",
+        "B3U8S1P1"
+      ],
+      "new": [
+        "B2U4S2P4",
+        "B3U7S2P1"
+      ],
+      "links": [
+        {
+          "point_id": "B2U4S2P4",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B3U7S2P1",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2618-Q09",
+      "old": [
+        "B2U4S1P6",
+        "B2U2S1P2"
+      ],
+      "new": [
+        "B2U4S1P6",
+        "B2U2S1P6"
+      ],
+      "links": [
+        {
+          "point_id": "B2U4S1P6",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B2U2S1P6",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2618-Q10",
+      "old": [
+        "B3U4S2P3",
+        "X1U2S1P1"
+      ],
+      "new": [
+        "X1U2S1P2",
+        "B3U4S2P3"
+      ],
+      "links": [
+        {
+          "point_id": "X1U2S1P2",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B3U4S2P3",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2618-Q11",
+      "old": [
+        "X1U4S1P1",
+        "X1U8S3P2"
+      ],
+      "new": [
+        "X1U8S3P2",
+        "X1U4S1P1"
+      ],
+      "links": [
+        {
+          "point_id": "X1U8S3P2",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "X1U4S1P1",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2618-Q13",
+      "old": [
+        "X1U5S1P3",
+        "X1U5S2P1"
+      ],
+      "new": [
+        "X1U5S1P3",
+        "X1U5S2P2"
+      ],
+      "links": [
+        {
+          "point_id": "X1U5S1P3",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "X1U5S2P2",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2618-Q15",
+      "old": [
+        "B3U9S1P1",
+        "B3U9S2P1"
+      ],
+      "new": [
+        "B3U9S1P1",
+        "X2U2S2P3"
+      ],
+      "links": [
+        {
+          "point_id": "B3U9S1P1",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "X2U2S2P3",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2618-Q16",
+      "old": [
+        "X1U8S1P3",
+        "X1U4S2P2"
+      ],
+      "new": [
+        "X1U8S1P1",
+        "X1U3S1P1",
+        "X1U4S2P2"
+      ],
+      "links": [
+        {
+          "point_id": "X1U8S1P1",
+          "weight": 0.4,
+          "role": "主考"
+        },
+        {
+          "point_id": "X1U3S1P1",
+          "weight": 0.3,
+          "role": "兼考"
+        },
+        {
+          "point_id": "X1U4S2P2",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2618-Q17",
+      "old": [
+        "X1U4S2P3",
+        "X1U2S1P1",
+        "X1U5S2P1"
+      ],
+      "new": [
+        "X1U7S2P2",
+        "X1U2S1P2",
+        "X1U6S2P4"
+      ],
+      "links": [
+        {
+          "point_id": "X1U7S2P2",
+          "weight": 0.4,
+          "role": "主考"
+        },
+        {
+          "point_id": "X1U2S1P2",
+          "weight": 0.3,
+          "role": "兼考"
+        },
+        {
+          "point_id": "X1U6S2P4",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2618-Q18",
+      "old": [
+        "B3U2S2P6",
+        "B3U6S3P2",
+        "B3U6S3P3",
+        "B3U8S3P1"
+      ],
+      "new": [
+        "B3U6S3P2",
+        "B3U8S3P1"
+      ],
+      "links": [
+        {
+          "point_id": "B3U6S3P2",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B3U8S3P1",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2618-Q20",
+      "old": [
+        "X1U3S2P3",
+        "X1U4S1P1",
+        "X1U5S1P2",
+        "X1U5S2P1"
+      ],
+      "new": [
+        "X1U3S2P1",
+        "X1U3S2P3",
+        "X1U5S1P3"
+      ],
+      "links": [
+        {
+          "point_id": "X1U3S2P1",
+          "weight": 0.4,
+          "role": "主考"
+        },
+        {
+          "point_id": "X1U3S2P3",
+          "weight": 0.3,
+          "role": "兼考"
+        },
+        {
+          "point_id": "X1U5S1P3",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2701-Q02",
+      "old": [
+        "B2U2S1P6",
+        "B2U3S2P4"
+      ],
+      "new": [
+        "B2U3S2P4",
+        "B2U2S2P4"
+      ],
+      "links": [
+        {
+          "point_id": "B2U3S2P4",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B2U2S2P4",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2701-Q03",
+      "old": [
+        "B2U3S2P8"
+      ],
+      "new": [
+        "B2U3S2P8",
+        "B2U3S1P5"
+      ],
+      "links": [
+        {
+          "point_id": "B2U3S2P8",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B2U3S1P5",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2701-Q04",
+      "old": [
+        "X1U4S2P4",
+        "X1U6S2P4"
+      ],
+      "new": [
+        "X1U5S2P2",
+        "X1U5S1P3"
+      ],
+      "links": [
+        {
+          "point_id": "X1U5S2P2",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "X1U5S1P3",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2701-Q05",
+      "old": [
+        "B3U2S2P5",
+        "B3U2S2P6"
+      ],
+      "new": [
+        "B3U2S1P3",
+        "B3U2S2P5"
+      ],
+      "links": [
+        {
+          "point_id": "B3U2S1P3",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B3U2S2P5",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2701-Q07",
+      "old": [
+        "B3U8S2P2"
+      ],
+      "new": [
+        "B3U8S2P2",
+        "B3U8S2P3"
+      ],
+      "links": [
+        {
+          "point_id": "B3U8S2P2",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B3U8S2P3",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2701-Q09",
+      "old": [
+        "B3U2S1P3",
+        "B3U2S1P5"
+      ],
+      "new": [
+        "B3U2S1P3",
+        "B4U5S3P3"
+      ],
+      "links": [
+        {
+          "point_id": "B3U2S1P3",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B4U5S3P3",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2701-Q10",
+      "old": [
+        "X2U7S2P4",
+        "X2U7S2P1"
+      ],
+      "new": [
+        "X2U7S2P1",
+        "X2U7S2P4"
+      ],
+      "links": [
+        {
+          "point_id": "X2U7S2P1",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "X2U7S2P4",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2701-Q12",
+      "old": [
+        "X3U6S2P1",
+        "X3U7S1P1"
+      ],
+      "new": [
+        "X3U6S2P1",
+        "X3U7S1P2"
+      ],
+      "links": [
+        {
+          "point_id": "X3U6S2P1",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "X3U7S1P2",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2701-Q13",
+      "old": [
+        "X2U4S2P3"
+      ],
+      "new": [
+        "X2U4S2P3",
+        "B3U9S3P1"
+      ],
+      "links": [
+        {
+          "point_id": "X2U4S2P3",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B3U9S3P1",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2701-Q16",
+      "old": [
+        "X3U9S2P1",
+        "X3U9S1P1"
+      ],
+      "new": [
+        "X3U9S2P1",
+        "X3U9S2P2"
+      ],
+      "links": [
+        {
+          "point_id": "X3U9S2P1",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "X3U9S2P2",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2701-Q19",
+      "old": [
+        "X1U7S2P1",
+        "X1U7S1P1",
+        "X1U7S2P3"
+      ],
+      "new": [
+        "X1U6S2P3",
+        "X1U7S2P1"
+      ],
+      "links": [
+        {
+          "point_id": "X1U6S2P3",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "X1U7S2P1",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2701-Q20",
+      "old": [
+        "X3U2S2P1"
+      ],
+      "new": [
+        "X3U2S2P1",
+        "X3U3S1P1"
+      ],
+      "links": [
+        {
+          "point_id": "X3U2S2P1",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "X3U3S1P1",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2702-Q01",
+      "old": [
+        "B3U2S2P2",
+        "B3U3S2P1"
+      ],
+      "new": [
+        "B3U3S2P1",
+        "B3U3S1P3"
+      ],
+      "links": [
+        {
+          "point_id": "B3U3S2P1",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B3U3S1P3",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2702-Q03",
+      "old": [
+        "B2U1S2P4"
+      ],
+      "new": [
+        "B2U1S2P4",
+        "B2U4S1P1"
+      ],
+      "links": [
+        {
+          "point_id": "B2U1S2P4",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B2U4S1P1",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2702-Q04",
+      "old": [
+        "B2U2S1P8"
+      ],
+      "new": [
+        "B2U2S2P1"
+      ],
+      "links": [
+        {
+          "point_id": "B2U2S2P1",
+          "weight": 1.0,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2702-Q05",
+      "old": [
+        "B2U3S2P2",
+        "B2U3S1P4"
+      ],
+      "new": [
+        "B2U3S2P2",
+        "B2U3S2P7"
+      ],
+      "links": [
+        {
+          "point_id": "B2U3S2P2",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B2U3S2P7",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2702-Q06",
+      "old": [
+        "B2U4S2P4",
+        "B2U4S1P1"
+      ],
+      "new": [
+        "B2U4S2P4",
+        "B2U4S1P2"
+      ],
+      "links": [
+        {
+          "point_id": "B2U4S2P4",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B2U4S1P2",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2702-Q08",
+      "old": [
+        "B3U6S3P2"
+      ],
+      "new": [
+        "B3U6S3P2",
+        "B3U6S3P3"
+      ],
+      "links": [
+        {
+          "point_id": "B3U6S3P2",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B3U6S3P3",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2702-Q10",
+      "old": [
+        "B3U8S2P2"
+      ],
+      "new": [
+        "B3U8S2P2",
+        "B3U2S2P5"
+      ],
+      "links": [
+        {
+          "point_id": "B3U8S2P2",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B3U2S2P5",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2702-Q11",
+      "old": [
+        "B3U9S3P1",
+        "B3U9S4P1"
+      ],
+      "new": [
+        "B3U9S3P2",
+        "B3U8S3P1"
+      ],
+      "links": [
+        {
+          "point_id": "B3U9S3P2",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B3U8S3P1",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2702-Q12",
+      "old": [
+        "X1U1S2P6"
+      ],
+      "new": [
+        "X1U1S2P6",
+        "X1U1S2P5"
+      ],
+      "links": [
+        {
+          "point_id": "X1U1S2P6",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "X1U1S2P5",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2702-Q13",
+      "old": [
+        "B3U4S2P3",
+        "X1U2S1P1"
+      ],
+      "new": [
+        "X1U3S2P2",
+        "B3U4S2P3"
+      ],
+      "links": [
+        {
+          "point_id": "X1U3S2P2",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B3U4S2P3",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2702-Q14",
+      "old": [
+        "X1U4S2P4",
+        "X1U5S2P1"
+      ],
+      "new": [
+        "X1U5S1P4",
+        "X1U5S2P2"
+      ],
+      "links": [
+        {
+          "point_id": "X1U5S1P4",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "X1U5S2P2",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2702-Q15",
+      "old": [
+        "X1U6S2P4",
+        "X1U4S2P1"
+      ],
+      "new": [
+        "X1U6S2P2",
+        "X1U4S2P1"
+      ],
+      "links": [
+        {
+          "point_id": "X1U6S2P2",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "X1U4S2P1",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2702-Q16",
+      "old": [
+        "X1U7S1P2",
+        "X1U7S1P1"
+      ],
+      "new": [
+        "X1U7S1P2",
+        "X1U6S2P1"
+      ],
+      "links": [
+        {
+          "point_id": "X1U7S1P2",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "X1U6S2P1",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2702-Q18",
+      "old": [
+        "B2U3S2P4",
+        "B2U2S2P1",
+        "B2U3S2P5"
+      ],
+      "new": [
+        "B2U3S1P7",
+        "B2U3S2P5"
+      ],
+      "links": [
+        {
+          "point_id": "B2U3S1P7",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B2U3S2P5",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2702-Q19",
+      "old": [
+        "B3U2S1P4",
+        "B3U2S1P3",
+        "B3U2S2P6"
+      ],
+      "new": [
+        "B3U2S2P6",
+        "B3U2S1P3",
+        "B3U6S3P2"
+      ],
+      "links": [
+        {
+          "point_id": "B3U2S2P6",
+          "weight": 0.4,
+          "role": "主考"
+        },
+        {
+          "point_id": "B3U2S1P3",
+          "weight": 0.3,
+          "role": "兼考"
+        },
+        {
+          "point_id": "B3U6S3P2",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2703-Q02",
+      "old": [
+        "B4U5S2P3",
+        "B4U5S2P1"
+      ],
+      "new": [
+        "B1U2S2P7",
+        "B4U5S2P3"
+      ],
+      "links": [
+        {
+          "point_id": "B1U2S2P7",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B4U5S2P3",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2703-Q04",
+      "old": [
+        "B2U3S1P5",
+        "B2U3S2P1"
+      ],
+      "new": [
+        "B2U3S2P8",
+        "B2U3S1P5"
+      ],
+      "links": [
+        {
+          "point_id": "B2U3S2P8",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B2U3S1P5",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2703-Q05",
+      "old": [
+        "X1U7S2P3",
+        "X1U7S1P2"
+      ],
+      "new": [
+        "X1U7S2P3",
+        "B2U3S2P1"
+      ],
+      "links": [
+        {
+          "point_id": "X1U7S2P3",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B2U3S2P1",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2703-Q06",
+      "old": [
+        "B3U9S3P2"
+      ],
+      "new": [
+        "B3U9S3P2",
+        "B3U9S3P1"
+      ],
+      "links": [
+        {
+          "point_id": "B3U9S3P2",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B3U9S3P1",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2703-Q07",
+      "old": [
+        "B3U8S3P1",
+        "B3U9S4P1"
+      ],
+      "new": [
+        "B3U8S3P1",
+        "B3U7S2P3"
+      ],
+      "links": [
+        {
+          "point_id": "B3U8S3P1",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B3U7S2P3",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2703-Q10",
+      "old": [
+        "B4U9S3P2",
+        "B4U7S2P4"
+      ],
+      "new": [
+        "B4U8S1P1",
+        "B4U7S2P3"
+      ],
+      "links": [
+        {
+          "point_id": "B4U8S1P1",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B4U7S2P3",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2703-Q13",
+      "old": [
+        "X2U7S1P2",
+        "X2U7S2P1"
+      ],
+      "new": [
+        "X2U7S1P2",
+        "X2U7S2P1",
+        "X2U7S2P3"
+      ],
+      "links": [
+        {
+          "point_id": "X2U7S1P2",
+          "weight": 0.4,
+          "role": "主考"
+        },
+        {
+          "point_id": "X2U7S2P1",
+          "weight": 0.3,
+          "role": "兼考"
+        },
+        {
+          "point_id": "X2U7S2P3",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2703-Q14",
+      "old": [
+        "X2U8S2P1"
+      ],
+      "new": [
+        "X2U8S2P1",
+        "X2U4S1P1"
+      ],
+      "links": [
+        {
+          "point_id": "X2U8S2P1",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "X2U4S1P1",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2703-Q15",
+      "old": [
+        "X3U5S3P4"
+      ],
+      "new": [
+        "X3U5S3P4",
+        "X3U6S3P3"
+      ],
+      "links": [
+        {
+          "point_id": "X3U5S3P4",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "X3U6S3P3",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2703-Q16",
+      "old": [
+        "X3U13S1P2",
+        "X3U3S1P2"
+      ],
+      "new": [
+        "X3U13S1P1",
+        "X3U3S1P2"
+      ],
+      "links": [
+        {
+          "point_id": "X3U13S1P1",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "X3U3S1P2",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2703-Q19",
+      "old": [
+        "X1U7S1P1",
+        "X1U7S1P2",
+        "X1U4S2P4"
+      ],
+      "new": [
+        "X1U7S1P1",
+        "X1U7S1P2",
+        "X1U6S2P1"
+      ],
+      "links": [
+        {
+          "point_id": "X1U7S1P1",
+          "weight": 0.4,
+          "role": "主考"
+        },
+        {
+          "point_id": "X1U7S1P2",
+          "weight": 0.3,
+          "role": "兼考"
+        },
+        {
+          "point_id": "X1U6S2P1",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2704-Q03",
+      "old": [
+        "B2U4S1P6",
+        "B2U4S1P8"
+      ],
+      "new": [
+        "B2U4S1P6",
+        "B2U4S1P11"
+      ],
+      "links": [
+        {
+          "point_id": "B2U4S1P6",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B2U4S1P11",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2704-Q06",
+      "old": [
+        "B3U9S1P1",
+        "B3U9S1P3"
+      ],
+      "new": [
+        "B3U9S1P1"
+      ],
+      "links": [
+        {
+          "point_id": "B3U9S1P1",
+          "weight": 1.0,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2704-Q07",
+      "old": [
+        "B3U8S2P2",
+        "B3U8S2P3"
+      ],
+      "new": [
+        "B3U8S2P2"
+      ],
+      "links": [
+        {
+          "point_id": "B3U8S2P2",
+          "weight": 1.0,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2704-Q10",
+      "old": [
+        "B4U7S1P3"
+      ],
+      "new": [
+        "B4U7S1P3",
+        "B3U6S2P3"
+      ],
+      "links": [
+        {
+          "point_id": "B4U7S1P3",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B3U6S2P3",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2704-Q11",
+      "old": [
+        "X1U3S2P3",
+        "X1U5S2P2"
+      ],
+      "new": [
+        "X1U3S2P1",
+        "X1U5S2P1"
+      ],
+      "links": [
+        {
+          "point_id": "X1U3S2P1",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "X1U5S2P1",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2704-Q12",
+      "old": [
+        "B2U4S1P1",
+        "B2U4S1P10",
+        "B2U4S2P3"
+      ],
+      "new": [
+        "B2U4S1P1",
+        "B2U4S1P10"
+      ],
+      "links": [
+        {
+          "point_id": "B2U4S1P1",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B2U4S1P10",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2704-Q18",
+      "old": [
+        "B4U6S1P2",
+        "B4U6S2P1",
+        "B4U6S2P3"
+      ],
+      "new": [
+        "B4U6S2P3",
+        "B4U6S2P1"
+      ],
+      "links": [
+        {
+          "point_id": "B4U6S2P3",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B4U6S2P1",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2704-Q19",
+      "old": [
+        "X2U5S2P3"
+      ],
+      "new": [
+        "X2U5S2P3",
+        "X2U5S2P1"
+      ],
+      "links": [
+        {
+          "point_id": "X2U5S2P3",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "X2U5S2P1",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2704-Q21",
+      "old": [
+        "B2U2S2P1",
+        "B2U3S1P6",
+        "B2U1S2P7",
+        "B2U4S1P6",
+        "B2U4S1P8"
+      ],
+      "new": [
+        "B2U3S1P6",
+        "B2U4S1P1"
+      ],
+      "links": [
+        {
+          "point_id": "B2U3S1P6",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B2U4S1P1",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2705-Q01",
+      "old": [
+        "B1U2S1P4",
+        "B1U2S1P5"
+      ],
+      "new": [
+        "B1U2S1P5",
+        "B1U2S1P7"
+      ],
+      "links": [
+        {
+          "point_id": "B1U2S1P5",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B1U2S1P7",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2705-Q02",
+      "old": [
+        "B1U3S2P8"
+      ],
+      "new": [
+        "B4U1S3P4",
+        "B1U4S3P7"
+      ],
+      "links": [
+        {
+          "point_id": "B4U1S3P4",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B1U4S3P7",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2705-Q03",
+      "old": [
+        "B2U2S2P1"
+      ],
+      "new": [
+        "B2U3S2P2",
+        "B2U3S2P7"
+      ],
+      "links": [
+        {
+          "point_id": "B2U3S2P2",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B2U3S2P7",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2705-Q05",
+      "old": [
+        "B3U8S2P3",
+        "B4U6S1P3"
+      ],
+      "new": [
+        "B3U2S2P6",
+        "B4U6S1P3"
+      ],
+      "links": [
+        {
+          "point_id": "B3U2S2P6",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B4U6S1P3",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2705-Q06",
+      "old": [
+        "B3U3S1P3"
+      ],
+      "new": [
+        "B3U3S1P3",
+        "B2U3S2P8"
+      ],
+      "links": [
+        {
+          "point_id": "B3U3S1P3",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B2U3S2P8",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2705-Q07",
+      "old": [
+        "B3U9S1P1",
+        "B3U9S1P3"
+      ],
+      "new": [
+        "B3U9S1P1"
+      ],
+      "links": [
+        {
+          "point_id": "B3U9S1P1",
+          "weight": 1.0,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2705-Q09",
+      "old": [
+        "B4U3S3P1"
+      ],
+      "new": [
+        "B4U3S3P1",
+        "B4U3S3P6"
+      ],
+      "links": [
+        {
+          "point_id": "B4U3S3P1",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B4U3S3P6",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2705-Q10",
+      "old": [
+        "B4U9S2P3",
+        "B4U7S3P4"
+      ],
+      "new": [
+        "B4U7S3P4",
+        "B4U7S3P1"
+      ],
+      "links": [
+        {
+          "point_id": "B4U7S3P4",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B4U7S3P1",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2705-Q11",
+      "old": [
+        "X1U1S1P2",
+        "X1U1S3P2"
+      ],
+      "new": [
+        "X1U1S3P4",
+        "X1U1S3P2"
+      ],
+      "links": [
+        {
+          "point_id": "X1U1S3P4",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "X1U1S3P2",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2705-Q12",
+      "old": [
+        "X1U6S2P3",
+        "X1U7S2P1"
+      ],
+      "new": [
+        "X1U7S1P1",
+        "X1U6S1P1"
+      ],
+      "links": [
+        {
+          "point_id": "X1U7S1P1",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "X1U6S1P1",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2705-Q13",
+      "old": [
+        "X2U5S2P2"
+      ],
+      "new": [
+        "X2U5S2P2",
+        "X2U5S1P1"
+      ],
+      "links": [
+        {
+          "point_id": "X2U5S2P2",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "X2U5S1P1",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2705-Q16",
+      "old": [
+        "X3U6S3P3",
+        "X3U5S3P4"
+      ],
+      "new": [
+        "X3U6S3P3"
+      ],
+      "links": [
+        {
+          "point_id": "X3U6S3P3",
+          "weight": 1.0,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2705-Q17",
+      "old": [
+        "B2U3S1P4",
+        "B2U3S2P2",
+        "B2U3S2P7",
+        "B2U3S2P1",
+        "B2U3S1P1"
+      ],
+      "new": [
+        "B2U3S2P2",
+        "B2U3S2P6"
+      ],
+      "links": [
+        {
+          "point_id": "B2U3S2P2",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B2U3S2P6",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2705-Q18",
+      "old": [
+        "B3U3S1P3",
+        "B3U4S1P1",
+        "B3U9S1P1",
+        "B3U5S1P4",
+        "B3U7S2P1"
+      ],
+      "new": [
+        "B3U4S1P1",
+        "B3U9S1P1"
+      ],
+      "links": [
+        {
+          "point_id": "B3U4S1P1",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B3U9S1P1",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2705-Q20",
+      "old": [
+        "X2U4S1P2"
+      ],
+      "new": [
+        "X2U4S1P2",
+        "X2U4S1P1"
+      ],
+      "links": [
+        {
+          "point_id": "X2U4S1P2",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "X2U4S1P1",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2705-Q22",
+      "old": [
+        "B3U7S2P1",
+        "B3U9S1P1",
+        "B3U6S2P3",
+        "X1U3S2P3",
+        "X1U7S2P1"
+      ],
+      "new": [
+        "B3U6S2P3",
+        "B3U7S2P1",
+        "X1U5S1P3"
+      ],
+      "links": [
+        {
+          "point_id": "B3U6S2P3",
+          "weight": 0.4,
+          "role": "主考"
+        },
+        {
+          "point_id": "B3U7S2P1",
+          "weight": 0.3,
+          "role": "兼考"
+        },
+        {
+          "point_id": "X1U5S1P3",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2706-Q01",
+      "old": [
+        "B1U1S1P2"
+      ],
+      "new": [
+        "B4U5S2P2",
+        "B1U1S1P2"
+      ],
+      "links": [
+        {
+          "point_id": "B4U5S2P2",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B1U1S1P2",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2706-Q02",
+      "old": [
+        "B1U3S2P8"
+      ],
+      "new": [
+        "B4U1S3P4",
+        "B1U4S3P7"
+      ],
+      "links": [
+        {
+          "point_id": "B4U1S3P4",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B1U4S3P7",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2706-Q04",
+      "old": [
+        "B1U4S3P7"
+      ],
+      "new": [
+        "B4U1S1P2",
+        "X1U5S2P1"
+      ],
+      "links": [
+        {
+          "point_id": "B4U1S1P2",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "X1U5S2P1",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2706-Q07",
+      "old": [
+        "B2U1S1P7",
+        "B2U1S1P1",
+        "B2U1S1P10"
+      ],
+      "new": [
+        "B2U1S1P7",
+        "B2U1S1P10"
+      ],
+      "links": [
+        {
+          "point_id": "B2U1S1P7",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B2U1S1P10",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2706-Q09",
+      "old": [
+        "B2U2S2P1"
+      ],
+      "new": [
+        "B2U2S2P4",
+        "B2U2S2P1"
+      ],
+      "links": [
+        {
+          "point_id": "B2U2S2P4",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B2U2S2P1",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2706-Q17",
+      "old": [
+        "B3U2S1P4",
+        "B3U3S2P1"
+      ],
+      "new": [
+        "B3U2S1P4"
+      ],
+      "links": [
+        {
+          "point_id": "B3U2S1P4",
+          "weight": 1.0,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2706-Q18",
+      "old": [
+        "B4U3S1P1",
+        "B4U3S1P3"
+      ],
+      "new": [
+        "B4U3S1P3",
+        "B4U3S1P1"
+      ],
+      "links": [
+        {
+          "point_id": "B4U3S1P3",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B4U3S1P1",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2706-Q21",
+      "old": [
+        "B4U3S1P4",
+        "B4U3S1P5"
+      ],
+      "new": [
+        "B4U3S1P4",
+        "B4U3S3P4"
+      ],
+      "links": [
+        {
+          "point_id": "B4U3S1P4",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B4U3S3P4",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2706-Q22",
+      "old": [
+        "B4U5S2P3",
+        "B4U5S2P4"
+      ],
+      "new": [
+        "B4U5S2P3"
+      ],
+      "links": [
+        {
+          "point_id": "B4U5S2P3",
+          "weight": 1.0,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2706-Q24",
+      "old": [
+        "B4U8S2P1",
+        "B4U9S3P4"
+      ],
+      "new": [
+        "B4U9S3P4",
+        "B4U8S2P1"
+      ],
+      "links": [
+        {
+          "point_id": "B4U9S3P4",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B4U8S2P1",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2706-Q31",
+      "old": [
+        "B2U3S1P3",
+        "B2U3S2P7",
+        "B2U3S2P8",
+        "B2U3S2P4",
+        "B2U3S2P9",
+        "B2U3S2P1"
+      ],
+      "new": [
+        "B2U3S2P4",
+        "B2U3S2P6",
+        "B2U3S1P5"
+      ],
+      "links": [
+        {
+          "point_id": "B2U3S2P4",
+          "weight": 0.4,
+          "role": "主考"
+        },
+        {
+          "point_id": "B2U3S2P6",
+          "weight": 0.3,
+          "role": "兼考"
+        },
+        {
+          "point_id": "B2U3S1P5",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2706-Q32",
+      "old": [
+        "B3U3S1P3",
+        "B3U3S2P1",
+        "B3U3S1P1",
+        "B3U2S1P4",
+        "B3U2S1P3"
+      ],
+      "new": [
+        "B3U3S2P1",
+        "B3U3S1P3"
+      ],
+      "links": [
+        {
+          "point_id": "B3U3S2P1",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B3U3S1P3",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2706-Q33",
+      "old": [
+        "B4U6S1P2",
+        "B4U6S2P3",
+        "B4U6S3P1",
+        "B4U6S3P2",
+        "B4U6S3P3"
+      ],
+      "new": [
+        "B4U6S3P1",
+        "B4U6S3P2",
+        "B4U6S2P3"
+      ],
+      "links": [
+        {
+          "point_id": "B4U6S3P1",
+          "weight": 0.4,
+          "role": "主考"
+        },
+        {
+          "point_id": "B4U6S3P2",
+          "weight": 0.3,
+          "role": "兼考"
+        },
+        {
+          "point_id": "B4U6S2P3",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2707-Q02",
+      "old": [
+        "B1U4S3P1"
+      ],
+      "new": [
+        "B2U3S1P2",
+        "B1U4S3P4"
+      ],
+      "links": [
+        {
+          "point_id": "B2U3S1P2",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B1U4S3P4",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2707-Q03",
+      "old": [
+        "B2U3S2P4",
+        "X1U7S1P2"
+      ],
+      "new": [
+        "B2U3S2P4",
+        "B2U3S2P9"
+      ],
+      "links": [
+        {
+          "point_id": "B2U3S2P4",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B2U3S2P9",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2707-Q04",
+      "old": [
+        "B2U2S2P1"
+      ],
+      "new": [
+        "B2U2S2P4",
+        "B2U2S2P1"
+      ],
+      "links": [
+        {
+          "point_id": "B2U2S2P4",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B2U2S2P1",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2707-Q05",
+      "old": [
+        "B3U3S2P1"
+      ],
+      "new": [
+        "B3U3S2P1",
+        "B3U2S1P4"
+      ],
+      "links": [
+        {
+          "point_id": "B3U3S2P1",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B3U2S1P4",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2707-Q07",
+      "old": [
+        "B3U8S2P3",
+        "B3U9S1P1"
+      ],
+      "new": [
+        "B3U9S2P1",
+        "B3U9S1P1"
+      ],
+      "links": [
+        {
+          "point_id": "B3U9S2P1",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "B3U9S1P1",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2707-Q09",
+      "old": [
+        "B4U4S1P3",
+        "B4U1S2P1"
+      ],
+      "new": [
+        "B4U4S1P3",
+        "B4U2S2P3"
+      ],
+      "links": [
+        {
+          "point_id": "B4U4S1P3",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B4U2S2P3",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2707-Q12",
+      "old": [
+        "X1U4S1P1",
+        "X1U5S2P1"
+      ],
+      "new": [
+        "X1U5S2P1",
+        "X1U5S1P4"
+      ],
+      "links": [
+        {
+          "point_id": "X1U5S2P1",
+          "weight": 0.5,
+          "role": "主考"
+        },
+        {
+          "point_id": "X1U5S1P4",
+          "weight": 0.5,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2707-Q13",
+      "old": [
+        "X2U4S1P2"
+      ],
+      "new": [
+        "X2U4S1P1",
+        "X2U4S1P2"
+      ],
+      "links": [
+        {
+          "point_id": "X2U4S1P1",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "X2U4S1P2",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2707-Q16",
+      "old": [
+        "X3U6S3P3",
+        "X3U5S3P4"
+      ],
+      "new": [
+        "X3U6S3P3"
+      ],
+      "links": [
+        {
+          "point_id": "X3U6S3P3",
+          "weight": 1.0,
+          "role": "主考"
+        }
+      ]
+    },
+    {
+      "question_id": "MK2707-Q18",
+      "old": [
+        "B3U6S3P1",
+        "B3U6S3P2",
+        "B3U6S3P3",
+        "B3U4S1P1"
+      ],
+      "new": [
+        "B3U6S3P2",
+        "B3U8S3P1"
+      ],
+      "links": [
+        {
+          "point_id": "B3U6S3P2",
+          "weight": 0.7,
+          "role": "主考"
+        },
+        {
+          "point_id": "B3U8S3P1",
+          "weight": 0.3,
+          "role": "兼考"
+        }
+      ]
+    }
+  ],
+  "policy": "真源为 reviewed .关联.json；题库 point_ids 为抄本。"
+}

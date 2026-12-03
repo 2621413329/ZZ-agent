@@ -130,6 +130,41 @@ def check_from_textbook(book, src, outline, problems):
                 problems.append(book["id"] + " " + sid + " 的 topic 不在大纲：" + name)
 
 
+def check_point_relations(book_id, units, seen_ids, problems):
+    """Optional teaching graph: prereq / part_of / contrast must point to existing ids."""
+    allowed_role = {"主干", "延伸"}
+    for unit, sec, point in iter_points(units):
+        pid = point["id"]
+        role = point.get("teaching_role")
+        if role is not None and role not in allowed_role:
+            problems.append(pid + " teaching_role 只能是 主干 或 延伸")
+        if "exam_hot" in point and not isinstance(point.get("exam_hot"), bool):
+            problems.append(pid + " exam_hot 必须是布尔值")
+        for key in ("prereq", "part_of", "contrast"):
+            targets = point.get(key)
+            if targets is None:
+                continue
+            if not isinstance(targets, list):
+                problems.append(pid + " " + key + " 必须是数组")
+                continue
+            for tid in targets:
+                if tid not in seen_ids:
+                    problems.append(pid + " " + key + " 指向不存在的考点：" + str(tid))
+                if tid == pid:
+                    problems.append(pid + " " + key + " 不能指向自己")
+
+
+def collect_edges(books_out):
+    edges = []
+    for book in books_out:
+        for unit, sec, point in iter_points(book.get("units", [])):
+            pid = point["id"]
+            for key in ("prereq", "part_of", "contrast"):
+                for tid in point.get(key) or []:
+                    edges.append({"from": pid, "to": tid, "type": key, "book": book["id"]})
+    return edges
+
+
 def page_span(printed):
     if not printed:
         return "—"
@@ -171,15 +206,29 @@ def render_index(src, outline):
                 lines.append("这一框还没有考点。")
                 lines.append("")
                 continue
-            lines.append("| 考点 | 名称 | 目 | 印刷页 | 原图 |")
-            lines.append("|---|---|---|---:|---|")
+            has_role = any(p.get("teaching_role") for p in points)
+            if has_role:
+                lines.append("| 考点 | 名称 | 目 | 角色 | 印刷页 | 原图 |")
+                lines.append("|---|---|---|---|---:|---|")
+            else:
+                lines.append("| 考点 | 名称 | 目 | 印刷页 | 原图 |")
+                lines.append("|---|---|---|---:|---|")
             ordered = list(enumerate(points))
             ordered.sort(key=lambda item: (((item[1].get("source") or {}).get("printed") or [10 ** 9])[0], item[0]))
             for _, point in ordered:
                 source = point.get("source") or {}
                 files = source.get("files") or []
                 file_cell = "、".join("`" + name + "`" for name in files) if files else "—"
-                lines.append("| `" + point["id"] + "` | " + cell(point["name"]) + " | " + cell(point.get("topic") or "—") + " | " + page_span(source.get("printed") or []) + " | " + file_cell + " |")
+                if has_role:
+                    role = point.get("teaching_role") or "—"
+                    if point.get("exam_hot"):
+                        role = role + "·热"
+                    lines.append(
+                        "| `" + point["id"] + "` | " + cell(point["name"]) + " | " + cell(point.get("topic") or "—")
+                        + " | " + cell(role) + " | " + page_span(source.get("printed") or []) + " | " + file_cell + " |"
+                    )
+                else:
+                    lines.append("| `" + point["id"] + "` | " + cell(point["name"]) + " | " + cell(point.get("topic") or "—") + " | " + page_span(source.get("printed") or []) + " | " + file_cell + " |")
             lines.append("")
     inquiries = outline.get("inquiries") or []
     if inquiries:
@@ -253,9 +302,14 @@ def build():
         }
         if src.get("note"):
             item["note"] = src["note"]
+        if src.get("schema_extra"):
+            item["schema_extra"] = src["schema_extra"]
         books_out.append(item)
         n = sum(1 for _ in iter_points(src.get("units", [])))
         print(book["id"], src.get("status"), "points", n)
+
+    for book in books_out:
+        check_point_relations(book["id"], book.get("units", []), seen, problems)
 
     if problems:
         print("\n".join(problems), file=sys.stderr)
@@ -269,11 +323,12 @@ def build():
         "mid": "框题或考点名称可能有字差，意思对",
         "low": "未对照教材原图，不能直接作评分依据",
     }
+    edges = collect_edges(books_out)
     tree = {
         "meta": {
             "name": "高中政治知识点树",
-            "version": "0.3",
-            "updated": "2026-11-30",
+            "version": "0.4",
+            "updated": "2026-12-01",
             "generated": True,
             "generated_from": "教材/*/points.json",
             "do_not_edit": "本文件由 build_tree.py 生成。改考点只改各书 points.json，然后重跑本脚本。",
@@ -282,6 +337,12 @@ def build():
             "caution": "问答和 skill 以各书 pages/ 原图和 points.json 为准。status 不是 from_textbook 的书，考点尚未按教材补全，low 不能直接作评分依据。",
             "textbook_root": "教材",
             "id_aliases": aliases,
+            "relation_types": {
+                "prereq": "先修：学本点前应先掌握 to",
+                "part_of": "包含：from 从属于 to",
+                "contrast": "对照：from 与 to 易混成对",
+            },
+            "edges": edges,
         },
         "books": books_out,
     }

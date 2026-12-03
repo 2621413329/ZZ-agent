@@ -54,8 +54,7 @@ def find_project_root() -> Path:
 
 ROOT = find_project_root()
 KB = ROOT / "知识库"
-GAOKAO = KB / "高考真题"
-CATALOG = GAOKAO / "catalog.json"
+LIBS = ("高考真题", "模考")
 SEVEN = SKILL / "vendor" / "7zip" / "7z.exe"
 DOC_EXT = {".doc", ".docx", ".wps", ".pdf", ".txt", ".ppt", ".pptx"}
 
@@ -68,20 +67,46 @@ def save_json(path: Path, data: dict) -> None:
     path.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
 
-def catalog() -> list[dict]:
-    return load_json(CATALOG).get("papers") or []
+def normalize_lib(name: str | None) -> str | None:
+    if not name:
+        return None
+    if name in ("高考", "高考真题"):
+        return "高考真题"
+    if name == "模考":
+        return "模考"
+    raise SystemExit("库只能是 高考真题 或 模考")
 
 
-def paper_of(paper_id: str) -> dict:
-    wanted = paper_id if paper_id.startswith("SJ") else "SJ" + paper_id
-    for paper in catalog():
+def papers_in(lib: str | None = None) -> list[dict]:
+    chosen = normalize_lib(lib)
+    names = (chosen,) if chosen else LIBS
+    rows = []
+    for name in names:
+        path = KB / name / "catalog.json"
+        if not path.is_file():
+            continue
+        for paper in load_json(path).get("papers") or []:
+            item = dict(paper)
+            item["_lib"] = name
+            rows.append(item)
+    return rows
+
+
+def paper_of(paper_id: str, lib: str | None = None) -> dict:
+    wanted = paper_id
+    pool = papers_in(lib)
+    for paper in pool:
         if paper.get("id") == wanted:
             return paper
-    raise SystemExit("清单里没有 " + wanted)
+    if not wanted.startswith("SJ"):
+        for paper in pool:
+            if paper.get("id") == "SJ" + wanted:
+                return paper
+    raise SystemExit("清单里没有 " + paper_id)
 
 
 def stem_paths(paper: dict) -> tuple[Path, Path, Path]:
-    source = GAOKAO / paper["file"]
+    source = KB / paper["_lib"] / paper["file"]
     return source, source.with_suffix(".文本.txt"), source.with_suffix(".关联.json")
 
 
@@ -184,6 +209,62 @@ def pptx_text(path: Path) -> str:
     return cleanup("\n".join(parts))
 
 
+def cjk_ratio(text: str) -> float:
+    if not text:
+        return 0.0
+    cjk = sum(1 for ch in text if "\u4e00" <= ch <= "\u9fff")
+    return cjk / len(text)
+
+
+def word_text(path: Path) -> str:
+    """用本机 Word 把 doc/docx/pdf 存成纯文本。旧版 doc 的二进制抽取经常是乱码。"""
+    fd, raw_out = tempfile.mkstemp(suffix=".txt")
+    os.close(fd)
+    out = Path(raw_out)
+    fd, raw_ps = tempfile.mkstemp(suffix=".ps1")
+    os.close(fd)
+    ps = Path(raw_ps)
+    ps.write_text(
+        "\n".join(
+            [
+                "$ErrorActionPreference = 'Stop'",
+                "$word = New-Object -ComObject Word.Application",
+                "$word.Visible = $false",
+                "$word.DisplayAlerts = 0",
+                "$doc = $null",
+                "try {",
+                f"  $doc = $word.Documents.Open('{path.resolve().as_posix()}', $false, $true)",
+                f"  $doc.SaveAs([ref]'{out.resolve().as_posix()}', [ref]2)",
+                "} finally {",
+                "  if ($doc -ne $null) { $doc.Close($false) }",
+                "  $word.Quit()",
+                "}",
+            ]
+        ),
+        encoding="utf-8",
+    )
+    try:
+        proc = subprocess.run(
+            ["powershell", "-NoProfile", "-ExecutionPolicy", "Bypass", "-File", str(ps)],
+            capture_output=True,
+        )
+        if proc.returncode != 0 or not out.is_file():
+            err = (proc.stderr or proc.stdout or b"").decode("utf-8", "replace")[:300]
+            raise RuntimeError(err or "Word 没有写出文本")
+        raw = out.read_bytes()
+        if raw.startswith(b"\xff\xfe") or raw.startswith(b"\xfe\xff"):
+            return cleanup(raw.decode("utf-16"))
+        for encoding in ("utf-8", "gb18030"):
+            try:
+                return cleanup(raw.decode(encoding))
+            except UnicodeDecodeError:
+                continue
+        return cleanup(raw.decode("utf-8", "replace"))
+    finally:
+        ps.unlink(missing_ok=True)
+        out.unlink(missing_ok=True)
+
+
 def file_text(path: Path) -> str:
     raw = path.read_bytes()
     if path.suffix.lower() == ".pptx" or (raw[:2] == b"PK" and path.suffix.lower() == ".ppt"):
@@ -205,31 +286,57 @@ def file_text(path: Path) -> str:
     return utf16_text(raw)
 
 
+def read_document(path: Path) -> str:
+    body = ""
+    try:
+        body = file_text(path)
+    except Exception:
+        body = ""
+    if path.suffix.lower() in {".doc", ".docx", ".pdf"} and cjk_ratio(body) < 0.02:
+        try:
+            richer = word_text(path)
+        except Exception:
+            richer = ""
+        if cjk_ratio(richer) > cjk_ratio(body):
+            body = richer
+    return body
+
+
 def extract_paper(paper: dict) -> str:
     source, text_path, _link = stem_paths(paper)
     if not source.is_file():
         return "缺原卷 " + paper["file"]
-    if not SEVEN.is_file():
-        raise SystemExit("缺少解压程序 " + str(SEVEN))
-    with tempfile.TemporaryDirectory(prefix="paper-link-") as tmp:
-        folder = Path(tmp)
-        proc = subprocess.run(
-            [str(SEVEN), "x", "-y", str(source), "-o" + str(folder)],
-            capture_output=True,
-        )
-        if proc.returncode != 0:
-            err = (proc.stderr or proc.stdout or b"").decode("utf-8", "replace")[:300]
-            return "解压失败 " + paper["id"] + " " + err
-        inner, note = choose_inner(folder)
-        if inner is None:
+    note = ""
+    inner_name = source.name
+    if source.suffix.lower() in DOC_EXT:
+        try:
+            body = read_document(source)
+        except Exception as exc:  # noqa: BLE001 — 单卷失败不中断整批
             body = ""
-        else:
-            try:
-                body = file_text(inner)
-            except Exception as exc:  # noqa: BLE001 — 单卷失败不中断整批
+            note = "读文档失败:" + str(exc)
+    else:
+        if not SEVEN.is_file():
+            raise SystemExit("缺少解压程序 " + str(SEVEN))
+        with tempfile.TemporaryDirectory(prefix="paper-link-") as tmp:
+            folder = Path(tmp)
+            proc = subprocess.run(
+                [str(SEVEN), "x", "-y", str(source), "-o" + str(folder)],
+                capture_output=True,
+            )
+            if proc.returncode != 0:
+                err = (proc.stderr or proc.stdout or b"").decode("utf-8", "replace")[:300]
+                return "解压失败 " + paper["id"] + " " + err
+            inner, note = choose_inner(folder)
+            if inner is None:
                 body = ""
-                note = (note + " " if note else "") + "读文档失败:" + str(exc)
-        inner_name = inner.name if inner else ""
+                inner_name = ""
+            else:
+                inner_name = inner.name
+                try:
+                    body = read_document(inner)
+                except Exception as exc:  # noqa: BLE001 — 单卷失败不中断整批
+                    body = ""
+                    note = (note + " " if note else "") + "读文档失败:" + str(exc)
     header = [
         "# paper_id: " + paper["id"],
         "# title: " + (paper.get("title") or ""),
@@ -331,7 +438,7 @@ def rollup(paper: dict) -> list[str]:
     return problems
 
 
-def suggest(point_ids: list[str], top: int) -> int:
+def suggest(point_ids: list[str], top: int, lib: str | None = None) -> int:
     known = point_index()
     current = fingerprint()
     wanted = set(point_ids)
@@ -340,7 +447,7 @@ def suggest(point_ids: list[str], top: int) -> int:
         print("这些考点不在教材里：" + "、".join(missing))
         return 1
     rows = []
-    for paper in catalog():
+    for paper in papers_in(lib):
         _source, _text, link_path = stem_paths(paper)
         if not link_path.is_file():
             continue
@@ -396,32 +503,36 @@ def cmd_points(book: str) -> None:
         print(point["id"] + "\t" + (point.get("name") or ""))
 
 
-def cmd_pending() -> None:
-    counts = {"no_text": 0, "no_link": 0, "reviewed": 0, "other": 0}
-    waiting = []
-    for paper in catalog():
-        _source, text_path, link_path = stem_paths(paper)
-        if not text_path.is_file():
-            counts["no_text"] += 1
-            waiting.append(paper["id"] + " 缺文本 " + (paper.get("title") or ""))
-            continue
-        if not link_path.is_file():
-            counts["no_link"] += 1
-            waiting.append(paper["id"] + " 缺关联 " + (paper.get("title") or ""))
-            continue
-        status = load_json(link_path).get("status") or ""
-        if status == "reviewed":
-            counts["reviewed"] += 1
-        else:
-            counts["other"] += 1
-            waiting.append(paper["id"] + " " + status + " " + (paper.get("title") or ""))
-    print(
-        "缺文本 {no_text}，缺关联 {no_link}，reviewed {reviewed}，其他 {other}".format(**counts)
-    )
-    for line in waiting[:40]:
-        print(line)
-    if len(waiting) > 40:
-        print("还有 " + str(len(waiting) - 40) + " 条")
+def cmd_pending(lib: str | None = None) -> None:
+    chosen = normalize_lib(lib)
+    names = (chosen,) if chosen else LIBS
+    for name in names:
+        counts = {"no_text": 0, "no_link": 0, "reviewed": 0, "other": 0}
+        waiting = []
+        for paper in papers_in(name):
+            _source, text_path, link_path = stem_paths(paper)
+            if not text_path.is_file():
+                counts["no_text"] += 1
+                waiting.append(paper["id"] + " 缺文本 " + (paper.get("title") or ""))
+                continue
+            if not link_path.is_file():
+                counts["no_link"] += 1
+                waiting.append(paper["id"] + " 缺关联 " + (paper.get("title") or ""))
+                continue
+            status = load_json(link_path).get("status") or ""
+            if status == "reviewed":
+                counts["reviewed"] += 1
+            else:
+                counts["other"] += 1
+                waiting.append(paper["id"] + " " + status + " " + (paper.get("title") or ""))
+        print(
+            name
+            + " 缺文本 {no_text}，缺关联 {no_link}，reviewed {reviewed}，其他 {other}".format(**counts)
+        )
+        for line in waiting[:40]:
+            print(line)
+        if len(waiting) > 40:
+            print("还有 " + str(len(waiting) - 40) + " 条")
 
 
 def main() -> int:
@@ -431,18 +542,22 @@ def main() -> int:
     extract = sub.add_parser("extract")
     extract.add_argument("--paper")
     extract.add_argument("--missing", action="store_true")
+    extract.add_argument("--lib", default="")
 
     roll = sub.add_parser("rollup")
     roll.add_argument("--paper", required=True)
+    roll.add_argument("--lib", default="")
 
     sug = sub.add_parser("suggest")
     sug.add_argument("--point", action="append", required=True)
     sug.add_argument("--top", type=int, default=8)
+    sug.add_argument("--lib", default="")
 
     pts = sub.add_parser("points")
     pts.add_argument("--book", default="")
 
-    sub.add_parser("pending")
+    pending = sub.add_parser("pending")
+    pending.add_argument("--lib", default="")
     stems = sub.add_parser("stems")
     stems.add_argument("--paper", required=True)
     args = parser.parse_args()
@@ -451,7 +566,7 @@ def main() -> int:
         cmd_points(args.book)
         return 0
     if args.cmd == "pending":
-        cmd_pending()
+        cmd_pending(args.lib)
         return 0
     if args.cmd == "stems":
         _source, text_path, _link = stem_paths(paper_of(args.paper))
@@ -463,10 +578,11 @@ def main() -> int:
         for number, chunk in found:
             print(number + " " + chunk)
         return 0
+    lib = getattr(args, "lib", "") or None
     if args.cmd == "suggest":
-        return suggest(args.point, args.top)
+        return suggest(args.point, args.top, lib)
     if args.cmd == "rollup":
-        problems = rollup(paper_of(args.paper))
+        problems = rollup(paper_of(args.paper, lib))
         if problems:
             print("\n".join(problems))
             return 1
@@ -474,9 +590,9 @@ def main() -> int:
         return 0
     papers = []
     if args.paper:
-        papers.append(paper_of(args.paper))
+        papers.append(paper_of(args.paper, lib))
     elif args.missing:
-        for paper in catalog():
+        for paper in papers_in(lib):
             _source, text_path, _link = stem_paths(paper)
             if not text_path.is_file():
                 papers.append(paper)

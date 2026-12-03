@@ -23,7 +23,7 @@
 ## 怎么跑
 
 ```bash
-python3 ~/.workbuddy/skills/exam-knowledge-profiling/scripts/run_diagnosis.py --project .
+python ../../../skills/exam-knowledge-profiling/scripts/run_diagnosis.py --project .
 ```
 
 跑完看本目录下的 html（浏览器打开）、xlsx 和 md，就是全部结论。
